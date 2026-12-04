@@ -26,7 +26,7 @@ function makeSet(overrides: Partial<Record<string, unknown>> = {}): TryoutSet {
           optionScores: { A: 5, B: 4, C: 3, D: 2, E: 1 },
           explanation: `penjelasan ${id}`,
           solutionSteps: ["langkah"],
-        } as TryoutQuestion);
+        } as unknown as TryoutQuestion);
       } else {
         questions.push({
           ...base,
@@ -34,7 +34,7 @@ function makeSet(overrides: Partial<Record<string, unknown>> = {}): TryoutSet {
           correctOptionId: "A",
           explanation: `penjelasan ${id}`,
           solutionSteps: ["langkah"],
-        } as TryoutQuestion);
+        } as unknown as TryoutQuestion);
       }
     }
   };

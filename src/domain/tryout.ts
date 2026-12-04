@@ -196,9 +196,10 @@ function randomizeQuestionsPreservingSet(pool: TryoutQuestion[], seed: string): 
 export function tryoutPublicQuestions(draft: DraftV1): Array<Record<string, unknown>> {
   const keys = ["id", "version", "category", "subcategory", "topic", "competencyId", "question", "estimatedTimeSeconds"];
   return draft.questions.map((question) => {
+    const source = question as unknown as Record<string, unknown>;
     const pub: Record<string, unknown> = {};
     for (const key of keys) {
-      if (key in question) pub[key] = question[key];
+      if (key in source) pub[key] = source[key];
     }
     pub.options = question.options.map((option) => ({ id: option.id, text: option.text }));
     return pub;
@@ -237,7 +238,7 @@ export function finishTryoutAttempt(draft: DraftV1, now: string, attempts: Attem
   );
   return {
     attemptId: draft.draftId,
-    examId: draft.setId,
+    examId: draft.setId ?? draft.examId,
     examVersion: draft.examVersion,
     day: null,
     examType: "tryout-skd",

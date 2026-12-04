@@ -102,6 +102,7 @@ export type PracticeQuestion = {
   status: QuestionStatus;
   /** Kunci jawaban; UI latihan tidak menampilkannya sebelum submit. */
   correctOptionId?: string;
+  optionScores?: Record<string, number>;
   /** Bobot TKP 1–5; soal objektif TKA/TIU tidak memilikinya. */
   weights?: Record<string, number>;
   hints: string[];
