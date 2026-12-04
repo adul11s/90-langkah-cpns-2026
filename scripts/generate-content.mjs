@@ -33,6 +33,7 @@ export function buildContent({ curriculumDir, outDir }) {
   mkdirSync(outDir, { recursive: true });
   const manifest = readJson(join(curriculumDir, "manifest.json"));
   const roadmap = readJson(join(curriculumDir, "roadmap.json"));
+  const scoringConfig = readJson(join(REPO_ROOT, "config", "exam-config.json"));
 
   if (!Array.isArray(manifest.lessons)) {
     throw new Error("manifest.json tidak memiliki lessons[]");
@@ -79,6 +80,12 @@ export function buildContent({ curriculumDir, outDir }) {
       lessonMarkdown,
       examples,
       practice,
+      // Snapshot konfigurasi scoring untuk latihan client-side.
+      scoringConfig: {
+        schemaVersion: scoringConfig.schemaVersion,
+        status: scoringConfig.status,
+        skd: scoringConfig.skd,
+      },
     };
     dayBundles.push(bundle);
     writeFileSync(join(outDir, `${lesson.id}.json`), JSON.stringify(bundle), "utf8");

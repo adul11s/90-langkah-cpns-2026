@@ -10,24 +10,18 @@ const PHASES = [
     range: [1, 30] as const,
     name: "Fase 1: Pondasi Kuat",
     shortName: "Pondasi Kuat",
-    description: "Pahami konsep dasar dan kisi-kisi sebelum membangun kecepatan.",
-    detail: "Mulai dari diagnostik, konsep inti, dan kebiasaan belajar yang membuat langkah pertama terasa ringan.",
   },
   {
     id: 2,
     range: [31, 60] as const,
     name: "Fase 2: Pendalaman & Trik",
     shortName: "Pendalaman & Trik",
-    description: "Kuasai soal HOTS, strategi, dan teknik hitung cepat.",
-    detail: "Pendalaman materi diarahkan pada akurasi, pola soal, dan pengelolaan waktu di setiap kategori SKD.",
   },
   {
     id: 3,
     range: [61, 90] as const,
     name: "Fase 3: Simulasi & Evaluasi",
     shortName: "Simulasi & Evaluasi",
-    description: "Bangun stamina tryout dan manajemen waktu CAT.",
-    detail: "Tutup program dengan simulasi, evaluasi kelemahan, dan rencana pemantapan yang realistis.",
   },
 ] as const;
 
@@ -42,6 +36,7 @@ export default function LandingPhases({ days }: { days: RoadmapDay[] }) {
   const last = phaseDays[phaseDays.length - 1];
   const progress = `${Math.round((phaseDays.length / (activePhase.range[1] - activePhase.range[0] + 1)) * 100)}%`;
   const focusTopics = Array.from(new Set(phaseDays.flatMap((day) => day.topics))).slice(0, 3);
+  const objectives = Array.from(new Set(phaseDays.flatMap((day) => day.objectives))).slice(0, 2);
 
   return (
     <section className="roadmap-section" id="peta-belajar">
@@ -55,7 +50,8 @@ export default function LandingPhases({ days }: { days: RoadmapDay[] }) {
         <Reveal className="phase-tabs">
           {PHASES.map((phase) => {
             const selected = phase.id === activeId;
-            const count = days.filter((day) => day.day >= phase.range[0] && day.day <= phase.range[1]).length;
+            const phaseDaysForTab = days.filter((day) => day.day >= phase.range[0] && day.day <= phase.range[1]);
+            const sourcePhasesForTab = Array.from(new Set(phaseDaysForTab.map((day) => day.phase))).join(" · ");
             return (
               <button
                 className={`phase-tab${selected ? " phase-tab--active" : ""}`}
@@ -69,8 +65,8 @@ export default function LandingPhases({ days }: { days: RoadmapDay[] }) {
                   <span className="phase-tab__dot" aria-hidden="true" />
                 </span>
                 <strong>Fase {phase.id}: {phase.shortName}</strong>
-                <small>{phase.description}</small>
-                <em>{count} hari tersedia</em>
+                <small>{phaseDaysForTab[0]?.objectives[0] ?? "Konten fase sedang disiapkan."}</small>
+                <em>{phaseDaysForTab.length} hari · {sourcePhasesForTab || "Belum berstatus"}</em>
               </button>
             );
           })}
@@ -80,9 +76,11 @@ export default function LandingPhases({ days }: { days: RoadmapDay[] }) {
           <div className="phase-detail__copy">
             <span className="phase-detail__badge">Hari {activePhase.range[0]} – {activePhase.range[1]}</span>
             <h3>{activePhase.name}</h3>
-            <p>{activePhase.detail}</p>
+            <p>{objectives[0] ?? "Konten fase sedang disiapkan."}</p>
             <ul>
-              {focusTopics.length > 0 ? focusTopics.map((topic) => <li key={topic}>{topic}</li>) : <li>Konten fase sedang disiapkan.</li>}
+              {objectives.slice(1).map((objective) => <li key={objective}>{objective}</li>)}
+              {focusTopics.map((topic) => <li key={topic}>{topic}</li>)}
+              {objectives.length === 0 && focusTopics.length === 0 ? <li>Konten fase sedang disiapkan.</li> : null}
             </ul>
           </div>
           <div className="phase-detail__meter">

@@ -152,6 +152,12 @@ export type DayContentBundle = {
   lessonMarkdown: string;
   examples: ExamplesFile;
   practice: PracticeFile;
+  /** Snapshot konfigurasi scoring (status UNVERIFIED ditampilkan apa adanya). */
+  scoringConfig: {
+    schemaVersion: string;
+    status: string;
+    skd: import("@/domain/scoring").ExamConfig["skd"];
+  };
 };
 
 export type ContentIndexEntry = {

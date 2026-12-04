@@ -3,6 +3,8 @@ import { loadRoadmap } from "@/content/loader";
 import BrandMark from "@/components/landing/BrandMark";
 import HeroEffects from "@/components/landing/HeroEffects";
 import LandingPhases from "@/components/landing/LandingPhases";
+import LandingCta from "@/components/landing/LandingCta";
+import MobileMenu from "@/components/landing/MobileMenu";
 import Reveal from "@/components/landing/Reveal";
 import SkdPillars from "@/components/landing/SkdPillars";
 
@@ -22,6 +24,7 @@ export default function Home() {
             <a href="#materi-skd">Materi SKD</a>
           </nav>
           <Link className="header-cta" href="/mulai">Mulai Belajar <span aria-hidden="true">→</span></Link>
+          <MobileMenu />
         </div>
       </header>
 
@@ -45,7 +48,7 @@ export default function Home() {
             <Reveal>
               <h2>Siap Memulai Langkah Pertamamu Hari Ini?</h2>
               <p>Isi target belajarmu, lalu lanjutkan progres 90 hari sesuai ritmemu sendiri.</p>
-              <Link className="button button--light" href="/mulai">Mulai Program 90 Hari <span aria-hidden="true">→</span></Link>
+              <LandingCta />
             </Reveal>
           </div>
         </section>

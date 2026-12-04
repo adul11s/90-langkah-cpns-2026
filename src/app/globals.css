@@ -81,6 +81,9 @@ button { font: inherit; }
 .desktop-nav a:hover { color: var(--emerald-400); }
 .header-cta { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.65rem 1.15rem; border-radius: 0.75rem; background: linear-gradient(90deg, var(--emerald-500), var(--teal-500)); box-shadow: 0 10px 24px rgba(16, 185, 129, 0.22); font-size: 0.875rem; font-weight: 700; transition: transform 180ms ease, filter 180ms ease; }
 .header-cta:hover { transform: translateY(-2px) scale(1.03); filter: brightness(1.08); }
+.mobile-menu { position: relative; display: none; }
+.mobile-menu__button { width: 2.7rem; height: 2.7rem; display: grid; place-content: center; gap: 0.28rem; padding: 0.6rem; border: 0; border-radius: 0.75rem; color: var(--slate-300); background: transparent; cursor: pointer; }.mobile-menu__button:hover { color: white; background: rgba(255, 255, 255, 0.1); }.mobile-menu__button span { width: 1.35rem; height: 2px; display: block; border-radius: 999px; background: currentColor; }
+.mobile-menu__panel { position: absolute; top: 3.25rem; right: 0; width: min(18rem, calc(100vw - 1.5rem)); display: grid; gap: 0.25rem; padding: 0.75rem; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 1rem; background: rgba(15, 23, 42, 0.96); box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.25); backdrop-filter: blur(14px); }.mobile-menu__panel a { padding: 0.7rem 0.8rem; border-radius: 0.7rem; color: var(--slate-200); font-size: 0.82rem; font-weight: 700; }.mobile-menu__panel a:hover { color: var(--emerald-300); background: rgba(255, 255, 255, 0.08); }.mobile-menu__panel a:last-child { margin-top: 0.35rem; color: white; background: var(--emerald-500); text-align: center; }
 
 .hero-section {
   position: relative;
@@ -166,6 +169,7 @@ button { font: inherit; }
 
 @media (max-width: 900px) {
   .desktop-nav { display: none; }
+  .mobile-menu { display: block; }.header-cta { display: none; }
   .hero-section__content { grid-template-columns: 1fr; }.hero-copy { text-align: center; align-items: center; margin-inline: auto; }.hero-copy > p { margin-inline: auto; }.hero-actions, .trust-row { justify-content: center; }.hero-visual { min-height: 20rem; }.hero-badge--top { left: 1rem; }.hero-badge--bottom { right: 1rem; }
   .stats-grid, .phase-tabs, .pillar-grid { grid-template-columns: repeat(2, 1fr); }.phase-detail { grid-template-columns: 1fr; gap: 1rem; }
 }

@@ -34,6 +34,7 @@ function collectQuestions(bundle) {
 
 function validateBundle(bundle, lesson, errors, seenQuestionIds) {
   const label = lesson.id;
+  const errorsBeforeBundle = errors.length;
 
   if (bundle.id !== lesson.id) {
     errors.push(`${label}: id bundle tidak cocok manifest (${bundle.id})`);
@@ -84,7 +85,7 @@ function validateBundle(bundle, lesson, errors, seenQuestionIds) {
     }
   }
 
-  return { counts, ok: errors.length === 0 };
+  return { counts, ok: errors.length === errorsBeforeBundle };
 }
 
 function deepEqual(a, b) {

@@ -42,13 +42,13 @@ function shuffled<T>(items: T[], rng: () => number): T[] {
   return result;
 }
 
-export function randomizeQuestions(pool: PoolQuestion[], seed: string | number): PoolQuestion[] {
+export function randomizeQuestions<T extends PoolQuestion>(pool: T[], seed: string | number): T[] {
   const ids = new Set(pool.map((q) => q.id));
   if (ids.size !== pool.length) {
     throw new Error("Duplicate question IDs");
   }
   const rng = makeRng(seed);
-  const questions: PoolQuestion[] = JSON.parse(JSON.stringify(pool));
+  const questions: T[] = JSON.parse(JSON.stringify(pool));
   const ordered = shuffled(questions, rng);
   for (const question of ordered) {
     if (question.shuffleOptions === true) {
