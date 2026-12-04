@@ -17,6 +17,10 @@ node_modules/
 .next/
 out/
 next-env.d.ts
+tsconfig.tsbuildinfo
+
+# macOS
+.DS_Store
 
 # Artefak konten hasil generate
 public/content/
@@ -24,4 +28,3 @@ src/content/generated/
 
 # Scratch kerja migrasi
 .superpowers/
-node_modules

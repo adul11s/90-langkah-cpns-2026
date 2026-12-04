@@ -32,7 +32,7 @@ function collectQuestions(bundle) {
   return groups;
 }
 
-function validateBundle(bundle, lesson, errors) {
+function validateBundle(bundle, lesson, errors, seenQuestionIds) {
   const label = lesson.id;
 
   if (bundle.id !== lesson.id) {
@@ -76,19 +76,27 @@ function validateBundle(bundle, lesson, errors) {
       if (seenIds.has(q.id)) {
         errors.push(`${label}: ID soal duplikat ${q.id} (${mode})`);
       }
+      if (seenQuestionIds.has(q.id) && seenQuestionIds.get(q.id) !== lesson.id) {
+        errors.push(`${label}: ID soal duplikat lintas hari ${q.id} (juga di ${seenQuestionIds.get(q.id)})`);
+      }
       seenIds.add(q.id);
+      seenQuestionIds.set(q.id, lesson.id);
     }
   }
 
   return { counts, ok: errors.length === 0 };
 }
 
+function deepEqual(a, b) {
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+
 /**
- * Memvalidasi konten hasil generate. Parameter curriculumDir dipertahankan
- * untuk kompatibilitas pemanggil; manifest dan roadmap dibaca dari contentDir
- * (salinan yang dibuat generator saat build).
+ * Memvalidasi konten hasil generate. Parameter curriculumDir opsional:
+ * bila diberikan, salinan manifest/roadmap di contentDir dibandingkan dengan
+ * sumber curriculum agar artefak usang tidak lolos validasi.
  */
-export function validateContent({ contentDir }) {
+export function validateContent({ contentDir, curriculumDir }) {
   const manifestPath = join(contentDir, "manifest.json");
   const roadmapPath = join(contentDir, "roadmap.json");
   if (!existsSync(manifestPath) || !existsSync(roadmapPath)) {
@@ -104,6 +112,42 @@ export function validateContent({ contentDir }) {
   const errors = [];
   const dayChecks = [];
 
+  // Artefak usang: salinan di contentDir harus sama dengan sumber curriculum.
+  if (curriculumDir) {
+    const sourceManifest = join(curriculumDir, "manifest.json");
+    const sourceRoadmap = join(curriculumDir, "roadmap.json");
+    if (existsSync(sourceManifest) && !deepEqual(readJson(sourceManifest), manifest)) {
+      errors.push("manifest.json di contentDir usang; tidak sama dengan curriculum/manifest.json — jalankan generate-content");
+    }
+    if (existsSync(sourceRoadmap) && !deepEqual(readJson(sourceRoadmap), roadmap)) {
+      errors.push("roadmap.json di contentDir usang; tidak sama dengan curriculum/roadmap.json — jalankan generate-content");
+    }
+  }
+
+  // Cakupan hari manifest: 1..totalDays, unik dan berurutan.
+  const lessonDays = manifest.lessons.map((l) => l.day);
+  const expectedDays = Array.from({ length: manifest.totalDays }, (_, i) => i + 1);
+  const covered = new Set(lessonDays);
+  if (new Set(lessonDays).size !== lessonDays.length) {
+    errors.push("nomor hari di manifest tidak unik");
+  }
+  for (const day of expectedDays) {
+    if (!covered.has(day)) {
+      errors.push(`hari ${day} hilang dari manifest`);
+    }
+  }
+
+  // Status manifest ↔ roadmap harus konsisten.
+  const roadmapStatusByDay = new Map(roadmap.days.map((d) => [d.day, d.status]));
+  for (const lesson of manifest.lessons) {
+    const roadmapStatus = roadmapStatusByDay.get(lesson.day);
+    if (roadmapStatus !== undefined && roadmapStatus !== lesson.status) {
+      errors.push(`status tidak konsisten untuk hari ${lesson.day}: manifest ${lesson.status} vs roadmap ${roadmapStatus}`);
+    }
+  }
+
+  const seenQuestionIds = new Map();
+
   for (const lesson of manifest.lessons) {
     const bundlePath = join(contentDir, `${lesson.id}.json`);
     if (!existsSync(bundlePath)) {
@@ -118,7 +162,7 @@ export function validateContent({ contentDir }) {
       continue;
     }
     const bundleErrors = [];
-    const check = validateBundle(bundle, lesson, bundleErrors);
+    const check = validateBundle(bundle, lesson, bundleErrors, seenQuestionIds);
     errors.push(...bundleErrors);
     dayChecks.push({ day: lesson.day, id: lesson.id, ok: bundleErrors.length === 0, ...check });
   }

@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach } from "vitest";
-import { mkdtempSync, rmSync, existsSync, readdirSync } from "node:fs";
+import { mkdtempSync, rmSync, existsSync, readdirSync, writeFileSync, symlinkSync, mkdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -57,6 +57,16 @@ describe("file-storage: baca/tulis atomic ke data/local", () => {
     expect(storage.readSection("progress")).toEqual({ v: 2 });
     const files = readdirSync(dataDir);
     expect(files.filter((f: string) => f.endsWith(".tmp")).length).toBe(0);
+  });
+  it("menolak menulis ke file yang sudah ada sebagai symlink", async () => {
+    const storage = await importStorage();
+    const evil = join(tmp, "evil.json");
+    writeFileSync(evil, "isu");
+    mkdirSync(dataDir, { recursive: true });
+    symlinkSync(evil, join(dataDir, "profile.json"));
+    await expect(storage.writeSection("profile", { a: 1 })).rejects.toThrow(/symlink/i);
+    // file target symlink tidak ikut tertimpa
+    expect(readFileSync(evil, "utf8")).toBe("isu");
   });
 });
 

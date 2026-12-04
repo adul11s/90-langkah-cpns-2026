@@ -3,7 +3,7 @@
  * Menulis ke data/local/ secara atomic (temporary file + rename).
  * Boleh hanya diimpor oleh kode server (route handler), tidak oleh komponen React.
  */
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync, lstatSync } from "node:fs";
 import { join, resolve } from "node:path";
 
 /** Section top-level yang boleh disimpan di data/local/. Attempts, drafts,
@@ -39,6 +39,19 @@ export function readSection(section: string): unknown | null {
   }
 }
 
+function rejectSymlink(path: string): void {
+  let st;
+  try {
+    st = lstatSync(path);
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") return;
+    throw err;
+  }
+  if (st.isSymbolicLink()) {
+    throw new Error(`Target adalah symlink, ditolak: ${path}`);
+  }
+}
+
 export async function writeSection(section: string, data: unknown): Promise<void> {
   const payload = JSON.stringify(data, null, 2);
   if (Buffer.byteLength(payload, "utf8") > MAX_PAYLOAD_BYTES) {
@@ -46,7 +59,12 @@ export async function writeSection(section: string, data: unknown): Promise<void
   }
   const path = sectionPath(section);
   mkdirSync(dataDir(), { recursive: true });
+  // Tolak symlink pada target maupun file sementara (aturan setara core/storage.py).
+  rejectSymlink(path);
   const tmpPath = `${path}.tmp`;
+  rejectSymlink(tmpPath);
   writeFileSync(tmpPath, payload, "utf8");
+  rejectSymlink(tmpPath);
+  rejectSymlink(path);
   renameSync(tmpPath, path);
 }
