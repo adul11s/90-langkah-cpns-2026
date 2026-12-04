@@ -73,7 +73,7 @@ export default async function HariPage({ params }: { params: Promise<{ day: stri
           </ul>
         </header>
 
-        <section className="card" aria-label="Sumber materi">
+        <section className="card source-panel" aria-label="Sumber materi">
           <h2>Sumber materi</h2>
           {bundle.metadata.sources.map((source) => (
             <div className="source-card" key={source.id}>
@@ -88,7 +88,7 @@ export default async function HariPage({ params }: { params: Promise<{ day: stri
           ))}
         </section>
 
-        <section className="lesson-card" aria-label="Materi" style={{ marginTop: "1rem" }}>
+        <section className="lesson-card" aria-label="Materi">
           <MarkdownView markdown={bundle.lessonMarkdown} />
         </section>
 

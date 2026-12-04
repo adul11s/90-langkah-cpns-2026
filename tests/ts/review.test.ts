@@ -2,6 +2,9 @@ import { describe, it, expect } from "vitest";
 import { renderMarkdownBlocks, type MarkdownBlock } from "@/components/lessons/Markdown";
 import { analyzeAttempt, weakCompetencies, type ReviewItem } from "@/domain/review";
 import type { AttemptV1 } from "@/types/attempt";
+import { renderToStaticMarkup } from "react-dom/server";
+import { createElement } from "react";
+import { MarkdownView } from "@/components/lessons/Markdown";
 
 describe("components/lessons/Markdown: blok dasar", () => {
   it("mengurai heading, list, dan paragraf", () => {
@@ -19,6 +22,28 @@ describe("components/lessons/Markdown: blok dasar", () => {
   it("escape aman: teks tidak dieksekusi sebagai HTML", () => {
     const blocks = renderMarkdownBlocks("teks <script>alert(1)</script>");
     expect(blocks[0]).toEqual({ type: "paragraph", text: "teks <script>alert(1)</script>" });
+  });
+
+  it("mengurai tabel Markdown menjadi header dan baris", () => {
+    const blocks = renderMarkdownBlocks("| Menit | Kegiatan |\n| --- | --- |\n| 0–5 | Siapkan timer. |\n");
+    expect(blocks).toEqual([
+      {
+        type: "table",
+        headers: ["Menit", "Kegiatan"],
+        rows: [["0–5", "Siapkan timer."]],
+      },
+    ]);
+  });
+
+  it("mengurai fenced code block tanpa menggabungkan barisnya", () => {
+    const blocks = renderMarkdownBlocks("```text\nLaci\n└── Map\n```\n");
+    expect(blocks).toEqual([{ type: "code", language: "text", text: "Laci\n└── Map" }]);
+  });
+
+  it("menampilkan status referensi sebagai bold tanpa backtick", () => {
+    const html = renderToStaticMarkup(createElement(MarkdownView, { markdown: "- `VERIFIED` — sumber resmi" }));
+    expect(html).toContain("<strong>VERIFIED</strong>");
+    expect(html).not.toContain("<code>VERIFIED</code>");
   });
 });
 

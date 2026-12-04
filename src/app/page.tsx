@@ -60,6 +60,14 @@ export default function Home() {
       <footer className="site-footer">
         <div className="section-shell site-footer__inner">
           <div><strong>90 Langkah Lolos</strong><span>•</span><span>Persiapan cerdas menuju ASN</span></div>
+          <div className="site-footer__credit">
+            <small>Credit: Abdullah Romli Mubarrok</small>
+            <nav aria-label="Kontak pembuat">
+              <a href="mailto:abdullahromli11@gmail.com">Email</a>
+              <a href="https://github.com/adul11s/" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/abdullah-romli-mubarrok/" target="_blank" rel="noreferrer">LinkedIn</a>
+            </nav>
+          </div>
           <small>© 2026 90 Langkah Lolos CPNS</small>
         </div>
       </footer>
