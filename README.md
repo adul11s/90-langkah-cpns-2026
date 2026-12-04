@@ -2,7 +2,24 @@
 
 Aplikasi pembelajaran CPNS lokal dan offline. Alur belajar dasar tersedia; pengisian kurikulum P3 masih berlangsung.
 
-## Menjalankan
+## Next.js (jalur baru)
+
+Implementasi Next.js + React + TypeScript sesuai `migration.md`. Progres, profil, attempt, dan draft disimpan di perangkat: `localStorage` (mode web) atau `data/local/` (mode lokal).
+
+```bash
+npm install
+npm run dev:web     # mode browser/Vercel — localStorage
+npm run dev:local   # mode laptop — data/local/
+npm run generate-content && node scripts/validate-content.mjs
+npm run typecheck && npm run lint && npm test && npm run build
+node scripts/browser_smoke_next.mjs   # smoke browser (perlu Chrome)
+```
+
+Halaman: `/` landing, `/mulai` onboarding, `/dashboard`, `/hari/[day]`, `/latihan/[day]`, `/review`, `/pengaturan`. Scoring TS memiliki fixture paritas terhadap `core/scoring.py` (`scripts/scoring-parity.json`).
+
+Deploy Vercel: hubungkan repo, tanpa env var wajib — mode persistence default `browser`; `data/local/` dan `exports/` tidak masuk repo sehingga tidak ter-deploy.
+
+## Menjalankan (jalur Python lama)
 
 Pastikan Python 3 tersedia, lalu jalankan:
 
