@@ -173,3 +173,40 @@ export type ContentIndex = {
   totalDays: number;
   indexedDays: ContentIndexEntry[];
 };
+
+/** ===== Tryout SKD (spec docs/superpowers/specs/2026-12-04-tryout-design.md) ===== */
+
+export type TryoutLevel = 1 | 2 | 3 | 4 | 5;
+
+export type TryoutQuestion = PracticeQuestion & { sourceQuestionId?: string };
+
+export type TryoutSet = {
+  schemaVersion: string;
+  setId: string;
+  title: string;
+  examType: "tryout-skd";
+  level: TryoutLevel;
+  status: "DRAFT" | "VALIDATED";
+  version: number;
+  sourceIds: string[];
+  blueprint: { TWK: number; TIU: number; TKP: number };
+  questionCount: number;
+  questions: TryoutQuestion[];
+};
+
+export type TryoutManifestEntry = {
+  setId: string;
+  title: string;
+  level: TryoutLevel;
+  status: "DRAFT" | "VALIDATED";
+  version: number;
+  blueprint: { TWK: number; TIU: number; TKP: number };
+  questionCount: number;
+  file: string;
+};
+
+export type TryoutManifest = {
+  schemaVersion: string;
+  examType: "tryout-skd";
+  sets: TryoutManifestEntry[];
+};

@@ -33,7 +33,8 @@ export function makeRng(seed: string | number): () => number {
   };
 }
 
-function shuffled<T>(items: T[], rng: () => number): T[] {
+/** Fisher–Yates shuffle dengan rng eksternal; tidak memutasi input. */
+export function shuffled<T>(items: T[], rng: () => number): T[] {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i -= 1) {
     const j = Math.floor(rng() * (i + 1));
