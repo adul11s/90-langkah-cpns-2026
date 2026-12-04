@@ -1,6 +1,6 @@
 /** Selector murni: ringkasan dashboard dsb. dari state + konten manifest. */
 import type { ContentIndex, Roadmap } from "@/content/types";
-import type { AppState } from "@/state/browser-adapter";
+import type { AppState } from "@/state/persistence";
 
 export type PhaseInfo = {
   name: string;

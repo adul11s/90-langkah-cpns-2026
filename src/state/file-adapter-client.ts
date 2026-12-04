@@ -10,11 +10,11 @@ import type { DraftV1 } from "@/types/exam";
 import {
   parseProfile, parseProgress, parseAttempts, parseDrafts, type ParseDiagnostics,
 } from "@/state/storage";
-import { emptyState, type AppState, type LoadResult } from "@/state/browser-adapter";
+import { emptyState, type AppState, type LoadResult, type PersistenceAdapter } from "@/state/persistence";
 
 const ROUTE = "/api/local/state";
 
-export class FileStorageAdapter {
+export class FileStorageAdapter implements PersistenceAdapter {
   async load(): Promise<AppState> {
     return (await this.loadDetailed()).state;
   }
@@ -71,8 +71,8 @@ export class FileStorageAdapter {
     void [removedDrafts, written];
   }
 
-  async addAttempt(attempt: AttemptV1): Promise<boolean> {
-    return this.writeKind("attempt", attempt, attempt.attemptId);
+  async addAttempt(attempt: AttemptV1): Promise<void> {
+    await this.writeKind("attempt", attempt, attempt.attemptId);
   }
 
   async saveDraft(draft: DraftV1): Promise<void> {

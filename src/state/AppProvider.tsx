@@ -5,8 +5,9 @@
  * Komponen halaman tidak boleh membaca process.env atau window.localStorage sendiri.
  */
 import { createContext, useContext, useEffect, useReducer, type ReactNode } from "react";
-import { BrowserStorageAdapter, emptyState, type AppState } from "@/state/browser-adapter";
+import { BrowserStorageAdapter, emptyState } from "@/state/browser-adapter";
 import { FileStorageAdapter } from "@/state/file-adapter-client";
+import type { AppState, PersistenceAdapter } from "@/state/persistence";
 import { initialState, reducer, type AppStatePlus, type AppAction } from "@/state/reducer";
 
 export type PersistenceMode = "browser" | "filesystem";
@@ -22,28 +23,19 @@ type AppContextValue = {
   dispatch: (action: AppAction) => void;
   mode: PersistenceMode;
   persist: (state: AppState) => Promise<void>;
-  addAttempt: NonNullable<AdapterLike>["addAttempt"];
-  saveDraft: NonNullable<AdapterLike>["saveDraft"];
-  deleteDraft: NonNullable<AdapterLike>["deleteDraft"];
-  reset: NonNullable<AdapterLike>["reset"];
-};
-
-type AdapterLike = {
-  loadDetailed: () => Promise<{ state: AppState; rejected: string[]; degraded: boolean }>;
-  save: (state: AppState) => Promise<void>;
-  addAttempt: (attempt: AppState["attempts"][number]) => Promise<unknown>;
-  saveDraft: (draft: AppState["drafts"][number]) => Promise<unknown>;
-  deleteDraft: (examId: string) => Promise<unknown>;
-  reset: () => Promise<unknown>;
+  addAttempt: PersistenceAdapter["addAttempt"];
+  saveDraft: PersistenceAdapter["saveDraft"];
+  deleteDraft: PersistenceAdapter["deleteDraft"];
+  reset: PersistenceAdapter["reset"];
 };
 
 const AppContext = createContext<AppContextValue | null>(null);
 
-function createAdapter(mode: PersistenceMode): AdapterLike {
+function createAdapter(mode: PersistenceMode): PersistenceAdapter {
   if (mode === "filesystem") {
-    return new FileStorageAdapter() as unknown as AdapterLike;
+    return new FileStorageAdapter();
   }
-  return new BrowserStorageAdapter() as unknown as AdapterLike;
+  return new BrowserStorageAdapter();
 }
 
 export function AppProvider({ children }: { children: ReactNode }) {

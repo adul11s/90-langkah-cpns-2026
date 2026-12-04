@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { validateOnboarding } from "@/lib/validation";
 import { parseProfile, parseProgress, parseAttempts, parseDrafts } from "@/state/storage";
-import { BrowserStorageAdapter } from "@/state/browser-adapter";
+import { BrowserStorageAdapter, SNAPSHOT_KEY } from "@/state/browser-adapter";
 import type { ProfileV1 } from "@/types/profile";
 import type { ProgressV1 } from "@/types/progress";
 import type { AttemptV1 } from "@/types/attempt";
@@ -106,7 +106,7 @@ describe("state/browser-adapter: localStorage adapter", () => {
     expect(state.progress).toEqual(progress);
     expect(state.attempts).toEqual([attempt]);
     expect(state.drafts).toEqual([draft]);
-    expect(storage.getItem("cpns.profile.v1")).toContain("p1");
+    expect(storage.getItem(SNAPSHOT_KEY)).toContain("p1");
   });
 
   it("attempt immutable: addAttempt tidak menimpa attemptId yang sama", async () => {
@@ -118,12 +118,14 @@ describe("state/browser-adapter: localStorage adapter", () => {
     expect(state.attempts[0].summary.totalPoints).toBe(0);
   });
 
-  it("data rusak di satu key tidak merusak bagian lain", async () => {
+  it("snapshot rusak ditolak tanpa melempar error ke aplikasi", async () => {
     await adapter.save({ profile, progress, attempts: [], drafts: [] });
-    storage.setItem("cpns.progress.v1", "{{{rusak");
-    const state = await adapter.load();
-    expect(state.profile).toEqual(profile);
-    expect(state.progress).toBeNull();
+    storage.setItem(SNAPSHOT_KEY, "{{{rusak");
+    const result = await adapter.loadDetailed();
+    expect(result.state.profile).toBeNull();
+    expect(result.state.progress).toBeNull();
+    expect(result.degraded).toBe(true);
+    expect(result.rejected).toContain(SNAPSHOT_KEY);
   });
 
   it("reset menghapus semua key", async () => {

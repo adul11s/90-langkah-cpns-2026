@@ -3,7 +3,7 @@ import type { ProfileV1 } from "@/types/profile";
 import type { ProgressV1 } from "@/types/progress";
 import type { AttemptV1 } from "@/types/attempt";
 import type { DraftV1 } from "@/types/exam";
-import type { AppState } from "@/state/browser-adapter";
+import type { AppState } from "@/state/persistence";
 import { buildInitialProgress, markLessonCompleted } from "@/domain/progress";
 
 export type AppStatePlus = AppState & {

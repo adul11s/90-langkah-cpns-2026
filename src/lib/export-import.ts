@@ -9,7 +9,7 @@ import type { ProgressV1 } from "@/types/progress";
 import type { AttemptV1 } from "@/types/attempt";
 import type { DraftV1 } from "@/types/exam";
 import { parseProfile, parseProgress, parseAttempts, parseDrafts } from "@/state/storage";
-import type { AppState } from "@/state/browser-adapter";
+import type { AppState } from "@/state/persistence";
 
 export const BACKUP_SCHEMA_VERSION = "1.0";
 const MAX_ARCHIVE_BYTES = 8 * 1024 * 1024;

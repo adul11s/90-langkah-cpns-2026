@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useApp } from "@/state/AppProvider";
 import { validateOnboarding } from "@/lib/validation";
 import { buildBackup, downloadBackup, applyBackup, type BackupV1, type ImportReport } from "@/lib/export-import";
+import { persistThenCommit } from "@/state/commit";
 
 export default function SettingsView() {
   const router = useRouter();
@@ -37,9 +38,12 @@ export default function SettingsView() {
     }
     const now = new Date().toISOString();
     const profile = { ...state.profile!, ...result.value, updatedAt: now };
-    dispatch({ type: "UPDATE_PROFILE", profile: result.value, now });
     try {
-      await persist({ profile, progress: state.progress, attempts: state.attempts, drafts: state.drafts });
+      await persistThenCommit(
+        { profile, progress: state.progress, attempts: state.attempts, drafts: state.drafts },
+        persist,
+        () => dispatch({ type: "UPDATE_PROFILE", profile: result.value, now }),
+      );
       setNotice("Profil tersimpan.");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Gagal menyimpan profil.");
@@ -67,8 +71,11 @@ export default function SettingsView() {
     try {
       const parsed: unknown = JSON.parse(await file.text());
       const next = applyBackup(parsed as BackupV1, { profile: state.profile, progress: state.progress, attempts: state.attempts, drafts: state.drafts }, "merge");
-      dispatch({ type: "REPLACE_STATE", state: next.state });
-      await persist(next.state);
+      await persistThenCommit(
+        next.state,
+        persist,
+        (committed) => dispatch({ type: "REPLACE_STATE", state: committed }),
+      );
       setReport(next);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Backup tidak dapat dibaca.");

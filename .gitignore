@@ -6,6 +6,7 @@ exports/
 docs/
 *.md
 !README.md
+!ARCHITECTURE.md
 !lesson.md
 !styling_ui.md
 

@@ -1,36 +1,21 @@
-/**
- * PersistenceAdapter berbasis localStorage (mode web/Vercel).
- * Satu operasi setItem per key; record immutable (attempt) tidak ditimpa.
- */
+/** PersistenceAdapter berbasis localStorage untuk mode web/Vercel. */
 import type { ProfileV1 } from "@/types/profile";
 import type { ProgressV1 } from "@/types/progress";
 import type { AttemptV1 } from "@/types/attempt";
 import type { DraftV1 } from "@/types/exam";
-import {
-  parseProfile, parseProgress, parseAttempts, parseDrafts, type ParseDiagnostics,
-} from "@/state/storage";
+import { parseProfile, parseProgress, parseAttempts, parseDrafts, type ParseDiagnostics } from "@/state/storage";
+import { migrateStateSnapshot } from "@/state/migrations";
+import { emptyState, type AppState, type LoadResult, type PersistenceAdapter } from "@/state/persistence";
 
-export const KEYS = {
+export const SNAPSHOT_KEY = "cpns.state.v1";
+export const LEGACY_KEYS = {
   profile: "cpns.profile.v1",
   progress: "cpns.progress.v1",
   attempts: "cpns.attempts.v1",
   drafts: "cpns.drafts.v1",
 } as const;
 
-export type AppState = {
-  profile: ProfileV1 | null;
-  progress: ProgressV1 | null;
-  attempts: AttemptV1[];
-  drafts: DraftV1[];
-};
-
-export function emptyState(): AppState {
-  return { profile: null, progress: null, attempts: [], drafts: [] };
-}
-
-export type LoadResult = { state: AppState; rejected: string[]; degraded: boolean };
-
-export class BrowserStorageAdapter {
+export class BrowserStorageAdapter implements PersistenceAdapter {
   private storage: Storage | null;
 
   constructor(storage: Storage | null = null) {
@@ -41,56 +26,51 @@ export class BrowserStorageAdapter {
     return (await this.loadDetailed()).state;
   }
 
-  /** Load dengan diagnostik record rusak (untuk UI peringatan). */
   async loadDetailed(): Promise<LoadResult> {
     const storage = this.requireStorage();
     const diag: ParseDiagnostics = { rejected: [] };
-    const state = emptyState();
-    state.profile = parseProfile(safeGet(storage, KEYS.profile), diag);
-    state.progress = parseProgress(safeGet(storage, KEYS.progress), diag);
-    state.attempts = parseAttempts(safeGet(storage, KEYS.attempts), diag);
-    state.drafts = parseDrafts(safeGet(storage, KEYS.drafts), diag);
-    return { state, rejected: diag.rejected, degraded: diag.rejected.length > 0 };
+    const snapshot = readJson(storage, SNAPSHOT_KEY, diag);
+
+    if (snapshot.present && snapshot.value !== null) {
+      const migrated = migrateStateSnapshot(snapshot.value);
+      if (migrated.ok) {
+        return loadState(migrated.snapshot.state, diag);
+      }
+      diag.rejected.push(`snapshot:${migrated.error}`);
+    }
+
+    // Kompatibilitas satu kali baca untuk instalasi sebelum snapshot tunggal.
+    return loadStateFromLegacy(storage, diag);
   }
 
   async save(state: AppState): Promise<void> {
     const storage = this.requireStorage();
-    storage.setItem(KEYS.profile, JSON.stringify(state.profile));
-    storage.setItem(KEYS.progress, JSON.stringify(state.progress));
-    storage.setItem(KEYS.attempts, JSON.stringify(state.attempts));
-    storage.setItem(KEYS.drafts, JSON.stringify(state.drafts));
+    const snapshot = JSON.stringify({ schemaVersion: 1, state });
+    // Satu setItem menjaga state browser tetap konsisten pada level operasi.
+    storage.setItem(SNAPSHOT_KEY, snapshot);
   }
 
-  /** Attempt immutable: ID sama tidak pernah menimpa record lama. */
   async addAttempt(attempt: AttemptV1): Promise<void> {
-    const storage = this.requireStorage();
-    const existing = parseAttempts(safeGet(storage, KEYS.attempts));
-    if (existing.some((item) => item.attemptId === attempt.attemptId)) {
-      return;
-    }
-    storage.setItem(KEYS.attempts, JSON.stringify([...existing, attempt]));
+    const state = await this.load();
+    if (state.attempts.some((item) => item.attemptId === attempt.attemptId)) return;
+    await this.save({ ...state, attempts: [...state.attempts, attempt] });
   }
 
-  /** Draft: satu draft per examId; menulis ulang menggantikan draft lama. */
   async saveDraft(draft: DraftV1): Promise<void> {
-    const storage = this.requireStorage();
-    const existing = parseDrafts(safeGet(storage, KEYS.drafts));
-    const next = existing.filter((item) => item.examId !== draft.examId);
-    next.push(draft);
-    storage.setItem(KEYS.drafts, JSON.stringify(next));
+    const state = await this.load();
+    const drafts = [...state.drafts.filter((item) => item.examId !== draft.examId), draft];
+    await this.save({ ...state, drafts });
   }
 
   async deleteDraft(examId: string): Promise<void> {
-    const storage = this.requireStorage();
-    const existing = parseDrafts(safeGet(storage, KEYS.drafts));
-    storage.setItem(KEYS.drafts, JSON.stringify(existing.filter((item) => item.examId !== examId)));
+    const state = await this.load();
+    await this.save({ ...state, drafts: state.drafts.filter((item) => item.examId !== examId) });
   }
 
   async reset(): Promise<void> {
     const storage = this.requireStorage();
-    for (const key of Object.values(KEYS)) {
-      storage.removeItem(key);
-    }
+    storage.removeItem(SNAPSHOT_KEY);
+    for (const key of Object.values(LEGACY_KEYS)) storage.removeItem(key);
   }
 
   private requireStorage(): Storage {
@@ -101,13 +81,43 @@ export class BrowserStorageAdapter {
   }
 }
 
-function safeGet(storage: Storage, key: string): unknown {
+function loadState(raw: unknown, diag: ParseDiagnostics): LoadResult {
+  const state = emptyState();
+  if (!isRecord(raw)) {
+    diag.rejected.push("state");
+    return { state, rejected: diag.rejected, degraded: true };
+  }
+  if (raw.profile !== null && raw.profile !== undefined) state.profile = parseProfile(raw.profile, diag);
+  if (raw.progress !== null && raw.progress !== undefined) state.progress = parseProgress(raw.progress, diag);
+  if (raw.attempts !== undefined) state.attempts = parseAttempts(raw.attempts, diag);
+  if (raw.drafts !== undefined) state.drafts = parseDrafts(raw.drafts, diag);
+  return { state, rejected: diag.rejected, degraded: diag.rejected.length > 0 };
+}
+
+function loadStateFromLegacy(storage: Storage, diag: ParseDiagnostics): LoadResult {
+  const legacy = {
+    profile: readJson(storage, LEGACY_KEYS.profile, diag).value,
+    progress: readJson(storage, LEGACY_KEYS.progress, diag).value,
+    attempts: readJson(storage, LEGACY_KEYS.attempts, diag).value,
+    drafts: readJson(storage, LEGACY_KEYS.drafts, diag).value,
+  };
+  return loadState(legacy, diag);
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function readJson(storage: Storage, key: string, diag: ParseDiagnostics): { present: boolean; value: unknown | null } {
+  const raw = storage.getItem(key);
+  if (raw === null) return { present: false, value: null };
   try {
-    const raw = storage.getItem(key);
-    if (raw === null) return null;
-    return JSON.parse(raw);
+    return { present: true, value: JSON.parse(raw) as unknown };
   } catch {
-    // Record rusak → diabaikan dengan penanda, bukan error aplikasi.
-    return { __broken: true };
+    diag.rejected.push(key);
+    return { present: true, value: null };
   }
 }
+
+export { emptyState };
+export type { AppState, LoadResult, PersistenceAdapter, ProfileV1, ProgressV1, AttemptV1, DraftV1 };
