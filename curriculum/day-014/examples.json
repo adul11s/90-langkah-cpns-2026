@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-014",
+  "day": 14,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Hitung 15 − 3 × 4 + 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "3×4 = 12, lalu 15 − 12 + 2 = 5.",
+      "hints": [
+        "Baca kembali aturan inti kompetensi yang diuji pada contoh 1, lalu eliminasi opsi yang melanggar aturan itu."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi A tepat karena 5."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "3×4 = 12, lalu 15 − 12 + 2 = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Berapa FPB dari 18 dan 24?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FPB(18, 24) = 6.",
+      "hints": [
+        "Baca kembali aturan inti kompetensi yang diuji pada contoh 2, lalu eliminasi opsi yang melanggar aturan itu."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena 6."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "FPB(18, 24) = 6.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-EX-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rumusan Pancasila tercantum dalam Pembukaan UUD 1945 alinea ke-...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satu"
+        },
+        {
+          "id": "B",
+          "text": "Dua"
+        },
+        {
+          "id": "C",
+          "text": "Tiga"
+        },
+        {
+          "id": "D",
+          "text": "Empat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alinea keempat Pembukaan UUD 1945.",
+      "hints": [
+        "Baca kembali aturan inti kompetensi yang diuji pada contoh 3, lalu eliminasi opsi yang melanggar aturan itu."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi D tepat karena empat."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Alinea keempat Pembukaan UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-EX-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Lembaga yang menguji UU terhadap UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "MA"
+        },
+        {
+          "id": "B",
+          "text": "MK"
+        },
+        {
+          "id": "C",
+          "text": "DPR"
+        },
+        {
+          "id": "D",
+          "text": "KY"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mahkamah Konstitusi (MK).",
+      "hints": [
+        "Baca kembali aturan inti kompetensi yang diuji pada contoh 4, lalu eliminasi opsi yang melanggar aturan itu."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena mk."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mahkamah Konstitusi (MK).",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-EX-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kalimat yang paling hemat kata adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Para hadirin sekalian berdiri."
+        },
+        {
+          "id": "B",
+          "text": "Hadirin dimohon berdiri."
+        },
+        {
+          "id": "C",
+          "text": "Kepada para hadirin berdiri."
+        },
+        {
+          "id": "D",
+          "text": "Semua hadirin sekalian berdiri."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "'Hadirin' sudah bermakna jamak.",
+      "hints": [
+        "Baca kembali aturan inti kompetensi yang diuji pada contoh 5, lalu eliminasi opsi yang melanggar aturan itu."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena hadirin dimohon berdiri.."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "'Hadirin' sudah bermakna jamak.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-05"
+    }
+  ]
+}

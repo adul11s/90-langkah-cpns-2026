@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-015",
+  "day": 15,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 12 klip merah terhadap 18 klip biru disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2:3"
+        },
+        {
+          "id": "B",
+          "text": "3:2"
+        },
+        {
+          "id": "C",
+          "text": "12:24"
+        },
+        {
+          "id": "D",
+          "text": "6:9"
+        }
+      ],
+      "explanation": "FPB 12 dan 18 adalah 6; bagi kedua suku dengan 6 sehingga menjadi 2:3.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "FPB 12 dan 18 adalah 6; bagi kedua suku dengan 6 sehingga menjadi 2:3."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D015-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 15 klip merah terhadap 25 klip biru disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5:3"
+        },
+        {
+          "id": "B",
+          "text": "3:5"
+        },
+        {
+          "id": "C",
+          "text": "15:30"
+        },
+        {
+          "id": "D",
+          "text": "7:12"
+        }
+      ],
+      "explanation": "FPB 15 dan 25 adalah 5; bagi kedua suku dengan 5 sehingga menjadi 3:5.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "FPB 15 dan 25 adalah 5; bagi kedua suku dengan 5 sehingga menjadi 3:5."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D015-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 24 klip merah terhadap 36 klip biru disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3:2"
+        },
+        {
+          "id": "B",
+          "text": "24:48"
+        },
+        {
+          "id": "C",
+          "text": "2:3"
+        },
+        {
+          "id": "D",
+          "text": "12:18"
+        }
+      ],
+      "explanation": "FPB 24 dan 36 adalah 12; bagi kedua suku dengan 12 sehingga menjadi 2:3.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "FPB 24 dan 36 adalah 12; bagi kedua suku dengan 12 sehingga menjadi 2:3."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D015-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 28 klip merah terhadap 42 klip biru disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3:2"
+        },
+        {
+          "id": "B",
+          "text": "28:56"
+        },
+        {
+          "id": "C",
+          "text": "14:21"
+        },
+        {
+          "id": "D",
+          "text": "2:3"
+        }
+      ],
+      "explanation": "FPB 28 dan 42 adalah 14; bagi kedua suku dengan 14 sehingga menjadi 2:3.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "FPB 28 dan 42 adalah 14; bagi kedua suku dengan 14 sehingga menjadi 2:3."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D015-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 45 klip merah terhadap 60 klip biru disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3:4"
+        },
+        {
+          "id": "B",
+          "text": "4:3"
+        },
+        {
+          "id": "C",
+          "text": "45:75"
+        },
+        {
+          "id": "D",
+          "text": "22:30"
+        }
+      ],
+      "explanation": "FPB 45 dan 60 adalah 15; bagi kedua suku dengan 15 sehingga menjadi 3:4.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "FPB 45 dan 60 adalah 15; bagi kedua suku dengan 15 sehingga menjadi 3:4."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D015-GD-05"
+    }
+  ]
+}

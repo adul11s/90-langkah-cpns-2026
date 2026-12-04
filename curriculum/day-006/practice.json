@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-006",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Alinea mana yang memuat alasan penghapusan penjajahan berdasarkan kemanusiaan dan keadilan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alinea II"
+        },
+        {
+          "id": "B",
+          "text": "Alinea III"
+        },
+        {
+          "id": "C",
+          "text": "Alinea IV"
+        },
+        {
+          "id": "D",
+          "text": "Alinea I"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Pokok tentang hak segala bangsa untuk merdeka dan alasan menghapus penjajahan berada pada alinea I.",
+      "solutionSteps": [
+        "Cari istilah penjajahan pada Pembukaan.",
+        "Baca kalimat sekitarnya lalu hitung letak alineanya."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pembukaan alinea I (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Mulai dari paragraf pertama Pembukaan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Menurut Pasal 20 ayat (1), siapa pemegang kekuasaan membentuk undang-undang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR"
+        },
+        {
+          "id": "B",
+          "text": "Presiden"
+        },
+        {
+          "id": "C",
+          "text": "MPR"
+        },
+        {
+          "id": "D",
+          "text": "DPD"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pasal 20 ayat (1) menempatkan kekuasaan membentuk undang-undang pada DPR.",
+      "solutionSteps": [
+        "Tandai kata pemegang kekuasaan.",
+        "Cocokkan subjek ayat (1)."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 20 ayat (1) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Cari subjek sebelum kata ‘memegang’."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Dalam deskripsi pendidikan dasar, siapa yang wajib mengikuti dan siapa yang wajib membiayai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemerintah mengikuti dan membiayai"
+        },
+        {
+          "id": "B",
+          "text": "Warga negara mengikuti, pemerintah membiayai"
+        },
+        {
+          "id": "C",
+          "text": "Pemerintah mengikuti, warga negara membiayai"
+        },
+        {
+          "id": "D",
+          "text": "Warga negara mengikuti dan membiayai"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pasal 31 ayat (2) memberi kewajiban mengikuti pendidikan dasar kepada warga negara dan kewajiban pembiayaan kepada pemerintah.",
+      "solutionSteps": [
+        "Pisahkan dua tindakan, mengikuti dan membiayai.",
+        "Cocokkan pelaku setiap tindakan dengan teks ayat."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 31 ayat (2) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Buat dua kolom untuk kedua kewajiban."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Sebuah soal menyebut peserta pemilihan anggota DPD. Bentuk pesertanya apa menurut UUD?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fraksi DPR"
+        },
+        {
+          "id": "B",
+          "text": "Pemerintah daerah"
+        },
+        {
+          "id": "C",
+          "text": "Perseorangan"
+        },
+        {
+          "id": "D",
+          "text": "Partai politik"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Pasal 22E ayat (4) menyebut perseorangan sebagai peserta pemilihan anggota DPD.",
+      "solutionSteps": [
+        "Tandai lembaga yang dipilih, yaitu DPD.",
+        "Pilih ayat tentang peserta DPD dan ambil bentuk pesertanya."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 22E ayat (3)–(4) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Cari ayat tentang DPD sesudah ayat tentang DPR dan DPRD."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Pasal mana yang secara khusus menyebut kesempatan yang sama dalam pemerintahan bagi warga negara?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 28D ayat (2)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 28D ayat (4)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 27 ayat (2)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 28D ayat (3)"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Frasa tentang kesempatan yang sama dalam pemerintahan secara khusus terdapat dalam Pasal 28D ayat (3).",
+      "solutionSteps": [
+        "Tandai frasa kesempatan yang sama dalam pemerintahan.",
+        "Cocokkan objek hak pada tiap ayat."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 28D ayat (2)–(4); Pasal 27 ayat (2) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Periksa apakah ayat membahas pemerintahan, hubungan kerja, atau status."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "question": "Lengkapi analogi TERMOMETER : MENGUKUR SUHU = TIMBANGAN : …",
+      "options": [
+        {
+          "id": "A",
+          "text": "MENGUKUR MASSA"
+        },
+        {
+          "id": "B",
+          "text": "MEMBACA JAM"
+        },
+        {
+          "id": "C",
+          "text": "MENYIMPAN BARANG"
+        },
+        {
+          "id": "D",
+          "text": "MEMOTONG KERTAS"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Termometer dipakai untuk mengukur suhu. Timbangan dipakai untuk mengukur massa.",
+      "solutionSteps": [
+        "Identifikasi termometer sebagai alat.",
+        "Cari tindakan pengukuran yang dilakukan dengan timbangan."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Baca ‘X digunakan untuk Y’."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "question": "Pilih pasangan searah dengan LEMBAR HALAMAN : BUKU dalam arti bagian fisik ke benda utuh.",
+      "options": [
+        {
+          "id": "A",
+          "text": "KERTAS : KARDUS"
+        },
+        {
+          "id": "B",
+          "text": "JARI : TANGAN"
+        },
+        {
+          "id": "C",
+          "text": "SEPATU : TALI SEPATU"
+        },
+        {
+          "id": "D",
+          "text": "CINCIN : KOTAK"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Selembar halaman merupakan bagian dari buku. Jari merupakan bagian dari tangan.",
+      "solutionSteps": [
+        "Cari bagian pada posisi kiri.",
+        "Uji apakah kata kanan memiliki kata kiri sebagai komponennya."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Periksa pasangan terbalik yang menaruh benda utuh di kiri."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan dengan urutan relasi yang sama dengan KAKTUS : TUMBUHAN.",
+      "options": [
+        {
+          "id": "A",
+          "text": "PINTU : RUMAH"
+        },
+        {
+          "id": "B",
+          "text": "SAPI : RUMPUT"
+        },
+        {
+          "id": "C",
+          "text": "SALMON : IKAN"
+        },
+        {
+          "id": "D",
+          "text": "LOGAM : BESI"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Kaktus termasuk tumbuhan dan salmon termasuk ikan. Logam dan besi menaruh kategori lebih dulu.",
+      "solutionSteps": [
+        "Tentukan apakah kiri jenis atau kategori.",
+        "Pertahankan urutan jenis lalu kategori."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Uji kedua kata dengan ‘X adalah salah satu jenis Y’."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan PENJAHIT : MENJAHIT BAJU.",
+      "options": [
+        {
+          "id": "A",
+          "text": "MENGARANG CERITA : PENULIS"
+        },
+        {
+          "id": "B",
+          "text": "PENYANYI : MIKROFON"
+        },
+        {
+          "id": "C",
+          "text": "TERAMPIL : PENGRAJIN"
+        },
+        {
+          "id": "D",
+          "text": "PENERJEMAH : MENERJEMAHKAN TEKS"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Penjahit dan penerjemah berada di posisi pelaku. Kata-kata di kanan menunjukkan tindakan khas masing-masing.",
+      "solutionSteps": [
+        "Cari pelaku pada posisi kiri.",
+        "Pilih tindakan khas pada posisi kanan."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tanyakan ‘apa yang dilakukan X?’."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-GUIDED-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Lengkapi analogi GELAP : TERANG = LONGGAR : … dalam arti ukuran pakaian.",
+      "options": [
+        {
+          "id": "A",
+          "text": "KETAT"
+        },
+        {
+          "id": "B",
+          "text": "LEBAR"
+        },
+        {
+          "id": "C",
+          "text": "LEMBUT"
+        },
+        {
+          "id": "D",
+          "text": "KUSUT"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Gelap dan terang berlawanan dalam pencahayaan. Longgar dan ketat berlawanan dalam kelonggaran pakaian.",
+      "solutionSteps": [
+        "Verifikasi relasi lawan kata pada pasangan pertama.",
+        "Tentukan sifat kebalikan dari longgar untuk ukuran pakaian."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Cari sifat kebalikan pada dimensi yang sama."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Manakah tujuan yang tercantum dalam Pembukaan alinea IV?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membentuk DPD"
+        },
+        {
+          "id": "B",
+          "text": "Menentukan besaran APBN"
+        },
+        {
+          "id": "C",
+          "text": "Memajukan kesejahteraan umum"
+        },
+        {
+          "id": "D",
+          "text": "Menetapkan masa jabatan Presiden"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Memajukan kesejahteraan umum merupakan salah satu tujuan yang dicantumkan pada alinea IV.",
+      "solutionSteps": [
+        "Cari bagian alinea IV mengenai tujuan pemerintah negara.",
+        "Cocokkan tujuan, bukan ketentuan kelembagaan."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pembukaan alinea IV (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Manakah pasangan tepat antara pemilihan anggota lembaga dan bentuk pesertanya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPD — partai politik"
+        },
+        {
+          "id": "B",
+          "text": "DPR — perseorangan"
+        },
+        {
+          "id": "C",
+          "text": "DPRD — perseorangan"
+        },
+        {
+          "id": "D",
+          "text": "DPRD — partai politik"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Pasal 22E ayat (3) menetapkan partai politik sebagai peserta pemilihan anggota DPR dan DPRD.",
+      "solutionSteps": [
+        "Kelompokkan DPR dan DPRD berdasarkan ayat (3).",
+        "Periksa apakah situasi DPD pada ayat (4) tertukar."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 22E ayat (3)–(4) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Catatan belajar menyebut negara Indonesia adalah negara hukum. Lokator mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 1 ayat (3)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 1 ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 1 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 3 ayat (1)"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Negara hukum adalah pokok Pasal 1 ayat (3). Dua ayat sebelumnya mengatur bentuk negara dan kedaulatan.",
+      "solutionSteps": [
+        "Cari BAB I dan Pasal 1.",
+        "Temukan ayat yang memuat pokok negara hukum."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 1 ayat (1)–(3); Pasal 3 ayat (1) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 3,
+      "question": "Dalam skenario latihan, sebuah tim ingin menelusuri dasar kewenangan menguji undang-undang terhadap UUD. Pasangan mana yang harus dibuka?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR — Pasal 3 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Mahkamah Konstitusi — Pasal 24C ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Mahkamah Konstitusi — Pasal 24C ayat (4)"
+        },
+        {
+          "id": "D",
+          "text": "DPR — Pasal 20 ayat (1)"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pasal 24C ayat (1) memuat kewenangan MK menguji undang-undang terhadap UUD.",
+      "solutionSteps": [
+        "Tuliskan objek uji berupa undang-undang.",
+        "Tuliskan tolok ukur berupa UUD.",
+        "Pilih ayat yang menyebut keduanya dan identifikasi lembaganya."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 24C ayat (1), (4); Pasal 20 ayat (1); Pasal 3 ayat (1) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 3,
+      "question": "Dalam catatan, klaim ‘warga negara berhak mendapat pendidikan’ diberi lokator Pasal 31 ayat (2). Apa koreksi paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gunakan ayat (4) karena hak itu adalah persentase anggaran."
+        },
+        {
+          "id": "B",
+          "text": "Gunakan Pasal 28D ayat (3) karena pendidikan sama dengan kesempatan dalam pemerintahan."
+        },
+        {
+          "id": "C",
+          "text": "Gunakan Pasal 31 ayat (1) karena yang dirujuk adalah hak mendapat pendidikan."
+        },
+        {
+          "id": "D",
+          "text": "Pertahankan ayat (2) karena semua hak pendidikan dirumuskan di situ."
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Pasal 31 ayat (1) menyebut hak warga negara mendapat pendidikan. Ayat (2) merinci dua kewajiban terkait pendidikan dasar.",
+      "solutionSteps": [
+        "Tandai cakupan hak dalam klaim.",
+        "Bandingkan ayat (1) dengan kewajiban dalam ayat (2)."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 31 ayat (1), (2), (4); Pasal 28D ayat (3) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan RODA : SEPEDA sebagai hubungan komponen fisik.",
+      "options": [
+        {
+          "id": "A",
+          "text": "SEPEDA : PEDAL"
+        },
+        {
+          "id": "B",
+          "text": "GITAR : TAS GITAR"
+        },
+        {
+          "id": "C",
+          "text": "TOOLKIT : OBENG"
+        },
+        {
+          "id": "D",
+          "text": "SENAR : GITAR"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Roda bagian dari sepeda dan senar bagian dari gitar.",
+      "solutionSteps": [
+        "Tempatkan komponen di kiri.",
+        "Cari benda utuh di kanan yang memiliki komponen tersebut."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan KERANJANG : WADAH, dengan makna jenis ke kategori.",
+      "options": [
+        {
+          "id": "A",
+          "text": "MELATI : BUNGA"
+        },
+        {
+          "id": "B",
+          "text": "BUNGA : ANGGREK"
+        },
+        {
+          "id": "C",
+          "text": "KELOPAK : BUNGA"
+        },
+        {
+          "id": "D",
+          "text": "TAMAN : BUNGA"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Keranjang adalah jenis wadah. Melati adalah jenis bunga. Kelopak merupakan komponen bunga.",
+      "solutionSteps": [
+        "Uji pola X termasuk jenis Y.",
+        "Singkirkan pasangan kebalikan, bagian fisik, dan tempat."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Lengkapi analogi KUAS : MENGOLES CAT = SEKOP : …",
+      "options": [
+        {
+          "id": "A",
+          "text": "MEMERAS AIR"
+        },
+        {
+          "id": "B",
+          "text": "MENYENDOK TANAH"
+        },
+        {
+          "id": "C",
+          "text": "MENJAHIT KAIN"
+        },
+        {
+          "id": "D",
+          "text": "MENGUKUR SUHU"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Kuas dipakai untuk mengoles cat dan sekop dipakai untuk menyendok tanah.",
+      "solutionSteps": [
+        "Tetapkan arah alat ke kegunaan.",
+        "Pilih tindakan yang dilakukan dengan sekop."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 3,
+      "question": "Pada resep, DIDIHKAN : AIR menyatakan tindakan yang dikenakan pada bahan. Pasangan mana yang searah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MEMASAK : KOMPOR"
+        },
+        {
+          "id": "B",
+          "text": "SARINGAN : MENYARING"
+        },
+        {
+          "id": "C",
+          "text": "DIAYAK : TEPUNG"
+        },
+        {
+          "id": "D",
+          "text": "MINYAK : DIPANASKAN"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Air dapat dididihkan dan tepung dapat diayak. Keduanya menaruh tindakan pasif di kiri, bahan yang dikenai tindakan di kanan.",
+      "solutionSteps": [
+        "Temukan bahan yang menerima tindakan pada pasangan pertama.",
+        "Uji arah tindakan pasif ke bahan.",
+        "Pastikan benda kanan merupakan bahan yang dikenai tindakan."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-INDEPENDENT-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan PETANI : HASIL PANEN sebagai pelaku ke hasil.",
+      "options": [
+        {
+          "id": "A",
+          "text": "PUISI : PENYAIR"
+        },
+        {
+          "id": "B",
+          "text": "NELAYAN : JALA"
+        },
+        {
+          "id": "C",
+          "text": "PEMANDU : WISATAWAN"
+        },
+        {
+          "id": "D",
+          "text": "PEMATUNG : PATUNG"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Petani menghasilkan panen dan pematung menghasilkan patung. Jala adalah alat dan wisatawan adalah orang yang didampingi.",
+      "solutionSteps": [
+        "Masukkan kata kiri sebagai pelaku dari menghasilkan.",
+        "Cari opsi yang menaruh hasil di posisi kanan."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Parafrasa mana yang cocok dengan Pembukaan alinea III?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perjuangan telah mengantar rakyat sampai ke ambang kemerdekaan."
+        },
+        {
+          "id": "B",
+          "text": "Penjajahan harus dihapus karena bertentangan dengan kemanusiaan dan keadilan."
+        },
+        {
+          "id": "C",
+          "text": "Pemerintah dibentuk untuk melindungi bangsa dan memajukan kesejahteraan umum."
+        },
+        {
+          "id": "D",
+          "text": "Rakyat Indonesia menyatakan kemerdekaan dengan menyebut rahmat Tuhan dan keinginan hidup kebangsaan yang bebas."
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Alinea III memuat pernyataan kemerdekaan. Tiga opsi lain merujuk pada pokok alinea II, I, dan IV.",
+      "solutionSteps": [
+        "Bedakan perjuangan menuju kemerdekaan dari pernyataan kemerdekaan.",
+        "Cocokkan gagasan alinea III dengan parafrasa."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pembukaan alinea I–IV (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan yang strukturnya sama dengan RUANG KELAS : SEKOLAH dalam arti bagian fisik dari suatu fasilitas.",
+      "options": [
+        {
+          "id": "A",
+          "text": "RUANG OPERASI : RUMAH SAKIT"
+        },
+        {
+          "id": "B",
+          "text": "PERPUSTAKAAN : RAK BUKU"
+        },
+        {
+          "id": "C",
+          "text": "SEPATU : LEMARI"
+        },
+        {
+          "id": "D",
+          "text": "JALAN : KENDARAAN"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Ruang kelas bagian dari fasilitas sekolah dan ruang operasi bagian dari fasilitas rumah sakit.",
+      "solutionSteps": [
+        "Tetapkan posisi pertama sebagai ruang yang menjadi bagian fasilitas.",
+        "Uji apakah opsi mempertahankan bagian ke fasilitas secara fisik."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Dalam catatan tentang kedaulatan, pasangan mana yang sesuai dengan Pasal 1 ayat (2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemegang kedaulatan: Presiden. Acuan pelaksanaan: undang-undang."
+        },
+        {
+          "id": "B",
+          "text": "Pemegang kedaulatan: rakyat. Acuan pelaksanaan: UUD."
+        },
+        {
+          "id": "C",
+          "text": "Pemegang kedaulatan: MPR. Acuan pelaksanaan: UUD."
+        },
+        {
+          "id": "D",
+          "text": "Pemegang kedaulatan: rakyat. Acuan pelaksanaan: peraturan pemerintah."
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pasal 1 ayat (2) menempatkan kedaulatan pada rakyat dan mengarahkan pelaksanaannya menurut UUD.",
+      "solutionSteps": [
+        "Pisahkan pemegang kedaulatan dan acuan pelaksanaannya.",
+        "Uji kedua unsur pada setiap opsi."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 1 ayat (2) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Lengkapi analogi KAMERA : MEMOTRET = MIKROSKOP : …",
+      "options": [
+        {
+          "id": "A",
+          "text": "MENDENGARKAN REKAMAN"
+        },
+        {
+          "id": "B",
+          "text": "MELIHAT BENDA LANGIT YANG JAUH"
+        },
+        {
+          "id": "C",
+          "text": "MENGAMATI OBJEK SANGAT KECIL"
+        },
+        {
+          "id": "D",
+          "text": "MENGUKUR KECEPATAN ANGIN"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Kamera dipakai untuk memotret. Mikroskop dipakai untuk mengamati objek sangat kecil.",
+      "solutionSteps": [
+        "Tentukan pola alat ke fungsi khas.",
+        "Pilih fungsi yang sesuai dengan mikroskop."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Apa yang secara bersama disebut sebagai tujuan pembentukan pemerintah negara dalam Pembukaan alinea IV?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah UUD dan menetapkan UUD"
+        },
+        {
+          "id": "B",
+          "text": "Menguji undang-undang dan membubarkan partai politik"
+        },
+        {
+          "id": "C",
+          "text": "Membahas RUU dan mengesahkan RUU"
+        },
+        {
+          "id": "D",
+          "text": "Melindungi bangsa Indonesia dan mencerdaskan kehidupan bangsa"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Melindungi bangsa dan mencerdaskan kehidupan bangsa sama-sama termuat dalam alinea IV.",
+      "solutionSteps": [
+        "Baca bagian tentang tujuan pembentukan pemerintah.",
+        "Periksa apakah kedua unsur opsi berada pada bagian tersebut."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pembukaan alinea IV; Pasal 3 ayat (1); Pasal 20 ayat (2), (4); Pasal 24C ayat (1) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan ALAT MUSIK : BIOLA menurut hubungan kategori ke jenis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "ELANG : SARANG"
+        },
+        {
+          "id": "B",
+          "text": "PENA : PENSIL"
+        },
+        {
+          "id": "C",
+          "text": "BURUNG : ELANG"
+        },
+        {
+          "id": "D",
+          "text": "KAPAL : KENDARAAN"
+        },
+        {
+          "id": "E",
+          "text": "BIOLA : SENAR"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0,
+        "E": 0
+      },
+      "explanation": "Biola termasuk alat musik dan elang termasuk burung. Kapal dan kendaraan membalik arah yang diminta.",
+      "solutionSteps": [
+        "Tempatkan kategori di kiri dan jenis di kanan.",
+        "Baca uji balik ‘Y adalah salah satu jenis X’ untuk setiap opsi."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 3,
+      "question": "Dalam skenario latihan, RUU disetujui bersama tetapi Presiden tidak mengesahkannya. Tiga puluh hari sudah berlalu sejak persetujuan bersama. Apa akibat yang disebut Pasal 20 ayat (5)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "RUU harus mendapat persetujuan bersama untuk kedua kalinya."
+        },
+        {
+          "id": "B",
+          "text": "RUU sah menjadi undang-undang dan wajib diundangkan."
+        },
+        {
+          "id": "C",
+          "text": "RUU batal dengan sendirinya."
+        },
+        {
+          "id": "D",
+          "text": "RUU hanya sah jika MPR melantiknya."
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pasal 20 ayat (5) menetapkan akibat berupa sahnya RUU sebagai undang-undang dan kewajiban pengundangan dalam keadaan tersebut.",
+      "solutionSteps": [
+        "Pastikan persetujuan bersama telah terjadi.",
+        "Hitung batas dari persetujuan bersama sesuai kondisi soal.",
+        "Cocokkan akibat hukum yang dinyatakan ayat (5)."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 20 ayat (4)–(5) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 3,
+      "question": "Pilih pasangan searah dengan TESIS : DITULIS dalam pola hasil karya ke tindakan pembuatannya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "KUAS : MELUKIS"
+        },
+        {
+          "id": "B",
+          "text": "MEJA : DILAP"
+        },
+        {
+          "id": "C",
+          "text": "PATUNG : DIPAHAT"
+        },
+        {
+          "id": "D",
+          "text": "DILUKIS : LUKISAN"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Tesis dihasilkan melalui penulisan dan patung dapat dihasilkan melalui pemahatan. Mengelap meja adalah perawatan.",
+      "solutionSteps": [
+        "Tempatkan hasil karya di kiri.",
+        "Pastikan tindakan di kanan menghasilkan karya itu.",
+        "Singkirkan tindakan perawatan atau pasangan terbalik."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Naskah ringkas menyebut penyelenggara pemilu bersifat nasional dan mandiri. Sifat ketiga yang perlu ditambahkan menurut Pasal 22E ayat (5) adalah …",
+      "options": [
+        {
+          "id": "A",
+          "text": "Musiman"
+        },
+        {
+          "id": "B",
+          "text": "Insidental"
+        },
+        {
+          "id": "C",
+          "text": "Sementara"
+        },
+        {
+          "id": "D",
+          "text": "Tetap"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Tiga sifat yang dicantumkan bagi komisi penyelenggara pemilu adalah nasional, tetap, dan mandiri.",
+      "solutionSteps": [
+        "Pastikan yang dicari sifat penyelenggara.",
+        "Lengkapi daftar sifat pada ayat (5)."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 22E ayat (5) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Lengkapi analogi LEMARI ES : PERALATAN RUMAH TANGGA = BUS : … menurut hubungan contoh ke kategori.",
+      "options": [
+        {
+          "id": "A",
+          "text": "KENDARAAN"
+        },
+        {
+          "id": "B",
+          "text": "PENUMPANG"
+        },
+        {
+          "id": "C",
+          "text": "TERMINAL"
+        },
+        {
+          "id": "D",
+          "text": "JALAN RAYA"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Lemari es termasuk peralatan rumah tangga. Bus termasuk kendaraan.",
+      "solutionSteps": [
+        "Cari kategori yang mencakup kata pertama.",
+        "Uji ‘bus adalah salah satu jenis …’."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 3,
+      "question": "Pilih catatan yang menyebut subjek dan hak secara tepat sesuai Pasal 28D ayat (1) dan ayat (3).",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ayat (1) mengatur kesempatan dalam pemerintahan, sedangkan ayat (3) mengatur perlakuan yang sama di hadapan hukum."
+        },
+        {
+          "id": "B",
+          "text": "Ayat (1) menyebut setiap orang untuk perlakuan yang sama di hadapan hukum. Ayat (3) menyebut warga negara untuk kesempatan yang sama dalam pemerintahan."
+        },
+        {
+          "id": "C",
+          "text": "Kedua ayat hanya menyebut warga negara."
+        },
+        {
+          "id": "D",
+          "text": "Ayat (1) hanya menyebut warga negara, sedangkan ayat (3) menyebut setiap orang."
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Subjek ayat (1) adalah setiap orang dan cakupannya meliputi perlakuan yang sama di hadapan hukum. Ayat (3) menyebut warga negara untuk kesempatan yang sama dalam pemerintahan.",
+      "solutionSteps": [
+        "Pasangkan subjek dan hak dari ayat (1).",
+        "Buat pasangan kedua dari ayat (3).",
+        "Pilih opsi yang mempertahankan dua pasangan itu."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 28D ayat (1), (3) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan KERING : BASAH sebagai dua keadaan yang berlawanan.",
+      "options": [
+        {
+          "id": "A",
+          "text": "LICIN : LANTAI"
+        },
+        {
+          "id": "B",
+          "text": "KAIN : BASAH"
+        },
+        {
+          "id": "C",
+          "text": "KASAR : HALUS"
+        },
+        {
+          "id": "D",
+          "text": "LEMBAP : BASAH"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Kering dan basah berlawanan dalam kadar kebasahan. Kasar dan halus berlawanan dalam tekstur.",
+      "solutionSteps": [
+        "Temukan ciri pertentangan pada pasangan acuan.",
+        "Cari opsi yang mempertentangkan satu sifat pada dimensi yang sama."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 3,
+      "question": "Tim latihan menulis ‘anggaran pendidikan paling tinggi 20% dari APBN dan APBD’. Koreksi mana yang sesuai dengan Pasal 31 ayat (4)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anggaran pendidikan ditetapkan tepat 20% dari APBN saja."
+        },
+        {
+          "id": "B",
+          "text": "Anggaran pendidikan diprioritaskan paling tinggi 20% dari APBD saja."
+        },
+        {
+          "id": "C",
+          "text": "Anggaran pendidikan diprioritaskan sekurang-kurangnya 20% dari APBN saja."
+        },
+        {
+          "id": "D",
+          "text": "Anggaran pendidikan diprioritaskan sekurang-kurangnya 20% dari APBN serta dari APBD."
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Ayat (4) menyatakan batas minimum 20% dan menyebut APBN serta APBD.",
+      "solutionSteps": [
+        "Cermati apakah 20% batas bawah atau batas atas.",
+        "Periksa kedua basis anggaran.",
+        "Pilih koreksi yang memperbaiki arah batas sekaligus cakupan."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 31 ayat (4) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Pilih pasangan searah dengan FOTOGRAFER : FOTO sebagai pembuat ke hasil karyanya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "KARTUNIS : KARTUN"
+        },
+        {
+          "id": "B",
+          "text": "CERPEN : PENGARANG"
+        },
+        {
+          "id": "C",
+          "text": "MASINIS : KERETA"
+        },
+        {
+          "id": "D",
+          "text": "PENYELAM : TABUNG UDARA"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Fotografer menghasilkan foto dan kartunis menghasilkan kartun. Cerpen dan pengarang membalik urutan.",
+      "solutionSteps": [
+        "Tetapkan kata kiri sebagai pembuat.",
+        "Cari hasil yang dibuat, lalu periksa urutan posisinya."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Untuk catatan tentang struktur naskah setelah perubahan, bagian mana secara eksplisit menyatakan UUD terdiri atas Pembukaan dan pasal-pasal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 1 ayat (3)"
+        },
+        {
+          "id": "B",
+          "text": "Aturan Tambahan Pasal II"
+        },
+        {
+          "id": "C",
+          "text": "Aturan Peralihan Pasal II"
+        },
+        {
+          "id": "D",
+          "text": "Aturan Tambahan Pasal I"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pernyataan tentang susunan Pembukaan dan pasal-pasal ada pada Aturan Tambahan Pasal II.",
+      "solutionSteps": [
+        "Cari frasa tentang susunan naskah.",
+        "Catat nama bagian dan nomor pasalnya agar dua Pasal II di bagian akhir tidak tertukar."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Aturan Tambahan Pasal I–II; Aturan Peralihan Pasal II; Pasal 1 ayat (3) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 3,
+      "question": "Pilih pasangan searah dengan PERPUSTAKAAN : MEMINJAM BUKU sebagai tempat ke kegiatan khas pengunjung.",
+      "options": [
+        {
+          "id": "A",
+          "text": "TAMAN : BANGKU"
+        },
+        {
+          "id": "B",
+          "text": "PASAR : PEDAGANG"
+        },
+        {
+          "id": "C",
+          "text": "KOLAM RENANG : BERENANG"
+        },
+        {
+          "id": "D",
+          "text": "MENONTON FILM : BIOSKOP"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Pengunjung dapat meminjam buku di perpustakaan sebagaimana pengunjung dapat berenang di kolam renang.",
+      "solutionSteps": [
+        "Letakkan tempat di posisi pertama.",
+        "Pastikan posisi kedua berupa kegiatan pengunjung.",
+        "Tolak opsi yang membalik urutan atau menyebut benda maupun pelaku."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ]
+}

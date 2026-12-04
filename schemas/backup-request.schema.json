@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/backup-request.schema.json",
+  "title": "CPNS Backup Preview or Restore Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["archive"],
+  "properties": {
+    "archive": { "$ref": "backup.schema.json" },
+    "previewId": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "confirm": { "const": true }
+  },
+  "dependentRequired": {
+    "previewId": ["confirm"],
+    "confirm": ["previewId"]
+  }
+}

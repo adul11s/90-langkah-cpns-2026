@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/lesson.schema.json",
+  "title": "CPNS Lesson Metadata and Roadmap Day",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "day",
+    "version",
+    "title",
+    "status",
+    "prerequisites",
+    "durationMinutes",
+    "competencies",
+    "questionCounts",
+    "objectives",
+    "sources",
+    "flashcards",
+    "reviewOffsetsDays"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 90
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "VALIDATED",
+        "PUBLISHED"
+      ]
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "durationMinutes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "competencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "questionCounts": {
+      "type": "object",
+      "required": [
+        "examples",
+        "guided",
+        "independent",
+        "diagnostic"
+      ],
+      "properties": {
+        "examples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "guided": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "independent": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "diagnostic": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "objectives": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "locator",
+          "status",
+          "url",
+          "verifiedOn"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "VERIFIED",
+              "UNVERIFIED",
+              "SUPERSEDED"
+            ]
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "format": "uri"
+          },
+          "verifiedOn": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "flashcards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "prompt",
+          "answer"
+        ],
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "answer": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 5
+    },
+    "reviewOffsetsDays": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "roadmapDay": {
+      "type": "object",
+      "required": [
+        "day",
+        "phase",
+        "title",
+        "objectives",
+        "topics",
+        "prerequisiteDays",
+        "durationMinutes",
+        "competencies",
+        "activities",
+        "evaluation",
+        "target",
+        "status"
+      ],
+      "properties": {
+        "day": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 90
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "Fundamental",
+            "Core",
+            "Advanced",
+            "SKD Intensive",
+            "SKB Intensive",
+            "Final Mastery"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "objectives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "prerequisiteDays": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 0
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "competencies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "activities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "evaluation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PLANNED",
+            "DRAFT",
+            "VALIDATED",
+            "PUBLISHED"
+          ]
+        }
+      }
+    }
+  }
+}

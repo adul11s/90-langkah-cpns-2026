@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-008",
+  "day": 8,
+  "version": 2,
+  "title": "FPB dan KPK",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-002"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-fpb-kpk"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Pilih FPB atau KPK berdasarkan jenis masalah",
+    "Jawab minimal 8 dari 10 soal kuis dengan hasil dan alasan memilih operasi yang tepat."
+  ],
+  "sources": [
+    {
+      "id": "local-day-008",
+      "title": "Materi latihan asli Hari 8",
+      "locator": "curriculum/day-008/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Bagaimana mengecek apakah 8 faktor dari 40?",
+      "answer": "Bagi 40 dengan 8. Hasilnya 5 tanpa sisa, jadi 8 adalah faktor dari 40."
+    },
+    {
+      "prompt": "Bagaimana menghasilkan kelipatan positif 6?",
+      "answer": "Kalikan 6 dengan 1, 2, 3, dan seterusnya. Awalnya 6, 12, 18."
+    },
+    {
+      "prompt": "Mengapa 1 tidak termasuk prima?",
+      "answer": "Prima punya tepat dua faktor positif. Bilangan 1 hanya punya satu."
+    },
+    {
+      "prompt": "Bagaimana bentuk faktorisasi prima 84?",
+      "answer": "84 = 4 × 21 = 2² × 3 × 7."
+    },
+    {
+      "prompt": "Bagaimana memilih faktor prima untuk FPB?",
+      "answer": "Pilih prima yang ada pada setiap bilangan, lalu gunakan pangkat minimum tiap prima itu."
+    },
+    {
+      "prompt": "Bagaimana memilih faktor prima untuk KPK?",
+      "answer": "Ambil gabungan prima dari semua bilangan dan gunakan pangkat maksimum masing-masing."
+    },
+    {
+      "prompt": "Apa syarat jumlah maksimum paket identik?",
+      "answer": "Jumlah paket harus membagi setiap stok tanpa sisa. Jumlah terbesar itu FPB."
+    },
+    {
+      "prompt": "Dua jadwal mulai bersamaan. Apa syarat pertemuan berikutnya?",
+      "answer": "Waktu yang berlalu harus habis dibagi semua periode. Selang positif pertama itu KPK."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

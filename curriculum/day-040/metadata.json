@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-040",
+  "day": 40,
+  "version": 1,
+  "title": "Tata naskah dinas pengantar",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-039"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-tata-naskah"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Mengenal jenis naskah dinas (nota dinas, surat dinas, surat edaran) dan struktur dasarnya."
+  ],
+  "sources": [
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026",
+      "locator": "Lampiran I huruf F (SKD: TWK 30, TIU 35, TKP 45; 100 menit)",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "local-day-040",
+      "title": "Materi latihan asli Hari 40 — Tata naskah dinas pengantar",
+      "locator": "curriculum/day-040/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "peraturan-anri-5-2021-day-040",
+      "title": "Peraturan Arsip Nasional Republik Indonesia Nomor 5 Tahun 2021 tentang Pedoman Umum Tata Naskah Dinas",
+      "locator": "Lampiran sistematika jenis naskah dinas: Surat Edaran, Nota Dinas, dan Surat Dinas",
+      "status": "VERIFIED",
+      "url": "https://peraturan.bpk.go.id/Download/166682/PERANRI%20NO.%205%20TAHUN%202021%20PEDOMAN%20UMUM%20TATA%20NASKAH%20DINAS.pdf#page=50",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa tujuan utama Hari 40: Tata naskah dinas pengantar?",
+      "answer": "Mengenal jenis naskah dinas (nota dinas, surat dinas, surat edaran) dan struktur dasarnya."
+    },
+    {
+      "prompt": "Mengapa bukti tertulis/sumber resmi penting?",
+      "answer": "Untuk menjamin akurasi dan akuntabilitas keputusan."
+    },
+    {
+      "prompt": "Apa prinsip utama layanan publik ASN?",
+      "answer": "Ramah, cekatan, solutif, inklusif, dan sesuai prosedur."
+    },
+    {
+      "prompt": "Bagaimana menyikapi perbedaan pendapat atau latar belakang di tim?",
+      "answer": "Dialog terbuka, saling menghormati, dan fokus pada tujuan bersama."
+    },
+    {
+      "prompt": "Apa peran SOP dalam administrasi pemerintahan?",
+      "answer": "Menyamakan mutu layanan dan memperjelas alur tanggung jawab."
+    },
+    {
+      "prompt": "Kapan Nota Dinas digunakan?",
+      "answer": "Untuk komunikasi resmi internal dalam satu instansi."
+    },
+    {
+      "prompt": "Apa fungsi tembusan pada surat dinas?",
+      "answer": "Memberitahukan pihak terkait yang perlu mengetahui isi surat."
+    },
+    {
+      "prompt": "Berapa jumlah soal TWK, TIU, TKP pada SKD menurut KepmenpanRB 674/2026?",
+      "answer": "TWK 30, TIU 35, TKP 45 (total 110 soal dalam 100 menit)."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

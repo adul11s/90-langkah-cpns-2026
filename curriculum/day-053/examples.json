@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-053",
+  "day": 53,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D053-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Latihan",
+      "topic": "SKD paket soal baru",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Jarak 150 km ditempuh dalam 3 jam. Kecepatannya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/jam"
+        },
+        {
+          "id": "B",
+          "text": "45 km/jam"
+        },
+        {
+          "id": "C",
+          "text": "40 km/jam"
+        },
+        {
+          "id": "D",
+          "text": "60 km/jam"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "150 ÷ 3 = 50 km/jam. Kunci A pada soal ini adalah 50 km/jam; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "150 ÷ 3 = 50 km/jam. Kunci A pada soal ini adalah 50 km/jam; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-053/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-053/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D053-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D053-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Latihan",
+      "topic": "SKD paket soal baru",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: FPB dari 20 dan 30 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FPB(20, 30) = 10. Kunci B pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "FPB(20, 30) = 10. Kunci B pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-053/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-053/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D053-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D053-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Latihan",
+      "topic": "SKD paket soal baru",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Lanjutkan deret: 10, 20, 30, 40, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "55"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selisih +10 → 50. Kunci C pada soal ini adalah 50; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih +10 → 50. Kunci C pada soal ini adalah 50; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-053/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-053/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D053-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D053-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Latihan",
+      "topic": "SKD paket soal baru",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Semua mahasiswa rajin. Sebagian mahasiswa bekerja. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua mahasiswa tidak bekerja"
+        },
+        {
+          "id": "B",
+          "text": "Semua yang bekerja mahasiswa"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada mahasiswa rajin"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian yang bekerja rajin"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Irisan mahasiswa bekerja pasti termasuk yang rajin. Kunci D pada soal ini adalah Sebagian yang bekerja rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Irisan mahasiswa bekerja pasti termasuk yang rajin. Kunci D pada soal ini adalah Sebagian yang bekerja rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-053/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-053/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D053-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D053-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Latihan",
+      "topic": "SKD paket soal baru",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Pancasila sebagai dasar negara disahkan oleh PPKI pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 Agustus 1945"
+        },
+        {
+          "id": "B",
+          "text": "17 Agustus 1945"
+        },
+        {
+          "id": "C",
+          "text": "1 Juni 1945"
+        },
+        {
+          "id": "D",
+          "text": "22 Juni 1945"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "PPKI mengesahkan UUD 1945 dan Pancasila pada 18 Agustus 1945. Kunci A pada soal ini adalah 18 Agustus 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "PPKI mengesahkan UUD 1945 dan Pancasila pada 18 Agustus 1945. Kunci A pada soal ini adalah 18 Agustus 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-053/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-053/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D053-GD-05"
+    }
+  ]
+}

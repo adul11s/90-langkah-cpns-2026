@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-046",
+  "day": 46,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "B",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        },
+        {
+          "id": "C",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Mengulang dari nomor 1"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "B",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        },
+        {
+          "id": "D",
+          "text": "Dilewati"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 detik"
+        },
+        {
+          "id": "B",
+          "text": "120 detik"
+        },
+        {
+          "id": "C",
+          "text": "180 detik"
+        },
+        {
+          "id": "D",
+          "text": "54 detik"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        },
+        {
+          "id": "B",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "C",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu waktu hampir habis"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diam saja"
+        },
+        {
+          "id": "B",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        },
+        {
+          "id": "C",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jawaban lama"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "B",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "C",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        },
+        {
+          "id": "D",
+          "text": "Mengulang dari nomor 1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 7: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "B",
+          "text": "Dilewati"
+        },
+        {
+          "id": "C",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "D",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "54 detik"
+        },
+        {
+          "id": "B",
+          "text": "120 detik"
+        },
+        {
+          "id": "C",
+          "text": "180 detik"
+        },
+        {
+          "id": "D",
+          "text": "30 detik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 9: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "B",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        },
+        {
+          "id": "C",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu waktu hampir habis"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diam saja"
+        },
+        {
+          "id": "B",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "C",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jawaban lama"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "B",
+          "text": "Mengulang dari nomor 1"
+        },
+        {
+          "id": "C",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci D pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci D pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        },
+        {
+          "id": "B",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "C",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "D",
+          "text": "Dilewati"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci A pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci A pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 detik"
+        },
+        {
+          "id": "B",
+          "text": "54 detik"
+        },
+        {
+          "id": "C",
+          "text": "180 detik"
+        },
+        {
+          "id": "D",
+          "text": "30 detik"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci B pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci B pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "B",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "C",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu waktu hampir habis"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci C pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci C pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diam saja"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus jawaban lama"
+        },
+        {
+          "id": "C",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci D pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci D pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        },
+        {
+          "id": "B",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "C",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Mengulang dari nomor 1"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci A pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci A pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-06."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 7: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "B",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        },
+        {
+          "id": "C",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "D",
+          "text": "Dilewati"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci B pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci B pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-07."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 8: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 detik"
+        },
+        {
+          "id": "B",
+          "text": "120 detik"
+        },
+        {
+          "id": "C",
+          "text": "54 detik"
+        },
+        {
+          "id": "D",
+          "text": "30 detik"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci C pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci C pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-08."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 9: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menunggu waktu hampir habis"
+        },
+        {
+          "id": "B",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "C",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "D",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci D pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci D pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-09."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        },
+        {
+          "id": "B",
+          "text": "Diam saja"
+        },
+        {
+          "id": "C",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jawaban lama"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci A pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci A pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-10."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "B",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        },
+        {
+          "id": "C",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Mengulang dari nomor 1"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-01.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-01."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "B",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        },
+        {
+          "id": "D",
+          "text": "Dilewati"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-02.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-02."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 detik"
+        },
+        {
+          "id": "B",
+          "text": "120 detik"
+        },
+        {
+          "id": "C",
+          "text": "180 detik"
+        },
+        {
+          "id": "D",
+          "text": "54 detik"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-03.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-03."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        },
+        {
+          "id": "B",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "C",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu waktu hampir habis"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-04.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-04."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diam saja"
+        },
+        {
+          "id": "B",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        },
+        {
+          "id": "C",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jawaban lama"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-05.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-05."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 6: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "B",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "C",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        },
+        {
+          "id": "D",
+          "text": "Mengulang dari nomor 1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-06."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "B",
+          "text": "Dilewati"
+        },
+        {
+          "id": "C",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "D",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-07."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "54 detik"
+        },
+        {
+          "id": "B",
+          "text": "120 detik"
+        },
+        {
+          "id": "C",
+          "text": "180 detik"
+        },
+        {
+          "id": "D",
+          "text": "30 detik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-08."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "B",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        },
+        {
+          "id": "C",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu waktu hampir habis"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-09."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diam saja"
+        },
+        {
+          "id": "B",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "C",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jawaban lama"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-10."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D046-GD-01"
+    }
+  ]
+}

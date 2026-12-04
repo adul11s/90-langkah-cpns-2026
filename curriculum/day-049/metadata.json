@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-049",
+  "day": 49,
+  "version": 2,
+  "title": "Remedial TWK",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-043",
+    "day-045"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-remedial"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Perkuat ingatan fakta dengan rujukan yang tepat"
+  ],
+  "sources": [
+    {
+      "id": "local-day-049",
+      "title": "Materi latihan asli Hari 49",
+      "locator": "curriculum/day-049/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Fakta kewarganegaraan — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa fakta kewarganegaraan pada konteks soal."
+    },
+    {
+      "prompt": "Analisis kasus — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa analisis kasus pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa evaluasi hari ini?",
+      "answer": "Kuis tanpa catatan lalu cek sumber: lacak sumber untuk 8 dari 10 jawaban."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

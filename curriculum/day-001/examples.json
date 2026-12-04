@@ -1,0 +1,264 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-001",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D001-EXAMPLES-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila",
+      "competencyId": "twk-pancasila",
+      "difficulty": 1,
+      "question": "Pengurus kelas memiliki tiga usulan kegiatan. Tindakan mana yang paling langsung menunjukkan musyawarah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membagi tugas dengan jumlah merata"
+        },
+        {
+          "id": "B",
+          "text": "Mengajak pengusul menjelaskan alasan lalu mencari kesepakatan"
+        },
+        {
+          "id": "C",
+          "text": "Memilih usul pertama karena waktunya terbatas"
+        },
+        {
+          "id": "D",
+          "text": "Menukar kegiatan dengan kelas lain"
+        }
+      ],
+      "explanation": "B menggambarkan musyawarah dengan mendengar usulan dan mencari kesepakatan bersama.",
+      "solutionSteps": [
+        "Cari proses memilih usul, karena pertanyaannya tentang pengambilan keputusan.",
+        "Bandingkan pembagian tugas dengan proses mendengar pandangan. Hanya B menggabungkan dialog dan pencarian kesepakatan.",
+        "B menggambarkan musyawarah dengan mendengar usulan dan mencari kesepakatan bersama."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-mpr",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Apakah fokusnya pada pembagian hasil atau cara memutuskan?",
+        "Cari opsi yang memberi ruang untuk menyampaikan alasan."
+      ],
+      "quickMethod": "Cari tindakan yang memuat dialog sebelum keputusan.",
+      "commonTrap": "Pembagian tugas merata bisa baik, tetapi tidak menunjukkan bagaimana keputusan dibuat.",
+      "similarQuestionId": "D001-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D001-EXAMPLES-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Hitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Ada 6 rak dengan masing-masing 4 map. Petugas mengambil 5 map. Berapa map yang tersisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "explanation": "Kurangi 24 dengan 5. Tersisa 19 map.",
+      "solutionSteps": [
+        "Diketahui ada 6 kelompok berisi 4. Yang dicari adalah jumlah setelah pengambilan.",
+        "Hitung semua map lebih dulu: 6 × 4 = 24.",
+        "Kurangi 24 dengan 5. Tersisa 19 map."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-001/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Berapa map sebelum pengambilan?",
+        "Setelah 24, kurangi karena map diambil."
+      ],
+      "quickMethod": "Tulis 6 × 4 − 5 sekaligus, lalu selesaikan perkalian dahulu.",
+      "commonTrap": "Mengurangi 5 dari setiap rak padahal map yang diambil hanya 5 total.",
+      "similarQuestionId": "D001-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D001-EXAMPLES-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Persen",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Dari 120 berkas, 15% perlu dicek ulang. Berapa berkas yang perlu dicek ulang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "explanation": "Jumlahkan 12 dan 6. Ada 18 berkas.",
+      "solutionSteps": [
+        "Diketahui 120 adalah keseluruhan. Yang dicari adalah bagian sebesar 15%.",
+        "Pisahkan 15% menjadi 10% + 5%. Sepuluh persen dari 120 adalah 12, dan lima persen adalah setengahnya, yaitu 6.",
+        "Jumlahkan 12 dan 6. Ada 18 berkas."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-001/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Tentukan jumlah yang menjadi 100%.",
+        "Cari 10% dahulu, lalu setengah hasilnya."
+      ],
+      "quickMethod": "Kalikan langsung 0,15 × 120 = 18.",
+      "commonTrap": "Mengambil 15 berkas seolah 15% selalu sama dengan 15.",
+      "similarQuestionId": "D001-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D001-EXAMPLES-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Logika",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "question": "Semua berkas yang lolos pemeriksaan lengkap. Berkas L lolos pemeriksaan. Apa yang pasti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Berkas L lengkap"
+        },
+        {
+          "id": "B",
+          "text": "Semua berkas lengkap pasti lolos"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada berkas lain yang lengkap"
+        },
+        {
+          "id": "D",
+          "text": "Berkas L lengkap dan dikirim hari ini"
+        }
+      ],
+      "explanation": "A mengikuti dua premis. Tanggal kirim tidak diketahui.",
+      "solutionSteps": [
+        "Cari arah aturan: lolos pemeriksaan → lengkap.",
+        "Masukkan L ke kelompok lolos. L ikut masuk kelompok lengkap.",
+        "A mengikuti dua premis. Tanggal kirim tidak diketahui."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-001/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A",
+      "hints": [
+        "Mana kelompok yang berada di dalam kelompok lain?",
+        "Informasi apa yang diketahui tentang L?"
+      ],
+      "quickMethod": "Tulis L → lolos → lengkap.",
+      "commonTrap": "Membalik aturan menjadi lengkap → lolos.",
+      "similarQuestionId": "D001-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D001-EXAMPLES-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Pemohon belum memahami formulir dan antrean mulai panjang. Anda petugas layanan. Apa tindakan pertama yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta pemohon mengulang antrean setelah belajar sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Menjelaskan bagian yang membingungkan lalu menyalurkan bantuan lanjutan melalui petugas pendamping"
+        },
+        {
+          "id": "C",
+          "text": "Mengisi dan menandatangani formulir atas nama pemohon"
+        },
+        {
+          "id": "D",
+          "text": "Memberikan panduan umum tanpa memastikan bagian yang membingungkan"
+        },
+        {
+          "id": "E",
+          "text": "Menjelaskan bagian yang membingungkan dengan singkat"
+        }
+      ],
+      "explanation": "B memberi bantuan langsung dan jalur bantuan bila kebutuhan berlanjut. E cocok untuk masalah yang selesai dalam penjelasan singkat.",
+      "solutionSteps": [
+        "Pisahkan kebutuhan pemohon dari kebutuhan antrean.",
+        "Singkirkan tindakan yang mengambil alih persetujuan pemohon.",
+        "B memberi bantuan langsung dan jalur bantuan bila kebutuhan berlanjut. E cocok untuk masalah yang selesai dalam penjelasan singkat."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-001/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "optionScores": {
+        "B": 5,
+        "E": 4,
+        "D": 3,
+        "A": 2,
+        "C": 1
+      },
+      "optionExplanations": {
+        "A": "Menambah beban pemohon tetapi masih menjaga antrean.",
+        "B": "Menyelesaikan hambatan awal dan menyalurkan kebutuhan lanjutan.",
+        "C": "Mengambil alih tanda tangan pemohon.",
+        "D": "Memberikan bahan, tetapi kebingungan spesifik belum ditangani.",
+        "E": "Menangani kebingungan saat ini, tetapi tidak menyiapkan bantuan lanjutan."
+      },
+      "hints": [
+        "Cari tindakan yang melayani pemohon sekaligus menjaga alur antrean.",
+        "Siapa yang harus bertanggung jawab atas isi formulir?"
+      ],
+      "quickMethod": "Bandingkan dampak dua opsi teratas: bantuan sekarang dan tindak lanjut.",
+      "commonTrap": "Mengira mengambil alih seluruh formulir selalu lebih membantu.",
+      "similarQuestionId": "D001-GUIDED-08"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-044",
+  "day": 44,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D044-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Pendidikan",
+      "topic": "SKB pendidikan pengantar",
+      "competencyId": "skb-pendidikan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Tujuan utama kebijakan wajib belajar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memastikan setiap warga memperoleh akses pendidikan dasar yang merata"
+        },
+        {
+          "id": "B",
+          "text": "Membatasi jumlah sekolah"
+        },
+        {
+          "id": "C",
+          "text": "Meningkatkan biaya sekolah"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi guru"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Wajib belajar menjamin pemerataan akses pendidikan. Kunci A pada soal ini adalah Memastikan setiap warga memperoleh akses pendidikan dasar yang merata; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Wajib belajar menjamin pemerataan akses pendidikan. Kunci A pada soal ini adalah Memastikan setiap warga memperoleh akses pendidikan dasar yang merata; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-044/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-044/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D044-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D044-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Pendidikan",
+      "topic": "SKB pendidikan pengantar",
+      "competencyId": "skb-pendidikan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Evaluasi program bantuan pendidikan perlu melihat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah spanduk"
+        },
+        {
+          "id": "B",
+          "text": "Ketepatan sasaran dan dampak terhadap partisipasi belajar"
+        },
+        {
+          "id": "C",
+          "text": "Banyaknya rapat"
+        },
+        {
+          "id": "D",
+          "text": "Warna formulir"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Evaluasi kebijakan berfokus pada ketepatan sasaran dan dampak. Kunci B pada soal ini adalah Ketepatan sasaran dan dampak terhadap partisipasi belajar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Evaluasi kebijakan berfokus pada ketepatan sasaran dan dampak. Kunci B pada soal ini adalah Ketepatan sasaran dan dampak terhadap partisipasi belajar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-044/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-044/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D044-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D044-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Pendidikan",
+      "topic": "SKB pendidikan pengantar",
+      "competencyId": "skb-pendidikan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Koordinasi antara pemerintah pusat dan daerah dalam pendidikan penting karena...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daerah tidak perlu laporan"
+        },
+        {
+          "id": "B",
+          "text": "Pusat tidak punya data"
+        },
+        {
+          "id": "C",
+          "text": "Kewenangan pengelolaan satuan pendidikan terbagi sesuai jenjang"
+        },
+        {
+          "id": "D",
+          "text": "Sekolah berdiri sendiri"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sinergi pusat-daerah menjamin standar dan pelaksanaan berjalan baik. Kunci C pada soal ini adalah Kewenangan pengelolaan satuan pendidikan terbagi sesuai jenjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Sinergi pusat-daerah menjamin standar dan pelaksanaan berjalan baik. Kunci C pada soal ini adalah Kewenangan pengelolaan satuan pendidikan terbagi sesuai jenjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-044/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-044/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D044-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D044-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Pendidikan",
+      "topic": "SKB pendidikan pengantar",
+      "competencyId": "skb-pendidikan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Data pokok pendidikan yang akurat membantu penelaah kebijakan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menebak kebutuhan"
+        },
+        {
+          "id": "B",
+          "text": "Menunda anggaran"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus laporan"
+        },
+        {
+          "id": "D",
+          "text": "Mengambil keputusan berbasis bukti"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kebijakan berbasis bukti membutuhkan data yang valid. Kunci D pada soal ini adalah Mengambil keputusan berbasis bukti; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kebijakan berbasis bukti membutuhkan data yang valid. Kunci D pada soal ini adalah Mengambil keputusan berbasis bukti; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-044/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-044/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D044-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D044-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Pendidikan",
+      "topic": "SKB pendidikan pengantar",
+      "competencyId": "skb-pendidikan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Peningkatan mutu layanan pendidikan mencakup aspek...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akses, kualitas pembelajaran, dan tata kelola"
+        },
+        {
+          "id": "B",
+          "text": "Gedung saja"
+        },
+        {
+          "id": "C",
+          "text": "Seragam saja"
+        },
+        {
+          "id": "D",
+          "text": "Ujian saja"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Mutu pendidikan bersifat menyeluruh: akses, proses, dan tata kelola. Kunci A pada soal ini adalah Akses, kualitas pembelajaran, dan tata kelola; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Mutu pendidikan bersifat menyeluruh: akses, proses, dan tata kelola. Kunci A pada soal ini adalah Akses, kualitas pembelajaran, dan tata kelola; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-044/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-044/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D044-GD-05"
+    }
+  ]
+}

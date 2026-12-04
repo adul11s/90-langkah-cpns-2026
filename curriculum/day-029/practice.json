@@ -1,0 +1,1871 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-029",
+  "day": 29,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Serah terima tugas dilakukan tanpa dokumen. Tindakan Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat ringkasan status, risiko, tenggat, dan pemilik berikutnya"
+        },
+        {
+          "id": "B",
+          "text": "Mengandalkan ingatan"
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan pendahulu"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu masalah"
+        },
+        {
+          "id": "E",
+          "text": "Menghapus catatan"
+        }
+      ],
+      "explanation": "Serah terima terdokumentasi mengurangi kehilangan konteks dan tanggung jawab.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Serah terima terdokumentasi mengurangi kehilangan konteks dan tanggung jawab."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Serah terima terdokumentasi mengurangi kehilangan konteks dan tanggung jawab.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengandalkan ingatan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan pendahulu",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu masalah",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus catatan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekan terlambat memberi data yang menjadi ketergantungan Anda. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyindir"
+        },
+        {
+          "id": "B",
+          "text": "Menghubungi dengan kebutuhan dan tenggat jelas lalu mencatat eskalasi"
+        },
+        {
+          "id": "C",
+          "text": "Mengerjakan dengan data palsu"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan"
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan keluhan"
+        }
+      ],
+      "explanation": "Follow-up profesional menjaga hubungan dan memberi jalur eskalasi bila hambatan berlanjut.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Follow-up profesional menjaga hubungan dan memberi jalur eskalasi bila hambatan berlanjut."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyindir",
+        "B": "Pilihan ini paling tepat karena Follow-up profesional menjaga hubungan dan memberi jalur eskalasi bila hambatan berlanjut.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengerjakan dengan data palsu",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyebarkan keluhan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat lintas unit berakhir tanpa keputusan jelas. Tindakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "B",
+          "text": "Menebak keputusan"
+        },
+        {
+          "id": "C",
+          "text": "Mengirim notulen berisi keputusan, PIC, dan tenggat untuk dikonfirmasi"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah agenda"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan pimpinan"
+        }
+      ],
+      "explanation": "Notulen terkonfirmasi mengubah diskusi menjadi komitmen yang dapat ditindaklanjuti.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Notulen terkonfirmasi mengubah diskusi menjadi komitmen yang dapat ditindaklanjuti."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menebak keputusan",
+        "C": "Pilihan ini paling tepat karena Notulen terkonfirmasi mengubah diskusi menjadi komitmen yang dapat ditindaklanjuti.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengubah agenda",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan pimpinan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dua unit memakai definisi indikator berbeda. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih angka tertinggi"
+        },
+        {
+          "id": "B",
+          "text": "Menggabungkan tanpa cek"
+        },
+        {
+          "id": "C",
+          "text": "Mengabaikan"
+        },
+        {
+          "id": "D",
+          "text": "Menyamakan definisi dan sumber data sebelum membandingkan hasil"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan unit lain"
+        }
+      ],
+      "explanation": "Definisi seragam mencegah perbandingan yang menyesatkan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Definisi seragam mencegah perbandingan yang menyesatkan."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memilih angka tertinggi",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menggabungkan tanpa cek",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "D": "Pilihan ini paling tepat karena Definisi seragam mencegah perbandingan yang menyesatkan.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan unit lain"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Atasan meminta Anda menyelesaikan tugas di luar keahlian. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak tanpa alasan"
+        },
+        {
+          "id": "B",
+          "text": "Berpura-pura mampu"
+        },
+        {
+          "id": "C",
+          "text": "Mengalihkan diam-diam"
+        },
+        {
+          "id": "D",
+          "text": "Menunda"
+        },
+        {
+          "id": "E",
+          "text": "Menjelaskan kapasitas, meminta arahan, dan mencari dukungan yang tepat"
+        }
+      ],
+      "explanation": "Transparansi kapasitas dan dukungan menjaga mutu serta tenggat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Transparansi kapasitas dan dukungan menjaga mutu serta tenggat."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak tanpa alasan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Berpura-pura mampu",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengalihkan diam-diam",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunda",
+        "E": "Pilihan ini paling tepat karena Transparansi kapasitas dan dukungan menjaga mutu serta tenggat."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekan baru melakukan kesalahan prosedur. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi umpan balik spesifik dan membantu memahami langkah yang benar"
+        },
+        {
+          "id": "B",
+          "text": "Mempermalukan"
+        },
+        {
+          "id": "C",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "D",
+          "text": "Mengambil semua tugasnya"
+        },
+        {
+          "id": "E",
+          "text": "Mengeluh ke grup"
+        }
+      ],
+      "explanation": "Umpan balik yang aman memperbaiki kompetensi tanpa merusak kepercayaan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Umpan balik yang aman memperbaiki kompetensi tanpa merusak kepercayaan."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Umpan balik yang aman memperbaiki kompetensi tanpa merusak kepercayaan.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mempermalukan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengambil semua tugasnya",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengeluh ke grup"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dokumen bersama memiliki dua versi berbeda. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih acak"
+        },
+        {
+          "id": "B",
+          "text": "Menetapkan sumber versi resmi dan mencatat perubahan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus keduanya"
+        },
+        {
+          "id": "D",
+          "text": "Mengirim semua"
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan"
+        }
+      ],
+      "explanation": "Kontrol versi mencegah tim bekerja dari informasi yang tidak sama.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kontrol versi mencegah tim bekerja dari informasi yang tidak sama."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memilih acak",
+        "B": "Pilihan ini paling tepat karena Kontrol versi mencegah tim bekerja dari informasi yang tidak sama.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus keduanya",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengirim semua",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Unit lain meminta data pribadi yang tidak relevan. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim semua"
+        },
+        {
+          "id": "B",
+          "text": "Menolak tanpa dialog"
+        },
+        {
+          "id": "C",
+          "text": "Menawarkan data minimum yang sah dan meminta tujuan penggunaan"
+        },
+        {
+          "id": "D",
+          "text": "Mengunggah publik"
+        },
+        {
+          "id": "E",
+          "text": "Meminta imbalan"
+        }
+      ],
+      "explanation": "Koordinasi harus produktif sekaligus menjaga prinsip minimisasi data.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Koordinasi harus produktif sekaligus menjaga prinsip minimisasi data."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengirim semua",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak tanpa dialog",
+        "C": "Pilihan ini paling tepat karena Koordinasi harus produktif sekaligus menjaga prinsip minimisasi data.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengunggah publik",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meminta imbalan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Konflik jadwal membuat dua tugas penting bertabrakan. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih diam-diam"
+        },
+        {
+          "id": "B",
+          "text": "Mengerjakan keduanya asal-asalan"
+        },
+        {
+          "id": "C",
+          "text": "Membatalkan satu"
+        },
+        {
+          "id": "D",
+          "text": "Membawa prioritas dan dampak ke atasan untuk penetapan urutan"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan kalender"
+        }
+      ],
+      "explanation": "Keputusan prioritas perlu dasar dampak dan kewenangan, bukan tebakan pribadi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keputusan prioritas perlu dasar dampak dan kewenangan, bukan tebakan pribadi."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memilih diam-diam",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengerjakan keduanya asal-asalan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membatalkan satu",
+        "D": "Pilihan ini paling tepat karena Keputusan prioritas perlu dasar dampak dan kewenangan, bukan tebakan pribadi.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan kalender"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat selalu melebar dari agenda. Tindakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "B",
+          "text": "Memotong semua diskusi"
+        },
+        {
+          "id": "C",
+          "text": "Tidak hadir"
+        },
+        {
+          "id": "D",
+          "text": "Menghentikan tanpa catatan"
+        },
+        {
+          "id": "E",
+          "text": "Mengusulkan agenda, batas waktu, dan daftar tindak lanjut"
+        }
+      ],
+      "explanation": "Struktur rapat menjaga partisipasi dan menghasilkan keputusan yang jelas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Struktur rapat menjaga partisipasi dan menghasilkan keputusan yang jelas."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memotong semua diskusi",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Tidak hadir",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghentikan tanpa catatan",
+        "E": "Pilihan ini paling tepat karena Struktur rapat menjaga partisipasi dan menghasilkan keputusan yang jelas."
+      }
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekan mengklaim hasil kerja Anda sebagai miliknya. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyampaikan bukti kontribusi secara profesional dan mencari klarifikasi"
+        },
+        {
+          "id": "B",
+          "text": "Membalas di publik"
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan rumor"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus berkas"
+        },
+        {
+          "id": "E",
+          "text": "Diam selamanya"
+        }
+      ],
+      "explanation": "Klarifikasi berbukti menjaga atribusi tanpa mengubah konflik menjadi serangan pribadi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Klarifikasi berbukti menjaga atribusi tanpa mengubah konflik menjadi serangan pribadi."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Klarifikasi berbukti menjaga atribusi tanpa mengubah konflik menjadi serangan pribadi.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membalas di publik",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyebarkan rumor",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus berkas",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Diam selamanya"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tenggat lintas unit tidak realistis. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjanjikan saja"
+        },
+        {
+          "id": "B",
+          "text": "Mengusulkan tahapan atau tenggat baru berdasarkan kapasitas"
+        },
+        {
+          "id": "C",
+          "text": "Menolak semua"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi mutu diam-diam"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan unit"
+        }
+      ],
+      "explanation": "Negosiasi berbasis kapasitas menghasilkan komitmen yang lebih dapat dipercaya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Negosiasi berbasis kapasitas menghasilkan komitmen yang lebih dapat dipercaya."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menjanjikan saja",
+        "B": "Pilihan ini paling tepat karena Negosiasi berbasis kapasitas menghasilkan komitmen yang lebih dapat dipercaya.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak semua",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengurangi mutu diam-diam",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan unit"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tim harus memilih kanal komunikasi untuk data sensitif. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grup umum"
+        },
+        {
+          "id": "B",
+          "text": "Email pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Memakai kanal resmi dengan akses terbatas dan catatan penerima"
+        },
+        {
+          "id": "D",
+          "text": "Penyimpanan publik"
+        },
+        {
+          "id": "E",
+          "text": "Akun bersama"
+        }
+      ],
+      "explanation": "Kanal dan akses yang tepat melindungi data serta jejak koordinasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kanal dan akses yang tepat melindungi data serta jejak koordinasi."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Grup umum",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Email pribadi",
+        "C": "Pilihan ini paling tepat karena Kanal dan akses yang tepat melindungi data serta jejak koordinasi.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Penyimpanan publik",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Akun bersama"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda tidak memahami keputusan rapat yang harus dijalankan. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menebak"
+        },
+        {
+          "id": "B",
+          "text": "Menunda tanpa info"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah keputusan"
+        },
+        {
+          "id": "D",
+          "text": "Meminta klarifikasi sebelum mengeksekusi dan mencatat hasilnya"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan peserta"
+        }
+      ],
+      "explanation": "Klarifikasi mencegah implementasi yang salah dan menjaga akuntabilitas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Klarifikasi mencegah implementasi yang salah dan menjaga akuntabilitas."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menebak",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunda tanpa info",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengubah keputusan",
+        "D": "Pilihan ini paling tepat karena Klarifikasi mencegah implementasi yang salah dan menjaga akuntabilitas.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan peserta"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Satu anggota tim mendominasi diskusi. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membalas dominasi"
+        },
+        {
+          "id": "B",
+          "text": "Diam"
+        },
+        {
+          "id": "C",
+          "text": "Mengeluarkan anggota"
+        },
+        {
+          "id": "D",
+          "text": "Menghentikan rapat"
+        },
+        {
+          "id": "E",
+          "text": "Mengatur giliran dan meminta pandangan anggota lain"
+        }
+      ],
+      "explanation": "Fasilitasi yang seimbang menghasilkan informasi lebih lengkap dan keputusan lebih baik.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Fasilitasi yang seimbang menghasilkan informasi lebih lengkap dan keputusan lebih baik."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membalas dominasi",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Diam",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengeluarkan anggota",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghentikan rapat",
+        "E": "Pilihan ini paling tepat karena Fasilitasi yang seimbang menghasilkan informasi lebih lengkap dan keputusan lebih baik."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Unit lain menolak permintaan koordinasi Anda. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memahami alasannya, menyesuaikan permintaan, dan memakai jalur eskalasi bila perlu"
+        },
+        {
+          "id": "B",
+          "text": "Mengancam"
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan keluhan"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan tujuan"
+        },
+        {
+          "id": "E",
+          "text": "Mengirim permintaan berulang"
+        }
+      ],
+      "explanation": "Kolaborasi membutuhkan pemahaman hambatan dan eskalasi yang proporsional.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kolaborasi membutuhkan pemahaman hambatan dan eskalasi yang proporsional."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Kolaborasi membutuhkan pemahaman hambatan dan eskalasi yang proporsional.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengancam",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyebarkan keluhan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan tujuan",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengirim permintaan berulang"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tugas Anda selesai tetapi dampaknya belum diperiksa. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggap selesai"
+        },
+        {
+          "id": "B",
+          "text": "Meminta umpan balik dan memantau hasil terhadap tujuan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus catatan"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan pengguna"
+        },
+        {
+          "id": "E",
+          "text": "Mengubah target"
+        }
+      ],
+      "explanation": "Penyelesaian kerja mencakup pemeriksaan hasil, bukan hanya output.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Penyelesaian kerja mencakup pemeriksaan hasil, bukan hanya output."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menganggap selesai",
+        "B": "Pilihan ini paling tepat karena Penyelesaian kerja mencakup pemeriksaan hasil, bukan hanya output.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus catatan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan pengguna",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengubah target"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tim berbeda zona waktu membutuhkan koordinasi. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menuntut respons kapan saja"
+        },
+        {
+          "id": "B",
+          "text": "Mengandalkan chat pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Menetapkan kanal, waktu respons, dan dokumentasi yang disepakati"
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "E",
+          "text": "Mengubah jadwal sepihak"
+        }
+      ],
+      "explanation": "Aturan komunikasi eksplisit mengurangi keterlambatan dan salah paham.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aturan komunikasi eksplisit mengurangi keterlambatan dan salah paham."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menuntut respons kapan saja",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengandalkan chat pribadi",
+        "C": "Pilihan ini paling tepat karena Aturan komunikasi eksplisit mengurangi keterlambatan dan salah paham.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengubah jadwal sepihak"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ada informasi baru yang mengubah risiko proyek. Tindakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyembunyikan"
+        },
+        {
+          "id": "B",
+          "text": "Menunggu gagal"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus rencana"
+        },
+        {
+          "id": "D",
+          "text": "Memperbarui catatan risiko dan mengomunikasikan dampaknya"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan data"
+        }
+      ],
+      "explanation": "Risiko berubah perlu diperbarui agar keputusan tim tetap relevan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Risiko berubah perlu diperbarui agar keputusan tim tetap relevan."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyembunyikan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu gagal",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus rencana",
+        "D": "Pilihan ini paling tepat karena Risiko berubah perlu diperbarui agar keputusan tim tetap relevan.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan data"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekan meminta Anda menandatangani pekerjaan yang belum diperiksa. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menandatangani saja"
+        },
+        {
+          "id": "B",
+          "text": "Meminta imbalan"
+        },
+        {
+          "id": "C",
+          "text": "Menyembunyikan"
+        },
+        {
+          "id": "D",
+          "text": "Menolak tanpa penjelasan"
+        },
+        {
+          "id": "E",
+          "text": "Menjelaskan belum dapat menyetujui dan meminta pemeriksaan selesai"
+        }
+      ],
+      "explanation": "Tanda tangan harus merepresentasikan pemeriksaan dan tanggung jawab yang nyata.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tanda tangan harus merepresentasikan pemeriksaan dan tanggung jawab yang nyata."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menandatangani saja",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meminta imbalan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyembunyikan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak tanpa penjelasan",
+        "E": "Pilihan ini paling tepat karena Tanda tangan harus merepresentasikan pemeriksaan dan tanggung jawab yang nyata."
+      }
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Koordinasi gagal karena istilah teknis berbeda. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyepakati definisi sederhana dan contoh yang sama"
+        },
+        {
+          "id": "B",
+          "text": "Memakai istilah sendiri"
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari rapat"
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan salah tafsir"
+        }
+      ],
+      "explanation": "Definisi bersama membuat pesan lintas bidang dapat dipahami.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Definisi bersama membuat pesan lintas bidang dapat dipahami."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Definisi bersama membuat pesan lintas bidang dapat dipahami.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memakai istilah sendiri",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghindari rapat",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan salah tafsir"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tim harus memilih antara cepat dan lengkap. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu cepat"
+        },
+        {
+          "id": "B",
+          "text": "Menjelaskan trade-off, menetapkan minimum aman, lalu menyepakati prioritas"
+        },
+        {
+          "id": "C",
+          "text": "Selalu lengkap tanpa tenggat"
+        },
+        {
+          "id": "D",
+          "text": "Memilih diam"
+        },
+        {
+          "id": "E",
+          "text": "Mengikuti suara terbanyak tanpa data"
+        }
+      ],
+      "explanation": "Keputusan profesional membuat trade-off dan batas mutu terlihat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keputusan profesional membuat trade-off dan batas mutu terlihat."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Selalu cepat",
+        "B": "Pilihan ini paling tepat karena Keputusan profesional membuat trade-off dan batas mutu terlihat.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Selalu lengkap tanpa tenggat",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memilih diam",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengikuti suara terbanyak tanpa data"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda menerima kritik yang benar dari rekan. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membela diri"
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikan"
+        },
+        {
+          "id": "C",
+          "text": "Mengakui, memperbaiki, dan membagikan pelajaran yang relevan"
+        },
+        {
+          "id": "D",
+          "text": "Membalas kritik"
+        },
+        {
+          "id": "E",
+          "text": "Menyembunyikan perubahan"
+        }
+      ],
+      "explanation": "Respons terbuka memperkuat pembelajaran dan kepercayaan dalam tim.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Respons terbuka memperkuat pembelajaran dan kepercayaan dalam tim."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membela diri",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "C": "Pilihan ini paling tepat karena Respons terbuka memperkuat pembelajaran dan kepercayaan dalam tim.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membalas kritik",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyembunyikan perubahan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat daring mengalami gangguan koneksi. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membatalkan tanpa info"
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan peserta"
+        },
+        {
+          "id": "C",
+          "text": "Meneruskan tanpa suara"
+        },
+        {
+          "id": "D",
+          "text": "Mengaktifkan kanal cadangan dan mengirim ringkasan keputusan"
+        },
+        {
+          "id": "E",
+          "text": "Menghapus agenda"
+        }
+      ],
+      "explanation": "Kontinuitas komunikasi dijaga dengan alternatif dan dokumentasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kontinuitas komunikasi dijaga dengan alternatif dan dokumentasi."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membatalkan tanpa info",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan peserta",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meneruskan tanpa suara",
+        "D": "Pilihan ini paling tepat karena Kontinuitas komunikasi dijaga dengan alternatif dan dokumentasi.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus agenda"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekan meminta akses akun Anda untuk mempercepat pekerjaan. Sikap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberikan password"
+        },
+        {
+          "id": "B",
+          "text": "Menulis di meja"
+        },
+        {
+          "id": "C",
+          "text": "Memakai akun bersama"
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan login terbuka"
+        },
+        {
+          "id": "E",
+          "text": "Menolak berbagi kredensial dan meminta delegasi resmi"
+        }
+      ],
+      "explanation": "Akun individual menjaga jejak dan mencegah penyalahgunaan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Akun individual menjaga jejak dan mencegah penyalahgunaan."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memberikan password",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menulis di meja",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memakai akun bersama",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan login terbuka",
+        "E": "Pilihan ini paling tepat karena Akun individual menjaga jejak dan mencegah penyalahgunaan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Setelah proyek selesai, langkah jejaring yang berguna adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendokumentasikan hasil, pelajaran, dan kontak tindak lanjut"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus arsip"
+        },
+        {
+          "id": "C",
+          "text": "Mengklaim semua hasil"
+        },
+        {
+          "id": "D",
+          "text": "Menghentikan komunikasi"
+        },
+        {
+          "id": "E",
+          "text": "Menyimpan sendiri"
+        }
+      ],
+      "explanation": "Dokumentasi dan hubungan tindak lanjut menjaga pengetahuan organisasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dokumentasi dan hubungan tindak lanjut menjaga pengetahuan organisasi."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Dokumentasi dan hubungan tindak lanjut menjaga pengetahuan organisasi.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus arsip",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengklaim semua hasil",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghentikan komunikasi",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyimpan sendiri"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ketika dua kepentingan unit bertentangan, sikap profesional adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksakan unit sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Mencari tujuan bersama dan membawa konflik yang tersisa ke forum berwenang"
+        },
+        {
+          "id": "C",
+          "text": "Menghindari"
+        },
+        {
+          "id": "D",
+          "text": "Membocorkan internal"
+        },
+        {
+          "id": "E",
+          "text": "Menunda tanpa batas"
+        }
+      ],
+      "explanation": "Konflik diselesaikan melalui tujuan, bukti, dan kewenangan yang tepat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konflik diselesaikan melalui tujuan, bukti, dan kewenangan yang tepat."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memaksakan unit sendiri",
+        "B": "Pilihan ini paling tepat karena Konflik diselesaikan melalui tujuan, bukti, dan kewenangan yang tepat.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghindari",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membocorkan internal",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunda tanpa batas"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pemilik tugas tidak merespons menjelang tenggat. Tindakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengambil alih diam-diam"
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan publik"
+        },
+        {
+          "id": "C",
+          "text": "Mengirim pengingat terukur dan melakukan eskalasi dengan bukti"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus tugas"
+        },
+        {
+          "id": "E",
+          "text": "Menunggu tanpa catatan"
+        }
+      ],
+      "explanation": "Follow-up dan eskalasi berbukti menjaga pekerjaan tanpa menghapus tanggung jawab pemilik.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Follow-up dan eskalasi berbukti menjaga pekerjaan tanpa menghapus tanggung jawab pemilik."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengambil alih diam-diam",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan publik",
+        "C": "Pilihan ini paling tepat karena Follow-up dan eskalasi berbukti menjaga pekerjaan tanpa menghapus tanggung jawab pemilik.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus tugas",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu tanpa catatan"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Koordinasi yang baik ditandai oleh...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Banyak pesan"
+        },
+        {
+          "id": "B",
+          "text": "Rapat panjang"
+        },
+        {
+          "id": "C",
+          "text": "Janji lisan"
+        },
+        {
+          "id": "D",
+          "text": "Tujuan, pemilik, tenggat, status, dan keputusan yang dapat dilacak"
+        },
+        {
+          "id": "E",
+          "text": "Kedekatan pribadi"
+        }
+      ],
+      "explanation": "Lima unsur itu membuat kerja bersama dapat dilanjutkan dan diperiksa.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Lima unsur itu membuat kerja bersama dapat dilanjutkan dan diperiksa."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Banyak pesan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Rapat panjang",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Janji lisan",
+        "D": "Pilihan ini paling tepat karena Lima unsur itu membuat kerja bersama dapat dilanjutkan dan diperiksa.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Kedekatan pribadi"
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D029-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Koordinasi tugas 35 belum memiliki pemilik yang jelas. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengusulkan PIC, tenggat, dan catatan keputusan untuk dikonfirmasi"
+        },
+        {
+          "id": "B",
+          "text": "Menunggu"
+        },
+        {
+          "id": "C",
+          "text": "Mengambil alih tanpa info"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan unit lain"
+        },
+        {
+          "id": "E",
+          "text": "Mengirim pesan tanpa tujuan"
+        }
+      ],
+      "explanation": "PIC dan tenggat membuat kolaborasi dapat ditindaklanjuti serta mencegah tanggung jawab saling terlewat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "PIC dan tenggat membuat kolaborasi dapat ditindaklanjuti serta mencegah tanggung jawab saling terlewat."
+      ],
+      "source": "curriculum/day-029/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena PIC dan tenggat membuat kolaborasi dapat ditindaklanjuti serta mencegah tanggung jawab saling terlewat.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengambil alih tanpa info",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan unit lain",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengirim pesan tanpa tujuan"
+      }
+    }
+  ]
+}

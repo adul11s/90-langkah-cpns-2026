@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-065",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-EXAMPLES-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "question": "Pusat belajar mencatat 18 dari 60 peserta hadir terlambat. Dua peserta mengatakan kendaraan umum jarang lewat. Pernyataan mana yang dapat ditulis sebagai fakta dari catatan kehadiran?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delapan belas dari 60 peserta tercatat terlambat."
+        },
+        {
+          "id": "B",
+          "text": "Semua peserta yang tinggal jauh datang terlambat."
+        },
+        {
+          "id": "C",
+          "text": "Jumlah kendaraan berkurang dibanding pekan lalu."
+        },
+        {
+          "id": "D",
+          "text": "Jadwal kendaraan menyebabkan 18 peserta terlambat."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Catatan mendukung jumlah keterlambatan. Wawancara dua peserta memberi petunjuk penyebab, sementara tren kendaraan dan lokasi rumah belum tercatat. Kunci A pada soal ini adalah Delapan belas dari 60 peserta tercatat terlambat.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan sumber kehadiran dari wawancara.",
+        "Tandai pilihan yang menambahkan klaim kausal atau data yang tidak tersedia.",
+        "Catatan mendukung jumlah keterlambatan. Wawancara dua peserta memberi petunjuk penyebab, sementara tren kendaraan dan lokasi rumah belum tercatat. Kunci A pada soal ini adalah Delapan belas dari 60 peserta tercatat terlambat.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari kalimat yang dapat diperiksa langsung dalam catatan kehadiran."
+      ],
+      "quickMethod": "Cari subjek, angka, dan sumber sebelum menilai klaim.",
+      "commonTrap": "Menggeneralisasi keluhan dua orang ke semua peserta.",
+      "similarQuestionId": "D065-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-EXAMPLES-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Pohon masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Target tim adalah mengurangi materi pelatihan yang terlambat terbit. Draf menunggu persetujuan karena seluruh revisi harus diperiksa satu editor. Peserta kehilangan waktu membaca. Jika pola ini didukung log, urutan akar, batang, cabang mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Materi terlambat terbit → persetujuan menumpuk → waktu baca berkurang."
+        },
+        {
+          "id": "B",
+          "text": "Persetujuan menumpuk → materi terlambat terbit → waktu baca berkurang."
+        },
+        {
+          "id": "C",
+          "text": "Waktu baca berkurang → materi terlambat terbit → persetujuan menumpuk."
+        },
+        {
+          "id": "D",
+          "text": "Persetujuan menumpuk → waktu baca berkurang → materi terlambat terbit."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Antrean persetujuan menunda publikasi, sehingga waktu antara materi terbit dan sesi menyusut. Kunci B pada soal ini adalah Persetujuan menumpuk → materi terlambat terbit → waktu baca berkurang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Letakkan target perbaikan, keterlambatan terbit, sebagai batang.",
+        "Tempatkan kejadian sebelum publikasi di akar dan akibat yang dirasakan peserta di cabang.",
+        "Antrean persetujuan menunda publikasi, sehingga waktu antara materi terbit dan sesi menyusut. Kunci B pada soal ini adalah Persetujuan menumpuk → materi terlambat terbit → waktu baca berkurang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Temukan dulu kondisi yang ditargetkan tim."
+      ],
+      "quickMethod": "Baca setiap panah sebagai “dapat memicu”.",
+      "commonTrap": "Menaruh dampak peserta sebelum kondisi yang menghasilkan dampak.",
+      "similarQuestionId": "D065-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-EXAMPLES-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Rumusan masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Pada Juli, 24 dari 100 permohonan surat aktif di Kampus R selesai melewati patokan layanan tiga hari kerja. Tim mempertimbangkan pemeriksaan awal atau redistribusi petugas. Rumusan mana dapat dipakai untuk kedua opsi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada Juli, Kampus R kekurangan pemeriksa awal untuk surat aktif."
+        },
+        {
+          "id": "B",
+          "text": "Pada Juli, redistribusi petugas belum diterapkan pada layanan surat aktif."
+        },
+        {
+          "id": "C",
+          "text": "Pada Juli, 24% permohonan surat aktif di Kampus R selesai melebihi tiga hari kerja."
+        },
+        {
+          "id": "D",
+          "text": "Pada Juli, 24% seluruh layanan Kampus R gagal karena antrean."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rumusan berbasis 24/100 menyatakan kesenjangan dengan kelompok, periode, dan patokan yang sama untuk kedua opsi. Data terbatas pada permohonan surat aktif. Kunci C pada soal ini adalah Pada Juli, 24% permohonan surat aktif di Kampus R selesai melebihi tiga hari kerja.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hitung proporsi dari 24 dibagi 100.",
+        "Pertahankan cakupan surat aktif, Juli, dan batas tiga hari kerja dalam rumusan.",
+        "Rumusan berbasis 24/100 menyatakan kesenjangan dengan kelompok, periode, dan patokan yang sama untuk kedua opsi. Data terbatas pada permohonan surat aktif. Kunci C pada soal ini adalah Pada Juli, 24% permohonan surat aktif di Kampus R selesai melebihi tiga hari kerja.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari hasil layanan yang akan dibandingkan setelah opsi dicoba."
+      ],
+      "quickMethod": "Ganti nama tindakan di kepala. Rumusan seharusnya tetap bisa dipakai.",
+      "commonTrap": "Memperluas data satu layanan menjadi semua layanan kampus.",
+      "similarQuestionId": "D065-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-EXAMPLES-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Log bantuan aplikasi ujian menunjukkan banyak peserta memakai format tanggal yang keliru karena label isian hanya bertuliskan tanggal, tanpa contoh. Opsi mana paling langsung mengatasi akar ini sebelum formulir dikirim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tambah petugas untuk mengoreksi isian sesudah penutupan."
+        },
+        {
+          "id": "B",
+          "text": "Sediakan kapasitas penyimpanan lampiran lebih besar."
+        },
+        {
+          "id": "C",
+          "text": "Kirim pengingat tenggat beberapa kali."
+        },
+        {
+          "id": "D",
+          "text": "Tampilkan contoh format di kolom tanggal dan beri umpan balik saat isian tidak cocok."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Contoh dan umpan balik langsung membantu peserta memenuhi format di titik kesalahan. Koreksi belakang layar baru terjadi setelah kesalahan masuk. Kunci D pada soal ini adalah Tampilkan contoh format di kolom tanggal dan beri umpan balik saat isian tidak cocok.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan akar yang disebut, yaitu petunjuk format yang tidak memadai.",
+        "Periksa kapan masing-masing opsi bekerja dan apakah tindakan menjelaskan format kepada pengguna.",
+        "Contoh dan umpan balik langsung membantu peserta memenuhi format di titik kesalahan. Koreksi belakang layar baru terjadi setelah kesalahan masuk. Kunci D pada soal ini adalah Tampilkan contoh format di kolom tanggal dan beri umpan balik saat isian tidak cocok.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari perubahan pada titik pengisian tanggal."
+      ],
+      "quickMethod": "Pasangkan akar ke titik dalam proses tempat tindakan bekerja.",
+      "commonTrap": "Memilih tindakan yang mengurangi antrean koreksi tetapi tidak membantu pengguna mengisi benar sejak awal.",
+      "similarQuestionId": "D065-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Di dua pusat bimbingan, ketepatan hadir awalnya sama-sama 60%. Pusat A menguji pengingat dan mencapai 75%, pusat B tanpa pengingat naik menjadi 70%. Keduanya juga mengganti jadwal bus. Apa simpulan awal yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A naik 15 poin dan B 10 poin. Selisih perubahan 5 poin, dengan faktor lain masih perlu diperiksa."
+        },
+        {
+          "id": "B",
+          "text": "Pengingat terbukti menaikkan ketepatan hadir 15 poin."
+        },
+        {
+          "id": "C",
+          "text": "Pengingat gagal karena pusat tanpa pengingat juga membaik."
+        },
+        {
+          "id": "D",
+          "text": "Pengingat menaikkan ketepatan hadir 75 poin di A."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selisih perubahan adalah 5 poin persentase. Perubahan jadwal bus dan kemungkinan perbedaan pengaruhnya pada kedua pusat masih perlu diperiksa untuk menilai kontribusi pengingat. Kunci A pada soal ini adalah A naik 15 poin dan B 10 poin. Selisih perubahan 5 poin, dengan faktor lain masih perlu diperiksa.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hitung perubahan A dan B dari nilai awal masing-masing.",
+        "Bandingkan perubahan kedua pusat dan identifikasi perubahan lain yang ikut terjadi.",
+        "Selisih perubahan adalah 5 poin persentase. Perubahan jadwal bus dan kemungkinan perbedaan pengaruhnya pada kedua pusat masih perlu diperiksa untuk menilai kontribusi pengingat. Kunci A pada soal ini adalah A naik 15 poin dan B 10 poin. Selisih perubahan 5 poin, dengan faktor lain masih perlu diperiksa.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bedakan nilai akhir dan perubahan dari nilai awal."
+      ],
+      "quickMethod": "Hitung perubahan setiap lokasi sebelum membandingkan.",
+      "commonTrap": "Mengatribusikan seluruh perubahan A kepada perlakuan walau B juga membaik.",
+      "similarQuestionId": "D065-GUIDED-05"
+    }
+  ]
+}

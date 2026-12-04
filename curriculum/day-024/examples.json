@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-024",
+  "day": 24,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D024-EX-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Pasal 27 ayat (3) UUD 1945 mengatur hak dan kewajiban dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Upaya pembelaan negara"
+        },
+        {
+          "id": "B",
+          "text": "Pemilu"
+        },
+        {
+          "id": "C",
+          "text": "Pajak"
+        },
+        {
+          "id": "D",
+          "text": "Pendidikan"
+        }
+      ],
+      "explanation": "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+      ],
+      "source": "curriculum/day-024/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D024-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D024-EX-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Bela negara di ruang digital dapat dilakukan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebar pesan viral"
+        },
+        {
+          "id": "B",
+          "text": "Memverifikasi informasi sebelum membagikannya"
+        },
+        {
+          "id": "C",
+          "text": "Membalas hinaan"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan sumber"
+        }
+      ],
+      "explanation": "Verifikasi mencegah disinformasi yang dapat merugikan masyarakat dan persatuan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Verifikasi mencegah disinformasi yang dapat merugikan masyarakat dan persatuan."
+      ],
+      "source": "curriculum/day-024/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D024-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D024-EX-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Yang bukan nilai dasar bela negara adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cinta tanah air"
+        },
+        {
+          "id": "B",
+          "text": "Setia pada Pancasila"
+        },
+        {
+          "id": "C",
+          "text": "Mengutamakan kepentingan pribadi"
+        },
+        {
+          "id": "D",
+          "text": "Rela berkorban"
+        }
+      ],
+      "explanation": "Bela negara berorientasi pada kepentingan bangsa dan negara, bukan ego pribadi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bela negara berorientasi pada kepentingan bangsa dan negara, bukan ego pribadi."
+      ],
+      "source": "curriculum/day-024/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D024-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D024-EX-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Ancaman nonmiliter di bidang informasi contohnya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Invasi tank"
+        },
+        {
+          "id": "B",
+          "text": "Serangan udara"
+        },
+        {
+          "id": "C",
+          "text": "Blokade laut"
+        },
+        {
+          "id": "D",
+          "text": "Hoaks yang memecah belah"
+        }
+      ],
+      "explanation": "Hoaks dan disinformasi menyerang ketahanan sosial melalui ruang informasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Hoaks dan disinformasi menyerang ketahanan sosial melalui ruang informasi."
+      ],
+      "source": "curriculum/day-024/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D024-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D024-EX-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Saat menerima kabar darurat tanpa sumber jelas, langkah pertama adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa kanal resmi dan fakta pembanding"
+        },
+        {
+          "id": "B",
+          "text": "Meneruskan"
+        },
+        {
+          "id": "C",
+          "text": "Menambah cerita"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan pihak tertentu"
+        }
+      ],
+      "explanation": "Kanal resmi dan verifikasi silang mengurangi risiko kepanikan akibat kabar palsu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kanal resmi dan verifikasi silang mengurangi risiko kepanikan akibat kabar palsu."
+      ],
+      "source": "curriculum/day-024/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D024-GD-05"
+    }
+  ]
+}

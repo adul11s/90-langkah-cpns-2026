@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-012",
+  "day": 12,
+  "version": 2,
+  "title": "Etika pelayanan dasar",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-005"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tkp-layanan",
+    "tkp-integritas"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Temukan konflik antara kecepatan layanan dan perlakuan adil"
+  ],
+  "sources": [
+    {
+      "id": "local-day-012",
+      "title": "Materi latihan asli Hari 12",
+      "locator": "curriculum/day-012/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa konflik utama pada kasus antrean?",
+      "answer": "Percepatan untuk seseorang bisa menambah waktu tunggu orang lain atau mengubah dasar giliran."
+    },
+    {
+      "prompt": "Apa beda waktu antre dan waktu pengerjaan?",
+      "answer": "Waktu antre berakhir saat giliran tiba. Waktu pengerjaan adalah durasi petugas menangani layanan."
+    },
+    {
+      "prompt": "Bagaimana menjaga giliran saat mesin berhenti?",
+      "answer": "Gunakan bukti yang tersisa, jelaskan alur sementara yang diizinkan, dan sediakan cara mengoreksi selisih."
+    },
+    {
+      "prompt": "Kapan bantuan akses tetap menjaga urutan?",
+      "answer": "Saat bantuan mengatasi hambatan, misalnya panggilan tertulis, sambil mempertahankan nomor yang berlaku."
+    },
+    {
+      "prompt": "Bagaimana merespons tawaran imbalan untuk percepatan?",
+      "answer": "Tolak, jelaskan jalur biasa, dan gunakan jalur pelaporan bila tersedia dalam skenario."
+    },
+    {
+      "prompt": "Apa arti bobot 4 dibanding 5?",
+      "answer": "Opsi 4 menjaga kepentingan utama dengan satu kekurangan berarti yang ditangani opsi 5."
+    },
+    {
+      "prompt": "Bagaimana menguji alasan pemeringkatan?",
+      "answer": "Kaitkan alasan dengan fakta kasus dan jelaskan siapa yang mendapat manfaat serta menanggung risiko."
+    },
+    {
+      "prompt": "Apa yang perlu dijelaskan untuk dua opsi teratas?",
+      "answer": "Sebut manfaat dan risiko setiap opsi, lalu jelaskan alasan salah satunya lebih sesuai dengan kondisi kasus."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "topics": [
+    "Pelayanan publik",
+    "Integritas"
+  ],
+  "activities": [
+    "Beri bobot pada pilihan dari dua kasus antrean"
+  ],
+  "evaluation": "Alasan pemeringkatan opsi",
+  "target": "Jelaskan manfaat dan risiko dua opsi teratas pada tiap kasus"
+}

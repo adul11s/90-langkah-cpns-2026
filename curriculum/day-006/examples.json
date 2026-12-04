@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-006",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-EXAMPLES-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Di mana letak rumusan dasar negara yang memuat lima sila?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 3 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pembukaan alinea IV"
+        },
+        {
+          "id": "C",
+          "text": "Pembukaan alinea I"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 1 ayat (1)"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Rumusan lima sila terdapat pada bagian akhir alinea IV Pembukaan.",
+      "solutionSteps": [
+        "Tentukan yang dicari, yaitu rumusan lima sila.",
+        "Temukan Pembukaan dan hitung empat alineanya.",
+        "Baca bagian akhir alinea IV lalu pilih lokatornya."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pembukaan alinea IV (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Mulai dari bagian sebelum BAB I.",
+        "Lihat alinea yang juga memuat tujuan negara."
+      ],
+      "quickMethod": "Cari alinea IV lalu cocokkan bagian akhir paragrafnya.",
+      "commonTrap": "Tertukar dengan Pasal 1 karena sama-sama membahas dasar kehidupan bernegara.",
+      "similarQuestionId": "D006-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-EXAMPLES-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Dalam pembentukan undang-undang, siapa yang membahas RUU untuk memperoleh persetujuan bersama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR dan Mahkamah Konstitusi"
+        },
+        {
+          "id": "B",
+          "text": "DPD dan Mahkamah Agung"
+        },
+        {
+          "id": "C",
+          "text": "DPR dan Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MPR dan Presiden"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Pasal 20 ayat (2) memasangkan DPR dengan Presiden pada tahap pembahasan untuk persetujuan bersama.",
+      "solutionSteps": [
+        "Tandai frasa pembahasan dan persetujuan bersama.",
+        "Buka Pasal 20, lalu baca ayat (2).",
+        "Cocokkan kedua pelaku dalam ayat dengan satu pasangan opsi."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 20 ayat (1)–(2) (https://jdih.dpr.go.id/index/uu1945)",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Bedakan pemegang kekuasaan membentuk UU dari pihak yang membahas RUU.",
+        "Baca ayat sesudah ayat (1)."
+      ],
+      "quickMethod": "Kata persetujuan bersama mengarahkan ke ayat (2).",
+      "commonTrap": "Memilih DPR saja dengan mengingat ayat (1) tanpa membaca tahap yang diminta.",
+      "similarQuestionId": "D006-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-EXAMPLES-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "question": "Pilih pasangan searah dengan KOMPOR : MEMASAK.",
+      "options": [
+        {
+          "id": "A",
+          "text": "MENYAPU : SAPU"
+        },
+        {
+          "id": "B",
+          "text": "PAKAIAN : LEMARI"
+        },
+        {
+          "id": "C",
+          "text": "TEPUNG : MEMBUAT ADONAN"
+        },
+        {
+          "id": "D",
+          "text": "SETRIKA : MERAPIKAN PAKAIAN"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Kompor adalah alat untuk memasak. Setrika adalah alat untuk merapikan pakaian.",
+      "solutionSteps": [
+        "Letakkan kompor sebagai subjek.",
+        "Rumuskan X adalah alat untuk melakukan Y.",
+        "Uji semua pasangan dengan kalimat itu. Setrika memenuhi kedua posisi."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Apakah kata pertama alat atau tindakan?",
+        "Pertahankan posisi alat di kiri."
+      ],
+      "quickMethod": "Ucapkan ‘alat untuk …’ dari kiri ke kanan.",
+      "commonTrap": "Memilih MENYAPU : SAPU karena keduanya berkaitan, meski tindakannya muncul lebih dulu.",
+      "similarQuestionId": "D006-GUIDED-06"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-EXAMPLES-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Lengkapi analogi SAMPUL : BUKU = KELOPAK : … dalam arti bagian pembentuk benda utuh.",
+      "options": [
+        {
+          "id": "A",
+          "text": "BUNGA"
+        },
+        {
+          "id": "B",
+          "text": "VAS"
+        },
+        {
+          "id": "C",
+          "text": "TAMAN"
+        },
+        {
+          "id": "D",
+          "text": "DAUN"
+        }
+      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Sampul merupakan bagian dari buku dan kelopak merupakan bagian dari bunga.",
+      "solutionSteps": [
+        "Baca posisi kiri sebagai bagian fisik.",
+        "Cari benda utuh yang mencakup kelopak.",
+        "Uji terbalik sebagai kontrol: bunga memiliki kelopak, seperti buku memiliki sampul."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Apa yang memiliki sampul?",
+        "Cari sesuatu yang memiliki kelopak sebagai bagiannya."
+      ],
+      "quickMethod": "Pakai kalimat ‘X bagian dari Y’.",
+      "commonTrap": "Memilih vas karena dapat menampung bunga, padahal wadah dan keseluruhan adalah hubungan berbeda.",
+      "similarQuestionId": "D006-GUIDED-07"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D006-EXAMPLES-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Analogi kata",
+      "competencyId": "tiu-verbal",
+      "difficulty": 3,
+      "question": "Pilih pasangan searah dengan BAHASA JEPANG : BAHASA ASING dalam konteks pembelajaran bahasa di Indonesia.",
+      "options": [
+        {
+          "id": "A",
+          "text": "KULIT : JERUK"
+        },
+        {
+          "id": "B",
+          "text": "MERAH : BIRU"
+        },
+        {
+          "id": "C",
+          "text": "BIOLOGI : ILMU ALAM"
+        },
+        {
+          "id": "D",
+          "text": "BUAH : MANGGA"
+        },
+        {
+          "id": "E",
+          "text": "SERULING : MUSIK"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0,
+        "E": 0
+      },
+      "explanation": "Bahasa Jepang adalah salah satu bahasa asing dalam konteks ini. Biologi adalah salah satu cabang ilmu alam.",
+      "solutionSteps": [
+        "Tetapkan sudut pandang sesuai konteks soal.",
+        "Uji X adalah salah satu jenis atau cabang Y.",
+        "Biologi memenuhi kategori itu. Buah dan mangga membalik arah, kulit dan jeruk adalah bagian fisik."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "Latihan analogi asli Hari 6, curriculum/day-006/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Coba isi pola ‘X termasuk kategori Y’.",
+        "Bandingkan kategori dengan bagian fisik."
+      ],
+      "quickMethod": "Uji ‘X termasuk Y’ lalu periksa apakah urutannya tetap.",
+      "commonTrap": "Menerima BUAH : MANGGA karena melihat hubungan kategori tanpa arah.",
+      "similarQuestionId": "D006-GUIDED-08"
+    }
+  ]
+}

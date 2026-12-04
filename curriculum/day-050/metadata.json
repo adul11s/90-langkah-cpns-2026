@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-050",
+  "day": 50,
+  "version": 2,
+  "title": "Remedial TKP",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-038",
+    "day-045"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tkp-remedial"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Kurangi pilihan yang sopan tetapi tidak menyelesaikan hambatan"
+  ],
+  "sources": [
+    {
+      "id": "local-day-050",
+      "title": "Materi latihan asli Hari 50",
+      "locator": "curriculum/day-050/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Bobot opsi — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa bobot opsi pada konteks soal."
+    },
+    {
+      "prompt": "Rubrik — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa rubrik pada konteks soal."
+    },
+    {
+      "prompt": "Tindak lanjut — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa tindak lanjut pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

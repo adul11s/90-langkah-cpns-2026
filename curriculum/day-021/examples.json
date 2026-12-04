@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-021",
+  "day": 21,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Segitiga, segiempat, segilima, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segienam"
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "Garis"
+        },
+        {
+          "id": "D",
+          "text": "Segitiga"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Segienam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Segienam."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D021-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Atas, kanan, bawah, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atas"
+        },
+        {
+          "id": "B",
+          "text": "Kiri"
+        },
+        {
+          "id": "C",
+          "text": "Kanan"
+        },
+        {
+          "id": "D",
+          "text": "Bawah"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Kiri.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Kiri."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D021-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "●, ▲, ■, ●, ▲, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "●"
+        },
+        {
+          "id": "B",
+          "text": "▲"
+        },
+        {
+          "id": "C",
+          "text": "■"
+        },
+        {
+          "id": "D",
+          "text": "◆"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya ■.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya ■."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D021-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Bentuk dengan 0 sudut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segitiga"
+        },
+        {
+          "id": "B",
+          "text": "Persegi"
+        },
+        {
+          "id": "C",
+          "text": "Trapesium"
+        },
+        {
+          "id": "D",
+          "text": "Lingkaran"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Lingkaran.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Lingkaran."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D021-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola ukuran kecil, sedang, besar, kecil, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sedang"
+        },
+        {
+          "id": "B",
+          "text": "Kecil"
+        },
+        {
+          "id": "C",
+          "text": "Besar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak berubah"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Sedang.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Sedang."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D021-GD-05"
+    }
+  ]
+}

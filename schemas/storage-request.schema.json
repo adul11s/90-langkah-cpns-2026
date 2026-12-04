@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/storage-request.schema.json",
+  "title": "CPNS Local Storage Request",
+  "description": "POST /api/storage accepts a UTF-8 JSON body of up to 1048576 bytes.",
+  "type": "object",
+  "required": ["pathKey", "payload"],
+  "additionalProperties": false,
+  "properties": {
+    "pathKey": { "enum": ["progress", "draft", "attempt", "review"] },
+    "payload": { "type": "object" }
+  },
+  "$defs": {
+    "recordId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}(?![\\s\\S])"
+    },
+    "review": {
+      "type": "object",
+      "required": ["schemaVersion", "reviewId", "createdAt"],
+      "anyOf": [
+        { "required": ["attemptId"] },
+        { "required": ["attemptIds"] }
+      ],
+      "properties": {
+        "schemaVersion": { "const": "1.0" },
+        "reviewId": { "$ref": "#/$defs/recordId" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "attemptId": { "$ref": "#/$defs/recordId" },
+        "attemptIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/recordId" }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "pathKey": { "const": "attempt" } } },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "attempt.schema.json",
+            "properties": {
+              "attemptId": { "$ref": "#/$defs/recordId" },
+              "examId": { "pattern": "\\S" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "pathKey": { "const": "review" } } },
+      "then": { "properties": { "payload": { "$ref": "#/$defs/review" } } }
+    }
+  ]
+}

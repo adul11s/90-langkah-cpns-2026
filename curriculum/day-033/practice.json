@@ -1,0 +1,1684 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-033",
+  "day": 33,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah toko membeli 50 buku dengan harga per buku Rp20.000, lalu menjualnya dengan keuntungan 15% per buku. Jika 40 buku terjual, keuntungan dari buku yang terjual adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp100.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp120.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp150.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp240.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keuntungan per buku adalah 15% × Rp20.000 = Rp3.000, sehingga dari 40 buku totalnya Rp3.000 × 40 = Rp120.000.",
+      "hints": [
+        "Hitung keuntungan satu buku lebih dahulu, baru kalikan dengan jumlah yang terjual."
+      ],
+      "solutionSteps": [
+        "Tahap 1: keuntungan per buku, 15% × Rp20.000 = Rp3.000 per buku.",
+        "Tahap 2: kalikan dengan buku terjual, Rp3.000 × 40 = Rp120.000.",
+        "Periksa kondisi: 40 terjual tidak melebihi 50 tersedia, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Rasio laki-laki : perempuan dalam kelas adalah 3 : 5 dengan total 64 siswa. Setelah 4 siswa perempuan pindah, rasio baru laki-laki : perempuan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 : 5"
+        },
+        {
+          "id": "B",
+          "text": "2 : 3"
+        },
+        {
+          "id": "C",
+          "text": "1 : 2"
+        },
+        {
+          "id": "D",
+          "text": "3 : 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Laki-laki (3/8) × 64 = 24 dan perempuan (5/8) × 64 = 40. Setelah 4 pindah, perempuan menjadi 36, sehingga rasio 24 : 36 = 2 : 3.",
+      "hints": [
+        "Pecahkan rasio menjadi jumlah tiap kelompok sebelum menerapkan perpindahan."
+      ],
+      "solutionSteps": [
+        "Tahap 1: laki-laki (3/8) × 64 = 24 dan perempuan (5/8) × 64 = 40.",
+        "Tahap 2: perempuan berkurang menjadi 40 − 4 = 36, laki-laki tetap 24.",
+        "Sederhanakan 24 : 36 dengan membagi 12, diperoleh 2 : 3, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah barang dijual Rp360.000 setelah diskon 10% dari harga awal. Harga awal barang tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp324.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp396.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp400.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp450.000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Harga jual adalah 90% dari harga awal, sehingga 0,9 × harga awal = Rp360.000 dan harga awal = Rp360.000 ÷ 0,9 = Rp400.000.",
+      "hints": [
+        "Harga setelah diskon 10% adalah 90% dari harga awal."
+      ],
+      "solutionSteps": [
+        "Tulis hubungannya: harga jual = 90% harga awal.",
+        "Bagi: Rp360.000 ÷ 0,9 = Rp400.000.",
+        "Periksa: 10% × Rp400.000 = Rp40.000 dan Rp400.000 − Rp40.000 = Rp360.000, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah gudang mengirim 120 paket. Pada tahap pertama terkirim 3/4 dari pesanan, lalu seluruh sisanya dikirim pada tahap kedua dengan rasio lama : cepat = 2 : 1. Paket yang dikirim cepat pada tahap kedua adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 paket"
+        },
+        {
+          "id": "B",
+          "text": "20 paket"
+        },
+        {
+          "id": "C",
+          "text": "30 paket"
+        },
+        {
+          "id": "D",
+          "text": "40 paket"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tahap pertama mengirim (3/4) × 120 = 90 paket, sehingga sisa 120 − 90 = 30 paket. Dengan rasio 2 : 1, sisa terbagi menjadi 3 bagian, dan bagian cepat adalah 1 bagian, yaitu 10 paket.",
+      "hints": [
+        "Hitung sisa pesanan setelah tahap pertama, lalu pecah dengan rasio tahap kedua."
+      ],
+      "solutionSteps": [
+        "Tahap 1: terkirim (3/4) × 120 = 90 paket, sehingga sisa 120 − 90 = 30 paket.",
+        "Tahap 2: pecah 30 paket dengan rasio 2 : 1 menjadi 3 bagian, tiap bagian 10 paket.",
+        "Bagian cepat adalah 1 bagian, sehingga 10 paket dan jawabannya A."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemilihan informasi",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Narasi soal memuat tiga angka, tetapi hanya satu yang masuk hubungan yang ditanya. Tindakan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memakai ketiga angka agar tidak ada yang terlewat"
+        },
+        {
+          "id": "B",
+          "text": "Memakai satu angka yang relevan dan menandai dua sisanya sebagai cadangan tanpa menghapusnya"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus dua angka yang tidak dipakai dari catatan"
+        },
+        {
+          "id": "D",
+          "text": "Menebak hubungan dari angka yang paling besar"
+        },
+        {
+          "id": "E",
+          "text": "Menjawab tanpa memakai angka karena narasinya pendek"
+        }
+      ],
+      "explanation": "Pada narasi tiga angka ini, pilih B karena hanya angka yang membentuk hubungan yang ditanya yang dipakai; angka lain tetap disimpan sebagai konteks.",
+      "solutionSteps": [
+        "Uji relevansi tiap angka terhadap hubungan yang ditanya; satu masuk, dua tidak.",
+        "Pakai angka itu dan tandai dua lainnya sebagai cadangan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Memakai semua angka memasukkan informasi pengalih ke dalam model.",
+        "B": "Memakai yang relevan dan menyimpan sisanya sebagai cadangan menjaga ketepatan dan kelengkapan.",
+        "C": "Menghapus angka berisiko menghapus informasi yang diminta pada tahap akhir.",
+        "D": "Ukuran besar angka tidak menentukan relevansinya.",
+        "E": "Menjawab tanpa model membuat tahap-tahapnya tidak terkontrol."
+      },
+      "hints": [
+        "Angka yang tidak relevan bukan berarti harus dihapus."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Ayah berumur 40 tahun dan anaknya berumur 10 tahun. Berapa tahun lagi umur ayah tepat 3 kali umur anak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 tahun"
+        },
+        {
+          "id": "B",
+          "text": "5 tahun"
+        },
+        {
+          "id": "C",
+          "text": "6 tahun"
+        },
+        {
+          "id": "D",
+          "text": "10 tahun"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Setelah t tahun, 40 + t = 3 × (10 + t), sehingga 40 + t = 30 + 3t dan t = 5.",
+      "hints": [
+        "Tulis umur kedua orang setelah t tahun, baru susun persamaannya."
+      ],
+      "solutionSteps": [
+        "Tulis umur setelah t tahun: ayah 40 + t dan anak 10 + t.",
+        "Susun persamaan 40 + t = 3(10 + t), lalu selesaikan: 40 + t = 30 + 3t sehingga 10 = 2t dan t = 5.",
+        "Periksa: 45 = 3 × 15, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Harga sebuah barang Rp50.000 naik 20%, lalu turun 20% dari harga baru. Harga akhir barang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp40.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp48.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp50.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp52.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Naik 20% menjadi Rp50.000 × 1,2 = Rp60.000, lalu turun 20% menjadi Rp60.000 × 0,8 = Rp48.000.",
+      "hints": [
+        "Kerjakan tahap naik dan tahap turun terpisah; dasar persennya berbeda."
+      ],
+      "solutionSteps": [
+        "Tahap 1: Rp50.000 × 1,2 = Rp60.000 setelah kenaikan.",
+        "Tahap 2: Rp60.000 × 0,8 = Rp48.000 setelah penurunan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Rp1.200.000 dibagi untuk dua kegiatan dengan rasio 5 : 7. Selisih dana kedua kegiatan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp100.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp200.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp600.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp1.200.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Total 12 bagian, tiap bagian Rp100.000. Dana kegiatan adalah Rp500.000 dan Rp700.000, sehingga selisihnya Rp200.000.",
+      "hints": [
+        "Jumlahkan bagian rasio, lalu hitung nilai satu bagian."
+      ],
+      "solutionSteps": [
+        "Tahap 1: total bagian 5 + 7 = 12, sehingga tiap bagian Rp1.200.000 ÷ 12 = Rp100.000.",
+        "Tahap 2: kegiatan Rp500.000 dan Rp700.000, selisih Rp700.000 − Rp500.000 = Rp200.000, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah gudang berisi 150 kardus. Pada hari pertama terjual 40% dari seluruh kardus, lalu pada hari berikutnya masuk 30 kardus. Jumlah kardus di gudang sekarang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 kardus"
+        },
+        {
+          "id": "B",
+          "text": "110 kardus"
+        },
+        {
+          "id": "C",
+          "text": "120 kardus"
+        },
+        {
+          "id": "D",
+          "text": "130 kardus"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Terjual 40% × 150 = 60 kardus, sehingga sisa 150 − 60 = 90. Setelah masuk 30, totalnya 90 + 30 = 120 kardus.",
+      "hints": [
+        "Kerjakan pengurangan dan penambahan sebagai dua tahap terpisah."
+      ],
+      "solutionSteps": [
+        "Tahap 1: terjual 40% × 150 = 60, sehingga sisa 150 − 60 = 90 kardus.",
+        "Tahap 2: masuk 30 kardus sehingga 90 + 30 = 120 kardus, jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemeriksaan hasil",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Setelah menghitung, Anda memperoleh jumlah peserta 120 orang, padahal narasi menyebut ruangan hanya menampung maksimal 100 orang. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memakai hasil 120 karena perhitungan sudah selesai"
+        },
+        {
+          "id": "B",
+          "text": "Mengganti soal dengan soal lain yang lebih mudah"
+        },
+        {
+          "id": "C",
+          "text": "Membulatkan hasil menjadi 100 agar sesuai kapasitas"
+        },
+        {
+          "id": "D",
+          "text": "Menandai hasil bertentangan dengan kondisi ruangan, lalu memeriksa ulang tahap model dan dasar angka yang dipakai"
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan kondisi kapasitas karena tidak disebut pada pertanyaan"
+        }
+      ],
+      "explanation": "D menganggap pertentangan dengan kondisi sebagai sinyal untuk memeriksa model, sehingga paling tepat.",
+      "solutionSteps": [
+        "Baca pertentangannya: 120 melebihi kapasitas maksimal 100 yang disebut narasi.",
+        "D menganggap pertentangan dengan kondisi sebagai sinyal untuk memeriksa model, sehingga paling tepat."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Hasil yang bertentangan dengan kondisi justru menandakan model yang keliru.",
+        "B": "Mengganti soal menghindari kompetensi pemeriksaan hasil.",
+        "C": "Membulatkan hasil menyembunyikan kesalahan model tanpa memperbaikinya.",
+        "D": "Menggunakan kondisi sebagai pemeriksaan dan menelusuri tahap yang salah.",
+        "E": "Kondisi dalam narasi tetap berlaku meski tidak diulang pada pertanyaan."
+      },
+      "hints": [
+        "Pertentangan hasil dengan kondisi adalah sinyal untuk memeriksa model, bukan hasil."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah barang dibeli Rp80.000 dan dijual Rp90.000. Persentase keuntungan dari harga beli adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "11%"
+        },
+        {
+          "id": "C",
+          "text": "12,5%"
+        },
+        {
+          "id": "D",
+          "text": "15%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Untung Rp90.000 − Rp80.000 = Rp10.000, dan dasarnya harga beli Rp80.000, sehingga 10.000 ÷ 80.000 = 12,5%.",
+      "hints": [
+        "Dasar persen keuntungan adalah harga beli, bukan harga jual."
+      ],
+      "solutionSteps": [
+        "Hitung untungnya: Rp90.000 − Rp80.000 = Rp10.000.",
+        "Bagi dengan harga beli: Rp10.000 ÷ Rp80.000 = 0,125 = 12,5%, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Dua bilangan berbanding 4 : 7 dan selisihnya 18. Bilangan yang lebih kecil adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selisih bagian rasio adalah 7 − 4 = 3 bagian yang setara 18, sehingga 1 bagian = 6 dan bilangan lebih kecil 4 × 6 = 24.",
+      "hints": [
+        "Selisih dua bilangan setara dengan selisih bagian rasionya."
+      ],
+      "solutionSteps": [
+        "Tahap 1: selisih bagian 7 − 4 = 3 bagian setara 18, sehingga 1 bagian = 6.",
+        "Tahap 2: bilangan lebih kecil 4 × 6 = 24, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah barang berharga Rp500.000 mendapat diskon 10%, lalu diskon 20% dari harga setelah diskon pertama. Harga yang harus dibayar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp300.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp350.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp360.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp400.000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Setelah diskon pertama: Rp500.000 × 0,9 = Rp450.000. Setelah diskon kedua: Rp450.000 × 0,8 = Rp360.000.",
+      "hints": [
+        "Kerjakan diskon bertahap; dasar diskon kedua adalah harga setelah diskon pertama."
+      ],
+      "solutionSteps": [
+        "Tahap 1: Rp500.000 × 0,9 = Rp450.000.",
+        "Tahap 2: Rp450.000 × 0,8 = Rp360.000, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah sekolah mengumpulkan 240 sumbangan. Pada tahap pertama terkumpul 1/3 dari total, lalu pada tahap kedua terkumpul 1/2 dari sisa. Sumbangan yang terkumpul pada tahap kedua adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "80"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tahap pertama (1/3) × 240 = 80, sehingga sisa 240 − 80 = 160. Tahap kedua (1/2) × 160 = 80.",
+      "hints": [
+        "Dasar pecahan tahap kedua adalah sisa setelah tahap pertama, bukan total."
+      ],
+      "solutionSteps": [
+        "Tahap 1: (1/3) × 240 = 80, sehingga sisa 240 − 80 = 160.",
+        "Tahap 2: (1/2) × 160 = 80, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemilihan informasi",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda menemukan dua kemungkinan penyusunan model dari narasi yang sama, dan keduanya menghasilkan jawaban berbeda. Tindakan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih model yang pertama kali terpikir"
+        },
+        {
+          "id": "B",
+          "text": "Kembali membaca kalimat pertanyaan untuk menentukan hubungan yang ditanya, lalu pakai model yang sesuai dan catat alasannya"
+        },
+        {
+          "id": "C",
+          "text": "Menghitung kedua model lalu menjumlahkan hasilnya"
+        },
+        {
+          "id": "D",
+          "text": "Memilih model dengan hasil angka paling besar"
+        },
+        {
+          "id": "E",
+          "text": "Menjawab salah satu tanpa alasan karena waktunya terbatas"
+        }
+      ],
+      "explanation": "B menentukan model dari hubungan yang benar-benar ditanya dan menyimpan alasan pemilihannya, sehingga paling tepat.",
+      "solutionSteps": [
+        "Kenali sumber perbedaan: dua model mungkin memakai hubungan narasi yang berbeda.",
+        "Tentukan dari kalimat pertanyaan mana yang ditanya, pilih modelnya, dan catat alasannya, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Pilihan tanpa rujukan pertanyaan berisiko memakai hubungan yang salah.",
+        "B": "Kalimat pertanyaan adalah penentu model, dan alasan pemilihan mencatat keputusan.",
+        "C": "Menjumlahkan hasil dua model tidak memiliki dasar makna.",
+        "D": "Besar angka bukan kriteria kebenaran model.",
+        "E": "Menjawab tanpa alasan mengulang kekeliruan pemilihan model."
+      },
+      "hints": [
+        "Penentu model adalah hubungan yang ditanya, bukan urutan temuan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Jumlah dua bilangan adalah 45 dan selisihnya 7. Bilangan yang lebih besar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "38"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bilangan besar = (jumlah + selisih) ÷ 2 = (45 + 7) ÷ 2 = 26.",
+      "hints": [
+        "Untuk dua bilangan, yang lebih besar adalah setengah dari jumlah ditambah selisih."
+      ],
+      "solutionSteps": [
+        "Jumlahkan jumlah dan selisih: 45 + 7 = 52.",
+        "Bagi 2: 52 ÷ 2 = 26, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah harga turun 15% dari Rp200.000. Harga setelah penurunan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp170.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp175.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp180.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp185.000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Penurunan 15% × Rp200.000 = Rp30.000, sehingga harga baru Rp200.000 − Rp30.000 = Rp170.000.",
+      "hints": [
+        "Harga setelah turun 15% adalah 85% dari harga awal."
+      ],
+      "solutionSteps": [
+        "Hitung penurunannya: 15% × Rp200.000 = Rp30.000.",
+        "Kurangkan: Rp200.000 − Rp30.000 = Rp170.000, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Jumlah dua bilangan A dan B adalah 50 dengan rasio A : B = 3 : 7. Berapa persen A terhadap jumlah keduanya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30%"
+        },
+        {
+          "id": "B",
+          "text": "35%"
+        },
+        {
+          "id": "C",
+          "text": "40%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A adalah 3 dari total 10 bagian rasio, sehingga 3/10 = 30% dari jumlah keduanya.",
+      "hints": [
+        "Persen A terhadap jumlah sama dengan bagian A dibagi total bagian rasio."
+      ],
+      "solutionSteps": [
+        "Jumlahkan bagian: 3 + 7 = 10 bagian.",
+        "A = 3/10 = 30%, sehingga jawabannya A. (Angka 50 hanya cadangan bila nilai A diminta.)"
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah pabrik memproduksi 200 unit pada hari pertama dan menaikkan produksi 10% pada hari kedua. Jumlah produksi dua hari adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "400 unit"
+        },
+        {
+          "id": "B",
+          "text": "410 unit"
+        },
+        {
+          "id": "C",
+          "text": "420 unit"
+        },
+        {
+          "id": "D",
+          "text": "440 unit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Produksi hari kedua 200 × 1,1 = 220 unit, sehingga total 200 + 220 = 420 unit.",
+      "hints": [
+        "Hitung produksi hari kedua sebelum menjumlahkan."
+      ],
+      "solutionSteps": [
+        "Tahap 1: hari kedua 200 × 1,1 = 220 unit.",
+        "Tahap 2: 200 + 220 = 420 unit, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Penulisan model",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda menyelesaikan soal cerita multilangkah dengan benar tetapi lupa menulis satuan pada hasil tiap tahap. Perbaikan untuk latihan berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak perlu diubah karena angkanya sudah benar"
+        },
+        {
+          "id": "B",
+          "text": "Menulis satuan pada setiap hasil tahap agar angka antar tahap tidak tercampur dan mudah diperiksa"
+        },
+        {
+          "id": "C",
+          "text": "Menulis satuan hanya pada jawaban akhir saja"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti soal dengan soal tanpa tahap"
+        },
+        {
+          "id": "E",
+          "text": "Menghapus catatan tahap agar halaman lebih rapi"
+        }
+      ],
+      "explanation": "B memperbaiki titik kelemahan sekaligus membuat pemeriksaan tahap lebih mudah, sehingga paling tepat.",
+      "solutionSteps": [
+        "Kenali dampaknya: tanpa satuan, angka tahap berbeda bisa tercampur tanpa sadar.",
+        "Tulis satuan pada setiap hasil tahap pada latihan berikutnya, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Angka benar tanpa satuan tetap berisiko tercampur pada soal berikutnya.",
+        "B": "Satuan tiap tahap mencegah pencampuran dan mempercepat pemeriksaan.",
+        "C": "Menulis hanya pada akhir membuat kesalahan tahap baru tertangkap belakangan.",
+        "D": "Menghindari soal bertahap menghilangkan kompetensi yang dilatih.",
+        "E": "Menghapus tahap menghilangkan bahan pemeriksaan."
+      },
+      "hints": [
+        "Satuan pada tiap tahap adalah pencegah pencampuran angka antar tahap."
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Kakak berumur 24 tahun dan adik berumur 8 tahun. Berapa tahun lagi umur kakak tepat 2 kali umur adik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 tahun"
+        },
+        {
+          "id": "B",
+          "text": "7 tahun"
+        },
+        {
+          "id": "C",
+          "text": "8 tahun"
+        },
+        {
+          "id": "D",
+          "text": "16 tahun"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Setelah t tahun, 24 + t = 2 × (8 + t), sehingga 24 + t = 16 + 2t dan t = 8.",
+      "hints": [
+        "Tulis umur setelah t tahun, baru susun persamaannya."
+      ],
+      "solutionSteps": [
+        "Tulis umur setelah t tahun: kakak 24 + t dan adik 8 + t.",
+        "Susun 24 + t = 2(8 + t), lalu 24 + t = 16 + 2t sehingga 8 = t.",
+        "Periksa: 32 = 2 × 16, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Uang Rp900.000 dibagi tiga orang dengan rasio A : B : C = 2 : 3 : 5. Bagian orang C adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp300.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp360.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp450.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp540.000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Total bagian 2 + 3 + 5 = 10, sehingga C = (5/10) × Rp900.000 = Rp450.000.",
+      "hints": [
+        "Jumlahkan seluruh bagian rasio sebelum menghitung bagian C."
+      ],
+      "solutionSteps": [
+        "Tahap 1: total bagian 10, sehingga tiap bagian Rp90.000.",
+        "Tahap 2: C = 5 bagian × Rp90.000 = Rp450.000, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah barang berharga Rp120.000 didiskon 25%. Harga setelah diskon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp85.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp90.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp95.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp100.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Diskon 25% × Rp120.000 = Rp30.000, sehingga harga baru Rp120.000 − Rp30.000 = Rp90.000.",
+      "hints": [
+        "Harga setelah diskon 25% adalah 75% dari harga awal."
+      ],
+      "solutionSteps": [
+        "Hitung diskonnya: 25% × Rp120.000 = Rp30.000.",
+        "Kurangkan: Rp120.000 − Rp30.000 = Rp90.000, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah perpustakaan memiliki 300 buku. Pada satu minggu dipinjamkan 40% dari seluruh buku, lalu menerima sumbangan 60 buku. Jumlah buku sekarang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "220 buku"
+        },
+        {
+          "id": "B",
+          "text": "240 buku"
+        },
+        {
+          "id": "C",
+          "text": "260 buku"
+        },
+        {
+          "id": "D",
+          "text": "280 buku"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dipinjamkan 40% × 300 = 120 buku, sehingga sisa 300 − 120 = 180. Setelah sumbangan 60, totalnya 180 + 60 = 240 buku.",
+      "hints": [
+        "Kerjakan pengurangan lalu penambahan sebagai dua tahap."
+      ],
+      "solutionSteps": [
+        "Tahap 1: dipinjamkan 40% × 300 = 120, sehingga sisa 180 buku.",
+        "Tahap 2: 180 + 60 = 240 buku, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Laju kerja",
+      "topic": "Review campuran",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Suatu pekerjaan diselesaikan 5 pekerja dalam 12 hari. Dengan 6 pekerja dan laju tiap orang sama, pekerjaan selesai dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 hari"
+        },
+        {
+          "id": "B",
+          "text": "9 hari"
+        },
+        {
+          "id": "C",
+          "text": "10 hari"
+        },
+        {
+          "id": "D",
+          "text": "12 hari"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Total pekerjaan 5 × 12 = 60 orang-hari, sehingga dengan 6 orang waktunya 60 ÷ 6 = 10 hari.",
+      "hints": [
+        "Gunakan hubungan jumlah pekerja × waktu = tetap."
+      ],
+      "solutionSteps": [
+        "Hitung total pekerjaan: 5 × 12 = 60 orang-hari.",
+        "Bagi dengan pekerja baru: 60 ÷ 6 = 10 hari, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemeriksaan hasil",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Setelah menyelesaikan soal cerita, Anda ingin memastikan jawabannya benar sebelum memilih opsi. Pemeriksaan yang paling efektif adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membaca ulang angka jawaban tanpa membandingkan dengan narasi"
+        },
+        {
+          "id": "B",
+          "text": "Menghitung ulang dengan cara yang sama tanpa memeriksa kondisi"
+        },
+        {
+          "id": "C",
+          "text": "Memilih opsi yang angkanya paling dekat dengan hasil hitungan"
+        },
+        {
+          "id": "D",
+          "text": "Menyubstitusikan hasil ke kondisi awal narasi dan memeriksa apakah hasil itu masuk akal serta bersatuan benar"
+        },
+        {
+          "id": "E",
+          "text": "Mengubah jawaban agar cocok dengan salah satu opsi"
+        }
+      ],
+      "explanation": "D memakai kondisi narasi sebagai alat uji hasil sekaligus memeriksa satuan, sehingga paling efektif.",
+      "solutionSteps": [
+        "Tentukan alat uji yang tersedia: kondisi dan batas yang disebut narasi.",
+        "D memakai kondisi narasi sebagai alat uji hasil sekaligus memeriksa satuan, sehingga paling efektif."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Membaca ulang tanpa pembanding tidak mendeteksi hasil yang bertentangan kondisi.",
+        "B": "Menghitung ulang dengan cara yang sama berisiko mengulang kesalahan yang sama.",
+        "C": "Memilih opsi terdekat menyembunyikan kesalahan hitung.",
+        "D": "Substitusi ke kondisi narasi menguji kebenaran hasil sekaligus satuannya.",
+        "E": "Mengubah jawaban agar cocok opsi menghilangkan dasar kebenaran."
+      },
+      "hints": [
+        "Pemeriksaan terbaik memakai syarat yang sudah disebut narasi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Review campuran",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "P = 70% dari 250 dan Q = 3/5 dari 200. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P = 70% × 250 = 175 dan Q = (3/5) × 200 = 120, sehingga P lebih besar dari Q.",
+      "hints": [
+        "Ubah kedua kuantitas menjadi angka sebelum membandingkan."
+      ],
+      "solutionSteps": [
+        "Hitung P: 70% × 250 = 175.",
+        "Hitung Q: (3/5) × 200 = 120.",
+        "Bandingkan: 175 > 120, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Deret bilangan",
+      "topic": "Review campuran",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Lanjutkan deret bilangan: 4, 7, 10, 13, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selisih tiap suku tetap 3, sehingga suku berikutnya 13 + 3 = 16.",
+      "hints": [
+        "Periksa selisih antar suku, bukan rasionya."
+      ],
+      "solutionSteps": [
+        "Hitung selisih: 7 − 4 = 3, 10 − 7 = 3, dan 13 − 10 = 3.",
+        "Selisih tetap 3, jadi 13 + 3 = 16 dan jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Review campuran",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Angka 45 adalah berapa persen dari 150?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "35%"
+        },
+        {
+          "id": "D",
+          "text": "45%"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "45 ÷ 150 = 0,3, sehingga 30%.",
+      "hints": [
+        "Bagi angka bagian dengan angka totalnya, lalu kalikan 100."
+      ],
+      "solutionSteps": [
+        "Tulis rasionya: 45/150.",
+        "Sederhanakan 45/150 = 3/10 = 30%, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Strategi pengerjaan",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Soal cerita nomor 12 sudah 3 menit Anda belum berhasil menyusun modelnya. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap menyusun model di soal itu sampai berhasil"
+        },
+        {
+          "id": "B",
+          "text": "Menandai soalnya, mengerjakan soal lain yang lebih dikuasai, lalu kembali dengan menulis kolom diketahui dan ditanya lebih dahulu"
+        },
+        {
+          "id": "C",
+          "text": "Menebak opsi tanpa mencatat nomor soalnya"
+        },
+        {
+          "id": "D",
+          "text": "Membaca ulang narasi berulang kali tanpa menulis ringkasan"
+        },
+        {
+          "id": "E",
+          "text": "Melewati seluruh sisa soal karena satu soal tertinggal"
+        }
+      ],
+      "explanation": "B menjaga laju pengerjaan sekaligus memberi pendekatan baru saat soal dikerjakan kembali, sehingga paling tepat.",
+      "solutionSteps": [
+        "Nilai biaya waktunya: 3 menit pada satu soal mengancam soal berikutnya.",
+        "Menandai, melanjutkan, lalu kembali dengan ringkasan kolom adalah tindakan terbaik, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bertahan terlalu lama membuat banyak soal berikutnya berisiko terlewat.",
+        "B": "Menandai dan melanjutkan menjaga waktu; pendekatan ringkasan memberi jalan baru.",
+        "C": "Menebak tanpa mencatat membuat soal tidak dapat dikunjungi kembali.",
+        "D": "Mengulang baca tanpa menulis ringkasan mengulang titik kegagalan yang sama.",
+        "E": "Menyerah pada seluruh sisa soal jauh lebih merugikan daripada satu soal."
+      },
+      "hints": [
+        "Utamakan menjaga laju pengerjaan seluruh soal."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-11",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar",
+      "topic": "Review campuran",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Jika 7x + 5 = 40, maka nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "7x = 35, sehingga x = 5.",
+      "hints": [
+        "Pindahkan konstanta ke ruas kanan sebelum membagi."
+      ],
+      "solutionSteps": [
+        "Kurangi 5 pada kedua ruas: 7x = 35.",
+        "Bagi kedua ruas dengan 7: x = 5, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-12",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Rasio A : B = 5 : 6 dan B : C = 2 : 3. Jika nilai A adalah 10, maka nilai C adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Samakan B: dari 5 : 6 dan 2 × 3 = 6, diperoleh A : B : C = 5 : 6 : 9. Karena A = 10 berarti skala 2, sehingga C = 9 × 2 = 18.",
+      "hints": [
+        "Samakan bagian B pada kedua rasio lebih dahulu."
+      ],
+      "solutionSteps": [
+        "Samakan B: B : C = 2 : 3 menjadi 6 : 9, sehingga A : B : C = 5 : 6 : 9.",
+        "Skala dari A: 10 ÷ 5 = 2, sehingga C = 9 × 2 = 18, jawabannya C."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-13",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Debit",
+      "topic": "Review campuran",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Sebuah keran mengalir 15 liter per menit mengisi bak berisi 450 liter. Bak penuh dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "25 menit"
+        },
+        {
+          "id": "B",
+          "text": "30 menit"
+        },
+        {
+          "id": "C",
+          "text": "35 menit"
+        },
+        {
+          "id": "D",
+          "text": "40 menit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Waktu = volume ÷ debit, sehingga 450 ÷ 15 = 30 menit.",
+      "hints": [
+        "Yang ditanya waktu, jadi bagi volume dengan debitnya."
+      ],
+      "solutionSteps": [
+        "Tulis rumusnya: waktu = volume ÷ debit.",
+        "Hitung 450 ÷ 15 = 30 menit, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemilihan informasi",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Catatan latihan menunjukkan kesalahan terbanyak pada soal cerita karena angka pengalih ikut dipakai menghitung. Rencana remedial paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal soal cerita yang sudah dikerjakan"
+        },
+        {
+          "id": "B",
+          "text": "Berlatih menandai setiap angka sebagai relevan atau cadangan sebelum menghitung, lalu mencatat setiap angka pengalih yang terpakai"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi jumlah latihan soal cerita"
+        },
+        {
+          "id": "D",
+          "text": "Mengerjakan hanya soal cerita dengan narasi pendek"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin pembahasan tanpa menandai angkanya"
+        }
+      ],
+      "explanation": "B melatih titik kegagalan, yaitu pemilihan angka, sekaligus memantau berulangnya kesalahan itu.",
+      "solutionSteps": [
+        "Identifikasi penyebab kesalahan: angka pengalih ikut masuk model.",
+        "Latih penandaan relevan/cadangan sebelum hitung dan catat kejadian, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menghafal soal hanya berlaku untuk soal yang sama persis.",
+        "B": "Penandaan relevan/cadangan menyerang penyebab kesalahan dan catatan memantau kemajuannya.",
+        "C": "Mengurangi latihan memperlambat penguasaan pemilihan informasi.",
+        "D": "Membatasi narasi pendek membuat kompetensi membaca panjang tidak terlatih.",
+        "E": "Menyalin tanpa penandaan tidak membentuk kebiasaan memilih angka."
+      },
+      "hints": [
+        "Remedial harus bekerja tepat pada kebiasaan yang menyebabkan kesalahan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-DG-15",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika hubungan",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua soal cerita multilangkah memerlukan ringkasan narasi sebelum menghitung. Kesimpulan yang pasti benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebagian soal cerita multilangkah tidak memerlukan ringkasan narasi"
+        },
+        {
+          "id": "B",
+          "text": "Semua soal yang dihitung tanpa ringkasan narasi bukan soal cerita multilangkah"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal yang diringkas narasinya adalah soal cerita multilangkah"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada soal cerita multilangkah yang memerlukan ringkasan narasi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kebalikan yang sah dari 'semua soal cerita multilangkah memerlukan ringkasan' adalah: soal yang dihitung tanpa ringkasan pasti bukan soal cerita multilangkah.",
+      "hints": [
+        "Ambil kebalikan yang sah dari pernyataan 'semua' dengan menukar bagian syarat dan hasil."
+      ],
+      "solutionSteps": [
+        "Tulis hubungannya: soal cerita multilangkah menuju memerlukan ringkasan narasi.",
+        "Ambil kebalikannya: dihitung tanpa ringkasan berarti bukan soal cerita multilangkah, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    }
+  ]
+}

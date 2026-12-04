@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-066",
+  "day": 66,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa kebijakan yang sudah disahkan dengan baik di atas kertas tetap bisa gagal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena kertasnya kurang tebal"
+        },
+        {
+          "id": "B",
+          "text": "Karena tahap implementasi di lapangan tidak berjalan efektif"
+        },
+        {
+          "id": "C",
+          "text": "Karena terlalu banyak dibaca"
+        },
+        {
+          "id": "D",
+          "text": "Karena tidak perlu dilaksanakan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keberhasilan bergantung pada implementasi. Kunci B pada soal ini adalah Karena tahap implementasi di lapangan tidak berjalan efektif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan aturan tertulis dengan pelaksanaan."
+      ],
+      "solutionSteps": [
+        "Aturan hanya menjadi dokumen mati jika tidak dijalankan konsisten.",
+        "Keberhasilan bergantung pada implementasi. Kunci B pada soal ini adalah Karena tahap implementasi di lapangan tidak berjalan efektif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Aturan bagus + implementasi buruk = gagal.",
+      "commonTrap": "Berhenti pada tahap perumusan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Agar kebijakan baru dipahami seragam oleh seluruh unit pelaksana, langkah komunikasi yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menunggu unit bertanya sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Mengirim pesan singkat tanpa lampiran"
+        },
+        {
+          "id": "C",
+          "text": "Menyertakan petunjuk teknis (juknis) yang jelas dan melakukan sosialisasi terarah"
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan tiap unit membuat tafsir masing-masing"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Komunikasi yang jelas mencegah salah tafsir. Kunci C pada soal ini adalah Menyertakan petunjuk teknis (juknis) yang jelas dan melakukan sosialisasi terarah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih cara yang mengurangi ambiguitas."
+      ],
+      "solutionSteps": [
+        "Juknis tertulis dan sosialisasi menyamakan pemahaman.",
+        "Komunikasi yang jelas mencegah salah tafsir. Kunci C pada soal ini adalah Menyertakan petunjuk teknis (juknis) yang jelas dan melakukan sosialisasi terarah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Komunikasi efektif = juknis jelas + sosialisasi.",
+      "commonTrap": "Menganggap satu pengumuman singkat sudah dipahami semua pihak.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika petugas sebenarnya mau menjalankan aplikasi baru tetapi belum bisa karena belum pernah dilatih, masalah utamanya ada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketidakpatuhan hukum"
+        },
+        {
+          "id": "B",
+          "text": "Disposisi negatif"
+        },
+        {
+          "id": "C",
+          "text": "Struktur gedung"
+        },
+        {
+          "id": "D",
+          "text": "Sumber daya (kapasitas SDM)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kendalanya adalah pelatihan SDM yang termasuk sumber daya. Kunci D pada soal ini adalah Sumber daya (kapasitas SDM); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bedakan antara tidak mau dan belum bisa."
+      ],
+      "solutionSteps": [
+        "Petugas memiliki kemauan (disposisi baik).",
+        "Kendalanya adalah pelatihan SDM yang termasuk sumber daya. Kunci D pada soal ini adalah Sumber daya (kapasitas SDM); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Mau tapi belum bisa = sumber daya SDM.",
+      "commonTrap": "Menghukum petugas padahal belum diberi pelatihan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Upaya yang paling tepat untuk memperbaiki disposisi pelaksana yang masih ragu terhadap perubahan sistem adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melibatkan perwakilan pelaksana, menjelaskan manfaat sistem, dan memberi pendampingan"
+        },
+        {
+          "id": "B",
+          "text": "Langsung memotong gaji tanpa dialog"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus sistem baru"
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan saja"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Komitmen tumbuh saat pelaksana memahami manfaatnya. Kunci A pada soal ini adalah Melibatkan perwakilan pelaksana, menjelaskan manfaat sistem, dan memberi pendampingan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bangun komitmen melalui pemahaman dan pendampingan."
+      ],
+      "solutionSteps": [
+        "Dialog dan pendampingan mengurangi resistensi perubahan.",
+        "Komitmen tumbuh saat pelaksana memahami manfaatnya. Kunci A pada soal ini adalah Melibatkan perwakilan pelaksana, menjelaskan manfaat sistem, dan memberi pendampingan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Perbaiki disposisi dengan pendampingan dan kejelasan manfaat.",
+      "commonTrap": "Mengandalkan paksaan semata tanpa komunikasi.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Fungsi utama Standar Operasional Prosedur (SOP) dalam implementasi kebijakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah jumlah tanda tangan"
+        },
+        {
+          "id": "B",
+          "text": "Menyeragamkan langkah kerja dan memperjelas tanggung jawab pelaksana"
+        },
+        {
+          "id": "C",
+          "text": "Membatasi layanan masyarakat"
+        },
+        {
+          "id": "D",
+          "text": "Menggantikan undang-undang"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kejelasan alur mencegah tumpang tindih kewenangan. Kunci B pada soal ini adalah Menyeragamkan langkah kerja dan memperjelas tanggung jawab pelaksana; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat peran SOP di struktur birokrasi."
+      ],
+      "solutionSteps": [
+        "SOP memberi panduan langkah yang konsisten.",
+        "Kejelasan alur mencegah tumpang tindih kewenangan. Kunci B pada soal ini adalah Menyeragamkan langkah kerja dan memperjelas tanggung jawab pelaksana; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "SOP = keseragaman langkah & kejelasan tugas.",
+      "commonTrap": "Menganggap SOP hanya formalitas administratif.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam analisis hambatan implementasi, angka keterlambatan layanan 10 hari dari target 3 hari berstatus sebagai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bukti kesengajaan pelaksana"
+        },
+        {
+          "id": "B",
+          "text": "Akar masalah final"
+        },
+        {
+          "id": "C",
+          "text": "Gejala/fakta awal yang harus ditelusuri akar penyebabnya"
+        },
+        {
+          "id": "D",
+          "text": "Solusi kebijakan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penelaah harus mencari penyebab di komunikasi, SDM, disposisi, atau SOP. Kunci C pada soal ini adalah Gejala/fakta awal yang harus ditelusuri akar penyebabnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pisahkan gejala dari penyebab."
+      ],
+      "solutionSteps": [
+        "Keterlambatan adalah gejala yang tampak.",
+        "Penelaah harus mencari penyebab di komunikasi, SDM, disposisi, atau SOP. Kunci C pada soal ini adalah Gejala/fakta awal yang harus ditelusuri akar penyebabnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Angka keterlambatan = gejala, bukan akar masalah.",
+      "commonTrap": "Langsung menyimpulkan penyebab tanpa investigasi.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Keempat faktor implementasi kebijakan yang saling memengaruhi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perencanaan, pengarsipan, pemusnahan, dan pelaporan"
+        },
+        {
+          "id": "B",
+          "text": "Anggaran, gedung, seragam, dan rapat"
+        },
+        {
+          "id": "C",
+          "text": "Judul, sampul, lampiran, dan tembusan"
+        },
+        {
+          "id": "D",
+          "text": "Komunikasi, sumber daya, disposisi, dan struktur birokrasi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jika satu lemah, hasil implementasi ikut terganggu. Kunci D pada soal ini adalah Komunikasi, sumber daya, disposisi, dan struktur birokrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat tabel empat faktor di lesson.md."
+      ],
+      "solutionSteps": [
+        "Keempat faktor tersebut menentukan kelancaran pelaksanaan kebijakan.",
+        "Jika satu lemah, hasil implementasi ikut terganggu. Kunci D pada soal ini adalah Komunikasi, sumber daya, disposisi, dan struktur birokrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "4 faktor: Komunikasi, Sumber Daya, Disposisi, Struktur Birokrasi.",
+      "commonTrap": "Hanya fokus pada anggaran dan melupakan faktor lain.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika sebuah kebijakan membutuhkan kewenangan verifikasi lintas instansi tetapi belum ada aturan kerja samanya, kendalanya ada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Struktur birokrasi dan kejelasan kewenangan"
+        },
+        {
+          "id": "B",
+          "text": "Kelebihan fasilitas"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi masyarakat"
+        },
+        {
+          "id": "D",
+          "text": "Kebersihan ruangan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tanpa mandat jelas, pelaksana ragu bertindak. Kunci A pada soal ini adalah Struktur birokrasi dan kejelasan kewenangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci lintas instansi."
+      ],
+      "solutionSteps": [
+        "Koordinasi lintas unit/instansi membutuhkan struktur dan SOP yang jelas.",
+        "Tanpa mandat jelas, pelaksana ragu bertindak. Kunci A pada soal ini adalah Struktur birokrasi dan kejelasan kewenangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Koordinasi lintas unit = struktur birokrasi.",
+      "commonTrap": "Meminta staf lapangan memutuskan sendiri kewenangan instansi lain.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebelum menjatuhkan sanksi kepada pelaksana lapangan yang lambat, penelaah kebijakan sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung memberi sanksi berat"
+        },
+        {
+          "id": "B",
+          "text": "Memeriksa apakah juknis, sarana, dan beban kerja sudah proporsional"
+        },
+        {
+          "id": "C",
+          "text": "Menutup unit layanan"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus laporan keterlambatan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Periksa empat faktor implementasi terlebih dahulu. Kunci B pada soal ini adalah Memeriksa apakah juknis, sarana, dan beban kerja sudah proporsional; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Terapkan prinsip keadilan dan analisis sistem."
+      ],
+      "solutionSteps": [
+        "Keterlambatan bisa disebabkan sistem atau beban kerja berlebih.",
+        "Periksa empat faktor implementasi terlebih dahulu. Kunci B pada soal ini adalah Memeriksa apakah juknis, sarana, dan beban kerja sudah proporsional; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cek sistem & sarana sebelum menyalahkan individu.",
+      "commonTrap": "Menyalahkan individu atas kegagalan sistem.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa Penelaah Teknis Kebijakan perlu memahami tahap implementasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supaya tidak perlu berkoordinasi"
+        },
+        {
+          "id": "B",
+          "text": "Agar bisa menulis aturan yang panjang"
+        },
+        {
+          "id": "C",
+          "text": "Agar rekomendasi kebijakan realistis dan dapat dijalankan di lapangan"
+        },
+        {
+          "id": "D",
+          "text": "Untuk menghindari evaluasi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pemahaman implementasi membuat telaahan lebih aplikatif. Kunci C pada soal ini adalah Agar rekomendasi kebijakan realistis dan dapat dijalankan di lapangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan dengan peran penelaah kebijakan."
+      ],
+      "solutionSteps": [
+        "Kebijakan yang baik harus mempertimbangkan kesiapan lapangan.",
+        "Pemahaman implementasi membuat telaahan lebih aplikatif. Kunci C pada soal ini adalah Agar rekomendasi kebijakan realistis dan dapat dijalankan di lapangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Paham implementasi = rekomendasi realistis.",
+      "commonTrap": "Membuat rekomendasi ideal tanpa melihat kapasitas pelaksana.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah unit menerima aturan baru yang mewajibkan layanan selesai 1 hari, tetapi jumlah verifikator tetap 2 orang untuk 500 berkas/hari. Masalah utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "SOP terlalu pendek"
+        },
+        {
+          "id": "B",
+          "text": "Komunikasi terlalu jelas"
+        },
+        {
+          "id": "C",
+          "text": "Kelebihan fasilitas"
+        },
+        {
+          "id": "D",
+          "text": "Ketidakseimbangan sumber daya (SDM)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ini adalah masalah kecukupan sumber daya. Kunci D pada soal ini adalah Ketidakseimbangan sumber daya (SDM); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan beban kerja dengan jumlah petugas."
+      ],
+      "solutionSteps": [
+        "500 berkas/hari untuk 2 orang melampaui kapasitas SDM.",
+        "Ini adalah masalah kecukupan sumber daya. Kunci D pada soal ini adalah Ketidakseimbangan sumber daya (SDM); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Beban > kapasitas petugas = sumber daya SDM.",
+      "commonTrap": "Menyalahkan petugas karena tidak mampu bekerja mustahil.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Aturan baru sudah jelas dan sarana lengkap, namun pimpinan unit menunda penerapannya karena merasa tidak dilibatkan. Faktor yang dominan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disposisi (komitmen pelaksana)"
+        },
+        {
+          "id": "B",
+          "text": "Kekurangan komputer"
+        },
+        {
+          "id": "C",
+          "text": "Tidak adanya SOP"
+        },
+        {
+          "id": "D",
+          "text": "Keterbatasan jaringan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ini termasuk hambatan disposisi. Kunci A pada soal ini adalah Disposisi (komitmen pelaksana); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat alasan penundaan: perasaan tidak dilibatkan."
+      ],
+      "solutionSteps": [
+        "Sarana dan aturan sudah siap, tetapi komitmen/sikap menolak.",
+        "Ini termasuk hambatan disposisi. Kunci A pada soal ini adalah Disposisi (komitmen pelaksana); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sarana siap tapi menunda karena sikap = disposisi.",
+      "commonTrap": "Mengira masalahnya ada pada kurangnya anggaran.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika warga sebagai sasaran kebijakan tidak mengetahui adanya layanan baru yang sudah diluncurkan, aspek yang lemah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Struktur arsip"
+        },
+        {
+          "id": "B",
+          "text": "Komunikasi eksternal / sosialisasi kepada sasaran"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi vendor"
+        },
+        {
+          "id": "D",
+          "text": "Kelebihan anggaran"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Komunikasi publik yang baik memastikan informasi sampai. Kunci B pada soal ini adalah Komunikasi eksternal / sosialisasi kepada sasaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Komunikasi tidak hanya internal, tetapi juga ke penerima manfaat."
+      ],
+      "solutionSteps": [
+        "Kebijakan gagal menjangkau sasaran jika tidak disosialisasikan.",
+        "Komunikasi publik yang baik memastikan informasi sampai. Kunci B pada soal ini adalah Komunikasi eksternal / sosialisasi kepada sasaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sasaran tidak tahu = lemah komunikasi publik.",
+      "commonTrap": "Mengira cukup memberi tahu petugas internal saja.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Formulir permohonan harus melewati 5 meja tanda tangan yang sebenarnya memeriksa hal yang sama. Perbaikan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengganti warna formulir"
+        },
+        {
+          "id": "B",
+          "text": "Menambah 2 meja lagi"
+        },
+        {
+          "id": "C",
+          "text": "Menyederhanakan SOP dan memangkas tahapan duplikatif"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi jam buka loket"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penyederhanaan SOP mempercepat layanan tanpa mengurangi kontrol. Kunci C pada soal ini adalah Menyederhanakan SOP dan memangkas tahapan duplikatif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cari akar masalah di alur birokrasi."
+      ],
+      "solutionSteps": [
+        "Pemeriksaan berulang di 5 meja adalah inefisiensi struktur birokrasi.",
+        "Penyederhanaan SOP mempercepat layanan tanpa mengurangi kontrol. Kunci C pada soal ini adalah Menyederhanakan SOP dan memangkas tahapan duplikatif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tahapan duplikatif = sederhanakan SOP.",
+      "commonTrap": "Menambah SDM padahal alurnya yang berbelit.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam implementasi kebijakan, mengapa uji coba terbatas (piloting) sering disarankan sebelum penerapan nasional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar tidak perlu membuat SOP"
+        },
+        {
+          "id": "B",
+          "text": "Untuk menunda kebijakan selamanya"
+        },
+        {
+          "id": "C",
+          "text": "Untuk menghabiskan anggaran"
+        },
+        {
+          "id": "D",
+          "text": "Untuk mendeteksi hambatan komunikasi, sarana, dan SOP lebih awal"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Hasil uji coba dipakai menyempurnakan juknis. Kunci D pada soal ini adalah Untuk mendeteksi hambatan komunikasi, sarana, dan SOP lebih awal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan manfaat skala kecil sebelum skala besar."
+      ],
+      "solutionSteps": [
+        "Uji coba mengungkap masalah nyata di lapangan dengan risiko terkendali.",
+        "Hasil uji coba dipakai menyempurnakan juknis. Kunci D pada soal ini adalah Untuk mendeteksi hambatan komunikasi, sarana, dan SOP lebih awal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Piloting = deteksi dini hambatan implementasi.",
+      "commonTrap": "Langsung menerapkan secara masif tanpa uji kesiapan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang penelaah menemukan bahwa 30% daerah belum menerapkan aturan karena belum menerima salinan juknis resmi. Tindakan pertama adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memastikan distribusi juknis resmi dan menyediakan saluran tanya jawab teknis"
+        },
+        {
+          "id": "B",
+          "text": "Langsung mencabut anggaran daerah tersebut"
+        },
+        {
+          "id": "C",
+          "text": "Membiarkannya"
+        },
+        {
+          "id": "D",
+          "text": "Menulis ulang undang-undang"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Distribusi juknis dan pendampingan teknis langsung mengatasi masalah. Kunci A pada soal ini adalah Memastikan distribusi juknis resmi dan menyediakan saluran tanya jawab teknis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Sesuaikan solusi dengan penyebabnya (belum terima juknis)."
+      ],
+      "solutionSteps": [
+        "Akar masalahnya adalah distribusi informasi/komunikasi.",
+        "Distribusi juknis dan pendampingan teknis langsung mengatasi masalah. Kunci A pada soal ini adalah Memastikan distribusi juknis resmi dan menyediakan saluran tanya jawab teknis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Belum terima juknis = perbaiki distribusi & komunikasi.",
+      "commonTrap": "Memberi sanksi sebelum aturan diterima.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kejelasan kewenangan dalam implementasi kebijakan penting agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua orang mengerjakan hal yang sama"
+        },
+        {
+          "id": "B",
+          "text": "Tidak terjadi tumpang tindih tugas maupun saling lempar tanggung jawab"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada yang bertanggung jawab"
+        },
+        {
+          "id": "D",
+          "text": "Keputusan selalu tertunda"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ini bagian penting dari struktur birokrasi. Kunci B pada soal ini adalah Tidak terjadi tumpang tindih tugas maupun saling lempar tanggung jawab; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan kewenangan dengan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Pembagian kewenangan yang tegas memperjelas siapa melakukan apa.",
+        "Ini bagian penting dari struktur birokrasi. Kunci B pada soal ini adalah Tidak terjadi tumpang tindih tugas maupun saling lempar tanggung jawab; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Kewenangan tegas = cegah tumpang tindih.",
+      "commonTrap": "Membiarkan tugas lintas unit tanpa penanggung jawab.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika anggaran operasional turun tepat waktu tetapi tidak ada petugas yang paham cara mengoperasikan sistem pelaporan, maka...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kebijakan pasti berhasil"
+        },
+        {
+          "id": "B",
+          "text": "Semua sumber daya sudah lengkap"
+        },
+        {
+          "id": "C",
+          "text": "Sumber daya finansial ada, namun sumber daya manusia (kompetensi) masih kurang"
+        },
+        {
+          "id": "D",
+          "text": "Masalahnya hanya pada warga"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Solusinya adalah pelatihan teknis operator. Kunci C pada soal ini adalah Sumber daya finansial ada, namun sumber daya manusia (kompetensi) masih kurang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat bahwa sumber daya mencakup anggaran DAN kompetensi SDM."
+      ],
+      "solutionSteps": [
+        "Anggaran saja tidak cukup tanpa SDM yang terlatih.",
+        "Solusinya adalah pelatihan teknis operator. Kunci C pada soal ini adalah Sumber daya finansial ada, namun sumber daya manusia (kompetensi) masih kurang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dana ada + skill kurang = latih SDM.",
+      "commonTrap": "Menganggap turunnya anggaran otomatis menyelesaikan implementasi.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa tanda bahwa komunikasi kebijakan telah berhasil dengan baik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dokumen disimpan di gudang"
+        },
+        {
+          "id": "B",
+          "text": "Surat edaran sudah dicetak"
+        },
+        {
+          "id": "C",
+          "text": "Semua orang pernah mendengar namanya saja"
+        },
+        {
+          "id": "D",
+          "text": "Pelaksana memahami tujuan, ukuran keberhasilan, dan langkah teknis secara konsisten"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keberhasilan terlihat dari pemahaman yang seragam dan konsisten. Kunci D pada soal ini adalah Pelaksana memahami tujuan, ukuran keberhasilan, dan langkah teknis secara konsisten; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ukur dari pemahaman dan konsistensi tindakan."
+      ],
+      "solutionSteps": [
+        "Komunikasi bukan sekadar mengirim dokumen.",
+        "Keberhasilan terlihat dari pemahaman yang seragam dan konsisten. Kunci D pada soal ini adalah Pelaksana memahami tujuan, ukuran keberhasilan, dan langkah teknis secara konsisten; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Komunikasi berhasil = paham tujuan & langkah teknis secara seragam.",
+      "commonTrap": "Mengukur komunikasi hanya dari jumlah surat terkirim.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam laporan telaahan implementasi, temuan lapangan sebaiknya disajikan dengan cara...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memisahkan fakta terukur, faktor penyebab (komunikasi/SDM/disposisi/SOP), dan opsi perbaikan"
+        },
+        {
+          "id": "B",
+          "text": "Menulis keluhan umum tanpa data"
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan satu pihak tanpa bukti"
+        },
+        {
+          "id": "D",
+          "text": "Menyalin teks peraturan seluruhnya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ini memudahkan pimpinan mengambil keputusan. Kunci A pada soal ini adalah Memisahkan fakta terukur, faktor penyebab (komunikasi/SDM/disposisi/SOP), dan opsi perbaikan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gunakan struktur telaahan kebijakan yang objektif."
+      ],
+      "solutionSteps": [
+        "Laporan yang baik menghubungkan data lapangan dengan akar faktor dan solusi.",
+        "Ini memudahkan pimpinan mengambil keputusan. Kunci A pada soal ini adalah Memisahkan fakta terukur, faktor penyebab (komunikasi/SDM/disposisi/SOP), dan opsi perbaikan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fakta + analisis 4 faktor + opsi perbaikan.",
+      "commonTrap": "Menulis laporan berisi opini tanpa bukti lapangan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Aplikasi pelaporan baru diluncurkan. Petugas di 3 kota sudah dilatih dan mau memakai, tetapi server sering mati saat jam sibuk. Akar masalahnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disposisi pelaksana"
+        },
+        {
+          "id": "B",
+          "text": "Sumber daya infrastruktur/sistem informasi"
+        },
+        {
+          "id": "C",
+          "text": "Komunikasi tujuan"
+        },
+        {
+          "id": "D",
+          "text": "Kurangnya sanksi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kendala ada pada infrastruktur teknologi yang termasuk sumber daya. Kunci B pada soal ini adalah Sumber daya infrastruktur/sistem informasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan komponen yang bermasalah (server)."
+      ],
+      "solutionSteps": [
+        "Kemauan (disposisi) dan pelatihan sudah baik.",
+        "Kendala ada pada infrastruktur teknologi yang termasuk sumber daya. Kunci B pada soal ini adalah Sumber daya infrastruktur/sistem informasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Server mati = sumber daya infrastruktur.",
+      "commonTrap": "Melatih ulang petugas padahal masalahnya di server.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Aturan baru melarang pungutan tambahan, namun di lapangan masih ditemukan karena pengawasan lemah dan petugas tidak berkomitmen. Faktor utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelebihan jam kerja"
+        },
+        {
+          "id": "B",
+          "text": "Kurangnya kertas formulir"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi (integritas pelaksana) dan lemahnya pengendalian struktur birokrasi"
+        },
+        {
+          "id": "D",
+          "text": "Terlalu banyak sosialisasi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Lemahnya pengawasan menunjukkan celah pada struktur birokrasi. Kunci C pada soal ini adalah Disposisi (integritas pelaksana) dan lemahnya pengendalian struktur birokrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat kombinasi sikap petugas dan pengawasan."
+      ],
+      "solutionSteps": [
+        "Pelanggaran aturan integritas berkaitan dengan disposisi.",
+        "Lemahnya pengawasan menunjukkan celah pada struktur birokrasi. Kunci C pada soal ini adalah Disposisi (integritas pelaksana) dan lemahnya pengendalian struktur birokrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pelanggaran aturan + pengawasan lemah = disposisi & kontrol birokrasi.",
+      "commonTrap": "Menganggap masalah integritas selesai hanya dengan mencetak poster.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Unit A mengira Unit B yang bertugas memverifikasi data, sedangkan Unit B mengira sebaliknya. Akibatnya 200 berkas terbengkalai. Solusi paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menutup layanan"
+        },
+        {
+          "id": "B",
+          "text": "Menegur kedua unit tanpa mengubah SOP"
+        },
+        {
+          "id": "C",
+          "text": "Menambah 200 berkas lagi"
+        },
+        {
+          "id": "D",
+          "text": "Memperjelas pembagian tugas dalam SOP dan menetapkan penanggung jawab tunggal"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Revisi SOP dengan pembagian peran yang jelas mencegah terulangnya kasus. Kunci D pada soal ini adalah Memperjelas pembagian tugas dalam SOP dan menetapkan penanggung jawab tunggal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Atasi akar masalah ketidakjelasan tugas."
+      ],
+      "solutionSteps": [
+        "Saling mengira terjadi karena SOP tidak tegas.",
+        "Revisi SOP dengan pembagian peran yang jelas mencegah terulangnya kasus. Kunci D pada soal ini adalah Memperjelas pembagian tugas dalam SOP dan menetapkan penanggung jawab tunggal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Peran kabur = perjelas SOP & PIC.",
+      "commonTrap": "Hanya menegur tanpa memperbaiki kejelasan SOP.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pemerintah daerah menunda pelaksanaan program karena bunyi pasal dalam juknis dinilai bertentangan dengan aturan lain. Faktor penghambatnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Komunikasi/konsistensi regulasi"
+        },
+        {
+          "id": "B",
+          "text": "Kelebihan SDM"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi masyarakat"
+        },
+        {
+          "id": "D",
+          "text": "Cuaca"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kejelasan dan konsistensi pesan regulasi termasuk komunikasi. Kunci A pada soal ini adalah Komunikasi/konsistensi regulasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan adanya pertentangan bunyi aturan."
+      ],
+      "solutionSteps": [
+        "Aturan yang saling bertentangan membingungkan pelaksana.",
+        "Kejelasan dan konsistensi pesan regulasi termasuk komunikasi. Kunci A pada soal ini adalah Komunikasi/konsistensi regulasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Aturan bertentangan = masalah kejelasan komunikasi regulasi.",
+      "commonTrap": "Memaksa daerah melanggar salah satu aturan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Setelah pelatihan 1 hari, petugas masih salah menginput data karena panduan tertulis terlalu rumit dan penuh istilah asing. Perbaikan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghentikan program"
+        },
+        {
+          "id": "B",
+          "text": "Menyederhanakan panduan dengan bahasa jelas dan contoh pengisian"
+        },
+        {
+          "id": "C",
+          "text": "Menghukum petugas yang salah"
+        },
+        {
+          "id": "D",
+          "text": "Menambah istilah asing"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menyederhanakan bahasa panduan memperbaiki komunikasi teknis. Kunci B pada soal ini adalah Menyederhanakan panduan dengan bahasa jelas dan contoh pengisian; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat penyebab kesalahan input (panduan rumit)."
+      ],
+      "solutionSteps": [
+        "Pelatihan 1 hari tidak cukup jika panduannya sulit dipahami.",
+        "Menyederhanakan bahasa panduan memperbaiki komunikasi teknis. Kunci B pada soal ini adalah Menyederhanakan panduan dengan bahasa jelas dan contoh pengisian; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Panduan rumit = sederhanakan dengan contoh.",
+      "commonTrap": "Menambah durasi rapat tanpa memperbaiki panduan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Kebijakan bantuan tepat sasaran berhasil di Kota X tetapi gagal di Kabupaten Y yang wilayahnya terpencil tanpa akses internet. Pelajaran utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Internet tidak penting"
+        },
+        {
+          "id": "B",
+          "text": "Kabupaten Y tidak perlu dibantu"
+        },
+        {
+          "id": "C",
+          "text": "Implementasi harus memperhitungkan kesiapan sumber daya dan kondisi lokal"
+        },
+        {
+          "id": "D",
+          "text": "Aturan harus dihapus"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sediakan mekanisme alternatif (misal luring/offline) untuk daerah tanpa internet. Kunci C pada soal ini adalah Implementasi harus memperhitungkan kesiapan sumber daya dan kondisi lokal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan kondisi Kota X dan Kabupaten Y."
+      ],
+      "solutionSteps": [
+        "Kebijakan yang sama butuh penyesuaian sarana di daerah terpencil.",
+        "Sediakan mekanisme alternatif (misal luring/offline) untuk daerah tanpa internet. Kunci C pada soal ini adalah Implementasi harus memperhitungkan kesiapan sumber daya dan kondisi lokal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sesuaikan implementasi dengan kesiapan kondisi lokal.",
+      "commonTrap": "Memaksakan satu cara digital untuk daerah tanpa sinyal.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pimpinan berganti di tengah jalan dan pimpinan baru tidak memprioritaskan program yang sedang berjalan. Faktor yang terpengaruh adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Format nomor surat"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah meja"
+        },
+        {
+          "id": "C",
+          "text": "Lebar jalan"
+        },
+        {
+          "id": "D",
+          "text": "Disposisi / dukungan kepemimpinan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ini termasuk dinamika disposisi pelaksana/pimpinan. Kunci D pada soal ini adalah Disposisi / dukungan kepemimpinan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan perubahan sikap/dukungan pimpinan."
+      ],
+      "solutionSteps": [
+        "Komitmen pimpinan sangat memengaruhi keberlanjutan implementasi.",
+        "Ini termasuk dinamika disposisi pelaksana/pimpinan. Kunci D pada soal ini adalah Disposisi / dukungan kepemimpinan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dukungan pimpinan = faktor disposisi.",
+      "commonTrap": "Mengabaikan perubahan prioritas pimpinan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Sebuah SOP mensyaratkan persetujuan 6 pejabat untuk izin rutin bernilai kecil, sehingga proses memakan waktu 2 minggu. Analisis yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Struktur birokrasi terlalu panjang dan tidak proporsional dengan risiko"
+        },
+        {
+          "id": "B",
+          "text": "Komunikasi terlalu cepat"
+        },
+        {
+          "id": "C",
+          "text": "Anggaran terlalu besar"
+        },
+        {
+          "id": "D",
+          "text": "Disposisi pemohon buruk"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pendelegasian wewenang dalam SOP akan mempercepat layanan. Kunci A pada soal ini adalah Struktur birokrasi terlalu panjang dan tidak proporsional dengan risiko; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan tingkat risiko dengan jumlah persetujuan."
+      ],
+      "solutionSteps": [
+        "Izin rutin berisiko rendah tidak perlu 6 lapis persetujuan.",
+        "Pendelegasian wewenang dalam SOP akan mempercepat layanan. Kunci A pada soal ini adalah Struktur birokrasi terlalu panjang dan tidak proporsional dengan risiko; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Lapis persetujuan berlebihan = struktur birokrasi.",
+      "commonTrap": "Menambah jam lembur staf tanpa memangkas birokrasi.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dalam rapat evaluasi, staf hanya melaporkan 'kegiatan berjalan lancar' tanpa data jumlah berkas selesai. Kelemahan laporan ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terlalu banyak angka"
+        },
+        {
+          "id": "B",
+          "text": "Tidak menyajikan fakta terukur untuk menilai keberhasilan implementasi"
+        },
+        {
+          "id": "C",
+          "text": "Terlalu rinci"
+        },
+        {
+          "id": "D",
+          "text": "Sudah cukup"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Implementasi harus diukur dengan data capaian nyata. Kunci B pada soal ini adalah Tidak menyajikan fakta terukur untuk menilai keberhasilan implementasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan klaim 'lancar' dengan bukti nyata."
+      ],
+      "solutionSteps": [
+        "Klaim kualitatif tanpa indikator terukur tidak bisa diverifikasi.",
+        "Implementasi harus diukur dengan data capaian nyata. Kunci B pada soal ini adalah Tidak menyajikan fakta terukur untuk menilai keberhasilan implementasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Laporan implementasi wajib pakai data terukur.",
+      "commonTrap": "Menerima klaim 'lancar' tanpa bukti.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Petugas loket tetap melayani warga dengan ramah dan sesuai aturan meski sistem sedang lambat. Sikap ini menunjukkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kurangnya komunikasi"
+        },
+        {
+          "id": "B",
+          "text": "Kelemahan SOP"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi positif dalam menjaga kualitas implementasi layanan"
+        },
+        {
+          "id": "D",
+          "text": "Pelanggaran prosedur"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sikap ini menjaga kepercayaan publik. Kunci C pada soal ini adalah Disposisi positif dalam menjaga kualitas implementasi layanan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat sikap petugas di tengah kendala teknis."
+      ],
+      "solutionSteps": [
+        "Komitmen melayani meski ada kendala menunjukkan disposisi yang kuat.",
+        "Sikap ini menjaga kepercayaan publik. Kunci C pada soal ini adalah Disposisi positif dalam menjaga kualitas implementasi layanan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Komitmen di tengah kendala = disposisi positif.",
+      "commonTrap": "Mengira petugas harus marah saat sistem lambat.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Untuk memastikan kebijakan baru berjalan di 100 unit daerah, cara pemantauan yang paling efisien adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menunggu keluhan viral di media sosial"
+        },
+        {
+          "id": "B",
+          "text": "Mengunjungi 100 unit setiap hari"
+        },
+        {
+          "id": "C",
+          "text": "Tidak memantau sama sekali"
+        },
+        {
+          "id": "D",
+          "text": "Menetapkan indikator kunci yang sama, laporan berkala ringkas, dan sampling verifikasi lapangan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Memungkinkan deteksi dini penyimpangan. Kunci D pada soal ini adalah Menetapkan indikator kunci yang sama, laporan berkala ringkas, dan sampling verifikasi lapangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih mekanisme monitoring yang realistis dan terukur."
+      ],
+      "solutionSteps": [
+        "Indikator seragam + sampling verifikasi efisien untuk skala besar.",
+        "Memungkinkan deteksi dini penyimpangan. Kunci D pada soal ini adalah Menetapkan indikator kunci yang sama, laporan berkala ringkas, dan sampling verifikasi lapangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Indikator jelas + laporan berkala + sampling.",
+      "commonTrap": "Menunggu masalah viral baru bertindak.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Kebijakan mewajibkan arsip digital, namun tidak ada standar penamaan file sehingga file sulit dicari kembali. Masalah ini terkait...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kejelasan petunjuk teknis (komunikasi & SOP)"
+        },
+        {
+          "id": "B",
+          "text": "Kelebihan kapasitas harddisk"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi warga"
+        },
+        {
+          "id": "D",
+          "text": "Kenaikan gaji"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tanpa standar, hasil kerja tiap petugas tidak seragam. Kunci A pada soal ini adalah Kejelasan petunjuk teknis (komunikasi & SOP); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Mengapa file sulit dicari? Karena tidak ada standar penamaan."
+      ],
+      "solutionSteps": [
+        "Standar penamaan adalah bagian dari juknis dan SOP.",
+        "Tanpa standar, hasil kerja tiap petugas tidak seragam. Kunci A pada soal ini adalah Kejelasan petunjuk teknis (komunikasi & SOP); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tidak ada standar teknis = celah juknis/SOP.",
+      "commonTrap": "Membeli server baru padahal masalahnya di penamaan file.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Seorang penelaah menyimpulkan kebijakan gagal hanya dari 1 keluhan warga tanpa memeriksa data 1.000 layanan lainnya. Kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terlalu banyak membaca data"
+        },
+        {
+          "id": "B",
+          "text": "Menggeneralisasi dari sampel terlalu kecil tanpa data pembanding"
+        },
+        {
+          "id": "C",
+          "text": "Memeriksa empat faktor"
+        },
+        {
+          "id": "D",
+          "text": "Mengikuti SOP"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Analisis kebijakan membutuhkan data representatif. Kunci B pada soal ini adalah Menggeneralisasi dari sampel terlalu kecil tanpa data pembanding; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan ukuran bukti (1 dari 1.000)."
+      ],
+      "solutionSteps": [
+        "Satu keluhan perlu ditindaklanjuti, tetapi tidak cukup untuk menyimpulkan kegagalan menyeluruh.",
+        "Analisis kebijakan membutuhkan data representatif. Kunci B pada soal ini adalah Menggeneralisasi dari sampel terlalu kecil tanpa data pembanding; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jangan generalisasi dari 1 kasus tanpa data pembanding.",
+      "commonTrap": "Menarik kesimpulan besar dari satu anekdot.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Ketika dua faktor bermasalah bersamaan (juknis belum jelas DAN jumlah petugas kurang), langkah penelaah adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyalahkan pemohon"
+        },
+        {
+          "id": "B",
+          "text": "Memilih satu saja dan mengabaikan yang lain"
+        },
+        {
+          "id": "C",
+          "text": "Memetakan kedua akar masalah dan mengusulkan perbaikan paralel (revisi juknis + penyesuaian SDM)"
+        },
+        {
+          "id": "D",
+          "text": "Menunda laporan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Solusi paralel menangani kedua akar masalah. Kunci C pada soal ini adalah Memetakan kedua akar masalah dan mengusulkan perbaikan paralel (revisi juknis + penyesuaian SDM); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Masalah nyata sering bersifat multifaktor."
+      ],
+      "solutionSteps": [
+        "Jika hanya juknis diperbaiki tapi SDM kurang, antrean tetap menumpuk.",
+        "Solusi paralel menangani kedua akar masalah. Kunci C pada soal ini adalah Memetakan kedua akar masalah dan mengusulkan perbaikan paralel (revisi juknis + penyesuaian SDM); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Masalah ganda = solusi paralel.",
+      "commonTrap": "Mengira selalu hanya ada satu penyebab tunggal.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Tujuan akhir dari seluruh perbaikan implementasi kebijakan (komunikasi, SDM, disposisi, SOP) adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari audit"
+        },
+        {
+          "id": "B",
+          "text": "Menambah jumlah dokumen"
+        },
+        {
+          "id": "C",
+          "text": "Memperbanyak rapat koordinasi"
+        },
+        {
+          "id": "D",
+          "text": "Memastikan manfaat kebijakan benar-benar dirasakan oleh masyarakat/sasaran sesuai aturan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keberhasilan diukur dari tercapainya manfaat nyata bagi sasaran. Kunci D pada soal ini adalah Memastikan manfaat kebijakan benar-benar dirasakan oleh masyarakat/sasaran sesuai aturan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat tujuan utama kebijakan publik."
+      ],
+      "solutionSteps": [
+        "Implementasi bukan sekadar menjalankan prosedur kosong.",
+        "Keberhasilan diukur dari tercapainya manfaat nyata bagi sasaran. Kunci D pada soal ini adalah Memastikan manfaat kebijakan benar-benar dirasakan oleh masyarakat/sasaran sesuai aturan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tujuan akhir = manfaat nyata bagi sasaran sesuai aturan.",
+      "commonTrap": "Mengira kepatuhan kertas lebih penting dari dampak nyata.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

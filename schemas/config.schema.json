@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/config.schema.json",
+  "title": "CPNS Exam Configuration",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "status",
+    "sourceReference",
+    "lastVerifiedAt",
+    "skd",
+    "integration"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "UNVERIFIED",
+        "SUPERSEDED"
+      ]
+    },
+    "sourceReference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lastVerifiedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "skd": {
+      "type": "object",
+      "required": [
+        "counts",
+        "totalQuestions",
+        "durationMinutes",
+        "maximumScore",
+        "thresholds",
+        "objectivePoints",
+        "tkpPoints"
+      ],
+      "properties": {
+        "counts": {
+          "type": "object",
+          "required": [
+            "TWK",
+            "TIU",
+            "TKP"
+          ],
+          "properties": {
+            "TWK": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "TIU": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "TKP": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "totalQuestions": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maximumScore": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "thresholds": {
+          "type": "object",
+          "required": [
+            "TWK",
+            "TIU",
+            "TKP"
+          ],
+          "properties": {
+            "TWK": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "TIU": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "TKP": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "objectivePoints": {
+          "type": "object",
+          "required": [
+            "correct",
+            "wrong",
+            "blank"
+          ],
+          "properties": {
+            "correct": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "wrong": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "blank": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "tkpPoints": {
+          "type": "object",
+          "required": [
+            "minimum",
+            "maximum",
+            "blank"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "maximum": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "blank": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "integration": {
+      "type": "object",
+      "required": [
+        "skdWeight",
+        "skbWeight",
+        "status"
+      ],
+      "properties": {
+        "skdWeight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "skbWeight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "VERIFIED",
+            "UNVERIFIED",
+            "SUPERSEDED"
+          ]
+        }
+      }
+    }
+  }
+}

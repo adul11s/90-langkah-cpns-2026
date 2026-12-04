@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-010",
+  "day": 10,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-EX-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan pos arsip menyebut staf arsip menerima berkas di jendela belakang. Sunting “Di jendela belakang menerima berkas.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Di jendela belakang berkas menerima staf arsip."
+        },
+        {
+          "id": "B",
+          "text": "Staf arsip menerima berkas di jendela belakang."
+        },
+        {
+          "id": "C",
+          "text": "Staf arsip menerima jendela belakang."
+        },
+        {
+          "id": "D",
+          "text": "Jendela belakang menerima berkas staf arsip."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Staf arsip menjadi subjek, sementara jendela belakang menunjukkan lokasi penerimaan.",
+      "hints": [
+        "Bedakan lokasi dan pelaku kerja."
+      ],
+      "solutionSteps": [
+        "Tandai “menerima berkas” sebagai tindakan.",
+        "Isi posisi pelaku dengan “staf arsip” dan pertahankan lokasi."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Tanya “siapa yang menerima?” dan “di mana?” secara terpisah.",
+      "commonTrap": "Menjadikan nama tempat sebagai pelaku penerimaan.",
+      "similarQuestionId": "D010-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-EX-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Tamu wajib mengisi data identitas diri pribadi pada lembar kunjungan” dengan tetap mempertahankan kewajibannya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tamu boleh mengisi data identitas pada lembar kunjungan."
+        },
+        {
+          "id": "B",
+          "text": "Tamu wajib membawa lembar identitas pribadi."
+        },
+        {
+          "id": "C",
+          "text": "Tamu wajib mengisi data identitas pada lembar kunjungan."
+        },
+        {
+          "id": "D",
+          "text": "Tamu wajib mengisi lembar kunjungan dengan data keluarga."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Frasa “data identitas” sudah cukup dalam konteks tamu yang mengisi datanya sendiri.",
+      "hints": [
+        "Cari kata yang sama-sama menegaskan kepemilikan identitas."
+      ],
+      "solutionSteps": [
+        "Pertahankan penanda kewajiban “wajib”.",
+        "Ringkas “data identitas diri pribadi” menjadi “data identitas”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Garis bawahi “wajib”, lalu coret kata yang mengulang fungsi identitas.",
+      "commonTrap": "Mengganti kewajiban dengan pilihan demi kalimat pendek.",
+      "similarQuestionId": "D010-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-EX-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting arahan “Tekan tombol hijau, pemilihan jenis layanan, lalu cetak tiket” agar bentuk tindakannya sejajar.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pilih jenis layanan, cetak tiket, lalu tekan tombol hijau."
+        },
+        {
+          "id": "B",
+          "text": "Tekan tombol hijau, pemilihan jenis layanan, lalu pencetakan tiket."
+        },
+        {
+          "id": "C",
+          "text": "Tekan tombol hijau dan cetak tiket tanpa memilih layanan."
+        },
+        {
+          "id": "D",
+          "text": "Tekan tombol hijau, pilih jenis layanan, lalu cetak tiket."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tiga langkah kini memakai kata kerja perintah dengan urutan semula.",
+      "hints": [
+        "Periksa bentuk unsur yang diapit dua koma."
+      ],
+      "solutionSteps": [
+        "Bandingkan “pemilihan” dengan kata perintah “tekan” dan “cetak”.",
+        "Gunakan “pilih” di posisi tengah agar urutan bertahan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Baca tiga kata pertama dari setiap langkah secara berurutan.",
+      "commonTrap": "Meratakan bentuk kata sambil menukar urutan tombol dan pencetakan.",
+      "similarQuestionId": "D010-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-EX-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Lala menyerahkan map kepada Nino setelah ia memberi tanda pada sampul. Catatan menyebut Lala yang memberi tanda. Pilih revisi yang jelas.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setelah memberi tanda pada sampul, Lala menyerahkan map kepada Nino."
+        },
+        {
+          "id": "B",
+          "text": "Setelah memberi tanda pada sampul, Nino menyerahkan map kepada Lala."
+        },
+        {
+          "id": "C",
+          "text": "Setelah Nino memberi tanda pada sampul, Lala menyerahkan map kepadanya."
+        },
+        {
+          "id": "D",
+          "text": "Lala memberi tanda pada sampul setelah menyerahkan map kepada Nino."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Subjek Lala menjadi pelaku kedua kegiatan dan penyerahan tetap terjadi sesudah pemberian tanda.",
+      "hints": [
+        "Lacak pemberi tanda dan pemberi map sebelum memilih posisi keterangan."
+      ],
+      "solutionSteps": [
+        "Ganti tafsiran “ia” dengan pelaku yang dicatat, yaitu Lala.",
+        "Letakkan kegiatan memberi tanda sebelum kegiatan menyerahkan dan sebut Nino sebagai penerima."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Buat garis waktu dua tindakan dan tulis nama pelaku di atasnya.",
+      "commonTrap": "Menebak rujukan dari nama yang paling dekat dengan kata “ia”.",
+      "similarQuestionId": "D010-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-EX-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Petugas menulis “Resiko kehilangan tiket menjadi tanggung jawab pengunjung.” Sunting ejaan sambil mempertahankan isi.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resiko kehilangan tiket menjadi tanggung jawab pengunjung."
+        },
+        {
+          "id": "B",
+          "text": "Risiko kehilangan tiket menjadi tanggung jawab pengunjung."
+        },
+        {
+          "id": "C",
+          "text": "Risiko kehilangan tiket menjadi tanggung jawab petugas."
+        },
+        {
+          "id": "D",
+          "text": "Risiko kehilangan tiket dapat diabaikan pengunjung."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk baku yang dipakai adalah “risiko” dan tanggung jawab tetap pada pengunjung.",
+      "hints": [
+        "Perhatikan vokal pada suku kata pertama."
+      ],
+      "solutionSteps": [
+        "Kenali “resiko” sebagai bentuk yang perlu disunting.",
+        "Ganti dengan “risiko” dan pertahankan pihak yang bertanggung jawab."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bandingkan ejaan kata sasaran, lalu cek pihak yang disebut.",
+      "commonTrap": "Memilih ejaan yang tepat bersama perubahan tanggung jawab.",
+      "similarQuestionId": "D010-GD-05"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-023",
+  "day": 23,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-EX-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Kepentingan pribadi yang dapat memengaruhi keputusan dinas disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konflik kepentingan"
+        },
+        {
+          "id": "B",
+          "text": "Delegasi"
+        },
+        {
+          "id": "C",
+          "text": "Koordinasi"
+        },
+        {
+          "id": "D",
+          "text": "Efisiensi"
+        }
+      ],
+      "explanation": "Konflik kepentingan muncul ketika kepentingan pribadi berpotensi memengaruhi objektivitas tugas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konflik kepentingan muncul ketika kepentingan pribadi berpotensi memengaruhi objektivitas tugas."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D023-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-EX-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika saudara mengikuti seleksi vendor di unit Anda, tindakan utama adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membantu diam-diam"
+        },
+        {
+          "id": "B",
+          "text": "Mengungkapkan konflik dan tidak ikut menilai"
+        },
+        {
+          "id": "C",
+          "text": "Tetap menilai"
+        },
+        {
+          "id": "D",
+          "text": "Meminta imbalan"
+        }
+      ],
+      "explanation": "Pengungkapan dan pengunduran diri dari penilaian menjaga ketidakberpihakan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pengungkapan dan pengunduran diri dari penilaian menjaga ketidakberpihakan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D023-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-EX-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Hadiah terkait jabatan yang berpotensi memengaruhi tugas harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disimpan diam-diam"
+        },
+        {
+          "id": "B",
+          "text": "Dibagi ke rekan"
+        },
+        {
+          "id": "C",
+          "text": "Ditolak atau dilaporkan sesuai ketentuan"
+        },
+        {
+          "id": "D",
+          "text": "Diterima sebagai hak"
+        }
+      ],
+      "explanation": "Hadiah terkait jabatan harus ditangani melalui mekanisme integritas yang berlaku.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Hadiah terkait jabatan harus ditangani melalui mekanisme integritas yang berlaku."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D023-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-EX-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Mengubah angka laporan agar terlihat berhasil merupakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inovasi"
+        },
+        {
+          "id": "B",
+          "text": "Efisiensi"
+        },
+        {
+          "id": "C",
+          "text": "Koordinasi"
+        },
+        {
+          "id": "D",
+          "text": "Pemalsuan informasi"
+        }
+      ],
+      "explanation": "Data harus merefleksikan fakta; mengubahnya demi citra merusak integritas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Data harus merefleksikan fakta; mengubahnya demi citra merusak integritas."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D023-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-EX-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Menggunakan kendaraan dinas untuk urusan pribadi tanpa izin termasuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penyalahgunaan fasilitas"
+        },
+        {
+          "id": "B",
+          "text": "Fleksibilitas"
+        },
+        {
+          "id": "C",
+          "text": "Kompensasi"
+        },
+        {
+          "id": "D",
+          "text": "Delegasi"
+        }
+      ],
+      "explanation": "Fasilitas dinas digunakan untuk tugas yang sah dan dapat dipertanggungjawabkan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Fasilitas dinas digunakan untuk tugas yang sah dan dapat dipertanggungjawabkan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D023-GD-05"
+    }
+  ]
+}

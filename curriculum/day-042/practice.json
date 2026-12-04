@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-042",
+  "day": 42,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Nilai dari 25% × 48 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "25% = 1/4 → 48 ÷ 4 = 12. Kunci B pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% = 1/4 → 48 ÷ 4 = 12. Kunci B pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% = 1/4 → 48 ÷ 4 = 12.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: Nilai dari 12,5% × 80 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci C pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci C pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "12,5% = 1/8 → 80 ÷ 8 = 10.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 3: Hasil 99 × 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.515"
+        },
+        {
+          "id": "B",
+          "text": "1.495"
+        },
+        {
+          "id": "C",
+          "text": "1.505"
+        },
+        {
+          "id": "D",
+          "text": "1.485"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci D pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci D pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "(100 − 1) × 15 = 1.500 − 15 = 1.485.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: Nilai dari 3/5 + 2/5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0,5"
+        },
+        {
+          "id": "C",
+          "text": "1,5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "5/5 = 1. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "5/5 = 1. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "5/5 = 1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 5: Hasil 0,25 × 0,4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,01"
+        },
+        {
+          "id": "B",
+          "text": "0,1"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0,2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "1/4 × 2/5 = 2/20 = 0,1. Kunci B pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "1/4 × 2/5 = 2/20 = 0,1. Kunci B pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "1/4 × 2/5 = 2/20 = 0,1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Nilai dari 25% × 48 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "25% = 1/4 → 48 ÷ 4 = 12. Kunci C pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% = 1/4 → 48 ÷ 4 = 12. Kunci C pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% = 1/4 → 48 ÷ 4 = 12.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 7: Nilai dari 12,5% × 80 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci D pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci D pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "12,5% = 1/8 → 80 ÷ 8 = 10.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: Hasil 99 × 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.485"
+        },
+        {
+          "id": "B",
+          "text": "1.495"
+        },
+        {
+          "id": "C",
+          "text": "1.505"
+        },
+        {
+          "id": "D",
+          "text": "1.515"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci A pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci A pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "(100 − 1) × 15 = 1.500 − 15 = 1.485.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 9: Nilai dari 3/5 + 2/5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "1,5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "5/5 = 1. Kunci B pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "5/5 = 1. Kunci B pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "5/5 = 1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Hasil 0,25 × 0,4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,01"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0,1"
+        },
+        {
+          "id": "D",
+          "text": "0,2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "1/4 × 2/5 = 2/20 = 0,1. Kunci C pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "1/4 × 2/5 = 2/20 = 0,1. Kunci C pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "1/4 × 2/5 = 2/20 = 0,1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 1: Nilai dari 25% × 48 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "25% = 1/4 → 48 ÷ 4 = 12. Kunci D pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% = 1/4 → 48 ÷ 4 = 12. Kunci D pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% = 1/4 → 48 ÷ 4 = 12.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: Nilai dari 12,5% × 80 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci A pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci A pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "12,5% = 1/8 → 80 ÷ 8 = 10.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 3: Hasil 99 × 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.495"
+        },
+        {
+          "id": "B",
+          "text": "1.485"
+        },
+        {
+          "id": "C",
+          "text": "1.505"
+        },
+        {
+          "id": "D",
+          "text": "1.515"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci B pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci B pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "(100 − 1) × 15 = 1.500 − 15 = 1.485.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: Nilai dari 3/5 + 2/5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5"
+        },
+        {
+          "id": "B",
+          "text": "1,5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "5/5 = 1. Kunci C pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "5/5 = 1. Kunci C pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "5/5 = 1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Hasil 0,25 × 0,4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,01"
+        },
+        {
+          "id": "B",
+          "text": "0,2"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0,1"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "1/4 × 2/5 = 2/20 = 0,1. Kunci D pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "1/4 × 2/5 = 2/20 = 0,1. Kunci D pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "1/4 × 2/5 = 2/20 = 0,1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Nilai dari 25% × 48 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "25% = 1/4 → 48 ÷ 4 = 12. Kunci A pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% = 1/4 → 48 ÷ 4 = 12. Kunci A pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-06."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% = 1/4 → 48 ÷ 4 = 12.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 7: Nilai dari 12,5% × 80 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci B pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci B pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-07."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "12,5% = 1/8 → 80 ÷ 8 = 10.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 8: Hasil 99 × 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.505"
+        },
+        {
+          "id": "B",
+          "text": "1.495"
+        },
+        {
+          "id": "C",
+          "text": "1.485"
+        },
+        {
+          "id": "D",
+          "text": "1.515"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci C pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci C pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-08."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "(100 − 1) × 15 = 1.500 − 15 = 1.485.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 9: Nilai dari 3/5 + 2/5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "1,5"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "5/5 = 1. Kunci D pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "5/5 = 1. Kunci D pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-09."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "5/5 = 1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Hasil 0,25 × 0,4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,1"
+        },
+        {
+          "id": "B",
+          "text": "0,01"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0,2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "1/4 × 2/5 = 2/20 = 0,1. Kunci A pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "1/4 × 2/5 = 2/20 = 0,1. Kunci A pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-IN-10."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "1/4 × 2/5 = 2/20 = 0,1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 1: Nilai dari 25% × 48 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "25% = 1/4 → 48 ÷ 4 = 12. Kunci B pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-01.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% = 1/4 → 48 ÷ 4 = 12. Kunci B pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-01."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% = 1/4 → 48 ÷ 4 = 12.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: Nilai dari 12,5% × 80 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci C pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-02.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci C pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-02."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "12,5% = 1/8 → 80 ÷ 8 = 10.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 3: Hasil 99 × 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.515"
+        },
+        {
+          "id": "B",
+          "text": "1.495"
+        },
+        {
+          "id": "C",
+          "text": "1.505"
+        },
+        {
+          "id": "D",
+          "text": "1.485"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci D pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-03.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci D pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-03."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "(100 − 1) × 15 = 1.500 − 15 = 1.485.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: Nilai dari 3/5 + 2/5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0,5"
+        },
+        {
+          "id": "C",
+          "text": "1,5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "5/5 = 1. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-04.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "5/5 = 1. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-04."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "5/5 = 1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 5: Hasil 0,25 × 0,4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,01"
+        },
+        {
+          "id": "B",
+          "text": "0,1"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "0,2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "1/4 × 2/5 = 2/20 = 0,1. Kunci B pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-05.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "1/4 × 2/5 = 2/20 = 0,1. Kunci B pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-05."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "1/4 × 2/5 = 2/20 = 0,1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 6: Nilai dari 25% × 48 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "25% = 1/4 → 48 ÷ 4 = 12. Kunci C pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% = 1/4 → 48 ÷ 4 = 12. Kunci C pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-06."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% = 1/4 → 48 ÷ 4 = 12.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: Nilai dari 12,5% × 80 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci D pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "12,5% = 1/8 → 80 ÷ 8 = 10. Kunci D pada soal ini adalah 10; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-07."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "12,5% = 1/8 → 80 ÷ 8 = 10.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: Hasil 99 × 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.485"
+        },
+        {
+          "id": "B",
+          "text": "1.495"
+        },
+        {
+          "id": "C",
+          "text": "1.505"
+        },
+        {
+          "id": "D",
+          "text": "1.515"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci A pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "(100 − 1) × 15 = 1.500 − 15 = 1.485. Kunci A pada soal ini adalah 1.485; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-08."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "(100 − 1) × 15 = 1.500 − 15 = 1.485.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: Nilai dari 3/5 + 2/5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "1,5"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "5/5 = 1. Kunci B pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "5/5 = 1. Kunci B pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-09."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "5/5 = 1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D042-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kecepatan numerik",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Hasil 0,25 × 0,4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,01"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "0,1"
+        },
+        {
+          "id": "D",
+          "text": "0,2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "1/4 × 2/5 = 2/20 = 0,1. Kunci C pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "1/4 × 2/5 = 2/20 = 0,1. Kunci C pada soal ini adalah 0,1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D042-DG-10."
+      ],
+      "source": "curriculum/day-042/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-042/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "1/4 × 2/5 = 2/20 = 0,1.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D042-GD-01"
+    }
+  ]
+}

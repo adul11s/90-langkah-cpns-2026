@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-046",
+  "day": 46,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+        },
+        {
+          "id": "B",
+          "text": "Menghabiskan 5 menit di satu soal"
+        },
+        {
+          "id": "C",
+          "text": "Menebak semua soal berikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Mengulang dari nomor 1"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci A pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci A pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D046-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan jika ragu"
+        },
+        {
+          "id": "B",
+          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+        },
+        {
+          "id": "C",
+          "text": "Dijawab acak"
+        },
+        {
+          "id": "D",
+          "text": "Dilewati"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci B pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci B pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D046-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 detik"
+        },
+        {
+          "id": "B",
+          "text": "120 detik"
+        },
+        {
+          "id": "C",
+          "text": "54 detik"
+        },
+        {
+          "id": "D",
+          "text": "30 detik"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci C pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci C pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D046-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menunggu waktu hampir habis"
+        },
+        {
+          "id": "B",
+          "text": "Acak tanpa rencana"
+        },
+        {
+          "id": "C",
+          "text": "Selalu dari nomor tersulit"
+        },
+        {
+          "id": "D",
+          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci D pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci D pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D046-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D046-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Strategi CAT",
+      "topic": "Simulasi CAT awal",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+        },
+        {
+          "id": "B",
+          "text": "Diam saja"
+        },
+        {
+          "id": "C",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jawaban lama"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci A pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci A pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-046/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D046-GD-05"
+    }
+  ]
+}

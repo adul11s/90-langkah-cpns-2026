@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-073",
+  "day": 73,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada studi kasus administrasi publik, jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "B",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        },
+        {
+          "id": "C",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu dicek"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci B pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci B pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada studi kasus administrasi publik, penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "B",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "C",
+          "text": "Grafik batang (bar chart)"
+        },
+        {
+          "id": "D",
+          "text": "Daftar acak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci C pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci C pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada studi kasus administrasi publik, untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tabel kosong"
+        },
+        {
+          "id": "B",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "Peta buta"
+        },
+        {
+          "id": "D",
+          "text": "Grafik garis (line chart)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci D pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci D pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada studi kasus administrasi publik, jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        },
+        {
+          "id": "B",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikannya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci A pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci A pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada studi kasus administrasi publik, sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "B",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "D",
+          "text": "Nama pencetak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci B pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci B pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menelaah dokumen operasional, jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "B",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "C",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu dicek"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci C pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci C pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menelaah dokumen operasional, penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar acak"
+        },
+        {
+          "id": "B",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "C",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "D",
+          "text": "Grafik batang (bar chart)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci D pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci D pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menelaah dokumen operasional, untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grafik garis (line chart)"
+        },
+        {
+          "id": "B",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "Peta buta"
+        },
+        {
+          "id": "D",
+          "text": "Tabel kosong"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci A pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci A pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menelaah dokumen operasional, jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "B",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikannya"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci B pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci B pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menelaah dokumen operasional, sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "B",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "C",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        },
+        {
+          "id": "D",
+          "text": "Nama pencetak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci C pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci C pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat koordinasi lintas bagian, jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak perlu dicek"
+        },
+        {
+          "id": "B",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "C",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "D",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci D pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci D pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat koordinasi lintas bagian, penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grafik batang (bar chart)"
+        },
+        {
+          "id": "B",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "C",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "D",
+          "text": "Daftar acak"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci A pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci A pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat koordinasi lintas bagian, untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "B",
+          "text": "Grafik garis (line chart)"
+        },
+        {
+          "id": "C",
+          "text": "Peta buta"
+        },
+        {
+          "id": "D",
+          "text": "Tabel kosong"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci B pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci B pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat koordinasi lintas bagian, jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "B",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "C",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikannya"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci C pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci C pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat koordinasi lintas bagian, sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nama pencetak"
+        },
+        {
+          "id": "B",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "D",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci D pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci D pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika menyusun laporan untuk pimpinan, jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        },
+        {
+          "id": "B",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "C",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu dicek"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci A pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-06.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci A pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-06."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika menyusun laporan untuk pimpinan, penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "B",
+          "text": "Grafik batang (bar chart)"
+        },
+        {
+          "id": "C",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "D",
+          "text": "Daftar acak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci B pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-07.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci B pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-07."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika menyusun laporan untuk pimpinan, untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peta buta"
+        },
+        {
+          "id": "B",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "Grafik garis (line chart)"
+        },
+        {
+          "id": "D",
+          "text": "Tabel kosong"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci C pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-08.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci C pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-08."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika menyusun laporan untuk pimpinan, jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyembunyikannya"
+        },
+        {
+          "id": "B",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "D",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci D pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-09.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci D pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-09."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika menyusun laporan untuk pimpinan, sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        },
+        {
+          "id": "B",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "D",
+          "text": "Nama pencetak"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci A pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-10.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci A pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-IN-10."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Skenario D073-DG-01: jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "B",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        },
+        {
+          "id": "C",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu dicek"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci B pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-01.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci B pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-01."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Skenario D073-DG-02: penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "B",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "C",
+          "text": "Grafik batang (bar chart)"
+        },
+        {
+          "id": "D",
+          "text": "Daftar acak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci C pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-02.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci C pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-02."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Skenario D073-DG-03: untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tabel kosong"
+        },
+        {
+          "id": "B",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "Peta buta"
+        },
+        {
+          "id": "D",
+          "text": "Grafik garis (line chart)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci D pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-03.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci D pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-03."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Skenario D073-DG-04: jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        },
+        {
+          "id": "B",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikannya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci A pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-04.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci A pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-04."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Skenario D073-DG-05: sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "B",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "D",
+          "text": "Nama pencetak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci B pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-05.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci B pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-05."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam praktik pelayanan dan tata kelola, jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "B",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "C",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu dicek"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci C pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-06.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci C pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-06."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam praktik pelayanan dan tata kelola, penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar acak"
+        },
+        {
+          "id": "B",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "C",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "D",
+          "text": "Grafik batang (bar chart)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci D pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-07.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci D pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-07."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam praktik pelayanan dan tata kelola, untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grafik garis (line chart)"
+        },
+        {
+          "id": "B",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "Peta buta"
+        },
+        {
+          "id": "D",
+          "text": "Tabel kosong"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci A pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-08.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci A pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-08."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam praktik pelayanan dan tata kelola, jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "B",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikannya"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci B pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-09.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci B pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-09."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam praktik pelayanan dan tata kelola, sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "B",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "C",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        },
+        {
+          "id": "D",
+          "text": "Nama pencetak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci C pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-10.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci C pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-10."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebagai Penelaah Teknis Kebijakan, jika dua variabel naik bersamaan, apakah pasti satu menyebabkan yang lain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak perlu dicek"
+        },
+        {
+          "id": "B",
+          "text": "Ya, pasti sebab-akibat"
+        },
+        {
+          "id": "C",
+          "text": "Selalu berlawanan"
+        },
+        {
+          "id": "D",
+          "text": "Belum tentu; korelasi tidak selalu berarti kausalitas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci D pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-11.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Belum tentu; korelasi tidak selalu berarti kausalitas. Kunci D pada soal ini adalah Belum tentu; korelasi tidak selalu berarti kausalitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-11."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Belum tentu; korelasi tidak selalu berarti kausalitas.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebagai Penelaah Teknis Kebijakan, penyajian data perbandingan antar-provinsi paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grafik batang (bar chart)"
+        },
+        {
+          "id": "B",
+          "text": "Paragraf panjang tanpa angka"
+        },
+        {
+          "id": "C",
+          "text": "Kalimat tanya"
+        },
+        {
+          "id": "D",
+          "text": "Daftar acak"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci A pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-12.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik batang (bar chart). Kunci A pada soal ini adalah Grafik batang (bar chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-12."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik batang (bar chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebagai Penelaah Teknis Kebijakan, untuk menampilkan tren perkembangan angka dari tahun 2021 hingga 2026 paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diagram lingkaran"
+        },
+        {
+          "id": "B",
+          "text": "Grafik garis (line chart)"
+        },
+        {
+          "id": "C",
+          "text": "Peta buta"
+        },
+        {
+          "id": "D",
+          "text": "Tabel kosong"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci B pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-13.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Grafik garis (line chart). Kunci B pada soal ini adalah Grafik garis (line chart); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-13."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Grafik garis (line chart).",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebagai Penelaah Teknis Kebijakan, jika ditemukan 20% data kosong pada survei, langkah penelaah yang jujur adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus seluruh laporan"
+        },
+        {
+          "id": "B",
+          "text": "Mengisinya dengan angka tebakan"
+        },
+        {
+          "id": "C",
+          "text": "Mencatat keterbatasan data tersebut dalam laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikannya"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci C pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-14.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Mencatat keterbatasan data tersebut dalam laporan. Kunci C pada soal ini adalah Mencatat keterbatasan data tersebut dalam laporan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-14."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Mencatat keterbatasan data tersebut dalam laporan.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D073-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Analisis Data",
+      "topic": "Analisis data dan laporan",
+      "competencyId": "skb-data",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebagai Penelaah Teknis Kebijakan, sebelum menarik kesimpulan dari laporan data, hal pertama yang diperiksa adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nama pencetak"
+        },
+        {
+          "id": "B",
+          "text": "Warna grafik"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran huruf"
+        },
+        {
+          "id": "D",
+          "text": "Sumber data, periode waktu, dan kelengkapan sampel"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci D pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-15.",
+      "hints": [
+        "Perhatikan kata kunci utama pada topik Analisis data dan laporan."
+      ],
+      "solutionSteps": [
+        "Identifikasi inti pertanyaan terkait Analisis data dan laporan.",
+        "Jawaban yang tepat adalah: Sumber data, periode waktu, dan kelengkapan sampel. Kunci D pada soal ini adalah Sumber data, periode waktu, dan kelengkapan sampel; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D073-DG-15."
+      ],
+      "quickMethod": "Fokus pada konsep inti: Sumber data, periode waktu, dan kelengkapan sampel.",
+      "commonTrap": "Memilih opsi yang tidak sesuai prinsip Analisis data dan laporan.",
+      "source": "curriculum/day-073/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-073/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

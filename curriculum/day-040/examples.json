@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-040",
+  "day": 40,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Komunikasi kedinasan internal untuk meminta arahan pejabat umumnya menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nota dinas"
+        },
+        {
+          "id": "B",
+          "text": "Surat edaran"
+        },
+        {
+          "id": "C",
+          "text": "Berita acara"
+        },
+        {
+          "id": "D",
+          "text": "Kuitansi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Nota dinas lazim digunakan untuk komunikasi kedinasan internal sesuai pedoman instansi.",
+      "hints": [
+        "Nota dinas lazim digunakan untuk komunikasi kedinasan internal sesuai pedoman instansi."
+      ],
+      "solutionSteps": [
+        "Nota dinas lazim digunakan untuk komunikasi kedinasan internal sesuai pedoman instansi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D040-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Komunikasi formal kepada instansi lain paling tepat menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nota pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Surat dinas"
+        },
+        {
+          "id": "C",
+          "text": "Catatan tempel"
+        },
+        {
+          "id": "D",
+          "text": "Daftar hadir"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Surat dinas digunakan untuk komunikasi resmi sesuai tujuan dan kewenangan instansi.",
+      "hints": [
+        "Surat dinas digunakan untuk komunikasi resmi sesuai tujuan dan kewenangan instansi."
+      ],
+      "solutionSteps": [
+        "Surat dinas digunakan untuk komunikasi resmi sesuai tujuan dan kewenangan instansi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D040-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Naskah yang menyampaikan pemberitahuan atau penjelasan kepada banyak unit dalam lingkup tertentu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kuitansi"
+        },
+        {
+          "id": "B",
+          "text": "Nota dinas pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Surat edaran"
+        },
+        {
+          "id": "D",
+          "text": "Lembar disposisi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Surat edaran menyampaikan informasi atau petunjuk kepada penerima dalam lingkup yang dituju.",
+      "hints": [
+        "Surat edaran menyampaikan informasi atau petunjuk kepada penerima dalam lingkup yang dituju."
+      ],
+      "solutionSteps": [
+        "Surat edaran menyampaikan informasi atau petunjuk kepada penerima dalam lingkup yang dituju."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D040-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian surat yang menunjukkan identitas instansi penerbit adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paraf"
+        },
+        {
+          "id": "B",
+          "text": "Tembusan"
+        },
+        {
+          "id": "C",
+          "text": "Lampiran"
+        },
+        {
+          "id": "D",
+          "text": "Kop atau kepala surat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kop atau kepala surat memuat identitas penerbit naskah.",
+      "hints": [
+        "Kop atau kepala surat memuat identitas penerbit naskah."
+      ],
+      "solutionSteps": [
+        "Kop atau kepala surat memuat identitas penerbit naskah."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D040-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Nomor surat terutama berfungsi untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Registrasi dan penelusuran naskah"
+        },
+        {
+          "id": "B",
+          "text": "Menggantikan tanggal"
+        },
+        {
+          "id": "C",
+          "text": "Menentukan isi surat"
+        },
+        {
+          "id": "D",
+          "text": "Menjadi tanda tangan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Nomor mendukung tertib administrasi dan temu kembali arsip.",
+      "hints": [
+        "Nomor mendukung tertib administrasi dan temu kembali arsip."
+      ],
+      "solutionSteps": [
+        "Nomor mendukung tertib administrasi dan temu kembali arsip."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D040-GD-05"
+    }
+  ]
+}

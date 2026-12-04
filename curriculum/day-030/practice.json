@@ -1,0 +1,1442 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-030",
+  "day": 30,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Alokasi waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Sebuah mini tryout dijadwalkan 50 menit dengan 10 menit terakhir untuk memeriksa jawaban. Berapa menit yang tersedia untuk mengerjakan soal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 menit"
+        },
+        {
+          "id": "B",
+          "text": "40 menit"
+        },
+        {
+          "id": "C",
+          "text": "45 menit"
+        },
+        {
+          "id": "D",
+          "text": "50 menit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Waktu pemeriksaan diambil dari total, jadi 50 − 10 = 40 menit untuk mengerjakan.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 40 menit."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Deret bilangan",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: Lanjutkan deret: 5, 10, 20, 40, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tiap suku dikali dua, sehingga suku berikutnya adalah 40 × 2 = 80.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 80."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Latihan terbimbing 3: Menurut UUD NRI Tahun 1945, lambang negara Indonesia diatur dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 35"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 36"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36A"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36B"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 36A mengatur lambang negara, sehingga jawabannya C.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena pasal 36a."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: Dari 60 soal tryout, peserta menjawab benar 33 soal. Berapa persen soal yang benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "55%"
+        },
+        {
+          "id": "D",
+          "text": "60%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Persentase benar adalah 33 ÷ 60 = 0,55 atau 55%.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 55%."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Peta kesalahan",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Latihan terbimbing 5: Catatan tryout menunjukkan kesalahan terbanyak terjadi pada soal deret bilangan. Rencana belajar paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengulang seluruh bab matematika tanpa melihat catatan kesalahan"
+        },
+        {
+          "id": "B",
+          "text": "Menambah waktu istirahat sebelum tryout berikutnya"
+        },
+        {
+          "id": "C",
+          "text": "Mengerjakan kumpulan soal deret terbatas, lalu mencatat pola yang terlewat setiap sesi"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti urutan kategori soal saat tryout berikutnya"
+        },
+        {
+          "id": "E",
+          "text": "Menghafal jawaban soal deret yang sudah pernah muncul"
+        }
+      ],
+      "explanation": "C memfokuskan latihan pada kompetensi dengan kesalahan terbanyak sekaligus memantau pola yang terlewat, sehingga paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena mengerjakan kumpulan soal deret terbatas, lalu mencatat pola yang terlewat setiap sesi."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Terlalu luas dan tidak menyasar kesalahan yang tercatat.",
+        "B": "Istirahat membantu kesiapan, tetapi tidak memperbaiki penguasaan deret.",
+        "C": "Latihan terfokus dengan catatan kemajuan bekerja tepat pada sumber kesalahan.",
+        "D": "Mengubah urutan tidak menambah penguasaan soal deret.",
+        "E": "Menghafal jawaban hanya berlaku untuk soal yang sama dan tidak membangun pola."
+      },
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rata-rata waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Jika rata-rata pengerjaan 1,5 menit per soal dan tryout berisi 40 soal, berapa menit total yang dibutuhkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 menit"
+        },
+        {
+          "id": "B",
+          "text": "50 menit"
+        },
+        {
+          "id": "C",
+          "text": "60 menit"
+        },
+        {
+          "id": "D",
+          "text": "70 menit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Total waktu adalah 40 × 1,5 = 60 menit.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 60 menit."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika hubungan",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Latihan terbimbing 7: Semua soal yang salah karena terburu-buru adalah soal yang tidak dibaca ulang. Sebagian soal yang tidak dibaca ulang adalah soal deret. Kesimpulan yang pasti benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua soal deret dikerjakan tanpa terburu-buru"
+        },
+        {
+          "id": "B",
+          "text": "Sebagian soal deret tidak dibaca ulang"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal yang salah karena terburu-buru adalah soal deret"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada soal deret yang dibaca ulang"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sebagian soal yang tidak dibaca ulang termasuk soal deret, sehingga sebagian soal deret tidak dibaca ulang.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena sebagian soal deret tidak dibaca ulang."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Manajemen waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: Saat tryout, sisa waktu tinggal 5 menit sedangkan 8 soal belum terjawab. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih soal yang paling cepat dijawab, membaca intinya, lalu menjawab yang pasti benar"
+        },
+        {
+          "id": "B",
+          "text": "Menjawab asal-asalan pada semua soal sisa tanpa membaca"
+        },
+        {
+          "id": "C",
+          "text": "Menyelesaikan satu soal panjang sampai tuntas meski soal lain terlewat"
+        },
+        {
+          "id": "D",
+          "text": "Mengosongkan semua soal sisa agar tidak salah hitung"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin jawaban dari peserta lain"
+        }
+      ],
+      "explanation": "A memanfaatkan sisa waktu untuk soal yang berpeluang benar tanpa mengorbankan akurasi, sehingga paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi A paling tepat karena memilih soal yang paling cepat dijawab, membaca intinya, lalu menjawab yang pasti benar."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Memaksimalkan jawaban yang meyakinkan dalam sisa waktu yang terbatas.",
+        "B": "Jawaban acak hampir pasti salah dan membuang kesempatan soal yang bisa dijawab benar.",
+        "C": "Satu soal berat menyeret seluruh sisa waktu sehingga banyak soal terlewat.",
+        "D": "Mengosongkan soal berarti menyerah pada soal yang masih bisa dikerjakan.",
+        "E": "Menyalin melanggar integritas dan bukan strategi yang sah."
+      },
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Latihan terbimbing 9: Penghormatan dan pemeliharaan bahasa daerah disebut dalam UUD NRI Tahun 1945 pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 31 ayat (2)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 32 ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36A"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah, sehingga jawabannya B.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena pasal 32 ayat (2)."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Interpretasi hasil",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Dari 50 soal tryout, 12 soal salah dan 4 soal kosong, sisanya benar. Berapa jumlah soal yang benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "34"
+        },
+        {
+          "id": "C",
+          "text": "38"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Soal benar adalah 50 − 12 − 4 = 34 soal.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 34."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rata-rata waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Latihan mandiri 1: Peserta menyelesaikan 30 soal dalam 45 menit. Berapa rata-rata waktu tiap soal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,2 menit"
+        },
+        {
+          "id": "B",
+          "text": "1,5 menit"
+        },
+        {
+          "id": "C",
+          "text": "1,8 menit"
+        },
+        {
+          "id": "D",
+          "text": "2 menit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rata-rata waktu adalah 45 ÷ 30 = 1,5 menit per soal.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 1,5 menit."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Deret bilangan",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: Lanjutkan deret: 81, 27, 9, 3, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tiap suku dibagi tiga, sehingga suku berikutnya adalah 3 ÷ 3 = 1.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 1."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Latihan mandiri 3: Bendera negara Republik Indonesia diatur dalam UUD NRI Tahun 1945 pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 34"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 35"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36A"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ketentuan tentang bendera negara tercantum pada Pasal 35, sehingga jawabannya B.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena pasal 35."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: Jika peserta menjawab benar 45% dari 40 soal, berapa jumlah soal yang benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "45% dari 40 adalah 0,45 × 40 = 18 soal.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 18."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Manajemen waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Soal nomor 12 terasa sulit dan sudah 3 menit Anda belum menemukan polanya. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap mengerjakan sampai benar karena sudah setengah jalan"
+        },
+        {
+          "id": "B",
+          "text": "Menebak satu opsi lalu berpindah tanpa mencatat soalnya"
+        },
+        {
+          "id": "C",
+          "text": "Mengulang membaca soal dari awal berulang kali"
+        },
+        {
+          "id": "D",
+          "text": "Menandai soal, lanjut ke soal berikutnya, dan kembali bila sisa waktu cukup"
+        },
+        {
+          "id": "E",
+          "text": "Melewati seluruh sisa soal karena satu soal tertinggal"
+        }
+      ],
+      "explanation": "D menjaga laju pengerjaan sekaligus tidak kehilangan soal, sehingga paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi D paling tepat karena menandai soal, lanjut ke soal berikutnya, dan kembali bila sisa waktu cukup."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bertahan terlalu lama membuat banyak soal berikutnya berisiko terlewat.",
+        "B": "Menebak tanpa mencatat membuat soal tidak dapat dikunjungi kembali.",
+        "C": "Mengulang baca tanpa pendekatan baru hanya membuang waktu.",
+        "D": "Menandai dan melanjutkan menjaga waktu sekaligus menjaga peluang soal.",
+        "E": "Menyerah pada seluruh sisa soal jauh lebih merugikan daripada satu soal."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rata-rata nilai",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Rata-rata skor tiga blok tryout adalah 30. Jika skor dua blok pertama adalah 28 dan 32, berapa skor blok ketiga?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Total tiga blok adalah 3 × 30 = 90, sehingga blok ketiga adalah 90 − 28 − 32 = 30.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 30."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika hubungan",
+      "topic": "Remedial",
+      "competencyId": "skd-strategi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Latihan mandiri 7: Semua soal yang ditandai perlu diperiksa ulang. Sebagian soal yang diperiksa ulang berakhir benar setelah koreksi. Kesimpulan yang pasti benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua soal yang diperiksa ulang tadinya salah"
+        },
+        {
+          "id": "B",
+          "text": "Sebagian soal yang ditandai berakhir benar"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal yang berakhir benar tidak ditandai"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada soal yang ditandai berakhir benar"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Soal yang diperiksa ulang semuanya termasuk soal yang ditandai, sehingga sebagian soal yang ditandai berakhir benar.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena sebagian soal yang ditandai berakhir benar."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Peta kesalahan",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Latihan mandiri 8: Catatan tryout menunjukkan kesalahan terbanyak terjadi pada soal dengan bacaan panjang. Perbaikan yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal jawaban soal panjang yang sudah dikerjakan"
+        },
+        {
+          "id": "B",
+          "text": "Berlatih membaca soal panjang dengan menandai kata penentu, lalu mencocokkannya dengan opsi"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi jumlah soal latihan agar waktu tersedia lebih banyak"
+        },
+        {
+          "id": "D",
+          "text": "Mengerjakan soal panjang terakhir saat waktu tersisa"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin ulang soal panjang ke buku catatan"
+        }
+      ],
+      "explanation": "B melatih keterampilan yang langsung menjadi sumber kesalahan, yaitu membaca soal panjang, sehingga paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena berlatih membaca soal panjang dengan menandai kata penentu, lalu mencocokkannya dengan opsi."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menghafal jawaban tidak melatih kemampuan membaca soal baru.",
+        "B": "Latihannya tepat pada keterampilan yang gagal dan bisa dipantau hasilnya.",
+        "C": "Mengurangi latihan justru memperlambat penguasaan bacaan soal.",
+        "D": "Menunda soal panjang hanya memindahkan masalah ke akhir waktu.",
+        "E": "Menyalin tidak menambah pemahaman terhadap isi soal."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Alokasi waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Latihan mandiri 9: Dalam 120 menit, peserta menetapkan target rata-rata 1,5 menit per soal. Pada 60 menit pertama ia menyelesaikan 45 soal. Berapa soal yang harus ia kerjakan pada 60 menit sisanya agar target tercapai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Target total soal adalah 120 ÷ 1,5 = 80, sehingga sisa yang harus dikerjakan adalah 80 − 45 = 35 soal.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 35."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Evaluasi kemajuan",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Anda ingin mengetahui apakah latihan remedial sudah membuahkan hasil. Bukti paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah jam belajar yang dicatat"
+        },
+        {
+          "id": "B",
+          "text": "Banyaknya soal baru yang dikerjakan"
+        },
+        {
+          "id": "C",
+          "text": "Penurunan jumlah kesalahan pada kompetensi yang sama pada tryout berikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Perubahan warna buku catatan"
+        },
+        {
+          "id": "E",
+          "text": "Jumlah pelajaran yang dibaca ulang"
+        }
+      ],
+      "explanation": "C membandingkan kesalahan pada kompetensi yang sama sebelum dan sesudah perbaikan, sehingga menjadi bukti kemajuan yang paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena penurunan jumlah kesalahan pada kompetensi yang sama pada tryout berikutnya."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 3,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Jam belajar menunjukkan usaha, bukan hasil penguasaan.",
+        "B": "Jumlah soal baru menunjukkan volume latihan, bukan perbaikan kesalahan.",
+        "C": "Membandingkan kesalahan pada kompetensi yang sama mengukur langsung hasil remedial.",
+        "D": "Perubahan catatan fisik tidak berkaitan dengan kemampuan.",
+        "E": "Jumlah bacaan ulang menunjukkan aktivitas, bukan penurunan kesalahan."
+      }
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Hitung campuran",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Diagnostik 1: Hasil dari 9 + 6 ÷ 3 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pembagian dihitung lebih dahulu, sehingga 9 + 2 = 11.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 11."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: Skor latihan naik dari 40 menjadi 50. Berapa persen kenaikannya dibanding skor awal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "50%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kenaikan 10 dibagi skor awal 40, sehingga 10 ÷ 40 = 25%.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 25%."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Diagnostik 3: Ketentuan UUD NRI Tahun 1945 tentang bahasa negara tercantum pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 35"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 36"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36A"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36B"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 36 menetapkan bahasa negara, sehingga jawabannya B.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena pasal 36."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Deret bilangan",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: Lanjutkan deret: 2, 5, 10, 17, 26, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "39"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selisih antar suku bertambah dua, yaitu 3, 5, 7, 9, lalu 11, sehingga 26 + 11 = 37.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 37."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Diagnostik 5: Jika 3x − 4 = 20, maka nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "3x = 24, sehingga x = 8.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 8."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Peta kesalahan",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Diagnostik 6: Selama tryout, Anda mencatat bahwa kesalahan meningkat pada 10 menit terakhir. Analisis yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kemampuan peserta menurun secara permanen"
+        },
+        {
+          "id": "B",
+          "text": "Kemungkinan kelelahan dan berkurangnya ketelitian di akhir waktu, sehingga perlu melatih manajemen waktu"
+        },
+        {
+          "id": "C",
+          "text": "Soal pada akhir selalu lebih sulit daripada soal awal"
+        },
+        {
+          "id": "D",
+          "text": "Kategori soal di akhir selalu TIU"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada pola yang berarti"
+        }
+      ],
+      "explanation": "B mengaitkan pola waktu dengan penyebab yang masuk akal sekaligus menunjukkan tindakan perbaikan, sehingga analisisnya paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena kemungkinan kelelahan dan berkurangnya ketelitian di akhir waktu, sehingga perlu melatih manajemen waktu."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Kesimpulan permanen terlalu kuat untuk satu pola waktu pada satu sesi.",
+        "B": "Menjelaskan pola akhir waktu dan langsung menawarkan tindakan perbaikan.",
+        "C": "Asumsi kesulitan soal tidak dapat disimpulkan dari waktu pengerjaan saja.",
+        "D": "Kategori soal tidak dapat disimpulkan tanpa data urutan soal.",
+        "E": "Pola yang jelas pada catatan waktu seharusnya tetap dianalisis."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rata-rata nilai",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: Rata-rata empat blok tryout adalah 72. Tiga blok pertama bernilai 70, 68, dan 80. Berapa nilai blok keempat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "68"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "74"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Total empat blok adalah 4 × 72 = 288, sehingga blok keempat adalah 288 − 218 = 70.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena 70."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Urutan blok",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: Empat blok tryout diberi label A, B, C, dan D. Blok B dikerjakan paling awal, blok A sebelum blok C, dan blok C sebelum blok D. Urutan pengerjaan yang mungkin adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "B, A, C, D"
+        },
+        {
+          "id": "B",
+          "text": "B, C, A, D"
+        },
+        {
+          "id": "C",
+          "text": "A, B, C, D"
+        },
+        {
+          "id": "D",
+          "text": "B, A, D, C"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "B paling awal, lalu A sebelum C, dan C sebelum D, sehingga urutannya B, A, C, D.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi A paling tepat karena b, a, c, d."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Manajemen waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: Anda ragu antara dua opsi jawaban dan sisa waktu hanya 30 detik. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengosongkan soal agar tidak mempengaruhi skor"
+        },
+        {
+          "id": "B",
+          "text": "Mengubah jawaban berulang-ulang sampai waktu habis"
+        },
+        {
+          "id": "C",
+          "text": "Menyalin opsi dari peserta lain"
+        },
+        {
+          "id": "D",
+          "text": "Membaca ulang soal dari awal meski waktu hampir habis"
+        },
+        {
+          "id": "E",
+          "text": "Memilih opsi yang paling sesuai dengan petunjuk soal, menandainya, lalu lanjut"
+        }
+      ],
+      "explanation": "E mengambil keputusan dari petunjuk yang sudah dibaca dan menjaga waktu untuk soal berikutnya, sehingga paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi E paling tepat karena memilih opsi yang paling sesuai dengan petunjuk soal, menandainya, lalu lanjut."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Mengosongkan soal berarti melepaskan jawaban yang masih bisa dipilih.",
+        "B": "Mengubah berulang tanpa dasar baru hanya membuang sisa waktu.",
+        "C": "Menyalin melanggar integritas ujian.",
+        "D": "Membaca ulang dari awal tidak akan selesai dalam 30 detik.",
+        "E": "Menggunakan petunjuk yang sudah ada adalah keputusan terbaik yang tersedia."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Alokasi waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Sebuah tryout terdiri dari dua blok. Blok pertama berisi 25 soal dengan rata-rata 2 menit per soal, blok kedua berisi 15 soal dengan rata-rata 1 menit per soal. Berapa menit total waktu pengerjaan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55 menit"
+        },
+        {
+          "id": "B",
+          "text": "60 menit"
+        },
+        {
+          "id": "C",
+          "text": "65 menit"
+        },
+        {
+          "id": "D",
+          "text": "70 menit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Waktu tiap blok adalah 25 × 2 = 50 menit dan 15 × 1 = 15 menit, sehingga totalnya 65 menit.",
+      "hints": [
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 65 menit."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

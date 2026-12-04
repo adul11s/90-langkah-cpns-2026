@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-026",
+  "day": 26,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Tahap awal siklus kebijakan publik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Identifikasi masalah"
+        },
+        {
+          "id": "B",
+          "text": "Evaluasi akhir"
+        },
+        {
+          "id": "C",
+          "text": "Pencairan anggaran"
+        },
+        {
+          "id": "D",
+          "text": "Sanksi"
+        }
+      ],
+      "explanation": "Kebijakan dimulai dengan merumuskan masalah yang perlu ditangani.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kebijakan dimulai dengan merumuskan masalah yang perlu ditangani."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D026-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Data yang dapat diuji ulang dalam telaah disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Asumsi"
+        },
+        {
+          "id": "B",
+          "text": "Bukti empiris"
+        },
+        {
+          "id": "C",
+          "text": "Opini"
+        },
+        {
+          "id": "D",
+          "text": "Slogan"
+        }
+      ],
+      "explanation": "Bukti empiris memiliki dasar pengamatan atau data yang dapat diperiksa.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bukti empiris memiliki dasar pengamatan atau data yang dapat diperiksa."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D026-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Tujuan kebijakan yang baik seharusnya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sangat umum"
+        },
+        {
+          "id": "B",
+          "text": "Tidak berbatas waktu"
+        },
+        {
+          "id": "C",
+          "text": "Spesifik dan dapat diukur"
+        },
+        {
+          "id": "D",
+          "text": "Bergantung opini"
+        }
+      ],
+      "explanation": "Tujuan terukur memudahkan pelaksanaan dan evaluasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tujuan terukur memudahkan pelaksanaan dan evaluasi."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D026-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Indikator output mengukur...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dampak jangka panjang"
+        },
+        {
+          "id": "B",
+          "text": "Opini pejabat"
+        },
+        {
+          "id": "C",
+          "text": "Besarnya anggaran saja"
+        },
+        {
+          "id": "D",
+          "text": "Produk langsung kegiatan"
+        }
+      ],
+      "explanation": "Output adalah keluaran langsung, berbeda dari outcome atau dampak.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Output adalah keluaran langsung, berbeda dari outcome atau dampak."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D026-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Analisis pemangku kepentingan membantu mengetahui...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pihak terdampak, kepentingan, dan pengaruhnya"
+        },
+        {
+          "id": "B",
+          "text": "Warna dokumen"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah rapat"
+        },
+        {
+          "id": "D",
+          "text": "Selera penyusun"
+        }
+      ],
+      "explanation": "Pemetaan pemangku kepentingan membantu merancang konsultasi dan mitigasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pemetaan pemangku kepentingan membantu merancang konsultasi dan mitigasi."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D026-GD-05"
+    }
+  ]
+}

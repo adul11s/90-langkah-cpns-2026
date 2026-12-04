@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-017",
+  "day": 17,
+  "version": 2,
+  "title": "Deret aritmetika dan pola",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-002"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-deret"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Tentukan aturan paling sederhana yang konsisten"
+  ],
+  "sources": [
+    {
+      "id": "local-day-017",
+      "title": "Materi latihan asli Hari 17",
+      "locator": "curriculum/day-017/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa beda indeks dan nilai suku pada U₄ = 25?",
+      "answer": "Indeksnya 4 (posisi), nilai sukunya 25 (isi posisi itu)."
+    },
+    {
+      "prompt": "Bagaimana menghitung selisih pertama?",
+      "answer": "Kurangkan nilai suku sebelum dari nilai suku sesudah. Dari 7 ke 2, selisihnya 2 − 7 = −5."
+    },
+    {
+      "prompt": "Ada berapa perpindahan dari posisi 3 ke posisi 14?",
+      "answer": "Ada 14 − 3 = 11 perpindahan."
+    },
+    {
+      "prompt": "Bagaimana menghitung Uₙ dari suku pertama jika beda d tetap?",
+      "answer": "Uₙ = U₁ + (n − 1) × d karena dari posisi 1 ada n − 1 perpindahan."
+    },
+    {
+      "prompt": "Jika selisih pertama 4, 7, 10, apa selisih kedua dan selisih pertama selanjutnya?",
+      "answer": "Selisih kedua +3, jadi selisih pertama selanjutnya adalah 10 + 3 = 13."
+    },
+    {
+      "prompt": "Bagaimana menjumlahkan beberapa selisih yang sendiri berjarak tetap?",
+      "answer": "Kalikan banyak selisih dengan rata-rata selisih pertama dan selisih terakhir pada rentang itu."
+    },
+    {
+      "prompt": "Apa yang dilakukan bila dua aturan cocok dengan tiga suku awal?",
+      "answer": "Bandingkan prediksi kedua aturan pada posisi lain yang nilainya tersedia. Gugurkan kandidat yang tidak cocok."
+    },
+    {
+      "prompt": "Apa bedanya menguji aturan dan membuat prediksi?",
+      "answer": "Menguji berarti mencocokkan hasil dengan nilai yang sudah diketahui. Prediksi berarti menghitung nilai yang belum diketahui."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

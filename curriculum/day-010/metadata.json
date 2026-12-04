@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-010",
+  "day": 10,
+  "version": 2,
+  "title": "Bahasa Indonesia efektif",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-006"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-bahasa"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Perbaiki kalimat yang kabur subjek, rujukan, atau pilihan katanya"
+  ],
+  "activities": [
+    "Sunting pengumuman layanan menjadi kalimat singkat dan jelas"
+  ],
+  "evaluation": "Penyuntingan lima kalimat",
+  "target": "Empat kalimat jelas dengan makna asal terjaga",
+  "sources": [
+    {
+      "id": "local-day-010",
+      "title": "Materi latihan asli Hari 10",
+      "locator": "curriculum/day-010/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa yang disebut subjek?",
+      "answer": "Unsur yang dibicarakan, misalnya “petugas” pada “Petugas menerima berkas”."
+    },
+    {
+      "prompt": "Bagaimana menemukan predikat?",
+      "answer": "Cari tindakan atau keadaan yang dinyatakan tentang subjek."
+    },
+    {
+      "prompt": "Kapan kata dapat dipangkas?",
+      "answer": "Saat fungsinya sudah terpenuhi dan informasi penting tetap sama setelah dipangkas."
+    },
+    {
+      "prompt": "Bagaimana membuat daftar tindakan paralel?",
+      "answer": "Gunakan bentuk kata kerja yang sepadan pada setiap unsur dan pertahankan urutannya."
+    },
+    {
+      "prompt": "Kapan kata ganti perlu diperjelas?",
+      "answer": "Saat pembaca dapat mengaitkan kata ganti dengan lebih dari satu orang atau benda."
+    },
+    {
+      "prompt": "Apa bentuk baku dari “ijin”?",
+      "answer": "Bentuk yang dipakai adalah “izin”."
+    },
+    {
+      "prompt": "Apa bedanya “dapat” dan “wajib” dalam pengumuman?",
+      "answer": "“Dapat” memberi kebolehan, sedangkan “wajib” menyatakan keharusan."
+    },
+    {
+      "prompt": "Bagaimana memastikan makna asal terjaga?",
+      "answer": "Cocokkan pelaku, tindakan, objek, lokasi, waktu, syarat, dan tingkat kewajiban dengan catatan asal."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

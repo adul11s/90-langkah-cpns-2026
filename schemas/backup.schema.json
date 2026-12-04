@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/backup.schema.json",
+  "title": "CPNS Local Backup",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "manifest", "records"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["createdAt", "recordCount"],
+      "properties": {
+        "createdAt": { "type": "string", "format": "date-time" },
+        "recordCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "id", "data"],
+        "properties": {
+          "kind": {
+            "enum": ["progress", "draft", "reader", "notes", "attendance", "attempt", "review",
+              "exam-draft", "attendance-session", "attendance-day", "review-notebook", "review-override"]
+          },
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,249}$" },
+          "data": { "type": "object" }
+        },
+        "allOf": [
+          {
+            "if": { "properties": { "kind": { "const": "attempt" } } },
+            "then": { "properties": { "data": { "$ref": "attempt.schema.json" } } }
+          },
+          {
+            "if": { "properties": { "kind": { "const": "attendance-session" } } },
+            "then": {
+              "properties": {
+                "data": { "required": ["schemaVersion", "sessionId", "events", "state"] }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "kind": { "const": "attendance-day" } } },
+            "then": {
+              "properties": {
+                "data": { "required": ["schemaVersion", "date", "changes"] }
+              }
+            }
+          },
+          {
+            "if": { "properties": { "kind": { "const": "exam-draft" } } },
+            "then": {
+              "properties": {
+                "data": {
+                  "required": ["examId", "attemptId", "examVersion", "mode", "examType", "day",
+                    "startedAt", "durationSeconds", "deadlineAt", "revision", "questions",
+                    "answers", "currentQuestionId", "scoringConfigSnapshot"]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

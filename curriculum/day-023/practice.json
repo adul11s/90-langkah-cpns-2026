@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-023",
+  "day": 23,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Integritas paling konsisten terlihat ketika seseorang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Patuh hanya saat dinilai"
+        },
+        {
+          "id": "B",
+          "text": "Tetap jujur meski tidak diawasi"
+        },
+        {
+          "id": "C",
+          "text": "Mengikuti mayoritas"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari keputusan"
+        }
+      ],
+      "explanation": "Integritas diuji oleh konsistensi antara nilai dan tindakan tanpa pengawasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Integritas diuji oleh konsistensi antara nilai dan tindakan tanpa pengawasan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika menemukan kesalahan data sebelum dokumen disahkan, Anda perlu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus bukti"
+        },
+        {
+          "id": "C",
+          "text": "Melaporkan dan memperbaikinya dengan jejak perubahan"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan junior"
+        }
+      ],
+      "explanation": "Koreksi yang transparan mencegah keputusan berdasar data keliru.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Koreksi yang transparan mencegah keputusan berdasar data keliru."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menolak perintah yang jelas melanggar hukum sebaiknya disertai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perlawanan emosional"
+        },
+        {
+          "id": "B",
+          "text": "Menyebar ke media"
+        },
+        {
+          "id": "C",
+          "text": "Diam-diam mengubah data"
+        },
+        {
+          "id": "D",
+          "text": "Alasan tertulis dan eskalasi melalui jalur resmi"
+        }
+      ],
+      "explanation": "Penolakan profesional membutuhkan dokumentasi dan mekanisme pelaporan yang sah.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Penolakan profesional membutuhkan dokumentasi dan mekanisme pelaporan yang sah."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kerahasiaan data pemohon berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengakses dan membagikan hanya sesuai kewenangan"
+        },
+        {
+          "id": "B",
+          "text": "Menyembunyikan semua data"
+        },
+        {
+          "id": "C",
+          "text": "Mengirim ke grup"
+        },
+        {
+          "id": "D",
+          "text": "Memakai untuk urusan pribadi"
+        }
+      ],
+      "explanation": "Kerahasiaan dibatasi kebutuhan tugas dan kewenangan, bukan berarti data diabaikan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kerahasiaan dibatasi kebutuhan tugas dan kewenangan, bukan berarti data diabaikan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Memberi layanan berbeda karena status sosial pemohon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pelayanan prima"
+        },
+        {
+          "id": "B",
+          "text": "Diskriminasi"
+        },
+        {
+          "id": "C",
+          "text": "Prioritas sah"
+        },
+        {
+          "id": "D",
+          "text": "Efisiensi"
+        }
+      ],
+      "explanation": "Perlakuan harus berbasis aturan dan kebutuhan yang sah, bukan status sosial.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Perlakuan harus berbasis aturan dan kebutuhan yang sah, bukan status sosial."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-06",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jalur pelaporan pelanggaran berguna untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membalas rekan"
+        },
+        {
+          "id": "B",
+          "text": "Menyebar rumor"
+        },
+        {
+          "id": "C",
+          "text": "Menyampaikan dugaan dengan aman dan dapat ditindaklanjuti"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari audit"
+        }
+      ],
+      "explanation": "Pelaporan yang aman membantu organisasi memeriksa dugaan secara objektif.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pelaporan yang aman membantu organisasi memeriksa dugaan secara objektif."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika memiliki hubungan pribadi dengan pemasok, petugas harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyembunyikannya"
+        },
+        {
+          "id": "B",
+          "text": "Membantu proposal"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus pesaing"
+        },
+        {
+          "id": "D",
+          "text": "Mendeklarasikan hubungan tersebut"
+        }
+      ],
+      "explanation": "Deklarasi memungkinkan organisasi mengelola potensi konflik secara terbuka.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Deklarasi memungkinkan organisasi mengelola potensi konflik secara terbuka."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menerima uang untuk mempercepat layanan merupakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pungutan atau suap yang tidak dibenarkan"
+        },
+        {
+          "id": "B",
+          "text": "Tip biasa"
+        },
+        {
+          "id": "C",
+          "text": "Penghargaan"
+        },
+        {
+          "id": "D",
+          "text": "Kompensasi resmi"
+        }
+      ],
+      "explanation": "Layanan publik tidak boleh dipercepat melalui imbalan pribadi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Layanan publik tidak boleh dipercepat melalui imbalan pribadi."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dokumen keputusan yang baik harus memuat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opini saja"
+        },
+        {
+          "id": "B",
+          "text": "Dasar, fakta, pertimbangan, dan pihak berwenang"
+        },
+        {
+          "id": "C",
+          "text": "Nama populer"
+        },
+        {
+          "id": "D",
+          "text": "Janji lisan"
+        }
+      ],
+      "explanation": "Jejak keputusan memungkinkan pemeriksaan dasar dan pertanggungjawaban.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jejak keputusan memungkinkan pemeriksaan dasar dan pertanggungjawaban."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-GD-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Mengakui kesalahan kerja kepada atasan menunjukkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelemahan otomatis"
+        },
+        {
+          "id": "B",
+          "text": "Ketidakmampuan"
+        },
+        {
+          "id": "C",
+          "text": "Akuntabilitas"
+        },
+        {
+          "id": "D",
+          "text": "Pembangkangan"
+        }
+      ],
+      "explanation": "Pengakuan disertai rencana koreksi membantu organisasi memperbaiki masalah.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pengakuan disertai rencana koreksi membantu organisasi memperbaiki masalah."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Mengambil kredit atas hasil kerja tim tanpa menyebut kontribusi anggota adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepemimpinan"
+        },
+        {
+          "id": "B",
+          "text": "Efisiensi"
+        },
+        {
+          "id": "C",
+          "text": "Delegasi"
+        },
+        {
+          "id": "D",
+          "text": "Tidak adil dan tidak berintegritas"
+        }
+      ],
+      "explanation": "Penghargaan harus mencerminkan kontribusi nyata.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Penghargaan harus mencerminkan kontribusi nyata."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menggunakan akun rekan untuk mengubah data mengurangi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akuntabilitas jejak akses"
+        },
+        {
+          "id": "B",
+          "text": "Kecepatan"
+        },
+        {
+          "id": "C",
+          "text": "Kreativitas"
+        },
+        {
+          "id": "D",
+          "text": "Kapasitas"
+        }
+      ],
+      "explanation": "Akun individual diperlukan agar perubahan dapat ditelusuri.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Akun individual diperlukan agar perubahan dapat ditelusuri."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Informasi internal yang belum boleh dipublikasikan harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikirim ke teman"
+        },
+        {
+          "id": "B",
+          "text": "Disimpan dan dibagikan hanya kepada pihak berwenang"
+        },
+        {
+          "id": "C",
+          "text": "Diposting anonim"
+        },
+        {
+          "id": "D",
+          "text": "Dipakai untuk keuntungan"
+        }
+      ],
+      "explanation": "Pembatasan akses melindungi proses dan kepentingan yang sah.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pembatasan akses melindungi proses dan kepentingan yang sah."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika instruksi atasan ambigu dan berisiko, langkah aman adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menebak"
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan atasan"
+        },
+        {
+          "id": "C",
+          "text": "Meminta klarifikasi dan mencatat keputusan"
+        },
+        {
+          "id": "D",
+          "text": "Melaksanakan diam-diam"
+        }
+      ],
+      "explanation": "Klarifikasi dan catatan mengurangi salah tafsir serta risiko.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Klarifikasi dan catatan mengurangi salah tafsir serta risiko."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Memilih vendor karena teman tanpa evaluasi objektif merupakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meritokrasi"
+        },
+        {
+          "id": "B",
+          "text": "Efisiensi"
+        },
+        {
+          "id": "C",
+          "text": "Kompetisi sehat"
+        },
+        {
+          "id": "D",
+          "text": "Favoritisme"
+        }
+      ],
+      "explanation": "Keputusan harus mengikuti kriteria yang dapat diuji, bukan kedekatan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keputusan harus mengikuti kriteria yang dapat diuji, bukan kedekatan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-06",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Mengoreksi laporan setelah audit tanpa mencatat perubahan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Praktik yang tidak transparan"
+        },
+        {
+          "id": "B",
+          "text": "Penyempurnaan normal"
+        },
+        {
+          "id": "C",
+          "text": "Efisiensi"
+        },
+        {
+          "id": "D",
+          "text": "Delegasi"
+        }
+      ],
+      "explanation": "Perubahan setelah audit perlu jejak dan alasan agar tidak menghapus sejarah data.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Perubahan setelah audit perlu jejak dan alasan agar tidak menghapus sejarah data."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menjaga jam kerja dan menyelesaikan tugas sesuai standar menunjukkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepatuhan buta"
+        },
+        {
+          "id": "B",
+          "text": "Disiplin profesional"
+        },
+        {
+          "id": "C",
+          "text": "Popularitas"
+        },
+        {
+          "id": "D",
+          "text": "Kompetisi pribadi"
+        }
+      ],
+      "explanation": "Disiplin menghubungkan waktu, mutu, dan tanggung jawab kerja.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Disiplin menghubungkan waktu, mutu, dan tanggung jawab kerja."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika menemukan barang tertinggal milik pemohon, tindakan benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membawa pulang"
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "C",
+          "text": "Mengamankan dan mengembalikan melalui prosedur"
+        },
+        {
+          "id": "D",
+          "text": "Mengumumkan data lengkap"
+        }
+      ],
+      "explanation": "Barang dan data pemohon dijaga melalui pencatatan serta kontak resmi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Barang dan data pemohon dijaga melalui pencatatan serta kontak resmi."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menilai laporan berdasarkan bukti, bukan identitas pembuat, adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Loyalitas pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Stereotip"
+        },
+        {
+          "id": "C",
+          "text": "Kompromi"
+        },
+        {
+          "id": "D",
+          "text": "Objektivitas"
+        }
+      ],
+      "explanation": "Objektivitas memisahkan mutu bukti dari kedekatan atau prasangka.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Objektivitas memisahkan mutu bukti dari kedekatan atau prasangka."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-IN-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kepatuhan prosedur perlu disertai penilaian karena...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prosedur harus diterapkan pada fakta yang benar"
+        },
+        {
+          "id": "B",
+          "text": "Prosedur tidak penting"
+        },
+        {
+          "id": "C",
+          "text": "Semua kasus sama"
+        },
+        {
+          "id": "D",
+          "text": "Kecepatan selalu utama"
+        }
+      ],
+      "explanation": "Penerapan prosedur yang cermat tetap membutuhkan pemahaman konteks dan bukti.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Penerapan prosedur yang cermat tetap membutuhkan pemahaman konteks dan bukti."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menyampaikan konflik kepentingan lebih awal membantu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendapat prioritas"
+        },
+        {
+          "id": "B",
+          "text": "Mencegah keputusan dipertanyakan kemudian"
+        },
+        {
+          "id": "C",
+          "text": "Menghindari semua tugas"
+        },
+        {
+          "id": "D",
+          "text": "Menutup informasi"
+        }
+      ],
+      "explanation": "Pengungkapan dini memberi ruang pengelolaan yang adil dan terdokumentasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pengungkapan dini memberi ruang pengelolaan yang adil dan terdokumentasi."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menghapus pesan kerja untuk menghindari pemeriksaan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengamanan data"
+        },
+        {
+          "id": "B",
+          "text": "Efisiensi arsip"
+        },
+        {
+          "id": "C",
+          "text": "Menghilangkan jejak akuntabilitas"
+        },
+        {
+          "id": "D",
+          "text": "Kerahasiaan wajar"
+        }
+      ],
+      "explanation": "Retensi informasi harus mengikuti kebijakan, bukan menghapus bukti secara sepihak.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Retensi informasi harus mengikuti kebijakan, bukan menghapus bukti secara sepihak."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ketika rekan meminta Anda berbohong untuk melindunginya, Anda sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti solidaritas"
+        },
+        {
+          "id": "B",
+          "text": "Mengubah catatan"
+        },
+        {
+          "id": "C",
+          "text": "Diam"
+        },
+        {
+          "id": "D",
+          "text": "Menolak dan menyampaikan fakta melalui jalur profesional"
+        }
+      ],
+      "explanation": "Solidaritas tidak membenarkan kebohongan yang merusak proses dan kepercayaan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Solidaritas tidak membenarkan kebohongan yang merusak proses dan kepercayaan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Audit internal yang baik harus dipandang sebagai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sarana perbaikan dan pertanggungjawaban"
+        },
+        {
+          "id": "B",
+          "text": "Ancaman pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Formalitas"
+        },
+        {
+          "id": "D",
+          "text": "Kesempatan menyembunyikan data"
+        }
+      ],
+      "explanation": "Audit memberi bukti untuk memperkuat kontrol dan memperbaiki kelemahan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Audit memberi bukti untuk memperkuat kontrol dan memperbaiki kelemahan."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menawarkan bantuan pada rekan tanpa mengambil alih atribusi kerjanya menunjukkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kompetisi"
+        },
+        {
+          "id": "B",
+          "text": "Kolaborasi berintegritas"
+        },
+        {
+          "id": "C",
+          "text": "Kontrol"
+        },
+        {
+          "id": "D",
+          "text": "Pencitraan"
+        }
+      ],
+      "explanation": "Bantuan yang transparan menjaga kontribusi dan tanggung jawab masing-masing.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bantuan yang transparan menjaga kontribusi dan tanggung jawab masing-masing."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-06",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika data yang diminta tidak relevan dengan tugas, Anda harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim semua"
+        },
+        {
+          "id": "B",
+          "text": "Meminta imbalan"
+        },
+        {
+          "id": "C",
+          "text": "Menolak akses berlebih dan menawarkan data minimum yang sah"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus basis data"
+        }
+      ],
+      "explanation": "Prinsip kebutuhan dan minimisasi data menjaga privasi tanpa menghambat tugas sah.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Prinsip kebutuhan dan minimisasi data menjaga privasi tanpa menghambat tugas sah."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Catatan serah terima yang jujur harus menyebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya hasil baik"
+        },
+        {
+          "id": "B",
+          "text": "Kesan pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Janji tanpa tanggal"
+        },
+        {
+          "id": "D",
+          "text": "Status, risiko, pekerjaan tersisa, dan pemilik tindak lanjut"
+        }
+      ],
+      "explanation": "Informasi tersebut membuat tanggung jawab dapat dilanjutkan dan diperiksa.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Informasi tersebut membuat tanggung jawab dapat dilanjutkan dan diperiksa."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Meminta umpan balik setelah menyelesaikan tugas membantu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menemukan celah dan memperbaiki proses"
+        },
+        {
+          "id": "B",
+          "text": "Mencari pujian"
+        },
+        {
+          "id": "C",
+          "text": "Mengalihkan salah"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari tanggung jawab"
+        }
+      ],
+      "explanation": "Umpan balik yang ditindaklanjuti meningkatkan mutu kerja dan pembelajaran.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Umpan balik yang ditindaklanjuti meningkatkan mutu kerja dan pembelajaran."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menolak permintaan mengubah data pada laporan 34 menunjukkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Favoritisme"
+        },
+        {
+          "id": "B",
+          "text": "Pencitraan"
+        },
+        {
+          "id": "C",
+          "text": "Integritas"
+        },
+        {
+          "id": "D",
+          "text": "Kelalaian"
+        }
+      ],
+      "explanation": "Menjaga data tetap sesuai fakta pada kasus 34 merupakan wujud integritas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Menjaga data tetap sesuai fakta pada kasus 34 merupakan wujud integritas."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D023-DG-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menolak permintaan mengubah data pada laporan 35 menunjukkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Favoritisme"
+        },
+        {
+          "id": "B",
+          "text": "Pencitraan"
+        },
+        {
+          "id": "C",
+          "text": "Kelalaian"
+        },
+        {
+          "id": "D",
+          "text": "Integritas"
+        }
+      ],
+      "explanation": "Menjaga data tetap sesuai fakta pada kasus 35 merupakan wujud integritas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Menjaga data tetap sesuai fakta pada kasus 35 merupakan wujud integritas."
+      ],
+      "source": "curriculum/day-023/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ]
+}

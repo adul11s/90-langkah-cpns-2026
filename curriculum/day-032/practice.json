@@ -1,0 +1,1693 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-032",
+  "day": 32,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 40% dari 50 dan Q = 1/4 dari 100. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "P = 40% × 50 = 20 dan Q = (1/4) × 100 = 25, sehingga P lebih kecil dari Q.",
+      "hints": [
+        "Ubah kedua kuantitas menjadi angka terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "Hitung P: 40% × 50 = 20.",
+        "Hitung Q: (1/4) × 100 = 25.",
+        "Bandingkan: 20 < 25, sehingga P lebih kecil dari Q dan jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Jika x > 0, P = 5x + 1 dan Q = 5x + 9, maka hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Suku 5x identik pada kedua kuantitas, sehingga konstanta penentu: 1 < 9, jadi P selalu lebih kecil.",
+      "hints": [
+        "Buang suku yang sama pada kedua kuantitas, lalu bandingkan sisanya."
+      ],
+      "solutionSteps": [
+        "Sisihkan suku identik 5x dari kedua kuantitas.",
+        "Bandingkan 1 dan 9: 1 < 9 untuk setiap x > 0, sehingga P lebih kecil dari Q dan jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Ketidakcukupan data",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "P = 2n dan Q = n² tanpa syarat pada n. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Untuk n = 1 diperoleh P = 2 dan Q = 1 sehingga P lebih besar; untuk n = 3 diperoleh P = 6 dan Q = 9 sehingga P lebih kecil. Dua angka uji memberi hubungan berbeda.",
+      "hints": [
+        "Uji dua nilai n yang berbeda dan perhatikan apakah hubungannya berubah."
+      ],
+      "solutionSteps": [
+        "Uji pertama: n = 1 sehingga P = 2 dan Q = 1, jadi P lebih besar.",
+        "Uji kedua: n = 3 sehingga P = 6 dan Q = 9, jadi P lebih kecil.",
+        "Karena hasilnya berbeda antar angka uji, jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Syarat variabel",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika b > 5, P = 3b dan Q = 2b + 5, maka hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P − Q = 3b − (2b + 5) = b − 5. Karena b > 5, selisihnya selalu positif sehingga P selalu lebih besar.",
+      "hints": [
+        "Kurangkan Q dari P, lalu tentukan tanda selisihnya dari syarat yang ada."
+      ],
+      "solutionSteps": [
+        "Hitung selisihnya: P − Q = 3b − 2b − 5 = b − 5.",
+        "Terapkan syarat b > 5 sehingga b − 5 > 0, jadi P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Klasifikasi alasan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Teman Anda menjawab 'P lebih besar dari Q' setelah hanya menguji satu pasang angka, padahal soal tidak memberi syarat pada variabelnya. Tanggapan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setujui karena satu angka uji sudah merupakan bukti"
+        },
+        {
+          "id": "B",
+          "text": "Minta ia menguji pasang angka kedua yang berbeda; bila hubungannya berubah, klasifikasikan sebagai tidak dapat ditentukan dan tulis kedua ujiannya sebagai alasan"
+        },
+        {
+          "id": "C",
+          "text": "Minta ia mengganti angka uji pertama dengan angka yang lebih besar"
+        },
+        {
+          "id": "D",
+          "text": "Sarankan menghafal jawaban untuk soal tanpa syarat"
+        },
+        {
+          "id": "E",
+          "text": "Biarkan saja karena jawaban satu angka uji biasanya benar"
+        }
+      ],
+      "explanation": "B menambahkan uji kedua yang menentukan apakah hubungan tetap, sekaligus menyiapkan alasan bila data ternyata kurang.",
+      "solutionSteps": [
+        "Kenali keterbatasan: satu angka uji hanya memberi satu kemungkinan hubungan.",
+        "Minta uji kedua dan bila hasilnya berbeda, klasifikasikan tidak dapat ditentukan dengan kedua ujian sebagai alasan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Satu angka uji tidak membuktikan hubungan untuk semua nilai yang mungkin.",
+        "B": "Uji kedua menentukan apakah hubungan tetap dan menjadi alasan bila data kurang.",
+        "C": "Mengganti angka agar hasilnya berubah arah justru menghilangkan kejujuran uji.",
+        "D": "Menghafal jawaban hanya berlaku untuk bentuk soal yang sama persis.",
+        "E": "Anggapan tanpa pengujian adalah penyebab kesalahan klasifikasi."
+      },
+      "hints": [
+        "Kunci kebenaran ada pada jumlah angka uji yang sah, bukan pada keyakinan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 3/4 dari 40 dan Q = 60% dari 50. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "P = (3/4) × 40 = 30 dan Q = 60% × 50 = 30, sehingga P sama dengan Q.",
+      "hints": [
+        "Hitung tiap sisi menjadi angka sebelum membandingkan."
+      ],
+      "solutionSteps": [
+        "Hitung P: (3/4) × 40 = 30.",
+        "Hitung Q: 60% × 50 = 30.",
+        "Bandingkan: 30 = 30, sehingga P sama dengan Q dan jawabannya C."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Untuk setiap nilai y, P = 7y − 2 dan Q = 7y + 4. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Suku 7y identik, sehingga konstanta penentu: −2 < 4, jadi P selalu lebih kecil berapa pun nilai y.",
+      "hints": [
+        "Bandingkan hanya bagian yang berbeda setelah suku identik dibuang."
+      ],
+      "solutionSteps": [
+        "Sisihkan suku identik 7y dari kedua kuantitas.",
+        "Bandingkan −2 dan 4: −2 < 4, sehingga P lebih kecil dari Q dan jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Ketidakcukupan data",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika t bilangan asli, P = 1/t dan Q = t. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Untuk t = 1 diperoleh P = 1 dan Q = 1 sehingga sama; untuk t = 2 diperoleh P = 0,5 dan Q = 2 sehingga P lebih kecil. Hasilnya berbeda antar angka uji.",
+      "hints": [
+        "Uji t = 1 lebih dahulu, lalu uji nilai asli lain yang lebih besar."
+      ],
+      "solutionSteps": [
+        "Uji pertama: t = 1 sehingga P = 1 dan Q = 1, jadi keduanya sama.",
+        "Uji kedua: t = 2 sehingga P = 0,5 dan Q = 2, jadi P lebih kecil.",
+        "Karena hubungannya berbeda antar angka uji, jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 4/5 dari 75 dan Q = 55% dari 100. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P = (4/5) × 75 = 60 dan Q = 55% × 100 = 55, sehingga P lebih besar dari Q.",
+      "hints": [
+        "Ubah pecahan dan persen menjadi angka terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "Hitung P: (4/5) × 75 = 60.",
+        "Hitung Q: 55% × 100 = 55.",
+        "Bandingkan: 60 > 55, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Klasifikasi alasan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda diminta menulis alasan untuk jawaban perbandingan. Alasan yang memenuhi syarat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "'Karena hasil hitungannya sudah jelas terlihat'"
+        },
+        {
+          "id": "B",
+          "text": "'Karena saya sudah mengerjakan soal serupa sebelumnya'"
+        },
+        {
+          "id": "C",
+          "text": "'P diubah menjadi 30 dan Q menjadi 30; keduanya berasal dari pengubahan bentuk yang sama, sehingga P sama dengan Q'"
+        },
+        {
+          "id": "D",
+          "text": "'Karena opsi ketiga paling sering menjadi jawaban pada soal sejenis'"
+        },
+        {
+          "id": "E",
+          "text": "'Karena tidak ada opsi lain yang masuk akal'"
+        }
+      ],
+      "explanation": "C memuat langkah pengubahan bentuk, angka pembanding, dan kesimpulan klasifikasi, sehingga merupakan alasan yang lengkap.",
+      "solutionSteps": [
+        "Periksa syarat alasan: harus menyebut pengubahan bentuk, bagian pembanding, dan kesimpulan.",
+        "Opsi C memenuhi ketiganya sehingga jawabannya C; opsi lain hanya menyebut perasaan atau kebiasaan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "'Sudah jelas' tidak menyebut langkah pengubahan bentuk maupun bukti angka.",
+        "B": "Pengalaman sebelumnya bukan alasan yang dapat diperiksa untuk soal ini.",
+        "C": "Memuat pengubahan bentuk, angka pembanding, dan kesimpulan klasifikasi.",
+        "D": "Frekuensi opsi bukan dasar kebenaran jawaban.",
+        "E": "Keluasan opsi tidak membuktikan kebenaran satu opsi."
+      },
+      "hints": [
+        "Alasan yang benar harus menyebut pengubahan bentuk, bagian pembanding, dan kesimpulan."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 60% dari 90 dan Q = 54% dari 100. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "P = 60% × 90 = 54 dan Q = 54% × 100 = 54, sehingga P sama dengan Q.",
+      "hints": [
+        "Hitung masing-masing sisi menjadi angka dulu."
+      ],
+      "solutionSteps": [
+        "Hitung P: 60% × 90 = 54.",
+        "Hitung Q: 54% × 100 = 54.",
+        "Bandingkan: 54 = 54, sehingga P sama dengan Q dan jawabannya C."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Untuk setiap nilai x, P = 6x + 3 dan Q = 6x − 8. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Suku 6x identik, sehingga konstanta penentu: 3 > −8, jadi P selalu lebih besar.",
+      "hints": [
+        "Buang suku 6x dari kedua kuantitas lalu bandingkan konstantanya."
+      ],
+      "solutionSteps": [
+        "Sisihkan suku identik 6x dari kedua kuantitas.",
+        "Bandingkan 3 dan −8: 3 > −8, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Ketidakcukupan data",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "P = r + s dan Q = r × s tanpa syarat pada r dan s. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Untuk r = 1 dan s = 1 diperoleh P = 2 dan Q = 1 sehingga P lebih besar; untuk r = 0,5 dan s = 0,5 diperoleh P = 1 dan Q = 0,25 sehingga P tetap lebih besar, tetapi untuk r = 3 dan s = 3 diperoleh P = 6 dan Q = 9 sehingga P lebih kecil. Hubungannya berbeda antar ujian.",
+      "hints": [
+        "Uji pasang angka kecil lebih dahulu, lalu pasang angka yang lebih besar."
+      ],
+      "solutionSteps": [
+        "Uji pertama: r = 1, s = 1 sehingga P = 2 dan Q = 1, jadi P lebih besar.",
+        "Uji kedua: r = 3, s = 3 sehingga P = 6 dan Q = 9, jadi P lebih kecil.",
+        "Karena hubungannya berbeda, jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Syarat variabel",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika c > 3, P = 5c dan Q = 4c + 6. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "P − Q = c − 6. Untuk c = 4 (memenuhi c > 3) selisihnya −2 sehingga P lebih kecil; untuk c = 10 selisihnya +4 sehingga P lebih besar. Syarat yang diberikan belum cukup.",
+      "hints": [
+        "Hitung selisihnya dulu, lalu uji dua nilai c yang memenuhi syarat."
+      ],
+      "solutionSteps": [
+        "Hitung selisihnya: P − Q = 5c − 4c − 6 = c − 6.",
+        "Uji c = 4: selisih −2 sehingga P lebih kecil; uji c = 10: selisih +4 sehingga P lebih besar.",
+        "Dua nilai sah memberi hubungan berbeda, sehingga jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Strategi pengerjaan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menghadapi soal perbandingan dengan dua variabel dan tidak yakin harus mulai dari mana. Langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung memilih opsi berdasarkan bentuk soal"
+        },
+        {
+          "id": "B",
+          "text": "Menyusun urutan tetap: samakan bentuk kedua kuantitas, cari suku identik atau selisihnya, baru tentukan klasifikasinya dengan alasan"
+        },
+        {
+          "id": "C",
+          "text": "Menghitung ulang seluruh opsi satu per satu sampai cocok"
+        },
+        {
+          "id": "D",
+          "text": "Melewati soal tanpa mencatatnya"
+        },
+        {
+          "id": "E",
+          "text": "Menunggu soal berikutnya yang lebih mudah tanpa menandai soal ini"
+        }
+      ],
+      "explanation": "B memberi urutan langkah yang selalu bisa dimulai dan menghasilkan klasifikasi beserta alasan, sehingga paling tepat.",
+      "solutionSteps": [
+        "Kenali kebingungan: tidak ada titik awal yang jelas, bukan soal yang mustahil.",
+        "Gunakan urutan tetap samakan bentuk → cari pembanding → klasifikasikan dengan alasan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Memilih tanpa langkah menghitung mengabaikan seluruh proses perbandingan.",
+        "B": "Urutan tetap memberi titik awal dan menghasilkan alasan yang lengkap.",
+        "C": "Menghitung opsi satu per satu lambat dan tidak menunjukkan penguasaan konsep.",
+        "D": "Melewati soal tanpa catatan membuatnya tidak bisa dikerjakan lagi.",
+        "E": "Menunda tanpa menandai membuat soal terlewat permanen."
+      },
+      "hints": [
+        "Masalahnya adalah ketiadaan titik awal, jadi sediakan urutan langkah tetap."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 5/6 dari 48 dan Q = 40% dari 70. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P = (5/6) × 48 = 40 dan Q = 40% × 70 = 28, sehingga P lebih besar dari Q.",
+      "hints": [
+        "Samakan bentuk dengan menghitung tiap sisi menjadi angka."
+      ],
+      "solutionSteps": [
+        "Hitung P: (5/6) × 48 = 40.",
+        "Hitung Q: 40% × 70 = 28.",
+        "Bandingkan: 40 > 28, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Untuk setiap nilai k, P = 9k + 6 dan Q = 9k − 1. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Suku 9k identik, sehingga konstanta penentu: 6 > −1, jadi P selalu lebih besar.",
+      "hints": [
+        "Bandingkan konstanta setelah suku identik dibuang."
+      ],
+      "solutionSteps": [
+        "Sisihkan suku identik 9k dari kedua kuantitas.",
+        "Bandingkan 6 dan −1: 6 > −1, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Syarat variabel",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika w bilangan asli lebih dari 1, P = w² dan Q = w. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P − Q = w² − w = w(w − 1). Karena w > 1, kedua faktor positif sehingga selisihnya selalu positif, jadi P selalu lebih besar.",
+      "hints": [
+        "Faktorkan selisihnya, lalu periksa tanda tiap faktor dari syarat w > 1."
+      ],
+      "solutionSteps": [
+        "Hitung selisihnya: P − Q = w² − w = w(w − 1).",
+        "Dari w > 1 diperoleh w > 0 dan w − 1 > 0, sehingga hasil kali positif dan P lebih besar, jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 3/8 dari 200 dan Q = 70% dari 100. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P = (3/8) × 200 = 75 dan Q = 70% × 100 = 70, sehingga P lebih besar dari Q.",
+      "hints": [
+        "Hitung tiap sisi menjadi angka sebelum membandingkan."
+      ],
+      "solutionSteps": [
+        "Hitung P: (3/8) × 200 = 75.",
+        "Hitung Q: 70% × 100 = 70.",
+        "Bandingkan: 75 > 70, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Klasifikasi alasan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dua angka uji yang sah memberi hubungan P dan Q yang sama, tetapi soal tidak menyebut bentuk umum kuantitasnya. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung menyimpulkan hubungan tetap dari dua angka uji saja"
+        },
+        {
+          "id": "B",
+          "text": "Menguji satu angka ketiga yang berbeda untuk memastikan, lalu menuliskan pengubahan bentuk sebagai alasan utama"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti angka uji agar hasilnya berbeda"
+        },
+        {
+          "id": "D",
+          "text": "Menjawab tanpa alasan karena bukti angka sudah ada"
+        },
+        {
+          "id": "E",
+          "text": "Mengklasifikasikan sebagai tidak dapat ditentukan meski hasilnya sama"
+        }
+      ],
+      "explanation": "B menambah pengujian sekaligus menyiapkan alasan berbasis pengubahan bentuk, sehingga kesimpulannya kuat.",
+      "solutionSteps": [
+        "Nilai bukti saat ini: dua angka uji searah mendukung tetapi belum berbentuk alasan.",
+        "Tambah uji ketiga dan tulis pengubahan bentuk sebagai alasan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Kesimpulan tetap tanpa alasan berbasis bentuk rapuh bila bertemu angka pengecualian.",
+        "B": "Uji tambahan memperkuat bukti dan alasan pengubahan bentuk memenuhi syarat rubrik.",
+        "C": "Mengganti angka agar hasilnya berbeda adalah manipulasi, bukan pengujian.",
+        "D": "Jawaban tanpa alasan tidak memenuhi target klasifikasi ber-alasan.",
+        "E": "Mengklasifikasikan tidak dapat ditentukan padahal hasil uji searah bertentangan dengan bukti."
+      },
+      "hints": [
+        "Bukti searah perlu diperkuat dan selalu disertai alasan pengubahan bentuk."
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 75% dari 60 dan Q = 4/5 dari 60. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "P = 75% × 60 = 45 dan Q = (4/5) × 60 = 48, sehingga P lebih kecil dari Q.",
+      "hints": [
+        "Hitung kedua kuantitas menjadi angka terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "Hitung P: 75% × 60 = 45.",
+        "Hitung Q: (4/5) × 60 = 48.",
+        "Bandingkan: 45 < 48, sehingga P lebih kecil dan jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Untuk setiap nilai m, P = 4m + 7 dan Q = 4m + 2. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Suku 4m identik, sehingga konstanta penentu: 7 > 2, jadi P selalu lebih besar.",
+      "hints": [
+        "Buang suku yang sama lalu bandingkan konstantanya."
+      ],
+      "solutionSteps": [
+        "Sisihkan suku identik 4m dari kedua kuantitas.",
+        "Bandingkan 7 dan 2: 7 > 2, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Ketidakcukupan data",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "P = 3h dan Q = h² tanpa syarat pada h. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Untuk h = 2 diperoleh P = 6 dan Q = 4 sehingga P lebih besar; untuk h = 4 diperoleh P = 12 dan Q = 16 sehingga P lebih kecil. Hubungannya berbeda antar ujian.",
+      "hints": [
+        "Uji dua nilai h yang berbeda dan perhatikan perubahan hubungannya."
+      ],
+      "solutionSteps": [
+        "Uji pertama: h = 2 sehingga P = 6 dan Q = 4, jadi P lebih besar.",
+        "Uji kedua: h = 4 sehingga P = 12 dan Q = 16, jadi P lebih kecil.",
+        "Karena hasilnya berbeda, jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Syarat variabel",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat mengerjakan latihan, Anda menguji soal bertanda 'x bilangan asli' dengan memakai x = −2. Kesalahan dan perbaikannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak ada kesalahan karena angka −2 tetap sebuah bilangan"
+        },
+        {
+          "id": "B",
+          "text": "Angka uji melanggar syarat soal; ganti dengan bilangan asli seperti 1 atau 3 agar ujian sah"
+        },
+        {
+          "id": "C",
+          "text": "Ganti soalnya menjadi soal lain yang lebih mudah"
+        },
+        {
+          "id": "D",
+          "text": "Pertahankan hasilnya karena biasanya tetap cocok"
+        },
+        {
+          "id": "E",
+          "text": "Hapus seluruh pengerjaan dan mulai tanpa membaca syarat"
+        }
+      ],
+      "explanation": "B menunjukkan pelanggaran syarat sekaligus memberi perbaikan konkret, sehingga paling tepat.",
+      "solutionSteps": [
+        "Periksa syarat soal: 'bilangan asli' berarti 1, 2, 3, dan seterusnya, bukan −2.",
+        "Ganti angka uji dengan bilangan asli agar kesimpulan sah, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bilangan asli tidak mencakup bilangan negatif, sehingga −2 memang melanggar syarat.",
+        "B": "Menunjukkan pelanggaran dan memberi angka uji pengganti yang sah.",
+        "C": "Mengganti soal menghindari kompetensi yang justru perlu dikuasai.",
+        "D": "Hasil yang kebetulan cocok tidak membuat ujiannya sah.",
+        "E": "Mengulang tanpa membaca syarat berisiko mengulang kesalahan yang sama."
+      },
+      "hints": [
+        "Angka uji hanya sah bila berada di dalam syarat soal."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Syarat variabel",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika n > 0, P = 10/n dan Q = n. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Untuk n = 2 diperoleh P = 5 dan Q = 2 sehingga P lebih besar; untuk n = 10 diperoleh P = 1 dan Q = 10 sehingga P lebih kecil. Syarat n > 0 tidak membatasi cukup.",
+      "hints": [
+        "Uji dua nilai positif yang berbeda, misalnya kecil dan besar."
+      ],
+      "solutionSteps": [
+        "Uji pertama: n = 2 sehingga P = 5 dan Q = 2, jadi P lebih besar.",
+        "Uji kedua: n = 10 sehingga P = 1 dan Q = 10, jadi P lebih kecil.",
+        "Dua nilai sah memberi hubungan berbeda, sehingga jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 9/10 dari 80 dan Q = 75% dari 80. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P = (9/10) × 80 = 72 dan Q = 75% × 80 = 60, sehingga P lebih besar dari Q.",
+      "hints": [
+        "Hitung kedua sisi dengan dasar yang sama, yaitu 80."
+      ],
+      "solutionSteps": [
+        "Hitung P: (9/10) × 80 = 72.",
+        "Hitung Q: 75% × 80 = 60.",
+        "Bandingkan: 72 > 60, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Untuk setiap nilai x, P = 2x − 5 dan Q = 2x + 1. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Suku 2x identik, sehingga konstanta penentu: −5 < 1, jadi P selalu lebih kecil.",
+      "hints": [
+        "Bandingkan bagian yang berbeda setelah suku identik dibuang."
+      ],
+      "solutionSteps": [
+        "Sisihkan suku identik 2x dari kedua kuantitas.",
+        "Bandingkan −5 dan 1: −5 < 1, sehingga P lebih kecil dan jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Deret bilangan",
+      "topic": "Review campuran",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Lanjutkan deret bilangan: 9, 18, 36, 72, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "90"
+        },
+        {
+          "id": "B",
+          "text": "108"
+        },
+        {
+          "id": "C",
+          "text": "126"
+        },
+        {
+          "id": "D",
+          "text": "144"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tiap suku dikali dua, sehingga suku berikutnya adalah 72 × 2 = 144.",
+      "hints": [
+        "Periksa rasio antar suku, bukan selisihnya."
+      ],
+      "solutionSteps": [
+        "Bandingkan suku bertetangga: 18 ÷ 9 = 2, 36 ÷ 18 = 2, dan 72 ÷ 36 = 2.",
+        "Rasio tetap dua, jadi 72 × 2 = 144 dan jawabannya D."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar",
+      "topic": "Review campuran",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Jika 6x − 4 = 32, maka nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "6x = 36, sehingga x = 6.",
+      "hints": [
+        "Pindahkan konstanta ke ruas kanan sebelum membagi."
+      ],
+      "solutionSteps": [
+        "Tambahkan 4 pada kedua ruas: 6x = 36.",
+        "Bagi kedua ruas dengan 6: x = 6, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Strategi pengerjaan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Soal perbandingan nomor 14 sudah 2 menit Anda belum menemukan langkahnya. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap mengerjakan sampai ketemu karena posisinya sudah setengah tryout"
+        },
+        {
+          "id": "B",
+          "text": "Menandai soalnya, mengerjakan soal lain yang lebih dikuasai, lalu kembali dengan memakai urutan samakan bentuk dan cari pembanding"
+        },
+        {
+          "id": "C",
+          "text": "Menebak satu opsi tanpa mencatat nomor soalnya"
+        },
+        {
+          "id": "D",
+          "text": "Membaca ulang soal berulang kali tanpa pendekatan baru"
+        },
+        {
+          "id": "E",
+          "text": "Melewati seluruh sisa soal karena satu soal tertinggal"
+        }
+      ],
+      "explanation": "B menjaga laju pengerjaan seluruh soal sekaligus menyimpan soal sulit untuk dikerjakan dengan pendekatan yang siap.",
+      "solutionSteps": [
+        "Nilai biaya waktunya: 2 menit pada satu soal mengancam soal berikutnya.",
+        "Pilih tindakan yang menjaga laju dan menyimpan soal untuk dikerjakan lagi, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bertahan terlalu lama membuat banyak soal berikutnya berisiko terlewat.",
+        "B": "Menandai dan melanjutkan menjaga waktu sekaligus menyimpan soal untuk dikerjakan lagi.",
+        "C": "Menebak tanpa mencatat membuat soal tidak dapat dikunjungi kembali.",
+        "D": "Mengulang baca tanpa pendekatan baru hanya membuang waktu.",
+        "E": "Menyerah pada seluruh sisa soal jauh lebih merugikan daripada satu soal."
+      },
+      "hints": [
+        "Utamakan menjaga laju pengerjaan seluruh soal."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-11",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Perbandingan A/B",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "P = 3/5 dari 150 dan Q = 90% dari 50. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P = (3/5) × 150 = 90 dan Q = 90% × 50 = 45, sehingga P lebih besar dari Q.",
+      "hints": [
+        "Ubah pecahan dan persen menjadi angka terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "Hitung P: (3/5) × 150 = 90.",
+        "Hitung Q: 90% × 50 = 45.",
+        "Bandingkan: 90 > 45, sehingga P lebih besar dan jawabannya A."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-12",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Syarat variabel",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika u > 0, P = u/2 dan Q = 2/u. Hubungan P dan Q adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "P lebih besar dari Q"
+        },
+        {
+          "id": "B",
+          "text": "P lebih kecil dari Q"
+        },
+        {
+          "id": "C",
+          "text": "P sama dengan Q"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Untuk u = 4 diperoleh P = 2 dan Q = 0,5 sehingga P lebih besar; untuk u = 1 diperoleh P = 0,5 dan Q = 2 sehingga P lebih kecil. Syarat u > 0 tidak membatasi cukup.",
+      "hints": [
+        "Uji dua nilai positif: satu besar dan satu kecil."
+      ],
+      "solutionSteps": [
+        "Uji pertama: u = 4 sehingga P = 2 dan Q = 0,5, jadi P lebih besar.",
+        "Uji kedua: u = 1 sehingga P = 0,5 dan Q = 2, jadi P lebih kecil.",
+        "Karena hubungannya berbeda, jawabannya D, tidak dapat ditentukan."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-13",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Review campuran",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Skor latihan turun dari 80 menjadi 60. Berapa persen penurunannya dibanding skor awal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "30%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penurunan 20 dibagi skor awal 80, sehingga 20 ÷ 80 = 25%.",
+      "hints": [
+        "Bagi selisih skor dengan skor awal, bukan skor akhir."
+      ],
+      "solutionSteps": [
+        "Hitung selisihnya: 80 − 60 = 20.",
+        "Bagi dengan nilai awal: 20 ÷ 80 = 25%, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Klasifikasi alasan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Catatan latihan menunjukkan Anda berulang kali menjawab perbandingan hanya dari bentuk soal tanpa menghitung. Rencana remedial paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal pola jawaban dari bentuk soal yang sering muncul"
+        },
+        {
+          "id": "B",
+          "text": "Mengerjakan kumpulan soal perbandingan sambil menulis langkah pengubahan bentuk dan angka hasil hitung tiap kuantitas, lalu mencatat setiap kali langkah itu terlewat"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi jumlah latihan perbandingan agar tidak sering salah"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti kategori soal pada latihan berikutnya"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin pembahasan tanpa menulis ulang langkahnya"
+        }
+      ],
+      "explanation": "B melatih titik kegagalan, yaitu melompati pengubahan bentuk, sekaligus memantau berulangnya kebiasaan itu.",
+      "solutionSteps": [
+        "Identifikasi penyebab kesalahan: kesimpulan diambil dari bentuk soal tanpa menghitung.",
+        "Pilih latihan yang memaksa penulisan langkah hitung dan mencatat kejadian terlewatnya, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menghafal pola bentuk tidak memperbaiki kebiasaan melompati perhitungan.",
+        "B": "Menulis langkah hitung bekerja tepat pada penyebab kesalahan dan catatan memantau kemajuannya.",
+        "C": "Mengurangi latihan memperlambat penguasaan perbandingan.",
+        "D": "Mengganti kategori membuat kompetensi perbandingan tidak pernah diperbaiki.",
+        "E": "Menyalin tanpa menulis ulang tidak membentuk kebiasaan menghitung sendiri."
+      },
+      "hints": [
+        "Remedial harus menyerang kebiasaan yang menyebabkan kesalahan, bukan gejalanya."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D032-DG-15",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika hubungan",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua soal perbandingan memerlukan pengubahan bentuk sebanding. Kesimpulan yang pasti benar dari pernyataan itu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebagian soal perbandingan tidak memerlukan pengubahan bentuk sebanding"
+        },
+        {
+          "id": "B",
+          "text": "Semua soal yang tidak memerlukan pengubahan bentuk sebanding bukan soal perbandingan"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal yang memerlukan pengubahan bentuk sebanding adalah soal perbandingan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada soal perbandingan yang memerlukan pengubahan bentuk sebanding"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kebalikan yang sah dari 'semua soal perbandingan memerlukan pengubahan bentuk sebanding' adalah: soal yang tidak memerlukannya pasti bukan soal perbandingan.",
+      "hints": [
+        "Ambil kebalikan yang sah dari pernyataan 'semua', yaitu dengan menukar bagian syarat dan hasil."
+      ],
+      "solutionSteps": [
+        "Tulis hubungannya: soal perbandingan menuju memerlukan pengubahan bentuk sebanding.",
+        "Ambil kebalikannya dengan menukar bagian: tidak memerlukan pengubahan bentuk berarti bukan soal perbandingan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-032/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-032/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    }
+  ]
+}

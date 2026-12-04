@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-070",
+  "day": 70,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Disposisi pimpinan pada surat masuk berfungsi untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi arahan tertulis tindak lanjut kepada unit/staf terkait"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus surat dari arsip"
+        },
+        {
+          "id": "C",
+          "text": "Menyimpan surat selamanya tanpa dibaca"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti nama pengirim"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Unit terkait menindaklanjuti sesuai arahan tersebut. Kunci A pada soal ini adalah Memberi arahan tertulis tindak lanjut kepada unit/staf terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci arahan tindak lanjut."
+      ],
+      "solutionSteps": [
+        "Pimpinan membaca surat lalu menuliskan instruksi di lembar disposisi.",
+        "Unit terkait menindaklanjuti sesuai arahan tersebut. Kunci A pada soal ini adalah Memberi arahan tertulis tindak lanjut kepada unit/staf terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Disposisi = arahan tertulis tindak lanjut.",
+      "commonTrap": "Mengira disposisi hanya sekadar stempel tanda terima.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D070-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Ringkasan eksekutif (executive summary) bagi pimpinan sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Berisi seluruh lampiran mentah 100 halaman"
+        },
+        {
+          "id": "B",
+          "text": "Singkat, memuat inti masalah, data kunci, opsi, dan rekomendasi"
+        },
+        {
+          "id": "C",
+          "text": "Ditulis tanpa data sama sekali"
+        },
+        {
+          "id": "D",
+          "text": "Lebih panjang dari laporan utama"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Isinya mencakup masalah, data, opsi, dan rekomendasi. Kunci B pada soal ini adalah Singkat, memuat inti masalah, data kunci, opsi, dan rekomendasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pimpinan memiliki waktu terbatas untuk membaca."
+      ],
+      "solutionSteps": [
+        "Ringkasan eksekutif menyaring inti laporan menjadi 1 halaman padat.",
+        "Isinya mencakup masalah, data, opsi, dan rekomendasi. Kunci B pada soal ini adalah Singkat, memuat inti masalah, data kunci, opsi, dan rekomendasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Executive summary = masalah + data + opsi + rekomendasi.",
+      "commonTrap": "Menyerahkan dokumen tebal mentah menjelang rapat.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D070-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat dua jadwal rapat pimpinan bentrok di jam yang sama, langkah staf administrasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih salah satu secara acak"
+        },
+        {
+          "id": "B",
+          "text": "Membatalkan kedua rapat tanpa izin"
+        },
+        {
+          "id": "C",
+          "text": "Mengecek prioritas, mengonfirmasi pimpinan, dan mengoordinasikan penjadwalan ulang atau perwakilan"
+        },
+        {
+          "id": "D",
+          "text": "Diam saja sampai hari rapat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Konfirmasi kepada pimpinan menentukan mana yang dihadiri langsung atau diwakilkan. Kunci C pada soal ini adalah Mengecek prioritas, mengonfirmasi pimpinan, dan mengoordinasikan penjadwalan ulang atau perwakilan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jangan mengambil keputusan sepihak atas jadwal pimpinan."
+      ],
+      "solutionSteps": [
+        "Staf perlu mengecek urgensi kedua agenda.",
+        "Konfirmasi kepada pimpinan menentukan mana yang dihadiri langsung atau diwakilkan. Kunci C pada soal ini adalah Mengecek prioritas, mengonfirmasi pimpinan, dan mengoordinasikan penjadwalan ulang atau perwakilan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Bentrok jadwal = cek urgensi + konfirmasi pimpinan.",
+      "commonTrap": "Membatalkan undangan tanpa persetujuan pimpinan.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D070-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Notula rapat pimpinan wajib mencatat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opini pribadi notulis"
+        },
+        {
+          "id": "B",
+          "text": "Percakapan santai di sela rapat"
+        },
+        {
+          "id": "C",
+          "text": "Daftar menu makan siang"
+        },
+        {
+          "id": "D",
+          "text": "Keputusan rapat, penanggung jawab (PIC), dan batas waktu tindak lanjut"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keputusan, PIC, dan tenggat waktu menjadi dasar monitoring. Kunci D pada soal ini adalah Keputusan rapat, penanggung jawab (PIC), dan batas waktu tindak lanjut; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa yang membuat hasil rapat bisa ditagih dan dipantau?"
+      ],
+      "solutionSteps": [
+        "Notula bukan sekadar cerita jalannya rapat.",
+        "Keputusan, PIC, dan tenggat waktu menjadi dasar monitoring. Kunci D pada soal ini adalah Keputusan rapat, penanggung jawab (PIC), dan batas waktu tindak lanjut; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Notula = keputusan + PIC + tenggat.",
+      "commonTrap": "Menulis notula hanya 'rapat berjalan lancar'.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D070-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pengelolaan surat masuk yang tertib dimulai dari...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pencatatan agenda, klasifikasi urgensi, pemberian lembar disposisi, lalu penyampaian ke pimpinan"
+        },
+        {
+          "id": "B",
+          "text": "Menumpuk surat di laci meja"
+        },
+        {
+          "id": "C",
+          "text": "Membuka surat tanpa mencatat"
+        },
+        {
+          "id": "D",
+          "text": "Membuang amplop beserta lampirannya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Klasifikasi urgensi membantu pimpinan mendahulukan surat mendesak. Kunci A pada soal ini adalah Pencatatan agenda, klasifikasi urgensi, pemberian lembar disposisi, lalu penyampaian ke pimpinan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ikuti alur registrasi surat masuk."
+      ],
+      "solutionSteps": [
+        "Pencatatan agenda mencegah surat hilang.",
+        "Klasifikasi urgensi membantu pimpinan mendahulukan surat mendesak. Kunci A pada soal ini adalah Pencatatan agenda, klasifikasi urgensi, pemberian lembar disposisi, lalu penyampaian ke pimpinan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Agenda → urgensi → lembar disposisi → pimpinan.",
+      "commonTrap": "Menyampaikan surat langsung tanpa registrasi agenda.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D070-GD-05"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-020",
+  "day": 20,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Ani lebih tinggi dari Budi, sedangkan Budi lebih tinggi dari Citra. Yang paling pendek adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Citra"
+        },
+        {
+          "id": "B",
+          "text": "Ani"
+        },
+        {
+          "id": "C",
+          "text": "Budi"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "explanation": "Urutan tinggi Ani > Budi > Citra; posisi paling pendek adalah Citra.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Urutan tinggi Ani > Budi > Citra; posisi paling pendek adalah Citra."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D020-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Dina lebih tinggi dari Eko, sedangkan Eko lebih tinggi dari Fajar. Yang paling pendek adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dina"
+        },
+        {
+          "id": "B",
+          "text": "Fajar"
+        },
+        {
+          "id": "C",
+          "text": "Eko"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "explanation": "Urutan tinggi Dina > Eko > Fajar; posisi paling pendek adalah Fajar.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Urutan tinggi Dina > Eko > Fajar; posisi paling pendek adalah Fajar."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D020-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Gita lebih tinggi dari Hadi, sedangkan Hadi lebih tinggi dari Ira. Yang paling pendek adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gita"
+        },
+        {
+          "id": "B",
+          "text": "Hadi"
+        },
+        {
+          "id": "C",
+          "text": "Ira"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "explanation": "Urutan tinggi Gita > Hadi > Ira; posisi paling pendek adalah Ira.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Urutan tinggi Gita > Hadi > Ira; posisi paling pendek adalah Ira."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D020-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Joko lebih tinggi dari Kiki, sedangkan Kiki lebih tinggi dari Lala. Yang paling pendek adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Joko"
+        },
+        {
+          "id": "B",
+          "text": "Kiki"
+        },
+        {
+          "id": "C",
+          "text": "Tidak diketahui"
+        },
+        {
+          "id": "D",
+          "text": "Lala"
+        }
+      ],
+      "explanation": "Urutan tinggi Joko > Kiki > Lala; posisi paling pendek adalah Lala.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Urutan tinggi Joko > Kiki > Lala; posisi paling pendek adalah Lala."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D020-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Mira lebih tinggi dari Nanda, sedangkan Nanda lebih tinggi dari Oki. Yang paling pendek adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oki"
+        },
+        {
+          "id": "B",
+          "text": "Mira"
+        },
+        {
+          "id": "C",
+          "text": "Nanda"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "explanation": "Urutan tinggi Mira > Nanda > Oki; posisi paling pendek adalah Oki.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Urutan tinggi Mira > Nanda > Oki; posisi paling pendek adalah Oki."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D020-GD-05"
+    }
+  ]
+}

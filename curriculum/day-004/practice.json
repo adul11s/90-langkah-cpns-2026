@@ -1,0 +1,1560 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-004",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pecahan senilai",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pilih bentuk paling sederhana dari 18/30.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/10"
+        },
+        {
+          "id": "B",
+          "text": "3/5"
+        },
+        {
+          "id": "C",
+          "text": "6/5"
+        },
+        {
+          "id": "D",
+          "text": "2/3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FPB 18 dan 30 adalah 6. Bagi kedua bilangan dengan 6, sehingga hasilnya 3/5.",
+      "solutionSteps": [
+        "FPB 18 dan 30 adalah 6.",
+        "Bagi kedua bilangan dengan 6, sehingga hasilnya 3/5."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Cari faktor persekutuan terbesar."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Ubah 9/40 menjadi desimal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,225"
+        },
+        {
+          "id": "B",
+          "text": "0,09"
+        },
+        {
+          "id": "C",
+          "text": "0,36"
+        },
+        {
+          "id": "D",
+          "text": "0,0225"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kalikan 40 dan 9 dengan 25 untuk memperoleh penyebut 1.000. 225/1000 sama dengan 0,225.",
+      "solutionSteps": [
+        "Kalikan 40 dan 9 dengan 25 untuk memperoleh penyebut 1.000.",
+        "225/1000 sama dengan 0,225."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Pilih faktor agar penyebut menjadi 1.000."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pilih pecahan paling sederhana yang setara dengan 0,032.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/25"
+        },
+        {
+          "id": "B",
+          "text": "32/100"
+        },
+        {
+          "id": "C",
+          "text": "3/125"
+        },
+        {
+          "id": "D",
+          "text": "4/125"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ada tiga digit di belakang koma, jadi tulis 32/1000. Bagi pembilang dan penyebut dengan 8 untuk mendapat 4/125.",
+      "solutionSteps": [
+        "Ada tiga digit di belakang koma, jadi tulis 32/1000.",
+        "Bagi pembilang dan penyebut dengan 8 untuk mendapat 4/125."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Nol sesudah koma menempati satu posisi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perbandingan desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Di antara empat pilihan, panjang mana yang terbesar dalam meter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,691"
+        },
+        {
+          "id": "B",
+          "text": "0,7"
+        },
+        {
+          "id": "C",
+          "text": "0,069"
+        },
+        {
+          "id": "D",
+          "text": "0,704"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tulis semua sebagai perseribuan, yaitu 704, 691, 700, dan 69. 704 perseribuan adalah yang terbesar.",
+      "solutionSteps": [
+        "Tulis semua sebagai perseribuan, yaitu 704, 691, 700, dan 69.",
+        "704 perseribuan adalah yang terbesar."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Isi nol di kanan sampai semua punya tiga digit."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Penjumlahan pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Hitung 3/10 + 1/6.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4/16"
+        },
+        {
+          "id": "B",
+          "text": "4/30"
+        },
+        {
+          "id": "C",
+          "text": "7/15"
+        },
+        {
+          "id": "D",
+          "text": "9/30"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "KPK 10 dan 6 adalah 30. Jumlahkan 9/30 dan 5/30 menjadi 14/30, lalu sederhanakan menjadi 7/15.",
+      "solutionSteps": [
+        "KPK 10 dan 6 adalah 30.",
+        "Jumlahkan 9/30 dan 5/30 menjadi 14/30, lalu sederhanakan menjadi 7/15."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Ubah kedua pecahan ke penyebut 30."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pecahan dari jumlah",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Sebuah lemari berisi 42 folder. Sebanyak 5/7 di antaranya berlabel. Berapa folder yang berlabel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bagi 42 menjadi tujuh kelompok sama besar, masing-masing 6 folder. Jumlahkan lima kelompok dengan 5 × 6 = 30 folder.",
+      "solutionSteps": [
+        "Bagi 42 menjadi tujuh kelompok sama besar, masing-masing 6 folder.",
+        "Jumlahkan lima kelompok dengan 5 × 6 = 30 folder."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Cari jumlah folder dalam 1/7 lemari."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembagian desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Sebanyak 2,16 liter cairan dibagi ke botol berkapasitas 0,18 liter. Berapa botol penuh yang dihasilkan jika semua cairan digunakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "1,2"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jumlah botol adalah volume total dibagi kapasitas satu botol. Kalikan kedua bilangan dengan 100, lalu hitung 216 ÷ 18 = 12.",
+      "solutionSteps": [
+        "Jumlah botol adalah volume total dibagi kapasitas satu botol.",
+        "Kalikan kedua bilangan dengan 100, lalu hitung 216 ÷ 18 = 12."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Kalikan kedua bilangan dengan faktor yang sama."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembagian pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Hitung 7/10 ÷ 2/5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/4"
+        },
+        {
+          "id": "B",
+          "text": "7/25"
+        },
+        {
+          "id": "C",
+          "text": "4/7"
+        },
+        {
+          "id": "D",
+          "text": "7/5"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Balik pembagi 2/5 menjadi 5/2. Kalikan 7/10 dengan 5/2. Hasilnya 35/20 = 7/4.",
+      "solutionSteps": [
+        "Balik pembagi 2/5 menjadi 5/2.",
+        "Kalikan 7/10 dengan 5/2. Hasilnya 35/20 = 7/4."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Pecahan mana yang menjadi pembagi?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Jenis Pegawai ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Simulasi menggambarkan seseorang yang diangkat secara tetap sebagai Pegawai ASN untuk menduduki jabatan pemerintahan. Jenis pegawai apa yang sesuai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PPPK"
+        },
+        {
+          "id": "B",
+          "text": "Keduanya sekaligus"
+        },
+        {
+          "id": "C",
+          "text": "Di luar Pegawai ASN"
+        },
+        {
+          "id": "D",
+          "text": "PNS"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Cari kata diangkat secara tetap. Ciri itu sesuai definisi PNS pada Pasal 1 angka 3 UU 20/2023.",
+      "solutionSteps": [
+        "Cari kata diangkat secara tetap.",
+        "Ciri itu sesuai definisi PNS pada Pasal 1 angka 3 UU 20/2023."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu20-2023-naskah",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tandai kata tetap."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-GUIDED-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Analisis kebutuhan layanan",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Di layanan pendaftaran kursus, orang tua gagal mendaftar karena daftar dokumen hanya tersedia setelah tiba di loket. Kebutuhan paling langsung apa yang tampak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengetahui warna seragam petugas"
+        },
+        {
+          "id": "B",
+          "text": "Mendapat kursi lebih dekat pintu"
+        },
+        {
+          "id": "C",
+          "text": "Mengetahui kelengkapan berkas sebelum datang"
+        },
+        {
+          "id": "D",
+          "text": "Melihat rekap jumlah pendaftar"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penggunanya orang tua dan tujuannya mengajukan pendaftaran. Hambatannya informasi syarat terlambat diterima. Kebutuhannya akses ke daftar berkas sebelum berangkat.",
+      "solutionSteps": [
+        "Penggunanya orang tua dan tujuannya mengajukan pendaftaran.",
+        "Hambatannya informasi syarat terlambat diterima. Kebutuhannya akses ke daftar berkas sebelum berangkat."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu25-2009-layanan",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Informasi apa yang diterima terlalu lambat?"
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan campuran",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Ubah 2 7/16 menjadi desimal persis.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,716"
+        },
+        {
+          "id": "B",
+          "text": "2,04375"
+        },
+        {
+          "id": "C",
+          "text": "2,4375"
+        },
+        {
+          "id": "D",
+          "text": "2,475"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Bagilah 7 dengan 16 untuk memperoleh 0,4375. Tambahkan bagian utuh 2, sehingga hasilnya 2,4375.",
+      "solutionSteps": [
+        "Bagilah 7 dengan 16 untuk memperoleh 0,4375.",
+        "Tambahkan bagian utuh 2, sehingga hasilnya 2,4375."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pengurangan campuran",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Dari 3,4 kg tepung, digunakan 7/8 kg. Berapa kg tersisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,7"
+        },
+        {
+          "id": "B",
+          "text": "2,525"
+        },
+        {
+          "id": "C",
+          "text": "2,615"
+        },
+        {
+          "id": "D",
+          "text": "3,3125"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ubah 7/8 menjadi 0,875. Kurangkan 3,400 − 0,875 = 2,525 kg.",
+      "solutionSteps": [
+        "Ubah 7/8 menjadi 0,875.",
+        "Kurangkan 3,400 − 0,875 = 2,525 kg."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perbandingan campuran",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Manakah yang paling kecil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/16"
+        },
+        {
+          "id": "B",
+          "text": "0,318"
+        },
+        {
+          "id": "C",
+          "text": "0,321"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ubah 5/16 menjadi 0,3125. Nilai 1/3 mulai dengan 0,333…. Bandingkan seluruh pilihan. 0,3125 lebih kecil dari tiga pilihan lainnya.",
+      "solutionSteps": [
+        "Ubah 5/16 menjadi 0,3125. Nilai 1/3 mulai dengan 0,333….",
+        "Bandingkan seluruh pilihan. 0,3125 lebih kecil dari tiga pilihan lainnya."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Urutan operasi",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Hitung 0,15 + (3/8 × 0,8).",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,45"
+        },
+        {
+          "id": "B",
+          "text": "0,42"
+        },
+        {
+          "id": "C",
+          "text": "0,231"
+        },
+        {
+          "id": "D",
+          "text": "0,525"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kalikan 3/8 dengan 0,8 = 4/5 untuk mendapat 3/10. Tambah 0,15 ke 0,30. Hasilnya 0,45.",
+      "solutionSteps": [
+        "Kalikan 3/8 dengan 0,8 = 4/5 untuk mendapat 3/10.",
+        "Tambah 0,15 ke 0,30. Hasilnya 0,45."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pecahan dari sisa",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Ada 60 paket. Pagi hari terjual 2/5 dari seluruh paket. Sore hari terjual 1/3 dari sisa pagi. Berapa paket tersisa saat tutup?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pagi terjual 24, sehingga masih ada 36 paket. Sore terjual 1/3 × 36 = 12. Sisa akhir 36 − 12 = 24 paket.",
+      "solutionSteps": [
+        "Pagi terjual 24, sehingga masih ada 36 paket.",
+        "Sore terjual 1/3 × 36 = 12. Sisa akhir 36 − 12 = 24 paket."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembulatan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Bulatkan 5/12 ke dua angka di belakang koma.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,41"
+        },
+        {
+          "id": "B",
+          "text": "0,40"
+        },
+        {
+          "id": "C",
+          "text": "0,42"
+        },
+        {
+          "id": "D",
+          "text": "0,425"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Bagi 5 dengan 12. Hasilnya 0,41666…. Digit ketiga 6 sehingga 0,41 dibulatkan naik menjadi 0,42.",
+      "solutionSteps": [
+        "Bagi 5 dengan 12. Hasilnya 0,41666….",
+        "Digit ketiga 6 sehingga 0,41 dibulatkan naik menjadi 0,42."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembagian pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Seutas tali sepanjang 9/10 meter dipotong menjadi bagian sepanjang 3/20 meter. Berapa potong utuh jika tidak ada sisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "13,5"
+        },
+        {
+          "id": "D",
+          "text": "0,135"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "9/10 meter setara dengan 18/20 meter. Ada 18 ÷ 3 = 6 kelompok dengan panjang 3/20 meter.",
+      "solutionSteps": [
+        "9/10 meter setara dengan 18/20 meter.",
+        "Ada 18 ÷ 3 = 6 kelompok dengan panjang 3/20 meter."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Peran ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Menurut UU 20/2023 Pasal 12, sebelum pelaksanaan dan pengawasan kegiatan pemerintah, peran mana yang berkaitan dengan menyusun rencana kegiatan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengawas"
+        },
+        {
+          "id": "B",
+          "text": "Perencana"
+        },
+        {
+          "id": "C",
+          "text": "Pelaksana"
+        },
+        {
+          "id": "D",
+          "text": "Pemohon"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 12 memuat peran perencana, pelaksana, dan pengawas. Menyusun rencana paling langsung menggambarkan peran perencana.",
+      "solutionSteps": [
+        "Pasal 12 memuat peran perencana, pelaksana, dan pengawas.",
+        "Menyusun rencana paling langsung menggambarkan peran perencana."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu20-2023-naskah",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Standar pelayanan",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Pemohon ingin mengetahui perkiraan berapa lama seluruh proses akan selesai. Komponen standar menurut Pasal 21 UU 25/2009 mana yang ia cari?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jangka waktu penyelesaian"
+        },
+        {
+          "id": "B",
+          "text": "Produk pelayanan"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah pelaksana"
+        },
+        {
+          "id": "D",
+          "text": "Kompetensi pelaksana"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Cari komponen yang menjawab pertanyaan durasi proses. Pasal 21 huruf d mencantumkan jangka waktu penyelesaian.",
+      "solutionSteps": [
+        "Cari komponen yang menjawab pertanyaan durasi proses.",
+        "Pasal 21 huruf d mencantumkan jangka waktu penyelesaian."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu25-2009-layanan",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-INDEPENDENT-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Indikator hasil",
+      "competencyId": "skb-asn",
+      "difficulty": 2,
+      "question": "Pusat layanan menguji denah baru untuk mengurangi pemohon yang salah menuju ruang verifikasi. Data sesudah dan sebelum tersedia. Indikator hasil mana yang paling sesuai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah lembar denah tercetak"
+        },
+        {
+          "id": "B",
+          "text": "Biaya tinta per denah"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah petugas yang menerima denah"
+        },
+        {
+          "id": "D",
+          "text": "Proporsi pemohon yang salah menuju ruang verifikasi pada periode sebanding"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tentukan perubahan yang dituju, yaitu berkurangnya salah arah. Gunakan jumlah pemohon salah arah dibagi jumlah pemohon yang diamati dalam tiap periode.",
+      "solutionSteps": [
+        "Tentukan perubahan yang dituju, yaitu berkurangnya salah arah.",
+        "Gunakan jumlah pemohon salah arah dibagi jumlah pemohon yang diamati dalam tiap periode."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "uu25-2009-layanan",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Ubah 17/50 menjadi desimal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,17"
+        },
+        {
+          "id": "B",
+          "text": "0,34"
+        },
+        {
+          "id": "C",
+          "text": "0,085"
+        },
+        {
+          "id": "D",
+          "text": "0,68"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kalikan pembilang dan penyebut dengan 2. 34/100 = 0,34.",
+      "solutionSteps": [
+        "Kalikan pembilang dan penyebut dengan 2.",
+        "34/100 = 0,34."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pilih bentuk paling sederhana dari 0,56.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14/25"
+        },
+        {
+          "id": "B",
+          "text": "7/25"
+        },
+        {
+          "id": "C",
+          "text": "56/10"
+        },
+        {
+          "id": "D",
+          "text": "4/7"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tulis 0,56 sebagai 56/100. Bagi pembilang dan penyebut dengan 4 untuk mendapat 14/25.",
+      "solutionSteps": [
+        "Tulis 0,56 sebagai 56/100.",
+        "Bagi pembilang dan penyebut dengan 4 untuk mendapat 14/25."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Timbangan mencatat muatan 15/16 kg. Berapa kg dalam bentuk desimal persis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,1516"
+        },
+        {
+          "id": "B",
+          "text": "0,375"
+        },
+        {
+          "id": "C",
+          "text": "0,09375"
+        },
+        {
+          "id": "D",
+          "text": "0,9375"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kalikan pembilang dan penyebut dengan 625 untuk menjadi per sepuluh ribu. 9375/10000 = 0,9375 kg.",
+      "solutionSteps": [
+        "Kalikan pembilang dan penyebut dengan 625 untuk menjadi per sepuluh ribu.",
+        "9375/10000 = 0,9375 kg."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pilih pecahan paling sederhana yang sama dengan 0,008.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/25"
+        },
+        {
+          "id": "B",
+          "text": "8/100"
+        },
+        {
+          "id": "C",
+          "text": "8/10"
+        },
+        {
+          "id": "D",
+          "text": "1/125"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tiga digit di kanan koma berarti penyebut 1.000. 8/1000 disederhanakan dengan membagi keduanya dengan 8, menjadi 1/125.",
+      "solutionSteps": [
+        "Tiga digit di kanan koma berarti penyebut 1.000.",
+        "8/1000 disederhanakan dengan membagi keduanya dengan 8, menjadi 1/125."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan campuran",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Sebuah tali panjangnya 3 9/20 meter. Tulis panjang itu dalam meter desimal.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3,09"
+        },
+        {
+          "id": "B",
+          "text": "3,9"
+        },
+        {
+          "id": "C",
+          "text": "3,45"
+        },
+        {
+          "id": "D",
+          "text": "3,045"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ubah 9/20 menjadi 45/100. Tambahkan 3 utuh, menghasilkan 3,45 meter.",
+      "solutionSteps": [
+        "Ubah 9/20 menjadi 45/100.",
+        "Tambahkan 3 utuh, menghasilkan 3,45 meter."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Apa pecahan biasa paling sederhana untuk 1,625?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/8"
+        },
+        {
+          "id": "B",
+          "text": "13/8"
+        },
+        {
+          "id": "C",
+          "text": "17/8"
+        },
+        {
+          "id": "D",
+          "text": "13/80"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tulis 1,625 sebagai 1625/1000. Bagi pembilang dan penyebut dengan 125. Hasilnya 13/8.",
+      "solutionSteps": [
+        "Tulis 1,625 sebagai 1625/1000.",
+        "Bagi pembilang dan penyebut dengan 125. Hasilnya 13/8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Sebanyak 11 dari 200 bibit gagal tumbuh. Berapa bagian bibit yang gagal dalam bentuk desimal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,055"
+        },
+        {
+          "id": "B",
+          "text": "0,55"
+        },
+        {
+          "id": "C",
+          "text": "0,11"
+        },
+        {
+          "id": "D",
+          "text": "0,0055"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Bagian yang gagal adalah 11/200. Kalikan pembilang dan penyebut dengan 5. Hasilnya 55/1000 = 0,055.",
+      "solutionSteps": [
+        "Bagian yang gagal adalah 11/200.",
+        "Kalikan pembilang dan penyebut dengan 5. Hasilnya 55/1000 = 0,055."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pilih pecahan paling sederhana untuk 0,3750.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/8"
+        },
+        {
+          "id": "B",
+          "text": "3/80"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "7/20"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Nol di ujung kanan dapat dibuang, sehingga nilainya 0,375. Tulis 375/1000 dan bagi kedua bilangan dengan 125. Hasilnya 3/8.",
+      "solutionSteps": [
+        "Nol di ujung kanan dapat dibuang, sehingga nilainya 0,375.",
+        "Tulis 375/1000 dan bagi kedua bilangan dengan 125. Hasilnya 3/8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Berapa bentuk desimal persis dari 14/5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,4"
+        },
+        {
+          "id": "B",
+          "text": "0,28"
+        },
+        {
+          "id": "C",
+          "text": "2,08"
+        },
+        {
+          "id": "D",
+          "text": "2,8"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ubah ke penyebut 10 dengan mengalikan keduanya dengan 2. 28/10 = 2,8.",
+      "solutionSteps": [
+        "Ubah ke penyebut 10 dengan mengalikan keduanya dengan 2.",
+        "28/10 = 2,8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Nilai instrumen terbaca 0,045. Pilih pecahan paling sederhana yang senilai.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/20"
+        },
+        {
+          "id": "B",
+          "text": "9/100"
+        },
+        {
+          "id": "C",
+          "text": "9/200"
+        },
+        {
+          "id": "D",
+          "text": "9/2000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Nilai tersebut berarti 45 perseribuan. 45/1000 dibagi 5 pada pembilang dan penyebut menjadi 9/200.",
+      "solutionSteps": [
+        "Nilai tersebut berarti 45 perseribuan.",
+        "45/1000 dibagi 5 pada pembilang dan penyebut menjadi 9/200."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi campuran",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Tangki memuat 4,5 liter. Sebanyak 3/10 dari isi awal dialirkan keluar, lalu ditambah 0,6 liter. Berapa liter isi akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3,15"
+        },
+        {
+          "id": "B",
+          "text": "3,75"
+        },
+        {
+          "id": "C",
+          "text": "4,2"
+        },
+        {
+          "id": "D",
+          "text": "4,35"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bagian yang keluar adalah 3/10 × 4,5 = 1,35 liter. Hitung 4,5 − 1,35 + 0,6 = 3,75 liter.",
+      "solutionSteps": [
+        "Bagian yang keluar adalah 3/10 × 4,5 = 1,35 liter.",
+        "Hitung 4,5 − 1,35 + 0,6 = 3,75 liter."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perbandingan campuran",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Di antara empat catatan panjang dalam meter, mana yang terbesar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,77"
+        },
+        {
+          "id": "B",
+          "text": "7/9"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "0,707"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ubah 7/9 menjadi 0,777… dan 3/4 menjadi 0,75. 7/9 melampaui 0,770, 0,750, dan 0,707.",
+      "solutionSteps": [
+        "Ubah 7/9 menjadi 0,777… dan 3/4 menjadi 0,75.",
+        "7/9 melampaui 0,770, 0,750, dan 0,707."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembagian desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Tersedia 3,72 meter kain. Setiap kantong memerlukan 0,31 meter. Berapa kantong yang dapat dibuat tanpa menyisakan kain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "1,2"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "124"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Modelkan 3,72 ÷ 0,31. Kalikan kedua bilangan dengan 100. Hitung 372 ÷ 31 = 12 kantong.",
+      "solutionSteps": [
+        "Modelkan 3,72 ÷ 0,31.",
+        "Kalikan kedua bilangan dengan 100. Hitung 372 ÷ 31 = 12 kantong."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pengurangan pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pada lintasan yang sama, Ria sudah berjalan 7/9 lintasan dan Dimas 5/6 lintasan. Berapa selisih bagian lintasan yang sudah mereka tempuh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/15"
+        },
+        {
+          "id": "B",
+          "text": "1/6"
+        },
+        {
+          "id": "C",
+          "text": "1/9"
+        },
+        {
+          "id": "D",
+          "text": "1/18"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ubah 7/9 menjadi 14/18 dan 5/6 menjadi 15/18. Selisihnya 15/18 − 14/18 = 1/18.",
+      "solutionSteps": [
+        "Ubah 7/9 menjadi 14/18 dan 5/6 menjadi 15/18.",
+        "Selisihnya 15/18 − 14/18 = 1/18."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Jenis Pegawai ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Menurut Pasal 5 UU 20/2023, pasangan mana yang merupakan jenis Pegawai ASN?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PNS dan pegawai magang"
+        },
+        {
+          "id": "B",
+          "text": "PPPK dan konsultan eksternal"
+        },
+        {
+          "id": "C",
+          "text": "PNS dan PPPK"
+        },
+        {
+          "id": "D",
+          "text": "PNS dan anggota DPR"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 5 huruf a menunjuk PNS. Huruf b menunjuk PPPK, sehingga pasangan yang lengkap adalah PNS dan PPPK.",
+      "solutionSteps": [
+        "Pasal 5 huruf a menunjuk PNS.",
+        "Huruf b menunjuk PPPK, sehingga pasangan yang lengkap adalah PNS dan PPPK."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu20-2023-naskah",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Fungsi Pegawai ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Pilih fungsi Pegawai ASN yang tercantum pada Pasal 10 UU 20/2023.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengesah semua peraturan daerah"
+        },
+        {
+          "id": "B",
+          "text": "Pemilih anggota legislatif"
+        },
+        {
+          "id": "C",
+          "text": "Pelayan publik"
+        },
+        {
+          "id": "D",
+          "text": "Penyedia pembiayaan kampanye"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pertanyaan menunjuk daftar fungsi pada Pasal 10. Huruf b memuat fungsi pelayanan kepada publik.",
+      "solutionSteps": [
+        "Pertanyaan menunjuk daftar fungsi pada Pasal 10.",
+        "Huruf b memuat fungsi pelayanan kepada publik."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu20-2023-naskah",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-17",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Standar pelayanan",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Warga mengusulkan perbaikan dan ingin tahu bagaimana saran itu akan ditangani. Komponen Pasal 21 UU 25/2009 mana yang langsung berkaitan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kompetensi pelaksana"
+        },
+        {
+          "id": "B",
+          "text": "Penanganan pengaduan, saran, dan masukan"
+        },
+        {
+          "id": "C",
+          "text": "Dasar hukum"
+        },
+        {
+          "id": "D",
+          "text": "Jaminan keamanan dan keselamatan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tandai kata penanganan saran. Pasal 21 huruf j mencantumkan komponen tersebut.",
+      "solutionSteps": [
+        "Tandai kata penanganan saran.",
+        "Pasal 21 huruf j mencantumkan komponen tersebut."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu25-2009-layanan",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-DIAGNOSTIC-18",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Analisis kebutuhan layanan",
+      "competencyId": "skb-asn",
+      "difficulty": 2,
+      "question": "Pemohon kunjungan arsip sering ditolak karena tidak tahu bahwa beberapa koleksi perlu dipesan lebih dulu. Perbaikan yang paling langsung menyasar hambatan ini apa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cantumkan koleksi yang perlu dipesan dan langkah pemesanan pada petunjuk kunjungan"
+        },
+        {
+          "id": "B",
+          "text": "Perbarui logo pada kartu petugas"
+        },
+        {
+          "id": "C",
+          "text": "Tambahkan rak di ruang staf"
+        },
+        {
+          "id": "D",
+          "text": "Perpanjang jam kunjungan tanpa mengubah petunjuk"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hambatannya muncul sebelum kunjungan karena syarat pemesanan tidak diketahui. Petunjuk tentang koleksi dan langkah pemesanan memberi informasi yang dibutuhkan sebelum datang. Ini usulan kasus yang selaras dengan topik prosedur Pasal 21 huruf c.",
+      "solutionSteps": [
+        "Hambatannya muncul sebelum kunjungan karena syarat pemesanan tidak diketahui.",
+        "Petunjuk tentang koleksi dan langkah pemesanan memberi informasi yang dibutuhkan sebelum datang. Ini usulan kasus yang selaras dengan topik prosedur Pasal 21 huruf c."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "uu25-2009-layanan",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ]
+}

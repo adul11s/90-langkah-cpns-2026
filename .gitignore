@@ -1,0 +1,13 @@
+# Data peserta dan ekspor
+data/local/
+exports/
+
+# Docs dan file markdown selain README
+docs/
+*.md
+!README.md
+!migration.md
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+@page cpns-portrait { size: A4 portrait; margin: 12mm; }
+@page cpns-landscape { size: A4 landscape; margin: 12mm; }
+
+@media print {
+  .report-portrait { page: cpns-portrait; }
+  .report-landscape { page: cpns-landscape; }
+  #main:has(.report-portrait, .report-landscape) > h1 { display: none; }
+  .report-portrait table, .report-landscape table { font-size: 9pt; }
+  .report-portrait :is(th, td), .report-landscape :is(th, td) { padding: 2mm 1mm; }
+  .report-signature { break-inside: avoid; padding-top: 14mm; }
+}

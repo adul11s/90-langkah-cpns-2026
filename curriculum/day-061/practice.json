@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-061",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Kebutuhan pemohon",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Di loket, pemohon membawa formulir versi benar tetapi belum tahu bagaimana memantau permohonan. Bantuan mana yang menuntaskan kebutuhan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Berikan daftar syarat untuk mengajukan ulang."
+        },
+        {
+          "id": "B",
+          "text": "Tunjukkan nomor registrasi dan peragakan cara memakainya untuk mengecek status."
+        },
+        {
+          "id": "C",
+          "text": "Beri perkiraan selesai tanpa menerangkan cara melacak status."
+        },
+        {
+          "id": "D",
+          "text": "Beritahu lokasi loket yang menerima pengaduan, lalu akhiri percakapan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pemohon sudah mengajukan berkas. Nomor registrasi dan demonstrasi memberi cara memantau yang dapat dipakai sendiri. Kunci B pada soal ini adalah Tunjukkan nomor registrasi dan peragakan cara memakainya untuk mengecek status.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi kebutuhan setelah pendaftaran.",
+        "Pemohon sudah mengajukan berkas. Nomor registrasi dan demonstrasi memberi cara memantau yang dapat dipakai sendiri. Kunci B pada soal ini adalah Tunjukkan nomor registrasi dan peragakan cara memakainya untuk mengecek status.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Fokus pada kebutuhan setelah berkas diterima."
+      ],
+      "quickMethod": "Pemohon sudah mengajukan berkas. Nomor registrasi dan demonstrasi memberi cara memantau yang dapat dipakai sendiri.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Aset kantor",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Proyektor kantor hendak dipinjam untuk kegiatan dinas. Ada catatan peminjaman dan jadwal yang berpotensi bertabrakan. Apa yang sebaiknya dilakukan petugas aset?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pinjamkan ke unit yang menghubungi paling sering lalu catat jika rusak."
+        },
+        {
+          "id": "B",
+          "text": "Tetapkan peminjam dari perkiraan banyaknya peserta tanpa memeriksa jadwal."
+        },
+        {
+          "id": "C",
+          "text": "Cek jadwal, catat penanggung jawab, dan cocokkan kondisi barang saat kembali."
+        },
+        {
+          "id": "D",
+          "text": "Minta peminjam saling berkabar dan simpan catatan lama."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pertanggungjawaban aset membutuhkan informasi tentang ketersediaan, pemegang barang, dan kondisi barang. Kunci C pada soal ini adalah Cek jadwal, catat penanggung jawab, dan cocokkan kondisi barang saat kembali.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi aset yang dititipkan kepada petugas.",
+        "Pertanggungjawaban aset membutuhkan informasi tentang ketersediaan, pemegang barang, dan kondisi barang. Kunci C pada soal ini adalah Cek jadwal, catat penanggung jawab, dan cocokkan kondisi barang saat kembali.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa yang perlu diketahui jika proyektor terlambat kembali?"
+      ],
+      "quickMethod": "Pertanggungjawaban aset membutuhkan informasi tentang ketersediaan, pemegang barang, dan kondisi barang.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Menguji hasil belajar",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Operator baru selesai mengikuti pelatihan pemeriksaan berkas. Bukti mana paling kuat bahwa kemampuan kerjanya meningkat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ia menyimpan salinan modul yang diberikan pengajar."
+        },
+        {
+          "id": "B",
+          "text": "Ia telah menerima undangan untuk pelatihan lanjutan."
+        },
+        {
+          "id": "C",
+          "text": "Ia telah menandatangani daftar hadir setiap hari."
+        },
+        {
+          "id": "D",
+          "text": "Ia dapat menjelaskan cacat berkas contoh dan memperbaiki hasil verifikasi tanpa arahan."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Demonstrasi kerja menguji keterampilan yang dituju. Daftar hadir hanya menunjukkan partisipasi. Kunci D pada soal ini adalah Ia dapat menjelaskan cacat berkas contoh dan memperbaiki hasil verifikasi tanpa arahan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan keterampilan sasaran pelatihan.",
+        "Demonstrasi kerja menguji keterampilan yang dituju. Daftar hadir hanya menunjukkan partisipasi. Kunci D pada soal ini adalah Ia dapat menjelaskan cacat berkas contoh dan memperbaiki hasil verifikasi tanpa arahan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bedakan kehadiran dan hasil belajar."
+      ],
+      "quickMethod": "Demonstrasi kerja menguji keterampilan yang dituju. Daftar hadir hanya menunjukkan partisipasi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Diskusi yang menghargai",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Seorang anggota menolak usulan karena menganggap staf dari unit kecil kurang berpengalaman. Apa intervensi fasilitator yang paling menunjukkan Harmonis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hentikan komentar tentang asal unit, beri staf kesempatan menjelaskan, dan minta tanggapan pada isi usulan."
+        },
+        {
+          "id": "B",
+          "text": "Ganti staf tersebut dengan wakil dari unit besar."
+        },
+        {
+          "id": "C",
+          "text": "Terima usulan staf agar konflik cepat berakhir."
+        },
+        {
+          "id": "D",
+          "text": "Tutup sesi tanya jawab untuk semua peserta."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Fasilitator menjaga kesempatan bicara dan mengarahkan penilaian ke substansi. Menerima usulan otomatis belum menilai isinya. Kunci A pada soal ini adalah Hentikan komentar tentang asal unit, beri staf kesempatan menjelaskan, dan minta tanggapan pada isi usulan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan perilaku yang merendahkan peserta.",
+        "Fasilitator menjaga kesempatan bicara dan mengarahkan penilaian ke substansi. Menerima usulan otomatis belum menilai isinya. Kunci A pada soal ini adalah Hentikan komentar tentang asal unit, beri staf kesempatan menjelaskan, dan minta tanggapan pada isi usulan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa yang harus dihentikan dan apa yang perlu dipulihkan?"
+      ],
+      "quickMethod": "Fasilitator menjaga kesempatan bicara dan mengarahkan penilaian ke substansi. Menerima usulan otomatis belum menilai isinya.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Menjaga informasi",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Rekan dari unit lain meminta notula utuh. Satu bagian ditetapkan sebagai rahasia jabatan dan izin akses rekan belum ada. Apa langkah yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bacakan bagian rahasia melalui telepon supaya berkas tidak berpindah."
+        },
+        {
+          "id": "B",
+          "text": "Arahkan permintaan bagian rahasia melalui jalur otorisasi dan bagikan bagian umum hanya jika diizinkan."
+        },
+        {
+          "id": "C",
+          "text": "Kirim semua bagian setelah rekan setuju secara lisan untuk menyimpan sendiri."
+        },
+        {
+          "id": "D",
+          "text": "Kirim notula dalam format gambar tanpa judul rapat."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk pengiriman tidak mengubah isi yang dilindungi. Verifikasi kewenangan sebelum mengungkapkan bagian rahasia. Kunci B pada soal ini adalah Arahkan permintaan bagian rahasia melalui jalur otorisasi dan bagikan bagian umum hanya jika diizinkan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan bagian umum dan rahasia.",
+        "Bentuk pengiriman tidak mengubah isi yang dilindungi. Verifikasi kewenangan sebelum mengungkapkan bagian rahasia. Kunci B pada soal ini adalah Arahkan permintaan bagian rahasia melalui jalur otorisasi dan bagikan bagian umum hanya jika diizinkan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apakah mengubah cara mengirim mengubah status informasinya?"
+      ],
+      "quickMethod": "Bentuk pengiriman tidak mengubah isi yang dilindungi. Verifikasi kewenangan sebelum mengungkapkan bagian rahasia.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Antisipasi perubahan",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Sistem antrean akan berhenti sementara ketika server dipindahkan. Apa tindakan yang memberi bukti Adaptif sebelum gangguan terjadi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cetak laporan antrean tahun lalu sebagai arsip."
+        },
+        {
+          "id": "B",
+          "text": "Rekap keluhan pemohon sebelumnya tanpa meninjau proses antrean."
+        },
+        {
+          "id": "C",
+          "text": "Uji alur cadangan yang diizinkan dan siapkan cara menyinkronkan antrean saat sistem pulih."
+        },
+        {
+          "id": "D",
+          "text": "Susun daftar pegawai yang hadir pada hari pemindahan."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Uji alur cadangan mengantisipasi perubahan kondisi dan menjaga pekerjaan dapat disesuaikan ketika server berhenti. Kunci C pada soal ini adalah Uji alur cadangan yang diizinkan dan siapkan cara menyinkronkan antrean saat sistem pulih.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan proses yang paling terdampak.",
+        "Uji alur cadangan mengantisipasi perubahan kondisi dan menjaga pekerjaan dapat disesuaikan ketika server berhenti. Kunci C pada soal ini adalah Uji alur cadangan yang diizinkan dan siapkan cara menyinkronkan antrean saat sistem pulih.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa yang akan dijalankan ketika sistem berhenti?"
+      ],
+      "quickMethod": "Uji alur cadangan mengantisipasi perubahan kondisi dan menjaga pekerjaan dapat disesuaikan ketika server berhenti.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Kontribusi lintas unit",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Peta layanan membutuhkan lokasi dari unit wilayah dan jadwal dari unit operasional. Apa bukti terbaik bahwa keduanya berkolaborasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unit operasional menerbitkan jadwal sendiri dalam format yang biasa dipakai."
+        },
+        {
+          "id": "B",
+          "text": "Kedua unit memakai ruang rapat yang sama sepanjang pekan."
+        },
+        {
+          "id": "C",
+          "text": "Unit wilayah mengirim lokasi ke semua unit tanpa meminta validasi jadwal."
+        },
+        {
+          "id": "D",
+          "text": "Kedua unit menyepakati format kontribusi dan memeriksa peta gabungan sebelum terbit."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kedua jenis keahlian dipadukan dan kedua unit memeriksa keluaran yang sama. Kehadiran bersama belum menunjukkan penggabungan kontribusi. Kunci D pada soal ini adalah Kedua unit menyepakati format kontribusi dan memeriksa peta gabungan sebelum terbit.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi bagian peta yang memerlukan tiap unit.",
+        "Kedua jenis keahlian dipadukan dan kedua unit memeriksa keluaran yang sama. Kehadiran bersama belum menunjukkan penggabungan kontribusi. Kunci D pada soal ini adalah Kedua unit menyepakati format kontribusi dan memeriksa peta gabungan sebelum terbit.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari kontribusi, koordinasi, dan hasil bersama."
+      ],
+      "quickMethod": "Kedua jenis keahlian dipadukan dan kedua unit memeriksa keluaran yang sama. Kehadiran bersama belum menunjukkan penggabungan kontribusi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Pelaksana kebijakan",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Sebuah petunjuk pelaksanaan yang sah menetapkan urutan verifikasi permohonan. Saat petugas menerjemahkan petunjuk itu menjadi daftar kerja dan menjalankannya, fungsi apa yang paling langsung terlihat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pelaksana kebijakan publik."
+        },
+        {
+          "id": "B",
+          "text": "Pengangkat Pegawai ASN."
+        },
+        {
+          "id": "C",
+          "text": "Perekat dan pemersatu bangsa."
+        },
+        {
+          "id": "D",
+          "text": "Pembentuk undang-undang."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pasal 10 huruf a memuat fungsi pelaksana kebijakan publik. Fokus soal adalah membuat ketentuan operasional dalam pekerjaan sehari-hari. Kunci A pada soal ini adalah Pelaksana kebijakan publik.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari kata kerja yang menjadi fokus, yaitu menjalankan petunjuk.",
+        "Pasal 10 huruf a memuat fungsi pelaksana kebijakan publik. Fokus soal adalah membuat ketentuan operasional dalam pekerjaan sehari-hari. Kunci A pada soal ini adalah Pelaksana kebijakan publik.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa yang sudah diputuskan sebelum petugas bekerja?"
+      ],
+      "quickMethod": "Pasal 10 huruf a memuat fungsi pelaksana kebijakan publik. Fokus soal adalah membuat ketentuan operasional dalam pekerjaan sehari-hari.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Siapa Pegawai ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Seorang PPPK baru bertanya apakah ia perlu belajar BerAKHLAK walaupun kontraknya berjangka. Penjelasan mana paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PPPK menerapkan nilai dasar hanya setelah menjadi PNS."
+        },
+        {
+          "id": "B",
+          "text": "PPPK termasuk Pegawai ASN sehingga nilai dasar ASN juga berlaku baginya."
+        },
+        {
+          "id": "C",
+          "text": "PPPK menerapkan BerAKHLAK hanya saat bertugas di loket."
+        },
+        {
+          "id": "D",
+          "text": "PPPK memenuhi nilai dasar cukup dengan menandatangani kontrak."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 5 memasukkan PPPK dan PNS sebagai Pegawai ASN. Pasal 3 ayat (2) menyasar Pegawai ASN. Kunci B pada soal ini adalah PPPK termasuk Pegawai ASN sehingga nilai dasar ASN juga berlaku baginya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Periksa jenis pegawai menurut Pasal 5.",
+        "Pasal 5 memasukkan PPPK dan PNS sebagai Pegawai ASN. Pasal 3 ayat (2) menyasar Pegawai ASN. Kunci B pada soal ini adalah PPPK termasuk Pegawai ASN sehingga nilai dasar ASN juga berlaku baginya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bedakan jenis pengangkatan dari cakupan nilai."
+      ],
+      "quickMethod": "Pasal 5 memasukkan PPPK dan PNS sebagai Pegawai ASN. Pasal 3 ayat (2) menyasar Pegawai ASN.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-GUIDED-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Penggunaan kewenangan",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Petugas diminta mempercepat pemeriksaan berkas milik kerabat dengan memakai akses petugas utama. Langkah mana paling menjaga Akuntabel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proses sendiri selama tidak menerima imbalan."
+        },
+        {
+          "id": "B",
+          "text": "Minta kerabat menghubungi petugas utama melalui telepon pribadi."
+        },
+        {
+          "id": "C",
+          "text": "Gunakan alur biasa, sampaikan adanya hubungan pribadi, dan ikuti penugasan pemeriksa yang berwenang."
+        },
+        {
+          "id": "D",
+          "text": "Masukkan berkas dahulu dan tambahkan catatan alasan sesudah disetujui."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pelayanan setara dan pemeriksaan oleh pihak berwenang menghindari pemakaian akses jabatan untuk keuntungan kerabat. Kunci C pada soal ini adalah Gunakan alur biasa, sampaikan adanya hubungan pribadi, dan ikuti penugasan pemeriksa yang berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi konflik antara kepentingan pribadi dan akses jabatan.",
+        "Pelayanan setara dan pemeriksaan oleh pihak berwenang menghindari pemakaian akses jabatan untuk keuntungan kerabat. Kunci C pada soal ini adalah Gunakan alur biasa, sampaikan adanya hubungan pribadi, dan ikuti penugasan pemeriksa yang berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Periksa siapa yang boleh memakai akses dan untuk tujuan apa."
+      ],
+      "quickMethod": "Pelayanan setara dan pemeriksaan oleh pihak berwenang menghindari pemakaian akses jabatan untuk keuntungan kerabat.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Mengukur perbaikan layanan",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Panduan baru dibuat agar warga lebih jarang salah memilih jenis permohonan. Data mana paling langsung menguji tujuan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah poster panduan yang berhasil dicetak."
+        },
+        {
+          "id": "B",
+          "text": "Jumlah pegawai yang menerima berkas panduan."
+        },
+        {
+          "id": "C",
+          "text": "Durasi rapat yang membahas tata letak panduan."
+        },
+        {
+          "id": "D",
+          "text": "Proporsi permohonan salah jenis sebelum dan sesudah panduan pada kelompok pembanding yang sebanding."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Indikator yang relevan adalah frekuensi salah memilih. Jumlah cetak atau penerima mengukur distribusi, belum menunjukkan perubahan kesalahan. Kunci D pada soal ini adalah Proporsi permohonan salah jenis sebelum dan sesudah panduan pada kelompok pembanding yang sebanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Terjemahkan tujuan menjadi kesalahan yang dapat dihitung.",
+        "Indikator yang relevan adalah frekuensi salah memilih. Jumlah cetak atau penerima mengukur distribusi, belum menunjukkan perubahan kesalahan. Kunci D pada soal ini adalah Proporsi permohonan salah jenis sebelum dan sesudah panduan pada kelompok pembanding yang sebanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Indikator yang relevan adalah frekuensi salah memilih. Jumlah cetak atau penerima mengukur distribusi, belum menunjukkan perubahan kesalahan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Koreksi di bawah tekanan",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Kepala tim meminta angka capaian dibulatkan ke atas tanpa dasar supaya target terlihat tercapai. Nota masih berupa rancangan. Apa tanggapan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunjukkan angka dari sumbernya, dokumentasikan selisih, dan ajukan koreksi melalui pihak berwenang."
+        },
+        {
+          "id": "B",
+          "text": "Kosongkan angka capaian dan ajukan nota tanpa penjelasan."
+        },
+        {
+          "id": "C",
+          "text": "Pertahankan angka perintah dan simpan data asli di arsip pribadi."
+        },
+        {
+          "id": "D",
+          "text": "Terbitkan data sumber kepada publik agar kepala tim menarik permintaan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pilihan tepat menjaga kejujuran dan jalur koreksi. Menerbitkan data sumber sendiri menambah risiko kewenangan dan pengungkapan informasi. Kunci A pada soal ini adalah Tunjukkan angka dari sumbernya, dokumentasikan selisih, dan ajukan koreksi melalui pihak berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Periksa dasar angka yang diminta.",
+        "Pilihan tepat menjaga kejujuran dan jalur koreksi. Menerbitkan data sumber sendiri menambah risiko kewenangan dan pengungkapan informasi. Kunci A pada soal ini adalah Tunjukkan angka dari sumbernya, dokumentasikan selisih, dan ajukan koreksi melalui pihak berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pilihan tepat menjaga kejujuran dan jalur koreksi. Menerbitkan data sumber sendiri menambah risiko kewenangan dan pengungkapan informasi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Pemilihan bukti loyalitas",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Ringkasan kegiatan sudah disetujui untuk publikasi, sedangkan lampiran analisis tertentu berstatus rahasia jabatan. Perilaku mana paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunda ringkasan publikasi selama masih ada lampiran yang tidak terbuka."
+        },
+        {
+          "id": "B",
+          "text": "Terbitkan ringkasan yang disetujui dan batasi lampiran kepada penerima berwenang."
+        },
+        {
+          "id": "C",
+          "text": "Kirim keduanya agar masyarakat menerima konteks yang sama."
+        },
+        {
+          "id": "D",
+          "text": "Izinkan relawan membaca lampiran asalkan tidak mengambil salinannya."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Izin harus dibaca per bagian dan per penerima. Membaca langsung tetap membuka isi lampiran kepada relawan. Kunci B pada soal ini adalah Terbitkan ringkasan yang disetujui dan batasi lampiran kepada penerima berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan izin ringkasan dan lampiran secara terpisah.",
+        "Izin harus dibaca per bagian dan per penerima. Membaca langsung tetap membuka isi lampiran kepada relawan. Kunci B pada soal ini adalah Terbitkan ringkasan yang disetujui dan batasi lampiran kepada penerima berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Izin harus dibaca per bagian dan per penerima. Membaca langsung tetap membuka isi lampiran kepada relawan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Standar mutu teknis",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Draf telaah mengutip tarif lama. Penelaah mengecek versi regulasi yang berlaku dan menulis ulang analisis pada bagian yang terdampak. Apa bukti terkuat untuk Kompeten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penelaah hadir di kantor lebih pagi daripada rekan lain."
+        },
+        {
+          "id": "B",
+          "text": "Penelaah memindahkan draf ke folder tim dengan nama baru."
+        },
+        {
+          "id": "C",
+          "text": "Penelaah menggunakan rujukan yang sesuai untuk memperbaiki substansi analisis."
+        },
+        {
+          "id": "D",
+          "text": "Penelaah menutup pertemuan tanpa memperpanjang diskusi."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pemilihan rujukan dan penerapannya pada analisis menunjukkan mutu kerja teknis. Nama berkas atau jam datang belum membuktikan perbaikan analisis. Kunci C pada soal ini adalah Penelaah menggunakan rujukan yang sesuai untuk memperbaiki substansi analisis.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi masalah mutu pada draf.",
+        "Pemilihan rujukan dan penerapannya pada analisis menunjukkan mutu kerja teknis. Nama berkas atau jam datang belum membuktikan perbaikan analisis. Kunci C pada soal ini adalah Penelaah menggunakan rujukan yang sesuai untuk memperbaiki substansi analisis.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pemilihan rujukan dan penerapannya pada analisis menunjukkan mutu kerja teknis. Nama berkas atau jam datang belum membuktikan perbaikan analisis.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Respons terhadap gangguan",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Banyak operator sekolah kehilangan koneksi pada pertengahan unggah. Perubahan apa yang menunjukkan Adaptif sekaligus menjaga ketertelusuran?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terima unggahan melalui akun pribadi dan gabungkan berdasarkan nama file."
+        },
+        {
+          "id": "B",
+          "text": "Tunda semua pekerjaan hingga koneksi setiap sekolah stabil."
+        },
+        {
+          "id": "C",
+          "text": "Buka beberapa kanal baru tanpa mekanisme mencatat kiriman ganda."
+        },
+        {
+          "id": "D",
+          "text": "Uji pengiriman bertahap yang diizinkan memakai nomor registrasi yang sama dan cek duplikasi saat digabung."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Penyesuaian cara kirim merespons gangguan koneksi. Nomor tetap dan pemeriksaan duplikasi menjaga jejak permohonan. Kunci D pada soal ini adalah Uji pengiriman bertahap yang diizinkan memakai nomor registrasi yang sama dan cek duplikasi saat digabung.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan titik gangguan dalam proses lama.",
+        "Penyesuaian cara kirim merespons gangguan koneksi. Nomor tetap dan pemeriksaan duplikasi menjaga jejak permohonan. Kunci D pada soal ini adalah Uji pengiriman bertahap yang diizinkan memakai nomor registrasi yang sama dan cek duplikasi saat digabung.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Penyesuaian cara kirim merespons gangguan koneksi. Nomor tetap dan pemeriksaan duplikasi menjaga jejak permohonan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Beda kontribusi dan konsultasi",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Sebuah tim ingin mengubah konsultasi antarseksi menjadi kerja bersama yang menghasilkan satu pedoman. Langkah mana mengisi kekurangan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetapkan bagian yang dikerjakan setiap seksi, cara menyelesaikan perbedaan, dan waktu memeriksa versi gabungan."
+        },
+        {
+          "id": "B",
+          "text": "Perpanjang sesi dengar pendapat tanpa menunjuk penyusun pedoman."
+        },
+        {
+          "id": "C",
+          "text": "Minta semua seksi mengirim tanggapan, lalu arsipkan secara terpisah."
+        },
+        {
+          "id": "D",
+          "text": "Hadapkan setiap seksi pada format pedoman yang sudah final."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Peran, cara memutuskan perbedaan, dan pemeriksaan versi gabungan membuat masukan terhubung dengan keluaran. Kunci A pada soal ini adalah Tetapkan bagian yang dikerjakan setiap seksi, cara menyelesaikan perbedaan, dan waktu memeriksa versi gabungan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari celah antara mendengar dan menghasilkan.",
+        "Peran, cara memutuskan perbedaan, dan pemeriksaan versi gabungan membuat masukan terhubung dengan keluaran. Kunci A pada soal ini adalah Tetapkan bagian yang dikerjakan setiap seksi, cara menyelesaikan perbedaan, dan waktu memeriksa versi gabungan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Peran, cara memutuskan perbedaan, dan pemeriksaan versi gabungan membuat masukan terhubung dengan keluaran.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Menilai perilaku tanpa menebak niat",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Pengamat menulis “Yudi toleran.” Catatan pengganti mana yang paling berguna untuk menilai Harmonis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yudi sepertinya tidak keberatan dengan keputusan rapat."
+        },
+        {
+          "id": "B",
+          "text": "Yudi memberi giliran kepada anggota yang disela dan mengajak tim menilai isi usulannya dengan kriteria yang sama."
+        },
+        {
+          "id": "C",
+          "text": "Yudi berasal dari wilayah yang dianggap ramah."
+        },
+        {
+          "id": "D",
+          "text": "Yudi memiliki banyak undangan rapat di kalendernya."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Giliran bicara dan kriteria yang sama merupakan tindakan yang dapat diamati. Perkiraan perasaan atau asal wilayah tidak memberi bukti perilaku. Kunci B pada soal ini adalah Yudi memberi giliran kepada anggota yang disela dan mengajak tim menilai isi usulannya dengan kriteria yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Buang dugaan tentang sifat atau niat pribadi.",
+        "Giliran bicara dan kriteria yang sama merupakan tindakan yang dapat diamati. Perkiraan perasaan atau asal wilayah tidak memberi bukti perilaku. Kunci B pada soal ini adalah Yudi memberi giliran kepada anggota yang disela dan mengajak tim menilai isi usulannya dengan kriteria yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Giliran bicara dan kriteria yang sama merupakan tindakan yang dapat diamati. Perkiraan perasaan atau asal wilayah tidak memberi bukti perilaku.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Memakai sumber hukum",
+      "competencyId": "skb-asn",
+      "difficulty": 3,
+      "question": "Manajer ingin menemukan dasar hukum daftar tujuh nilai dan penjabaran perilakunya dalam satu UU. Bagian mana yang harus dibuka?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 5 untuk daftar nilai dan Pasal 8 untuk penjabaran."
+        },
+        {
+          "id": "B",
+          "text": "Pasal 10 untuk daftar nilai dan Pasal 12 untuk penjabaran."
+        },
+        {
+          "id": "C",
+          "text": "Pasal 3 ayat (2) untuk daftar nilai dan Pasal 4 ayat (2) untuk penjabaran."
+        },
+        {
+          "id": "D",
+          "text": "Pasal 3 ayat (1) untuk daftar nilai dan Pasal 5 untuk penjabaran."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 3 ayat (2) memuat tujuh nilai, sedangkan Pasal 4 ayat (2) menunjukkan perilaku yang menguraikan setiap nilai. Kunci C pada soal ini adalah Pasal 3 ayat (2) untuk daftar nilai dan Pasal 4 ayat (2) untuk penjabaran.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan dua jenis informasi yang dicari.",
+        "Pasal 3 ayat (2) memuat tujuh nilai, sedangkan Pasal 4 ayat (2) menunjukkan perilaku yang menguraikan setiap nilai. Kunci C pada soal ini adalah Pasal 3 ayat (2) untuk daftar nilai dan Pasal 4 ayat (2) untuk penjabaran.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pasal 3 ayat (2) memuat tujuh nilai, sedangkan Pasal 4 ayat (2) menunjukkan perilaku yang menguraikan setiap nilai.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Netralitas dalam layanan",
+      "competencyId": "skb-asn",
+      "difficulty": 3,
+      "question": "Tokoh partai meminta petugas mengurutkan ulang bantuan berdasarkan daftar simpatisan. Petugas sudah punya kriteria resmi penerima. Apa keputusan yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sesuaikan urutan untuk sebagian kecil calon penerima sebagai kompromi."
+        },
+        {
+          "id": "B",
+          "text": "Tanyakan apakah ada partai lain yang ingin mengusulkan daftar sendiri."
+        },
+        {
+          "id": "C",
+          "text": "Hentikan seluruh layanan sampai tokoh tersebut mengirim permintaan tertulis."
+        },
+        {
+          "id": "D",
+          "text": "Pertahankan urutan berdasarkan kriteria resmi dan teruskan tekanan melalui jalur yang berwenang."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 9 ayat (2) mendasari kebebasan dari pengaruh dan intervensi politik. Kriteria resmi harus tetap mengendalikan layanan. Kunci D pada soal ini adalah Pertahankan urutan berdasarkan kriteria resmi dan teruskan tekanan melalui jalur yang berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Periksa dari mana kriteria pengurutan memperoleh kewenangan.",
+        "Pasal 9 ayat (2) mendasari kebebasan dari pengaruh dan intervensi politik. Kriteria resmi harus tetap mengendalikan layanan. Kunci D pada soal ini adalah Pertahankan urutan berdasarkan kriteria resmi dan teruskan tekanan melalui jalur yang berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pasal 9 ayat (2) mendasari kebebasan dari pengaruh dan intervensi politik. Kriteria resmi harus tetap mengendalikan layanan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-INDEPENDENT-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Perekat dan pemersatu bangsa",
+      "competencyId": "skb-asn",
+      "difficulty": 3,
+      "question": "Dua kelompok warga berselisih karena salah paham isi pengumuman pemerintah. Petugas mempertemukan keduanya dan memastikan kedua kelompok memahami informasinya. Jika fokusnya meredakan perpecahan, fungsi mana paling relevan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perekat dan pemersatu bangsa."
+        },
+        {
+          "id": "B",
+          "text": "Pengangkat Pegawai ASN."
+        },
+        {
+          "id": "C",
+          "text": "Pengawas kode etik profesi di setiap instansi."
+        },
+        {
+          "id": "D",
+          "text": "Pemberi penjelasan teknis kepada atasan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Dalam Pasal 10, fungsi perekat dan pemersatu bangsa paling sesuai dengan fokus mengurangi perpecahan antarwarga. Kunci A pada soal ini adalah Perekat dan pemersatu bangsa.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan metode berupa penjelasan dari tujuan meredakan perpecahan.",
+        "Dalam Pasal 10, fungsi perekat dan pemersatu bangsa paling sesuai dengan fokus mengurangi perpecahan antarwarga. Kunci A pada soal ini adalah Perekat dan pemersatu bangsa.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Dalam Pasal 10, fungsi perekat dan pemersatu bangsa paling sesuai dengan fokus mengurangi perpecahan antarwarga.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Cakupan Pegawai ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 2,
+      "question": "Editor menulis bahwa PNS dan PPPK selalu diangkat secara tetap. Koreksi substantif apa yang perlu dibuat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PNS dan PPPK sama-sama diangkat untuk jangka waktu tertentu."
+        },
+        {
+          "id": "B",
+          "text": "PNS diangkat secara tetap, sedangkan PPPK diangkat berdasarkan perjanjian kerja untuk jangka waktu tertentu."
+        },
+        {
+          "id": "C",
+          "text": "PPPK diangkat tetap, sedangkan PNS bekerja berdasarkan perjanjian berjangka."
+        },
+        {
+          "id": "D",
+          "text": "PNS dan PPPK dibedakan menurut apakah instansinya di pusat atau daerah."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 1 angka 3–4 membedakan dasar pengangkatan PNS dan PPPK. Keduanya tetap termasuk Pegawai ASN. Kunci B pada soal ini adalah PNS diangkat secara tetap, sedangkan PPPK diangkat berdasarkan perjanjian kerja untuk jangka waktu tertentu.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan kata yang dipersoalkan, yaitu tetap.",
+        "Pasal 1 angka 3–4 membedakan dasar pengangkatan PNS dan PPPK. Keduanya tetap termasuk Pegawai ASN. Kunci B pada soal ini adalah PNS diangkat secara tetap, sedangkan PPPK diangkat berdasarkan perjanjian kerja untuk jangka waktu tertentu.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pasal 1 angka 3–4 membedakan dasar pengangkatan PNS dan PPPK. Keduanya tetap termasuk Pegawai ASN.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Tujuan kode etik",
+      "competencyId": "skb-asn",
+      "difficulty": 2,
+      "question": "Dalam orientasi pegawai, fasilitator diminta menjelaskan tujuan kode etik dan kode perilaku menurut Pasal 4 ayat (1). Isi mana sesuai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membentuk susunan instansi pusat dan daerah."
+        },
+        {
+          "id": "B",
+          "text": "Menentukan lama perjanjian kerja PPPK dan gaji setiap jabatan."
+        },
+        {
+          "id": "C",
+          "text": "Menjaga martabat dan kehormatan ASN serta kepentingan bangsa dan negara."
+        },
+        {
+          "id": "D",
+          "text": "Mengatur mekanisme promosi dan rotasi setiap pegawai."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 4 ayat (1) mengaitkan kode etik dan perilaku dengan martabat dan kehormatan ASN serta kepentingan bangsa dan negara. Kunci C pada soal ini adalah Menjaga martabat dan kehormatan ASN serta kepentingan bangsa dan negara.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Batasi pencarian pada tujuan, bukan isi setiap nilai.",
+        "Pasal 4 ayat (1) mengaitkan kode etik dan perilaku dengan martabat dan kehormatan ASN serta kepentingan bangsa dan negara. Kunci C pada soal ini adalah Menjaga martabat dan kehormatan ASN serta kepentingan bangsa dan negara.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pasal 4 ayat (1) mengaitkan kode etik dan perilaku dengan martabat dan kehormatan ASN serta kepentingan bangsa dan negara.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Jalan keluar yang legal",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Permohonan terhenti karena pemohon dari pulau kecil tidak punya dokumen dalam format awal. Prosedur mengizinkan dokumen pengganti yang setara. Respons mana paling berorientasi pelayanan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tolak karena dokumen pengganti jarang dipakai loket."
+        },
+        {
+          "id": "B",
+          "text": "Setujui tanpa verifikasi untuk menghemat ongkos pemohon."
+        },
+        {
+          "id": "C",
+          "text": "Sarankan pemohon menunggu petugas lain yang pernah menangani kasus serupa."
+        },
+        {
+          "id": "D",
+          "text": "Jelaskan pilihan dokumen pengganti yang sah dan bantu pemohon memeriksa apakah dokumennya memenuhi syarat."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pilihan sah memberi jalan keluar konkret dan tetap menjaga verifikasi. Frekuensi penggunaan tidak menghapus pilihan yang diizinkan. Kunci D pada soal ini adalah Jelaskan pilihan dokumen pengganti yang sah dan bantu pemohon memeriksa apakah dokumennya memenuhi syarat.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari kelonggaran yang memang tersedia dalam prosedur.",
+        "Pilihan sah memberi jalan keluar konkret dan tetap menjaga verifikasi. Frekuensi penggunaan tidak menghapus pilihan yang diizinkan. Kunci D pada soal ini adalah Jelaskan pilihan dokumen pengganti yang sah dan bantu pemohon memeriksa apakah dokumennya memenuhi syarat.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pilihan sah memberi jalan keluar konkret dan tetap menjaga verifikasi. Frekuensi penggunaan tidak menghapus pilihan yang diizinkan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Wewenang yang didelegasikan",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Staf bisa melihat data dasar pemohon. Hanya verifikator yang boleh mengubah status, tetapi verifikator sedang rapat dan pemohon mendesak. Apa langkah yang paling Akuntabel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catat kebutuhan mendesak dan teruskan ke verifikator atau pengganti yang ditunjuk."
+        },
+        {
+          "id": "B",
+          "text": "Nyatakan berkas sudah sah agar pemohon tidak menunggu tanpa kabar."
+        },
+        {
+          "id": "C",
+          "text": "Minta pemohon mendesak verifikator lewat nomor pribadinya."
+        },
+        {
+          "id": "D",
+          "text": "Ubah status memakai akun verifikator yang tertinggal terbuka."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kebutuhan mendesak dapat diteruskan dengan jejak yang jelas. Hak melihat data tidak memberi kewenangan mengubah status. Kunci A pada soal ini adalah Catat kebutuhan mendesak dan teruskan ke verifikator atau pengganti yang ditunjuk.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan akses baca dari otorisasi perubahan.",
+        "Kebutuhan mendesak dapat diteruskan dengan jejak yang jelas. Hak melihat data tidak memberi kewenangan mengubah status. Kunci A pada soal ini adalah Catat kebutuhan mendesak dan teruskan ke verifikator atau pengganti yang ditunjuk.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Kebutuhan mendesak dapat diteruskan dengan jejak yang jelas. Hak melihat data tidak memberi kewenangan mengubah status.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Mutu umpan balik",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Pemeriksa magang terus melewatkan syarat yang sama. Umpan balik apa yang paling memungkinkan ia memperbaiki kemampuan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beri nilai akhir dan simpan detail kesalahan untuk pengawas."
+        },
+        {
+          "id": "B",
+          "text": "Tunjukkan letak syarat pada sumber, minta ia memeriksa berkas lain, lalu tinjau alasan pemeriksaannya."
+        },
+        {
+          "id": "C",
+          "text": "Kirim salinan peraturan tanpa menunjuk kesalahan yang terulang."
+        },
+        {
+          "id": "D",
+          "text": "Perbaiki seluruh berkasnya sendiri agar hasil cepat rapi."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Umpan balik yang spesifik diikuti kesempatan menerapkan dan mengecek pemahaman membangun Kompeten. Kunci B pada soal ini adalah Tunjukkan letak syarat pada sumber, minta ia memeriksa berkas lain, lalu tinjau alasan pemeriksaannya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi pola kesalahan yang harus berubah.",
+        "Umpan balik yang spesifik diikuti kesempatan menerapkan dan mengecek pemahaman membangun Kompeten. Kunci B pada soal ini adalah Tunjukkan letak syarat pada sumber, minta ia memeriksa berkas lain, lalu tinjau alasan pemeriksaannya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Umpan balik yang spesifik diikuti kesempatan menerapkan dan mengecek pemahaman membangun Kompeten.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Akomodasi diskusi",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Rapat daring diikuti staf yang kesulitan mengikuti pembicaraan cepat. Usulannya relevan tetapi berkali-kali terlewat. Tindakan mana menunjukkan Harmonis dalam interaksi tim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunda seluruh pembahasan usulan sampai ia bisa hadir secara fisik."
+        },
+        {
+          "id": "B",
+          "text": "Minta rekan senior mengirim usulan atas namanya tanpa berdiskusi."
+        },
+        {
+          "id": "C",
+          "text": "Buka masukan tertulis, bacakan inti usulan dengan persetujuannya, dan beri waktu tanggapan yang setara."
+        },
+        {
+          "id": "D",
+          "text": "Utamakan tanggapan lisan agar semua orang memakai cara yang sama."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kanal tertulis membantu partisipasi tanpa mengambil alih suara staf. Ukuran yang dipakai untuk menanggapi usulannya tetap setara. Kunci C pada soal ini adalah Buka masukan tertulis, bacakan inti usulan dengan persetujuannya, dan beri waktu tanggapan yang setara.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan hambatan untuk ikut menyampaikan pendapat.",
+        "Kanal tertulis membantu partisipasi tanpa mengambil alih suara staf. Ukuran yang dipakai untuk menanggapi usulannya tetap setara. Kunci C pada soal ini adalah Buka masukan tertulis, bacakan inti usulan dengan persetujuannya, dan beri waktu tanggapan yang setara.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Kanal tertulis membantu partisipasi tanpa mengambil alih suara staf. Ukuran yang dipakai untuk menanggapi usulannya tetap setara.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Kepentingan institusi dan kritik",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Pegawai menemukan ketidaksesuaian yang dapat merugikan program. Rekan menyarankan menutup kasus untuk menjaga nama baik. Respons mana mencerminkan Loyal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tahan semua informasi hingga masalah diketahui pihak luar."
+        },
+        {
+          "id": "B",
+          "text": "Hapus temuan dari catatan dan sampaikan secara lisan ke satu rekan."
+        },
+        {
+          "id": "C",
+          "text": "Sebarkan data lengkap di grup umum agar respons lebih cepat."
+        },
+        {
+          "id": "D",
+          "text": "Laporkan fakta lewat jalur resmi yang berwenang sambil menjaga informasi berstatus rahasia."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Menjaga kepentingan institusi mencakup memberi jalur untuk memperbaiki masalah. Informasi rahasia tetap perlu dibatasi. Kunci D pada soal ini adalah Laporkan fakta lewat jalur resmi yang berwenang sambil menjaga informasi berstatus rahasia.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan melindungi kepentingan organisasi dari menyembunyikan temuan.",
+        "Menjaga kepentingan institusi mencakup memberi jalur untuk memperbaiki masalah. Informasi rahasia tetap perlu dibatasi. Kunci D pada soal ini adalah Laporkan fakta lewat jalur resmi yang berwenang sambil menjaga informasi berstatus rahasia.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Menjaga kepentingan institusi mencakup memberi jalur untuk memperbaiki masalah. Informasi rahasia tetap perlu dibatasi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Pemilihan uji coba",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Sistem baru menawarkan fitur pengelompokan otomatis. Tim belum tahu apakah fitur itu salah memasukkan permohonan luar biasa. Apa bukti Adaptif yang paling kuat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uji sampel termasuk kasus luar biasa, ukur salah kelompok, lalu sesuaikan aturan sebelum perluasan."
+        },
+        {
+          "id": "B",
+          "text": "Aktifkan fitur untuk seluruh permohonan karena pengelompokan otomatis lebih baru."
+        },
+        {
+          "id": "C",
+          "text": "Matikan fitur permanen berdasarkan satu keluhan sebelum pemeriksaan."
+        },
+        {
+          "id": "D",
+          "text": "Nyatakan uji berhasil setelah tim melihat fitur aktif di layar."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Uji terarah memberi dasar penyesuaian. Kasus luar biasa harus masuk sampel karena di situlah risiko yang ditanyakan. Kunci A pada soal ini adalah Uji sampel termasuk kasus luar biasa, ukur salah kelompok, lalu sesuaikan aturan sebelum perluasan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan kegagalan yang ingin dideteksi.",
+        "Uji terarah memberi dasar penyesuaian. Kasus luar biasa harus masuk sampel karena di situlah risiko yang ditanyakan. Kunci A pada soal ini adalah Uji sampel termasuk kasus luar biasa, ukur salah kelompok, lalu sesuaikan aturan sebelum perluasan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Uji terarah memberi dasar penyesuaian. Kasus luar biasa harus masuk sampel karena di situlah risiko yang ditanyakan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Perselisihan data antarunit",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Dua unit menyepakati tujuan laporan tetapi berbeda definisi “sekolah aktif”. Apa langkah Kolaboratif yang langsung menyelesaikan hambatan kerja bersama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlahkan dua daftar agar kontribusi kedua unit masuk sepenuhnya."
+        },
+        {
+          "id": "B",
+          "text": "Sepakati satu definisi untuk laporan, uji kedua daftar dengan definisi itu, dan catat pengecualian bersama."
+        },
+        {
+          "id": "C",
+          "text": "Pakai angka dari unit yang lebih senior tanpa membahas definisi."
+        },
+        {
+          "id": "D",
+          "text": "Publikasikan dua angka pada halaman berbeda tanpa menerangkan perbedaan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Definisi bersama memungkinkan kontribusi data dibandingkan dan disatukan. Menjumlahkan daftar yang memakai kriteria berbeda dapat menghasilkan angka menyesatkan. Kunci B pada soal ini adalah Sepakati satu definisi untuk laporan, uji kedua daftar dengan definisi itu, dan catat pengecualian bersama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan sumber konflik pada definisi pengukuran.",
+        "Definisi bersama memungkinkan kontribusi data dibandingkan dan disatukan. Menjumlahkan daftar yang memakai kriteria berbeda dapat menghasilkan angka menyesatkan. Kunci B pada soal ini adalah Sepakati satu definisi untuk laporan, uji kedua daftar dengan definisi itu, dan catat pengecualian bersama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Definisi bersama memungkinkan kontribusi data dibandingkan dan disatukan. Menjumlahkan daftar yang memakai kriteria berbeda dapat menghasilkan angka menyesatkan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Fungsi dan nilai dalam satu tindakan",
+      "competencyId": "skb-asn",
+      "difficulty": 4,
+      "question": "Petugas memperbaiki cara menjelaskan mekanisme pengaduan setelah melihat warga sering salah kanal. Pasangan fungsi dan nilai apa yang paling langsung sesuai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pelaksana kebijakan publik dan Loyal."
+        },
+        {
+          "id": "B",
+          "text": "Perekat dan pemersatu bangsa dan Harmonis."
+        },
+        {
+          "id": "C",
+          "text": "Pelayan publik dan Berorientasi Pelayanan."
+        },
+        {
+          "id": "D",
+          "text": "Pelayan publik dan Kolaboratif."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pemberian bantuan pengaduan menjalankan fungsi pelayan publik. Penyesuaian penjelasan terhadap kesulitan warga menunjukkan fokus pada kebutuhan pengguna. Kunci C pada soal ini adalah Pelayan publik dan Berorientasi Pelayanan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan untuk apa aktivitas dilakukan.",
+        "Pemberian bantuan pengaduan menjalankan fungsi pelayan publik. Penyesuaian penjelasan terhadap kesulitan warga menunjukkan fokus pada kebutuhan pengguna. Kunci C pada soal ini adalah Pelayan publik dan Berorientasi Pelayanan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pemberian bantuan pengaduan menjalankan fungsi pelayan publik. Penyesuaian penjelasan terhadap kesulitan warga menunjukkan fokus pada kebutuhan pengguna.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Validasi klaim perilaku",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Laporan menyatakan “tim sudah Kolaboratif” dengan lampiran daftar hadir tiga unit. Bukti tambahan mana yang paling kuat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penilaian bahwa suasana rapat menyenangkan."
+        },
+        {
+          "id": "B",
+          "text": "Foto semua peserta mengenakan seragam yang sama."
+        },
+        {
+          "id": "C",
+          "text": "Undangan rapat yang dikirim dua minggu sebelumnya."
+        },
+        {
+          "id": "D",
+          "text": "Matriks pembagian tugas beserta dokumen gabungan yang ditinjau oleh perwakilan tiga unit."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pembagian tugas dan dokumen yang ditinjau bersama menunjukkan jejak kontribusi hingga keluaran. Daftar hadir hanya menunjukkan partisipasi fisik. Kunci D pada soal ini adalah Matriks pembagian tugas beserta dokumen gabungan yang ditinjau oleh perwakilan tiga unit.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari apa yang belum dibuktikan oleh kehadiran.",
+        "Pembagian tugas dan dokumen yang ditinjau bersama menunjukkan jejak kontribusi hingga keluaran. Daftar hadir hanya menunjukkan partisipasi fisik. Kunci D pada soal ini adalah Matriks pembagian tugas beserta dokumen gabungan yang ditinjau oleh perwakilan tiga unit.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pembagian tugas dan dokumen yang ditinjau bersama menunjukkan jejak kontribusi hingga keluaran. Daftar hadir hanya menunjukkan partisipasi fisik.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Menjaga kesimpulan proporsional",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Seorang pegawai mengusulkan formulir lebih singkat setelah menerima keluhan. Usulan baru diterima untuk diuji minggu depan. Kalimat laporan mana paling akurat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pegawai mengusulkan penyesuaian setelah menerima keluhan. Dampak pada layanan akan diperiksa saat uji."
+        },
+        {
+          "id": "B",
+          "text": "Keluhan sudah tuntas karena tim menerima gagasan perbaikan."
+        },
+        {
+          "id": "C",
+          "text": "Pegawai gagal menunjukkan inisiatif karena hasil uji belum tersedia."
+        },
+        {
+          "id": "D",
+          "text": "Formulir baru terbukti mengurangi beban pemohon."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Usulan berdasarkan keluhan menunjukkan inisiatif. Hasil layanan belum dapat dinilai karena uji belum dijalankan. Kunci A pada soal ini adalah Pegawai mengusulkan penyesuaian setelah menerima keluhan. Dampak pada layanan akan diperiksa saat uji.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan tindakan yang sudah terjadi dari hasil yang belum diukur.",
+        "Usulan berdasarkan keluhan menunjukkan inisiatif. Hasil layanan belum dapat dinilai karena uji belum dijalankan. Kunci A pada soal ini adalah Pegawai mengusulkan penyesuaian setelah menerima keluhan. Dampak pada layanan akan diperiksa saat uji.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Usulan berdasarkan keluhan menunjukkan inisiatif. Hasil layanan belum dapat dinilai karena uji belum dijalankan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Kualitas dan ketertelusuran",
+      "competencyId": "skb-etika",
+      "difficulty": 4,
+      "question": "Penelaah menyusun ulang argumen menggunakan sumber baru, lalu mencatat asal setiap data yang berubah. Jika pemeriksa memerlukan bukti untuk merekonstruksi perubahan, perilaku mana relevan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyusun ulang argumen sebagai bukti Harmonis."
+        },
+        {
+          "id": "B",
+          "text": "Mencatat asal setiap data yang berubah sebagai bukti Akuntabel."
+        },
+        {
+          "id": "C",
+          "text": "Menggunakan sumber baru sebagai bukti Loyal."
+        },
+        {
+          "id": "D",
+          "text": "Memperbaiki redaksi kesimpulan sebagai bukti Kolaboratif."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Catatan asal data menjawab kebutuhan penelusuran versi. Mutu argumen juga dapat mendukung Kompeten, tetapi pemeriksa menanyakan rekonstruksi perubahan. Kunci B pada soal ini adalah Mencatat asal setiap data yang berubah sebagai bukti Akuntabel.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Garisbawahi kebutuhan pemeriksa.",
+        "Catatan asal data menjawab kebutuhan penelusuran versi. Mutu argumen juga dapat mendukung Kompeten, tetapi pemeriksa menanyakan rekonstruksi perubahan. Kunci B pada soal ini adalah Mencatat asal setiap data yang berubah sebagai bukti Akuntabel.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Catatan asal data menjawab kebutuhan penelusuran versi. Mutu argumen juga dapat mendukung Kompeten, tetapi pemeriksa menanyakan rekonstruksi perubahan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "ASN",
+      "topic": "Budaya kerja sehari-hari",
+      "competencyId": "skb-asn",
+      "difficulty": 2,
+      "question": "Sebuah instansi menyusun orientasi untuk menanamkan nilai dasar dan kode perilaku. Pernyataan mana sesuai Pasal 39?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Internalisasi diwajibkan hanya untuk unit yang langsung melayani masyarakat."
+        },
+        {
+          "id": "B",
+          "text": "Nilai dasar digunakan hanya saat seleksi pegawai."
+        },
+        {
+          "id": "C",
+          "text": "Instansi wajib mengupayakan internalisasi nilai dasar serta kode etik dan kode perilaku di lingkungannya."
+        },
+        {
+          "id": "D",
+          "text": "Instansi boleh mengganti daftar nilai pada Pasal 3 dengan daftar buatan sendiri."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 39 ayat (2) memberi kewajiban internalisasi kepada setiap Instansi Pemerintah. Ayat (1) mengaitkan nilai dan kode dengan perilaku serta budaya kerja. Kunci C pada soal ini adalah Instansi wajib mengupayakan internalisasi nilai dasar serta kode etik dan kode perilaku di lingkungannya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari siapa subjek kewajibannya.",
+        "Pasal 39 ayat (2) memberi kewajiban internalisasi kepada setiap Instansi Pemerintah. Ayat (1) mengaitkan nilai dan kode dengan perilaku serta budaya kerja. Kunci C pada soal ini adalah Instansi wajib mengupayakan internalisasi nilai dasar serta kode etik dan kode perilaku di lingkungannya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pasal 39 ayat (2) memberi kewajiban internalisasi kepada setiap Instansi Pemerintah. Ayat (1) mengaitkan nilai dan kode dengan perilaku serta budaya kerja.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Layanan setara bagi pemohon baru",
+      "competencyId": "skb-etika",
+      "difficulty": 4,
+      "question": "Warga yang baru pindah meminta panduan dan mendapat tanggapan bernada meremehkan asal daerahnya. Tindakan apa yang secara eksplisit memperbaiki masalah perlakuan sekaligus memenuhi kebutuhan layanan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Percepat persetujuan bagi warga tersebut, lalu minta petugas tidak membicarakan kejadian."
+        },
+        {
+          "id": "B",
+          "text": "Minta petugas meminta maaf dan suruh warga mencari panduan sendiri."
+        },
+        {
+          "id": "C",
+          "text": "Berikan panduan tertulis dan biarkan komentar karena proses sudah berjalan."
+        },
+        {
+          "id": "D",
+          "text": "Hentikan komentar tentang asal daerah dan jelaskan langkah permohonan dengan panduan yang sama bagi semua pemohon."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Menghentikan penghinaan menjaga penghargaan terhadap pemohon. Penjelasan langkah yang setara mengatasi kebutuhannya tanpa perlakuan istimewa. Kunci D pada soal ini adalah Hentikan komentar tentang asal daerah dan jelaskan langkah permohonan dengan panduan yang sama bagi semua pemohon.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi masalah interaksi dan kebutuhan konkret warga.",
+        "Menghentikan penghinaan menjaga penghargaan terhadap pemohon. Penjelasan langkah yang setara mengatasi kebutuhannya tanpa perlakuan istimewa. Kunci D pada soal ini adalah Hentikan komentar tentang asal daerah dan jelaskan langkah permohonan dengan panduan yang sama bagi semua pemohon.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Menghentikan penghinaan menjaga penghargaan terhadap pemohon. Penjelasan langkah yang setara mengatasi kebutuhannya tanpa perlakuan istimewa.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Prioritas penanganan insiden",
+      "competencyId": "skb-etika",
+      "difficulty": 4,
+      "question": "Tautan laporan ternyata dapat dibuka oleh penerima yang tidak berwenang dan berisi lampiran berstatus rahasia jabatan. Pegawai memiliki wewenang menutup akses. Apa tindakan segera yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tutup akses yang terbuka, simpan catatan kejadian, dan laporkan melalui jalur berwenang."
+        },
+        {
+          "id": "B",
+          "text": "Pindahkan laporan ke folder lain tetapi biarkan tautan lama aktif sampai rapat evaluasi."
+        },
+        {
+          "id": "C",
+          "text": "Hapus riwayat berbagi agar informasi tidak terlihat lagi di catatan."
+        },
+        {
+          "id": "D",
+          "text": "Kirim lampiran ke semua unit supaya mereka bisa memeriksa apakah pernah membukanya."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Menutup akses membatasi pengungkapan lanjutan. Catatan dan pelaporan memberi dasar penelusuran tanpa menyebarkan lampiran kembali. Kunci A pada soal ini adalah Tutup akses yang terbuka, simpan catatan kejadian, dan laporkan melalui jalur berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kenali bahwa paparan masih berlangsung.",
+        "Menutup akses membatasi pengungkapan lanjutan. Catatan dan pelaporan memberi dasar penelusuran tanpa menyebarkan lampiran kembali. Kunci A pada soal ini adalah Tutup akses yang terbuka, simpan catatan kejadian, dan laporkan melalui jalur berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Menutup akses membatasi pengungkapan lanjutan. Catatan dan pelaporan memberi dasar penelusuran tanpa menyebarkan lampiran kembali.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D061-GD-01"
+    }
+  ]
+}

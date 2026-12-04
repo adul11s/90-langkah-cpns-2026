@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-057",
+  "day": 57,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Nilai 15% × 200 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "0,15 × 200 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "2x = 14 → x = 7.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 3: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kali 2 → 48.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: 1/3 dari 90 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "90 ÷ 3 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 5: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "75/100 = 3/4.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Nilai 15% × 200 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "0,15 × 200 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 7: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "2x = 14 → x = 7.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "54"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kali 2 → 48.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 9: 1/3 dari 90 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "90 ÷ 3 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "2/3"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "75/100 = 3/4.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 1: Nilai 15% × 200 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "0,15 × 200 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,15 × 200 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "0,15 × 200 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "2x = 14 → x = 7. Kunci A pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2x = 14 → x = 7. Kunci A pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "2x = 14 → x = 7.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 3: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "54"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kali 2 → 48. Kunci B pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kali 2 → 48. Kunci B pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kali 2 → 48.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: 1/3 dari 90 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "90 ÷ 3 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "90 ÷ 3 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "90 ÷ 3 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "2/3"
+        },
+        {
+          "id": "C",
+          "text": "4/5"
+        },
+        {
+          "id": "D",
+          "text": "3/4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "75/100 = 3/4. Kunci D pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "75/100 = 3/4. Kunci D pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "75/100 = 3/4.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Nilai 15% × 200 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "0,15 × 200 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,15 × 200 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-06."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "0,15 × 200 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 7: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "2x = 14 → x = 7. Kunci B pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2x = 14 → x = 7. Kunci B pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-07."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "2x = 14 → x = 7.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 8: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "54"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kali 2 → 48. Kunci C pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kali 2 → 48. Kunci C pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-08."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kali 2 → 48.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 9: 1/3 dari 90 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "90 ÷ 3 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "90 ÷ 3 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-09."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "90 ÷ 3 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/4"
+        },
+        {
+          "id": "B",
+          "text": "2/3"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "75/100 = 3/4. Kunci A pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "75/100 = 3/4. Kunci A pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-10."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "75/100 = 3/4.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 1: Nilai 15% × 200 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-01.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-01."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "0,15 × 200 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-02.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-02."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "2x = 14 → x = 7.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 3: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-03.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-03."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kali 2 → 48.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: 1/3 dari 90 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-04.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-04."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "90 ÷ 3 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 5: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "3/4"
+        },
+        {
+          "id": "C",
+          "text": "2/3"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-05.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-05."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "75/100 = 3/4.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 6: Nilai 15% × 200 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-06."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "0,15 × 200 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-07."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "2x = 14 → x = 7.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "54"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-08."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kali 2 → 48.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: 1/3 dari 90 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-09."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "90 ÷ 3 = 30.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D057-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kecepatan",
+      "topic": "TIU paket batas waktu",
+      "competencyId": "tiu-kecepatan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2"
+        },
+        {
+          "id": "B",
+          "text": "2/3"
+        },
+        {
+          "id": "C",
+          "text": "3/4"
+        },
+        {
+          "id": "D",
+          "text": "4/5"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-10."
+      ],
+      "source": "curriculum/day-057/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-057/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "75/100 = 3/4.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D057-GD-01"
+    }
+  ]
+}

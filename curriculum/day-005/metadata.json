@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-005",
+  "day": 5,
+  "version": 1,
+  "title": "Persentase dan respons TKP",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-004"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-persen",
+    "tkp-layanan"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 18
+  },
+  "objectives": [
+    "Tentukan nilai dasar lalu hitung bagian, persentase, atau nilai awal.",
+    "Buat tabel sebelum dan sesudah dan bedakan perubahan relatif dari poin persentase.",
+    "Jelaskan perbedaan mutu dua respons pelayanan berdasarkan kebutuhan, kewenangan, dan tindak lanjut."
+  ],
+  "sources": [
+    {
+      "id": "materi-lokal-day-005",
+      "title": "Materi persentase dan skenario latihan asli Hari 5",
+      "locator": "curriculum/day-005/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "uu-25-2009-pasal-4",
+      "title": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik",
+      "locator": "Batang tubuh, Bab II Bagian Kedua, Pasal 4 huruf g–l, hlm. tercetak 7. Verifikasi terbatas pada asas yang disebut dalam submateri 4.",
+      "status": "VERIFIED",
+      "url": "https://www.peraturan.go.id/files/uu25-2009bt.pdf",
+      "verifiedOn": "2026-12-03",
+      "inspectedCopyUrl": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf#page=7"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa arti 7% dalam pecahan dan desimal?",
+      "answer": "7/100 atau 0,07."
+    },
+    {
+      "prompt": "Apa yang mewakili 100%?",
+      "answer": "Nilai dasar yang menjadi acuan perbandingan dalam soal."
+    },
+    {
+      "prompt": "Bagaimana mencari nilai dasar jika bagian dan persen diketahui?",
+      "answer": "Bagi bagian dengan bentuk desimal persennya."
+    },
+    {
+      "prompt": "Apa rumus perubahan relatif?",
+      "answer": "(Nilai akhir − nilai awal) ÷ nilai awal, lalu nyatakan dalam persen. Nilai awal harus bukan nol."
+    },
+    {
+      "prompt": "Apa yang dilakukan jika nilai naik 20% lalu turun 10%?",
+      "answer": "Kalikan faktor 1,20 dan 0,90. Hasil 1,08 berarti naik 8% dari awal."
+    },
+    {
+      "prompt": "Dari 40% ke 50%, berapa poin persentase dan kenaikan relatifnya?",
+      "answer": "Naik 10 poin persentase dan 25% relatif terhadap 40%."
+    },
+    {
+      "prompt": "Apa yang diperiksa sebelum menjanjikan hasil layanan?",
+      "answer": "Fakta yang sudah pasti, batas kewenangan, dan langkah yang benar-benar dapat dipenuhi."
+    },
+    {
+      "prompt": "Bagaimana membedakan dua respons TKP yang sama-sama sopan?",
+      "answer": "Bandingkan bantuan konkret, dampak pada pemohon lain, risiko, dan kejelasan tindak lanjut."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-035",
+  "day": 35,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D035-EX-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rumusan bahwa Indonesia adalah negara hukum terdapat dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 1 ayat (3)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 1 ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 1 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 4 ayat (1)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pasal 1 ayat (3) menyatakan bahwa Indonesia adalah negara hukum.",
+      "hints": [
+        "Pasal 1 ayat (3) menyatakan bahwa Indonesia adalah negara hukum."
+      ],
+      "solutionSteps": [
+        "Pasal 1 ayat (3) menyatakan bahwa Indonesia adalah negara hukum."
+      ],
+      "source": "curriculum/day-035/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D035-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D035-EX-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kesamaan kedudukan setiap warga negara di dalam hukum dan pemerintahan diatur dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 27 ayat (2)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 27 ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 28D ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 29 ayat (2)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 27 ayat (1) memuat persamaan kedudukan warga negara dalam hukum dan pemerintahan.",
+      "hints": [
+        "Pasal 27 ayat (1) memuat persamaan kedudukan warga negara dalam hukum dan pemerintahan."
+      ],
+      "solutionSteps": [
+        "Pasal 27 ayat (1) memuat persamaan kedudukan warga negara dalam hukum dan pemerintahan."
+      ],
+      "source": "curriculum/day-035/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D035-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D035-EX-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jaminan bahwa setiap warga negara berhak mendapat pendidikan terutama terdapat dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 33 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 32 ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 31 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 34 ayat (1)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 31 ayat (1) menyatakan setiap warga negara berhak mendapat pendidikan.",
+      "hints": [
+        "Pasal 31 ayat (1) menyatakan setiap warga negara berhak mendapat pendidikan."
+      ],
+      "solutionSteps": [
+        "Pasal 31 ayat (1) menyatakan setiap warga negara berhak mendapat pendidikan."
+      ],
+      "source": "curriculum/day-035/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D035-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D035-EX-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penguasaan negara atas bumi, air, dan kekayaan alam untuk kemakmuran rakyat terdapat dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 30 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 31 ayat (3)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 32 ayat (2)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 33 ayat (3)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 33 ayat (3) mengatur bumi, air, dan kekayaan alam yang terkandung di dalamnya.",
+      "hints": [
+        "Pasal 33 ayat (3) mengatur bumi, air, dan kekayaan alam yang terkandung di dalamnya."
+      ],
+      "solutionSteps": [
+        "Pasal 33 ayat (3) mengatur bumi, air, dan kekayaan alam yang terkandung di dalamnya."
+      ],
+      "source": "curriculum/day-035/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D035-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D035-EX-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketentuan mengenai fakir miskin dan anak terlantar dipelihara oleh negara terdapat dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 34 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 28H ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 27 ayat (2)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 34 ayat (3)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pasal 34 ayat (1) menyatakan fakir miskin dan anak terlantar dipelihara oleh negara.",
+      "hints": [
+        "Pasal 34 ayat (1) menyatakan fakir miskin dan anak terlantar dipelihara oleh negara."
+      ],
+      "solutionSteps": [
+        "Pasal 34 ayat (1) menyatakan fakir miskin dan anak terlantar dipelihara oleh negara."
+      ],
+      "source": "curriculum/day-035/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D035-GD-05"
+    }
+  ]
+}

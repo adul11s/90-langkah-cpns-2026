@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-030",
+  "day": 30,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Alokasi waktu",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Mini tryout SKD berlangsung 60 menit untuk 50 soal. Agar tersisa 10 menit untuk memeriksa kembali, berapa menit maksimal yang tersedia untuk mengerjakan seluruh soal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "40 menit"
+        },
+        {
+          "id": "B",
+          "text": "45 menit"
+        },
+        {
+          "id": "C",
+          "text": "50 menit"
+        },
+        {
+          "id": "D",
+          "text": "55 menit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Waktu pemeriksaan diambil dari total waktu, jadi 60 − 10 = 50 menit tersedia untuk mengerjakan.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 50 menit."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pisahkan skor, waktu, dan jenis kesalahan lalu pilih prioritas terukur.",
+      "commonTrap": "Mengejar skor total tanpa membaca pola kesalahan.",
+      "similarQuestionId": "D030-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Deret bilangan",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Lanjutkan deret bilangan: 6, 12, 24, 48, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "84"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rasio tiap suku tetap dua, sehingga suku berikutnya adalah 48 × 2 = 96.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi D paling tepat karena 96."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pisahkan skor, waktu, dan jenis kesalahan lalu pilih prioritas terukur.",
+      "commonTrap": "Mengejar skor total tanpa membaca pola kesalahan.",
+      "similarQuestionId": "D030-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-EX-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Contoh 3: Ketentuan UUD NRI Tahun 1945 yang menetapkan Indonesia Raya sebagai lagu kebangsaan tercantum pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 35"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 36"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36A"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36B"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 36B menetapkan Indonesia Raya sebagai lagu kebangsaan, sehingga jawabannya D.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi D paling tepat karena pasal 36b."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pisahkan skor, waktu, dan jenis kesalahan lalu pilih prioritas terukur.",
+      "commonTrap": "Mengejar skor total tanpa membaca pola kesalahan.",
+      "similarQuestionId": "D030-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Dari 40 soal tryout, peserta menjawab benar 26 soal dan salah 9 soal, sisanya kosong. Berapa persen soal yang dijawab benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "55%"
+        },
+        {
+          "id": "B",
+          "text": "60%"
+        },
+        {
+          "id": "C",
+          "text": "65%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Persentase benar memakai seluruh soal sebagai dasar, yaitu 26 ÷ 40 = 0,65 atau 65%.",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena 65%."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pisahkan skor, waktu, dan jenis kesalahan lalu pilih prioritas terukur.",
+      "commonTrap": "Mengejar skor total tanpa membaca pola kesalahan.",
+      "similarQuestionId": "D030-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D030-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Peta kesalahan",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Contoh 5: Setelah tryout, Anda menemukan banyak soal salah karena kata penentu seperti 'kecuali' terlewat saat membaca. Tindakan perbaikan yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal ulang seluruh materi dari awal"
+        },
+        {
+          "id": "B",
+          "text": "Melatih menandai kata penentu sebelum memilih opsi, lalu mencatat setiap kali kata itu terlewat"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi waktu baca agar tersedia lebih banyak waktu menghitung"
+        },
+        {
+          "id": "D",
+          "text": "Melewati semua soal berbahasa panjang pada tryout berikutnya"
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan tempo soal tanpa mengubah cara membaca"
+        }
+      ],
+      "explanation": "B menargetkan penyebab kesalahan yang teridentifikasi dan mengubah kebiasaan membaca, sehingga paling tepat.",
+      "solutionSteps": [
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena melatih menandai kata penentu sebelum memilih opsi, lalu mencatat setiap kali kata itu terlewat."
+      ],
+      "source": "curriculum/day-030/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menghafal ulang tidak menyentuh kebiasaan membaca yang menyebabkan kesalahan.",
+        "B": "Melatih titik kegagalan langsung dan memberi catatan untuk memantau kemajuan.",
+        "C": "Mempercepat baca justru memperbesar risiko kata penentu terlewat lagi.",
+        "D": "Menghindari soal bukan perbaikan dan membuat kemampuan membaca tidak berkembang.",
+        "E": "Menyalahkan keadaan tanpa mengubah tindakan, sehingga kesalahan berulang."
+      },
+      "quickMethod": "Pisahkan skor, waktu, dan jenis kesalahan lalu pilih prioritas terukur.",
+      "commonTrap": "Mengejar skor total tanpa membaca pola kesalahan.",
+      "similarQuestionId": "D030-GD-05",
+      "hints": [
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
+      ]
+    }
+  ]
+}

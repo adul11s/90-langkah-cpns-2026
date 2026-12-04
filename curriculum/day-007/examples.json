@@ -1,0 +1,264 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-007",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-EXAMPLES-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Editor menyiapkan kartu konstitusi tentang lagu kebangsaan. Pasangan pasal dan isi mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 — Indonesia Raya"
+        },
+        {
+          "id": "B",
+          "text": "36 — Indonesia Raya"
+        },
+        {
+          "id": "C",
+          "text": "36A — Indonesia Raya"
+        },
+        {
+          "id": "D",
+          "text": "36B — Indonesia Raya"
+        }
+      ],
+      "explanation": "Pasal 36B menetapkan Indonesia Raya sebagai lagu kebangsaan, jadi jawabannya D.",
+      "solutionSteps": [
+        "Tentukan objek yang dicari, yaitu lagu kebangsaan.",
+        "Bedakan Pasal 35 tentang bendera, Pasal 36 tentang bahasa, dan Pasal 36A tentang lambang.",
+        "Pasal 36B menetapkan Indonesia Raya sebagai lagu kebangsaan, jadi jawabannya D."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-dpr-day-007",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D",
+      "hints": [
+        "Cari objek kartu, bukan hanya nomor pasal.",
+        "Urutkan objek di Bab XV."
+      ],
+      "quickMethod": "Ingat urutan bendera, bahasa, lambang, lagu.",
+      "commonTrap": "Terkecoh oleh judul lagu yang sama di semua opsi.",
+      "similarQuestionId": "D007-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-EXAMPLES-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Dari 80 undangan lokakarya, 25% dikirim Senin. Selasa dikirim 15 lagi. Berapa yang belum dikirim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "explanation": "Kurangi total terkirim dari 80. Sisa 45 undangan, opsi C.",
+      "solutionSteps": [
+        "Tentukan basis persentase, yaitu 80 undangan.",
+        "Seperempat dari 80 adalah 20. Total terkirim menjadi 20 + 15 = 35.",
+        "Kurangi total terkirim dari 80. Sisa 45 undangan, opsi C."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Tandai kata belum.",
+        "Ubah 25% menjadi seperempat."
+      ],
+      "quickMethod": "Kurangi dua pengiriman dari 80 secara berurutan.",
+      "commonTrap": "Berhenti setelah mendapat jumlah terkirim.",
+      "similarQuestionId": "D007-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-EXAMPLES-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Relasi dan simpulan teks",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Cocokkan tindakan dan objeknya. Mengoreksi berhubungan dengan kesalahan sebagaimana meluruskan berhubungan dengan apa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Klarifikasi"
+        },
+        {
+          "id": "B",
+          "text": "Pengumuman"
+        },
+        {
+          "id": "C",
+          "text": "Kesalahpahaman"
+        },
+        {
+          "id": "D",
+          "text": "Pemberi informasi"
+        }
+      ],
+      "explanation": "Kesalahpahaman adalah objek yang cocok pada relasi perbaikan, sehingga jawabannya C.",
+      "solutionSteps": [
+        "Baca pasangan pertama dari kiri ke kanan sebagai tindakan terhadap objek.",
+        "Mengoreksi menyasar kesalahan dan meluruskan menyasar hal yang dipahami keliru.",
+        "Kesalahpahaman adalah objek yang cocok pada relasi perbaikan, sehingga jawabannya C."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Uji dengan kalimat aktif.",
+        "Cari hal yang diperbaiki oleh tindakan kedua."
+      ],
+      "quickMethod": "Ucapkan meluruskan apa yang keliru?",
+      "commonTrap": "Memilih klarifikasi karena terkait topik walau berperan sebagai cara.",
+      "similarQuestionId": "D007-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-EXAMPLES-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Pengunjung keliru menuju loket yang sudah pindah. Anda menjaga meja utama dan dapat menghubungi loket tujuan. Apa respons terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Berikan nomor ruang dan arah singkat"
+        },
+        {
+          "id": "B",
+          "text": "Hubungi loket tujuan untuk konfirmasi jam layanan, lalu jelaskan rute dan langkah berikutnya"
+        },
+        {
+          "id": "C",
+          "text": "Tunjuk papan denah tanpa penjelasan"
+        },
+        {
+          "id": "D",
+          "text": "Minta pengunjung menunggu sampai loket lama buka kembali"
+        },
+        {
+          "id": "E",
+          "text": "Berikan rute dan jam layanan berdasarkan pengumuman yang masih berlaku"
+        }
+      ],
+      "explanation": "B mendapat 5 karena memberi arah, kepastian layanan, dan langkah lanjutan tanpa meninggalkan meja.",
+      "solutionSteps": [
+        "Kenali kebutuhan pengunjung, yaitu menemukan loket aktif hari ini.",
+        "Bandingkan opsi yang memberi rute dengan opsi yang juga mengonfirmasi layanan saat itu.",
+        "B mendapat 5 karena memberi arah, kepastian layanan, dan langkah lanjutan tanpa meninggalkan meja."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Memberi arah praktis, tetapi belum memberi kepastian jam.",
+        "B": "Mengonfirmasi informasi saat ini dan memberi langkah yang bisa langsung diikuti.",
+        "C": "Bantuan minim dan pengunjung sudah pernah tersesat.",
+        "D": "Membuat pengunjung menunggu di lokasi yang sudah ditinggalkan.",
+        "E": "Informasi cukup lengkap, tetapi belum mengantisipasi perubahan hari itu."
+      },
+      "hints": [
+        "Cari hasil yang dibutuhkan pengunjung.",
+        "Pilih bantuan yang bisa diberikan dari meja utama."
+      ],
+      "quickMethod": "Cek akses, kepastian informasi, dan langkah berikutnya.",
+      "commonTrap": "Mengira petunjuk tercepat pasti memberi kepastian paling tinggi.",
+      "similarQuestionId": "D007-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pengantar kebijakan",
+      "topic": "Bukti dan evaluasi layanan",
+      "competencyId": "skb-analisis-dasar",
+      "difficulty": 2,
+      "question": "Sesudah format ringkasan rapat diubah, 9 dari 12 ringkasan terbit tepat waktu. Sebelumnya 6 dari 12 tepat waktu. Pernyataan mana yang paling kuat didukung data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketepatan waktu naik dari 50% menjadi 75% pada dua periode yang diamati"
+        },
+        {
+          "id": "B",
+          "text": "Format baru pasti menaikkan ketepatan waktu di semua unit"
+        },
+        {
+          "id": "C",
+          "text": "Format baru membuat seluruh ringkasan tepat waktu"
+        },
+        {
+          "id": "D",
+          "text": "Waktu pengerjaan tiap ringkasan berkurang 25%"
+        }
+      ],
+      "explanation": "A merangkum kenaikan yang terlihat. Data belum mencakup waktu pengerjaan tiap ringkasan atau kontrol atas penyebab lain.",
+      "solutionSteps": [
+        "Pisahkan data yang tercatat dari dugaan mengenai penyebabnya.",
+        "Hitung bagian tepat waktu pada tiap periode, yaitu 6/12 = 50% dan 9/12 = 75%.",
+        "A merangkum kenaikan yang terlihat. Data belum mencakup waktu pengerjaan tiap ringkasan atau kontrol atas penyebab lain."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A",
+      "hints": [
+        "Cari apa yang benar-benar diukur.",
+        "Bandingkan proporsi, lalu cek batas klaim."
+      ],
+      "quickMethod": "Dengan penyebut sama, cek pembilang dahulu.",
+      "commonTrap": "Mengubah urutan waktu menjadi kesimpulan sebab-akibat.",
+      "similarQuestionId": "D007-GUIDED-05"
+    }
+  ]
+}

@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-010",
+  "day": 10,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kalimat “Di ruang konsultasi menjelaskan cara mengisi formulir” kehilangan pelaku. Catatan menyebut konselor. Apa suntingannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konselor mengisi formulir di ruang konsultasi."
+        },
+        {
+          "id": "B",
+          "text": "Ruang konsultasi menjelaskan tugas konselor."
+        },
+        {
+          "id": "C",
+          "text": "Pengunjung menjelaskan cara mengisi formulir di ruang konsultasi."
+        },
+        {
+          "id": "D",
+          "text": "Konselor menjelaskan cara mengisi formulir di ruang konsultasi."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Suntingan menetapkan konselor sebagai pelaku penjelasan di lokasi semula.",
+      "hints": [
+        "Tanya siapa yang menjelaskan, lalu di mana penjelasan berlangsung."
+      ],
+      "solutionSteps": [
+        "Ambil “konselor” dari catatan sebagai subjek.",
+        "Simpan “cara mengisi formulir” sebagai isi penjelasan dan ruang konsultasi sebagai lokasi."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Pemohon harus naik ke atas menuju lantai tiga” dengan tetap menyebut lantai tujuan.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemohon harus naik ke lantai tiga."
+        },
+        {
+          "id": "B",
+          "text": "Pemohon harus menuju lantai atas."
+        },
+        {
+          "id": "C",
+          "text": "Pemohon dapat naik ke lantai tiga."
+        },
+        {
+          "id": "D",
+          "text": "Pemohon harus turun ke lantai tiga."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Suntingan menghapus pengulangan arah sambil menjaga kewajiban dan tujuan.",
+      "hints": [
+        "Cari bagian yang sudah terkandung dalam arti “naik”."
+      ],
+      "solutionSteps": [
+        "Hapus “ke atas” karena gerak ke atas sudah tersirat.",
+        "Pertahankan “harus” dan tujuan “lantai tiga”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting daftar pekerjaan “Pemindaian lampiran, menamai berkas, dan pengiriman salinan” agar semua berbentuk kata benda.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memindai lampiran, menamai berkas, dan mengirim salinan."
+        },
+        {
+          "id": "B",
+          "text": "Pemindaian lampiran, penamaan berkas, dan pengiriman salinan."
+        },
+        {
+          "id": "C",
+          "text": "Pemindaian lampiran, penamaan salinan, dan pengiriman berkas."
+        },
+        {
+          "id": "D",
+          "text": "Pemindaian lampiran, menamai berkas, dan salinan terkirim."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ketiga unsur berbentuk kata benda dan masing-masing tetap merujuk pada pekerjaan semula.",
+      "hints": [
+        "Gunakan unsur pertama sebagai pola bentuk daftar."
+      ],
+      "solutionSteps": [
+        "Identifikasi “menamai” sebagai kata kerja di tengah deretan.",
+        "Ubah menjadi “penamaan” dan pertahankan benda yang dinamai, yaitu berkas."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sita meletakkan stempel di samping baki, lalu memindahkannya ke laci. Dalam catatan, baki yang dipindahkan. Mana revisinya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sita meletakkan stempel di samping baki, lalu memindahkan stempel ke laci."
+        },
+        {
+          "id": "B",
+          "text": "Sita memindahkan baki ke laci, lalu meletakkan stempel di samping baki."
+        },
+        {
+          "id": "C",
+          "text": "Sita meletakkan stempel di samping baki, lalu memindahkan baki ke laci."
+        },
+        {
+          "id": "D",
+          "text": "Sita meletakkan baki di samping stempel, lalu memindahkan keduanya ke laci."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pembaca bisa mengenali baki sebagai benda yang dipindahkan sesudah stempel diletakkan.",
+      "hints": [
+        "Periksa dua benda yang bisa digantikan oleh “-nya”."
+      ],
+      "solutionSteps": [
+        "Temukan stempel dan baki sebagai calon rujukan.",
+        "Sebut “baki” pada tindakan kedua sesuai catatan dan pertahankan urutannya."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Perbaiki “Jadual pemeriksaan perangkat tersedia di papan informasi.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jadual pemeriksaan perangkat tersedia di papan informasi."
+        },
+        {
+          "id": "B",
+          "text": "Jadual periksa perangkat tersedia di papan informasi."
+        },
+        {
+          "id": "C",
+          "text": "Jadwal perbaikan perangkat tersedia di papan informasi."
+        },
+        {
+          "id": "D",
+          "text": "Jadwal pemeriksaan perangkat tersedia di papan informasi."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "“Jadwal” adalah bentuk baku yang dipakai di sini dan kegiatan tetap berupa pemeriksaan.",
+      "hints": [
+        "Lihat ejaan kata yang menyatakan pembagian waktu."
+      ],
+      "solutionSteps": [
+        "Temukan bentuk “jadual”.",
+        "Gunakan “jadwal” dan pertahankan kegiatan yang dijadwalkan, yaitu pemeriksaan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-06",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada “Setelah pengarahan selesai, peserta mengisi formulir evaluasi”, apa subjek dan predikat klausa utamanya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subjek “peserta” dan predikat “mengisi”."
+        },
+        {
+          "id": "B",
+          "text": "Subjek “pengarahan” dan predikat “selesai”."
+        },
+        {
+          "id": "C",
+          "text": "Subjek “formulir evaluasi” dan predikat “mengisi”."
+        },
+        {
+          "id": "D",
+          "text": "Subjek “peserta” dan predikat “formulir evaluasi”."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Klausa utama membicarakan peserta dan tindakan mengisi formulir.",
+      "hints": [
+        "Pisahkan bagian waktu yang diawali “setelah”."
+      ],
+      "solutionSteps": [
+        "Kelompokkan “setelah pengarahan selesai” sebagai keterangan waktu.",
+        "Di bagian utama, cari pihak yang mengisi serta kata yang menyatakan tindakannya."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-07",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Pengembalian alat hanya dapat dilakukan paling lambat pukul 16.00” menjadi perintah singkat dengan batas waktu sama.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kembalikan alat tepat pukul 16.00."
+        },
+        {
+          "id": "B",
+          "text": "Kembalikan alat paling lambat pukul 16.00."
+        },
+        {
+          "id": "C",
+          "text": "Kembalikan alat mulai pukul 16.00."
+        },
+        {
+          "id": "D",
+          "text": "Kembalikan alat setelah pukul 16.00."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pukul 16.00 menjadi waktu terakhir dan pengembalian lebih awal tetap dimungkinkan.",
+      "hints": [
+        "Uji apakah pengembalian pukul 15.50 tetap diperbolehkan."
+      ],
+      "solutionSteps": [
+        "Ubah frasa pasif menjadi perintah “Kembalikan alat”.",
+        "Pertahankan “paling lambat” sebagai penanda tenggat."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-08",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Instruksi sumber berbunyi “Ambil kupon dan lakukan penukaran kupon sebelum memasuki aula”. Pilih versi dengan tiga tindakan sejajar yang menjaga urutan.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ambil kupon, masuk ke aula, lalu tukarkan kupon."
+        },
+        {
+          "id": "B",
+          "text": "Ambil kupon, penukaran kupon, lalu masuk ke aula."
+        },
+        {
+          "id": "C",
+          "text": "Ambil kupon, tukarkan kupon, lalu masuk ke aula."
+        },
+        {
+          "id": "D",
+          "text": "Ambil kupon, simpan kupon, lalu masuk ke aula."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ketiga tindakan dinyatakan dengan kata kerja perintah dan kupon ditukar sebelum masuk.",
+      "hints": [
+        "Perhatikan tindakan yang harus selesai sebelum masuk."
+      ],
+      "solutionSteps": [
+        "Ganti “lakukan penukaran kupon” dengan “tukarkan kupon”.",
+        "Susun pengambilan dan penukaran sebelum langkah masuk."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-09",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pesan di pintu hanya berbunyi “Tunjukkan itu saat pemeriksaan”. Penyusun bermaksud meminta bukti reservasi. Pilih revisi yang bisa dipahami tanpa pesan lain.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunjukkan yang tadi saat pemeriksaan."
+        },
+        {
+          "id": "B",
+          "text": "Tunjukkan kartu anggota saat pemeriksaan."
+        },
+        {
+          "id": "C",
+          "text": "Tunjukkan bukti reservasi setelah pemeriksaan."
+        },
+        {
+          "id": "D",
+          "text": "Tunjukkan bukti reservasi saat pemeriksaan."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Nama benda dinyatakan langsung dan waktu menunjukkan bukti tetap sama.",
+      "hints": [
+        "Cari nama benda yang bisa langsung dicocokkan oleh pembaca."
+      ],
+      "solutionSteps": [
+        "Identifikasi kata “itu” sebagai rujukan tanpa nama benda.",
+        "Ganti dengan “bukti reservasi” dan jaga keterangan waktu “saat pemeriksaan”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-GD-10",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan menyebut peserta boleh memilih memakai tangga atau lift. Pilih pengumuman yang menyampaikan pilihan itu.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peserta dapat menggunakan tangga atau lift."
+        },
+        {
+          "id": "B",
+          "text": "Peserta wajib menggunakan lift."
+        },
+        {
+          "id": "C",
+          "text": "Peserta dilarang menggunakan tangga."
+        },
+        {
+          "id": "D",
+          "text": "Peserta harus menggunakan tangga dan lift."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pengumuman memberi peserta dua pilihan tanpa mewajibkan salah satunya.",
+      "hints": [
+        "Cari kata yang menyatakan kebolehan."
+      ],
+      "solutionSteps": [
+        "Pertahankan dua sarana yang disebut dalam catatan.",
+        "Gunakan “dapat” dengan “atau” untuk menyatakan pilihan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan layanan keliling berbunyi “Di halte barat membagikan nomor antrean.” Relawan yang membagikan. Pilih versi yang diawali lokasi dan tetap lengkap.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Di halte barat, membagikan nomor antrean untuk relawan."
+        },
+        {
+          "id": "B",
+          "text": "Di halte barat, relawan membagikan nomor antrean."
+        },
+        {
+          "id": "C",
+          "text": "Di halte barat, nomor antrean membagikan relawan."
+        },
+        {
+          "id": "D",
+          "text": "Di halte barat, relawan mengumpulkan nomor antrean."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keterangan lokasi tetap di awal dan tindakan membagikan memiliki pelaku jelas.",
+      "hints": [
+        "Cari unsur yang diperlukan tepat setelah keterangan tempat."
+      ],
+      "solutionSteps": [
+        "Pertahankan “di halte barat” sebagai pembuka.",
+        "Masukkan relawan sebelum predikat “membagikan” dan jaga objeknya."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Semua para orang tua harus membawa dua foto berwarna” agar hemat dan syarat fotonya utuh.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Para orang tua harus membawa foto berwarna."
+        },
+        {
+          "id": "B",
+          "text": "Semua orang tua harus membawa dua foto."
+        },
+        {
+          "id": "C",
+          "text": "Semua orang tua harus membawa dua foto berwarna."
+        },
+        {
+          "id": "D",
+          "text": "Orang tua boleh membawa dua foto berwarna."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penanda kelompok diringkas tanpa mengurangi kewajiban atau spesifikasi foto.",
+      "hints": [
+        "Pisahkan penanda kelompok dari penanda spesifikasi foto."
+      ],
+      "solutionSteps": [
+        "Pakai “semua” saja untuk mencakup seluruh orang tua.",
+        "Pertahankan “harus”, jumlah dua, dan jenis foto berwarna."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pilih versi paralel dari “Klinik menyediakan pemeriksaan mata, mengukur tekanan darah, dan konsultasi gizi”.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Klinik menyediakan pemeriksaan mata, mengukur tekanan darah, dan berkonsultasi gizi."
+        },
+        {
+          "id": "B",
+          "text": "Klinik menyediakan pemeriksaan mata dan konsultasi gizi setelah pengukuran tekanan darah."
+        },
+        {
+          "id": "C",
+          "text": "Klinik menyediakan pemeriksaan tekanan darah, pengukuran berat badan, dan konsultasi gizi."
+        },
+        {
+          "id": "D",
+          "text": "Klinik menyediakan pemeriksaan mata, pengukuran tekanan darah, dan konsultasi gizi."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ketiga jenis layanan berbentuk frasa benda dan isi daftar tetap sama.",
+      "hints": [
+        "Baca tiap unsur sebagai jenis layanan setelah “menyediakan”."
+      ],
+      "solutionSteps": [
+        "Tentukan bahwa “pemeriksaan” dan “konsultasi” menamai jenis layanan.",
+        "Ubah “mengukur” menjadi “pengukuran” dengan objek “tekanan darah”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "“Rani memberi tahu Dimas bahwa kartunya sudah dicetak.” Daftar produksi menunjukkan kartu itu milik Dimas. Sunting pernyataan agar kepemilikan jelas.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rani memberi tahu Dimas bahwa kartu milik Dimas sudah dicetak."
+        },
+        {
+          "id": "B",
+          "text": "Rani memberi tahu Dimas bahwa kartu milik Rani sudah dicetak."
+        },
+        {
+          "id": "C",
+          "text": "Dimas memberi tahu Rani bahwa kartu milik Dimas sudah dicetak."
+        },
+        {
+          "id": "D",
+          "text": "Rani meminta Dimas mencetak kartu miliknya."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Peran pembicara tetap sama dan kepemilikan kartu dinyatakan langsung.",
+      "hints": [
+        "Uji siapa saja yang mungkin dianggap pemilik dalam kalimat awal."
+      ],
+      "solutionSteps": [
+        "Pisahkan pihak pemberi dan penerima kabar.",
+        "Ganti akhiran “-nya” dengan “milik Dimas” berdasarkan daftar produksi."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pilih tulisan yang memperbaiki “Tanda terima dapat diambil di loket administratip.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tanda terima dapat diambil di loket administratip."
+        },
+        {
+          "id": "B",
+          "text": "Tanda terima dapat diambil di loket administratif."
+        },
+        {
+          "id": "C",
+          "text": "Tanda terima wajib diambil di loket administratif."
+        },
+        {
+          "id": "D",
+          "text": "Tanda terima dapat diambil di loket pengaduan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Suntingan memakai bentuk “administratif” dengan lokasi dan modalitas tetap sama.",
+      "hints": [
+        "Cermati huruf terakhir kata yang menerangkan loket."
+      ],
+      "solutionSteps": [
+        "Temukan kesalahan pada “administratip”.",
+        "Pilih “administratif” dan jaga makna kebolehan pada “dapat”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-06",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pilih kalimat yang memperjelas “Untuk pengunjung berkursi roda dapat memakai jalur landai”.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk pengunjung berkursi roda, jalur landai dapat memakai."
+        },
+        {
+          "id": "B",
+          "text": "Petugas wajib memakai jalur landai untuk pengunjung."
+        },
+        {
+          "id": "C",
+          "text": "Pengunjung berkursi roda dapat memakai jalur landai."
+        },
+        {
+          "id": "D",
+          "text": "Pengunjung berkursi roda hanya boleh memakai jalur landai."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pelaku tindakan jelas dan kalimat tetap menyatakan kebolehan.",
+      "hints": [
+        "Cari siapa yang dapat memakai jalur landai."
+      ],
+      "solutionSteps": [
+        "Pisahkan pengantar “untuk” dari frasa yang menyebut pengguna.",
+        "Jadikan “pengunjung berkursi roda” subjek bagi predikat “dapat memakai”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-07",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Ruang baca khusus hanya melayani anggota pada hari Senin” sesuai catatan bahwa hanya anggota yang boleh dilayani pada Senin dan layanan di hari lain tidak dibahas.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ruang baca khusus melayani anggota hanya pada hari Senin."
+        },
+        {
+          "id": "B",
+          "text": "Ruang baca khusus melayani anggota dan tamu pada hari Senin."
+        },
+        {
+          "id": "C",
+          "text": "Ruang baca khusus melayani anggota setiap hari."
+        },
+        {
+          "id": "D",
+          "text": "Pada hari Senin, ruang baca khusus melayani anggota saja."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Frasa “anggota saja” menetapkan siapa yang dilayani pada Senin sambil membiarkan hari lain di luar pernyataan.",
+      "hints": [
+        "Tentukan apakah pembatas melekat pada kelompok orang atau hari."
+      ],
+      "solutionSteps": [
+        "Tempatkan waktu di awal sebagai konteks yang dibahas.",
+        "Letakkan “saja” setelah “anggota” agar kelompok yang dibatasi jelas."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-08",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Susun daftar tugas dari urutan yang tercatat: pengurus mengambil kotak, memasang label, kemudian menaruh kotak di rak.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengurus mengambil kotak, memasang label, lalu menaruh kotak di rak."
+        },
+        {
+          "id": "B",
+          "text": "Pengurus memasang label, menaruh kotak di rak, lalu mengambil kotak."
+        },
+        {
+          "id": "C",
+          "text": "Pengurus melakukan pengambilan kotak, memasang label, lalu penempatan kotak di rak."
+        },
+        {
+          "id": "D",
+          "text": "Pengurus mengambil label, memasang kotak, lalu menaruh label di rak."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tindakan ditulis dalam pola yang sejajar dengan pasangan objek dan urutan yang tepat.",
+      "hints": [
+        "Cocokkan objek tiap kata kerja dengan catatan."
+      ],
+      "solutionSteps": [
+        "Pasangkan “mengambil” dan “menaruh” dengan “kotak”, serta “memasang” dengan “label”.",
+        "Urutkan tiga kata kerja sesuai urutan kerja."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-09",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pesan berbunyi “Bawa kartu akses dan salinan surat tugas. Serahkan dokumen tersebut di meja depan.” Hanya salinan surat tugas yang diserahkan. Pilih suntingan untuk kalimat kedua.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Serahkan kartu akses dan salinan surat tugas di meja depan."
+        },
+        {
+          "id": "B",
+          "text": "Serahkan salinan surat tugas di meja depan."
+        },
+        {
+          "id": "C",
+          "text": "Serahkan kartu akses di meja depan."
+        },
+        {
+          "id": "D",
+          "text": "Serahkan surat tugas asli di meja depan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Instruksi penyerahan mengarah hanya pada salinan dan tetap berlaku di meja depan.",
+      "hints": [
+        "Periksa benda mana yang dibawa sekaligus diserahkan."
+      ],
+      "solutionSteps": [
+        "Temukan dua benda yang disebut dalam kalimat pertama.",
+        "Sebut “salinan surat tugas” langsung pada kalimat kedua dan pertahankan tempat penyerahan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-IN-10",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pembaca boleh menggunakan komputer tanpa pendamping, tetapi bila meminta bantuan, petugas yang akan membantu. Pilih pengumuman yang menjaga makna itu.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengguna komputer wajib didampingi petugas."
+        },
+        {
+          "id": "B",
+          "text": "Pengguna komputer hanya boleh meminta bantuan pengguna lain."
+        },
+        {
+          "id": "C",
+          "text": "Pengguna boleh memakai komputer tanpa pendamping dan dapat meminta bantuan petugas."
+        },
+        {
+          "id": "D",
+          "text": "Petugas harus membantu setiap pengguna sejak masuk."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pengguna boleh meminta bantuan petugas dan tetap dapat bekerja sendiri.",
+      "hints": [
+        "Bedakan bantuan pilihan dari pendampingan wajib."
+      ],
+      "solutionSteps": [
+        "Pilih kata yang memberi kebolehan untuk meminta bantuan.",
+        "Sebut petugas sebagai sumber bantuan yang dituju."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam catatan perpustakaan, pustakawan menyimpan titipan di lemari barat. Sunting “Pada lemari barat menyimpan barang titipan.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lemari barat menyimpan pustakawan dan barang titipan."
+        },
+        {
+          "id": "B",
+          "text": "Pustakawan mengambil barang titipan dari lemari barat."
+        },
+        {
+          "id": "C",
+          "text": "Pengunjung menitipkan lemari barat kepada pustakawan."
+        },
+        {
+          "id": "D",
+          "text": "Pustakawan menyimpan barang titipan di lemari barat."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pustakawan menjadi pelaku dan lemari barat tetap menjadi tempat barang disimpan.",
+      "hints": [
+        "Cek peran frasa yang menjawab pertanyaan “di mana?”."
+      ],
+      "solutionSteps": [
+        "Pisahkan lemari sebagai lokasi dari orang yang melakukan penyimpanan.",
+        "Masukkan pustakawan sebagai subjek dan pertahankan tindakan menyimpan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Ringkas “Bagi yang memakai loker, kunci wajib dikembalikan kembali sebelum pukul 17.00.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengguna loker wajib mengembalikan kunci sebelum pukul 17.00."
+        },
+        {
+          "id": "B",
+          "text": "Pengguna loker wajib mengembalikan kunci mulai pukul 17.00."
+        },
+        {
+          "id": "C",
+          "text": "Pengguna loker boleh mengembalikan kunci sebelum pukul 17.00."
+        },
+        {
+          "id": "D",
+          "text": "Pengguna loker wajib mengembalikan kunci tepat pukul 17.00."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Perintah ringkas tetap mewajibkan penyerahan kunci lebih awal dari pukul 17.00.",
+      "hints": [
+        "Cek kata yang mengulang makna kata kerja dan kata yang menentukan tenggat."
+      ],
+      "solutionSteps": [
+        "Hapus “kembali” karena sudah tercakup dalam “dikembalikan”.",
+        "Jadikan pengguna loker pelaku yang wajib bertindak dan pertahankan “sebelum”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Untuk aktivasi akun, pindai kode, pemasukan PIN, lalu konfirmasikan data.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk aktivasi akun, masukkan PIN, konfirmasikan data, lalu pindai kode."
+        },
+        {
+          "id": "B",
+          "text": "Untuk aktivasi akun, pindai kode, masukkan PIN, lalu konfirmasikan data."
+        },
+        {
+          "id": "C",
+          "text": "Untuk aktivasi akun, pindai kode, masukkan PIN, lalu abaikan data."
+        },
+        {
+          "id": "D",
+          "text": "Untuk aktivasi akun, pemindaian kode, masukkan PIN, lalu konfirmasi data."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ketiga langkah menjadi perintah yang sejajar dengan urutan semula.",
+      "hints": [
+        "Amati bentuk kata yang muncul di antara “pindai” dan “konfirmasikan”."
+      ],
+      "solutionSteps": [
+        "Ubah “pemasukan” menjadi kata kerja perintah “masukkan”.",
+        "Pertahankan posisi PIN sesudah pemindaian dan sebelum konfirmasi."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "“Petugas menerima brosur dan poster dari kurir. Petugas langsung memasangnya di kaca.” Catatan menyebut poster yang dipasang. Sunting kalimat kedua.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Petugas langsung memasang brosur di kaca."
+        },
+        {
+          "id": "B",
+          "text": "Kurir langsung memasang poster di kaca."
+        },
+        {
+          "id": "C",
+          "text": "Petugas langsung memasang poster di kaca."
+        },
+        {
+          "id": "D",
+          "text": "Petugas memasang kedua benda di kaca keesokan hari."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kalimat menetapkan benda yang dipasang tanpa mengubah pelaku, tempat, atau waktu.",
+      "hints": [
+        "Lihat cakupan akhiran “-nya” dan penanda waktu tindakan."
+      ],
+      "solutionSteps": [
+        "Kenali dua benda yang mungkin dirujuk, brosur dan poster.",
+        "Gunakan “poster” sesuai catatan dan pertahankan “langsung” serta lokasi."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting ejaan pada “Juru foto harus meminta ijin sebelum memotret di ruang layanan.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Juru foto harus meminta ijin sebelum memotret di ruang layanan."
+        },
+        {
+          "id": "B",
+          "text": "Juru foto dapat meminta izin setelah memotret di ruang layanan."
+        },
+        {
+          "id": "C",
+          "text": "Juru foto harus meminta izin setelah memotret di ruang layanan."
+        },
+        {
+          "id": "D",
+          "text": "Juru foto harus meminta izin sebelum memotret di ruang layanan."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ejaan diperbaiki dengan semua syarat pemotretan tetap berlaku.",
+      "hints": [
+        "Periksa bentuk kata yang berarti persetujuan untuk melakukan sesuatu."
+      ],
+      "solutionSteps": [
+        "Ubah “ijin” menjadi bentuk “izin”.",
+        "Pertahankan kewajiban meminta izin dan urutan sebelum pemotretan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-06",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemberitahuan berbunyi “Formulir yang sudah ditandatangani kepala unit”. Pilih kalimat lengkap jika maksudnya petugas wajib menyimpan formulir itu.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Petugas wajib menyimpan formulir yang sudah ditandatangani kepala unit."
+        },
+        {
+          "id": "B",
+          "text": "Kepala unit wajib menandatangani formulir yang disimpan petugas."
+        },
+        {
+          "id": "C",
+          "text": "Formulir yang wajib ditandatangani petugas di unit."
+        },
+        {
+          "id": "D",
+          "text": "Petugas wajib menyimpan semua formulir sebelum kepala unit menandatanganinya."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kalimat memiliki tindakan utama serta membatasi objek pada formulir yang telah ditandatangani kepala unit.",
+      "hints": [
+        "Cari tindakan utama yang perlu dinyatakan di luar bagian “yang sudah”."
+      ],
+      "solutionSteps": [
+        "Perlakukan “yang sudah ditandatangani kepala unit” sebagai keterangan bagi formulir.",
+        "Tambahkan “petugas wajib menyimpan” sebagai inti pernyataan."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-07",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sunting “Mulai pukul 09.00 pagi, ruang laktasi dapat digunakan” agar ringkas dengan waktu dan kebolehan tetap sama.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ruang laktasi dapat digunakan sampai pukul 09.00."
+        },
+        {
+          "id": "B",
+          "text": "Ruang laktasi dapat digunakan mulai pukul 09.00."
+        },
+        {
+          "id": "C",
+          "text": "Ruang laktasi dapat digunakan tepat pukul 09.00 saja."
+        },
+        {
+          "id": "D",
+          "text": "Ruang laktasi wajib digunakan mulai pukul 09.00."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jam awal dan kebolehan tetap sama setelah keterangan waktu dipadatkan.",
+      "hints": [
+        "Bedakan penanda awal penggunaan dari penanda waktu yang berulang."
+      ],
+      "solutionSteps": [
+        "Hapus “pagi” karena pukul 09.00 sudah jelas dalam format 24 jam.",
+        "Pertahankan “mulai” dan “dapat” pada kalimat hasil."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-08",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pilih suntingan yang merapikan daftar persyaratan dengan pola benda: “Bukti pembayaran, membawa kartu lama, dan salinan surat pengantar wajib diserahkan.”",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bukti pembayaran, kartu baru, dan salinan surat pengantar wajib diserahkan."
+        },
+        {
+          "id": "B",
+          "text": "Bayar biaya, bawa kartu lama, dan salin surat pengantar."
+        },
+        {
+          "id": "C",
+          "text": "Bukti pembayaran, kartu lama, dan salinan surat pengantar wajib diserahkan."
+        },
+        {
+          "id": "D",
+          "text": "Bukti pembayaran dan kartu lama wajib diserahkan, sedangkan surat pengantar cukup diperlihatkan."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Daftar kini seluruhnya menamai benda yang wajib diserahkan.",
+      "hints": [
+        "Uji apakah setiap unsur daftar bisa langsung menjadi benda yang diserahkan."
+      ],
+      "solutionSteps": [
+        "Ambil benda “kartu lama” dari tindakan “membawa kartu lama”.",
+        "Sambungkan ketiga benda dengan predikat “wajib diserahkan”."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-09",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "“Surat pemberitahuan dikirim kepada ketua panitia dan bendahara. Ia diminta mengarsipkan surat.” Catatan rapat menugaskan ketua panitia mengarsipkan surat. Apa kalimat kedua yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bendahara diminta mengarsipkan surat."
+        },
+        {
+          "id": "B",
+          "text": "Ketua panitia dan bendahara diminta mengarsipkan surat."
+        },
+        {
+          "id": "C",
+          "text": "Ketua panitia diminta mengirim surat kepada bendahara."
+        },
+        {
+          "id": "D",
+          "text": "Ketua panitia diminta mengarsipkan surat."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Penyebutan ketua panitia memperjelas siapa yang diminta mengarsipkan.",
+      "hints": [
+        "Cari dasar memilih salah satu penerima surat."
+      ],
+      "solutionSteps": [
+        "Tandai ketua panitia dan bendahara sebagai dua calon rujukan.",
+        "Pakai nama peran yang diberi tugas dalam catatan rapat."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D010-DG-10",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan pengumuman menyatakan bahwa penggantian kartu tersedia hanya jika kartu lama rusak. Pilih redaksi yang mempertahankan status itu sebagai syarat.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penggantian kartu hanya tersedia jika kartu lama rusak."
+        },
+        {
+          "id": "B",
+          "text": "Kartu lama yang rusak wajib diganti."
+        },
+        {
+          "id": "C",
+          "text": "Penggantian kartu tersedia meskipun kartu lama masih baik."
+        },
+        {
+          "id": "D",
+          "text": "Penggantian kartu dianjurkan sebelum kartu lama rusak."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kartu rusak tetap menjadi syarat penggantian tanpa menambah keharusan mengganti.",
+      "hints": [
+        "Cari kata yang membatasi kondisi layanan tanpa mewajibkan penggantian."
+      ],
+      "solutionSteps": [
+        "Gunakan “hanya” untuk membatasi cakupan layanan.",
+        "Pakai “jika” untuk mengaitkan layanan dengan kondisi kartu lama rusak."
+      ],
+      "source": "curriculum/day-010/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

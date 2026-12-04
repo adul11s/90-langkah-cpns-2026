@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-018",
+  "day": 18,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua A adalah B dan semua B adalah C. Hubungan yang pasti adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua C adalah A"
+        },
+        {
+          "id": "B",
+          "text": "Semua A adalah C"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian A bukan C"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada A yang C"
+        }
+      ],
+      "explanation": "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: semua a adalah c.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: semua a adalah c."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebagian pegawai mengikuti pelatihan; semua peserta pelatihan mendapat sertifikat. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua pegawai bersertifikat"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada pegawai bersertifikat"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian pegawai mendapat sertifikat"
+        },
+        {
+          "id": "D",
+          "text": "Semua pemilik sertifikat pegawai"
+        }
+      ],
+      "explanation": "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: sebagian pegawai mendapat sertifikat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: sebagian pegawai mendapat sertifikat."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tidak ada arsip rahasia yang boleh dibagikan. Dokumen X arsip rahasia. Maka...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dokumen X boleh dibagikan"
+        },
+        {
+          "id": "B",
+          "text": "Semua dokumen rahasia hilang"
+        },
+        {
+          "id": "C",
+          "text": "Dokumen X bukan arsip"
+        },
+        {
+          "id": "D",
+          "text": "Dokumen X tidak boleh dibagikan"
+        }
+      ],
+      "explanation": "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: dokumen x tidak boleh dibagikan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: dokumen x tidak boleh dibagikan."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika P maka Q; jika Q maka R; P benar. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "R benar"
+        },
+        {
+          "id": "B",
+          "text": "R salah"
+        },
+        {
+          "id": "C",
+          "text": "Q tidak berkaitan"
+        },
+        {
+          "id": "D",
+          "text": "P tidak dapat diketahui"
+        }
+      ],
+      "explanation": "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: r benar.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: r benar."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebagian anggota tim mahir Excel. Semua yang mahir Excel dapat membuat tabel. Maka...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua anggota mahir Excel"
+        },
+        {
+          "id": "B",
+          "text": "Sebagian anggota tim dapat membuat tabel"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada yang dapat membuat tabel"
+        },
+        {
+          "id": "D",
+          "text": "Semua pembuat tabel anggota tim"
+        }
+      ],
+      "explanation": "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: sebagian anggota tim dapat membuat tabel.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kesimpulan mengikuti kuantor dan rantai implikasi tanpa menambahkan premis baru: sebagian anggota tim dapat membuat tabel."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika hujan maka rapat dipindah. Rapat tidak dipindah. Apa yang dapat disimpulkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hujan turun"
+        },
+        {
+          "id": "B",
+          "text": "Rapat dibatalkan"
+        },
+        {
+          "id": "C",
+          "text": "Hujan tidak turun"
+        },
+        {
+          "id": "D",
+          "text": "Gedung kosong"
+        }
+      ],
+      "explanation": "Uji setiap opsi terhadap semua hubungan; hanya Hujan tidak turun yang tidak melanggar batasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Uji setiap opsi terhadap semua hubungan; hanya Hujan tidak turun yang tidak melanggar batasan."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Andi lebih cepat dari Beni; Citra lebih lambat dari Beni. Siapa paling cepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beni"
+        },
+        {
+          "id": "B",
+          "text": "Citra"
+        },
+        {
+          "id": "C",
+          "text": "Tidak dapat ditentukan"
+        },
+        {
+          "id": "D",
+          "text": "Andi"
+        }
+      ],
+      "explanation": "Uji setiap opsi terhadap semua hubungan; hanya Andi yang tidak melanggar batasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Uji setiap opsi terhadap semua hubungan; hanya Andi yang tidak melanggar batasan."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "A sebelum B, B sebelum C, dan D setelah C. Urutan yang mungkin adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-B-C-D"
+        },
+        {
+          "id": "B",
+          "text": "B-A-C-D"
+        },
+        {
+          "id": "C",
+          "text": "A-C-B-D"
+        },
+        {
+          "id": "D",
+          "text": "D-A-B-C"
+        }
+      ],
+      "explanation": "Uji setiap opsi terhadap semua hubungan; hanya A-B-C-D yang tidak melanggar batasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Uji setiap opsi terhadap semua hubungan; hanya A-B-C-D yang tidak melanggar batasan."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Empat buku P, Q, R, S: P di atas Q; R di bawah S; Q di atas R. Buku paling atas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Q"
+        },
+        {
+          "id": "B",
+          "text": "P"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "explanation": "Uji setiap opsi terhadap semua hubungan; hanya P yang tidak melanggar batasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Uji setiap opsi terhadap semua hubungan; hanya P yang tidak melanggar batasan."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tugas X selesai sebelum Y, tetapi sesudah Z. Urutan yang pasti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "X-Z-Y"
+        },
+        {
+          "id": "B",
+          "text": "Y-X-Z"
+        },
+        {
+          "id": "C",
+          "text": "Z-X-Y"
+        },
+        {
+          "id": "D",
+          "text": "Z-Y-X"
+        }
+      ],
+      "explanation": "Uji setiap opsi terhadap semua hubungan; hanya Z-X-Y yang tidak melanggar batasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Uji setiap opsi terhadap semua hubungan; hanya Z-X-Y yang tidak melanggar batasan."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap A termasuk B, dan setiap B termasuk C, kesimpulan pada soal 21 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada A termasuk C"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian C bukan B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 21, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 21, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap B termasuk C, dan setiap C termasuk D, kesimpulan pada soal 22 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap D termasuk B"
+        },
+        {
+          "id": "B",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada B termasuk D"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian D bukan C"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 22, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 22, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap C termasuk D, dan setiap D termasuk A, kesimpulan pada soal 23 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian A bukan D"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 23, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 23, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap D termasuk A, dan setiap A termasuk B, kesimpulan pada soal 24 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada D termasuk B"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian B bukan A"
+        },
+        {
+          "id": "D",
+          "text": "Setiap D termasuk B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 24, D ⊆ A dan A ⊆ B; transitivitas menghasilkan D ⊆ B, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 24, D ⊆ A dan A ⊆ B; transitivitas menghasilkan D ⊆ B, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap A termasuk B, dan setiap B termasuk C, kesimpulan pada soal 25 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada A termasuk C"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian C bukan B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 25, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 25, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap B termasuk C, dan setiap C termasuk D, kesimpulan pada soal 26 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap D termasuk B"
+        },
+        {
+          "id": "B",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada B termasuk D"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian D bukan C"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 26, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 26, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap C termasuk D, dan setiap D termasuk A, kesimpulan pada soal 27 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian A bukan D"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 27, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 27, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap D termasuk A, dan setiap A termasuk B, kesimpulan pada soal 28 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada D termasuk B"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian B bukan A"
+        },
+        {
+          "id": "D",
+          "text": "Setiap D termasuk B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 28, D ⊆ A dan A ⊆ B; transitivitas menghasilkan D ⊆ B, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 28, D ⊆ A dan A ⊆ B; transitivitas menghasilkan D ⊆ B, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap A termasuk B, dan setiap B termasuk C, kesimpulan pada soal 29 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada A termasuk C"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian C bukan B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 29, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 29, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap B termasuk C, dan setiap C termasuk D, kesimpulan pada soal 30 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap D termasuk B"
+        },
+        {
+          "id": "B",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada B termasuk D"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian D bukan C"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 30, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 30, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap C termasuk D, dan setiap D termasuk A, kesimpulan pada soal 31 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian A bukan D"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 31, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 31, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap D termasuk A, dan setiap A termasuk B, kesimpulan pada soal 32 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada D termasuk B"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian B bukan A"
+        },
+        {
+          "id": "D",
+          "text": "Setiap D termasuk B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 32, D ⊆ A dan A ⊆ B; transitivitas menghasilkan D ⊆ B, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 32, D ⊆ A dan A ⊆ B; transitivitas menghasilkan D ⊆ B, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap A termasuk B, dan setiap B termasuk C, kesimpulan pada soal 33 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada A termasuk C"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian C bukan B"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 33, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 33, A ⊆ B dan B ⊆ C; transitivitas menghasilkan A ⊆ C, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap B termasuk C, dan setiap C termasuk D, kesimpulan pada soal 34 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap D termasuk B"
+        },
+        {
+          "id": "B",
+          "text": "Setiap B termasuk D"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada B termasuk D"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian D bukan C"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 34, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 34, B ⊆ C dan C ⊆ D; transitivitas menghasilkan B ⊆ D, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika setiap C termasuk D, dan setiap D termasuk A, kesimpulan pada soal 35 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setiap A termasuk C"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada C termasuk A"
+        },
+        {
+          "id": "C",
+          "text": "Setiap C termasuk A"
+        },
+        {
+          "id": "D",
+          "text": "Sebagian A bukan D"
+        }
+      ],
+      "explanation": "Pada rangkaian soal 35, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada rangkaian soal 35, C ⊆ D dan D ⊆ A; transitivitas menghasilkan C ⊆ A, bukan sebaliknya."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua anggota kelompok 31 hadir tepat waktu. Rafi anggota kelompok 31. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rafi tidak hadir"
+        },
+        {
+          "id": "B",
+          "text": "Semua yang hadir anggota kelompok"
+        },
+        {
+          "id": "C",
+          "text": "Rafi datang paling awal"
+        },
+        {
+          "id": "D",
+          "text": "Rafi hadir tepat waktu"
+        }
+      ],
+      "explanation": "Rafi termasuk kelompok 31; aturan umum memberi kesimpulan Rafi hadir tepat waktu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rafi termasuk kelompok 31; aturan umum memberi kesimpulan Rafi hadir tepat waktu."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua anggota kelompok 32 hadir tepat waktu. Rafi anggota kelompok 32. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rafi hadir tepat waktu"
+        },
+        {
+          "id": "B",
+          "text": "Rafi tidak hadir"
+        },
+        {
+          "id": "C",
+          "text": "Semua yang hadir anggota kelompok"
+        },
+        {
+          "id": "D",
+          "text": "Rafi datang paling awal"
+        }
+      ],
+      "explanation": "Rafi termasuk kelompok 32; aturan umum memberi kesimpulan Rafi hadir tepat waktu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rafi termasuk kelompok 32; aturan umum memberi kesimpulan Rafi hadir tepat waktu."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua anggota kelompok 33 hadir tepat waktu. Rafi anggota kelompok 33. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rafi tidak hadir"
+        },
+        {
+          "id": "B",
+          "text": "Rafi hadir tepat waktu"
+        },
+        {
+          "id": "C",
+          "text": "Semua yang hadir anggota kelompok"
+        },
+        {
+          "id": "D",
+          "text": "Rafi datang paling awal"
+        }
+      ],
+      "explanation": "Rafi termasuk kelompok 33; aturan umum memberi kesimpulan Rafi hadir tepat waktu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rafi termasuk kelompok 33; aturan umum memberi kesimpulan Rafi hadir tepat waktu."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua anggota kelompok 34 hadir tepat waktu. Rafi anggota kelompok 34. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rafi tidak hadir"
+        },
+        {
+          "id": "B",
+          "text": "Semua yang hadir anggota kelompok"
+        },
+        {
+          "id": "C",
+          "text": "Rafi hadir tepat waktu"
+        },
+        {
+          "id": "D",
+          "text": "Rafi datang paling awal"
+        }
+      ],
+      "explanation": "Rafi termasuk kelompok 34; aturan umum memberi kesimpulan Rafi hadir tepat waktu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rafi termasuk kelompok 34; aturan umum memberi kesimpulan Rafi hadir tepat waktu."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua anggota kelompok 35 hadir tepat waktu. Rafi anggota kelompok 35. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rafi tidak hadir"
+        },
+        {
+          "id": "B",
+          "text": "Semua yang hadir anggota kelompok"
+        },
+        {
+          "id": "C",
+          "text": "Rafi datang paling awal"
+        },
+        {
+          "id": "D",
+          "text": "Rafi hadir tepat waktu"
+        }
+      ],
+      "explanation": "Rafi termasuk kelompok 35; aturan umum memberi kesimpulan Rafi hadir tepat waktu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rafi termasuk kelompok 35; aturan umum memberi kesimpulan Rafi hadir tepat waktu."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ]
+}

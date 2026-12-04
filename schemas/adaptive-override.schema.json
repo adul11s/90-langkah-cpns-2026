@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/adaptive-override.schema.json",
+  "title": "CPNS Manual Recommendation",
+  "type": "object",
+  "required": ["schemaVersion", "examType", "competencyId", "decision", "reason", "updatedAt"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "examType": {"$ref": "#/$defs/id"},
+    "competencyId": {"$ref": "#/$defs/id"},
+    "decision": {"enum": ["PASS", "PASS_WITH_REVIEW", "REMEDIAL_REQUIRED", "REPEAT_LESSON", null]},
+    "reason": {"type": "string", "maxLength": 2000},
+    "updatedAt": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}$"}}
+}

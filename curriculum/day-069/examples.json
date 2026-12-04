@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-069",
+  "day": 69,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Arsip yang frekuensi penggunaannya masih tinggi dalam pelaksanaan tugas sehari-hari disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsip aktif"
+        },
+        {
+          "id": "B",
+          "text": "Arsip inaktif"
+        },
+        {
+          "id": "C",
+          "text": "Arsip statis"
+        },
+        {
+          "id": "D",
+          "text": "Arsip musnah"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kategori ini disebut arsip aktif. Kunci A pada soal ini adalah Arsip aktif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci frekuensi penggunaan tinggi."
+      ],
+      "solutionSteps": [
+        "Arsip yang sering dipakai setiap hari berada di unit pengolah.",
+        "Kategori ini disebut arsip aktif. Kunci A pada soal ini adalah Arsip aktif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sering dipakai sehari-hari = arsip aktif.",
+      "commonTrap": "Mengira semua arsip disimpan di gudang pusat.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D069-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tujuan utama pengelompokan dan klasifikasi arsip adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah ruang gudang"
+        },
+        {
+          "id": "B",
+          "text": "Memudahkan penataan dan temu kembali arsip secara cepat"
+        },
+        {
+          "id": "C",
+          "text": "Mempersulit akses pegawai"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus arsip lama"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tujuannya agar arsip mudah ditemukan kembali. Kunci B pada soal ini adalah Memudahkan penataan dan temu kembali arsip secara cepat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan manfaat klasifikasi saat berkas dibutuhkan."
+      ],
+      "solutionSteps": [
+        "Klasifikasi mengelompokkan berkas berdasarkan subjek/fungsi.",
+        "Tujuannya agar arsip mudah ditemukan kembali. Kunci B pada soal ini adalah Memudahkan penataan dan temu kembali arsip secara cepat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Klasifikasi = cepat ditemukan kembali.",
+      "commonTrap": "Menumpuk berkas secara kronologis acak tanpa klasifikasi.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D069-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Arsip yang memiliki nilai guna berkelanjutan/kesejarahan dan disimpan permanen disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsip sementara"
+        },
+        {
+          "id": "B",
+          "text": "Arsip aktif"
+        },
+        {
+          "id": "C",
+          "text": "Arsip statis"
+        },
+        {
+          "id": "D",
+          "text": "Arsip duplikat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Diserahkan ke lembaga kearsipan. Kunci C pada soal ini adalah Arsip statis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci disimpan permanen."
+      ],
+      "solutionSteps": [
+        "Arsip statis tidak dimusnahkan karena bernilai sejarah/pertanggungjawaban nasional.",
+        "Diserahkan ke lembaga kearsipan. Kunci C pada soal ini adalah Arsip statis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Disimpan permanen = arsip statis.",
+      "commonTrap": "Menyamakan arsip inaktif dengan arsip statis.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D069-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemusnahan arsip hanya boleh dilakukan setelah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akhir bulan"
+        },
+        {
+          "id": "B",
+          "text": "Lemari kerja penuh"
+        },
+        {
+          "id": "C",
+          "text": "Pegawai pindah ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Melewati masa retensi sesuai Jadwal Retensi Arsip (JRA) dan prosedur sah"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Wajib mengacu pada JRA dan berita acara pemusnahan sah. Kunci D pada soal ini adalah Melewati masa retensi sesuai Jadwal Retensi Arsip (JRA) dan prosedur sah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat aturan penyusutan arsip."
+      ],
+      "solutionSteps": [
+        "Pemusnahan sembarangan melanggar aturan kearsipan.",
+        "Wajib mengacu pada JRA dan berita acara pemusnahan sah. Kunci D pada soal ini adalah Melewati masa retensi sesuai Jadwal Retensi Arsip (JRA) dan prosedur sah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Musnahkan hanya sesuai JRA & prosedur sah.",
+      "commonTrap": "Membuang berkas lama karena lemari penuh.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D069-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Manfaat utama digitalisasi arsip bagi unit kerja adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mempercepat pencarian (temu kembali) dan mengamankan cadangan dokumen"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus tanggung jawab hukum"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti aturan JRA"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi akuntabilitas"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Cadangan digital melindungi dari risiko rusak/hilang fisik. Kunci A pada soal ini adalah Mempercepat pencarian (temu kembali) dan mengamankan cadangan dokumen; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan fungsi alih media digital."
+      ],
+      "solutionSteps": [
+        "File digital mudah dicari dengan kata kunci.",
+        "Cadangan digital melindungi dari risiko rusak/hilang fisik. Kunci A pada soal ini adalah Mempercepat pencarian (temu kembali) dan mengamankan cadangan dokumen; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Digitalisasi = temu kembali cepat + backup.",
+      "commonTrap": "Menyimpan hasil scan dengan nama acak tanpa indeks.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D069-GD-05"
+    }
+  ]
+}

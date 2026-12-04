@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-024",
+  "day": 24,
+  "version": 2,
+  "title": "Bela negara dan literasi informasi",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-011",
+    "day-022"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-bela-negara"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Bedakan tindakan kewargaan dari klaim yang belum diperiksa"
+  ],
+  "sources": [
+    {
+      "id": "local-day-024",
+      "title": "Materi latihan asli Hari 24",
+      "locator": "curriculum/day-024/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "B — prinsip inti",
+      "answer": "Bela negara dapat diwujudkan lewat kontribusi bertanggung jawab; klaim yang belum cukup bukti perlu ditangguhkan, bukan diteruskan."
+    },
+    {
+      "prompt": "B — langkah pertama",
+      "answer": "Pisahkan klaim, sumber, tanggal, konteks, dan bukti sebelum menyebarkan informasi."
+    },
+    {
+      "prompt": "B — jebakan umum",
+      "answer": "Periksa aturan, satuan, arah, atau dampak yang relevan."
+    },
+    {
+      "prompt": "B — cara cek",
+      "answer": "Uji hasil dengan metode kedua atau checklist."
+    },
+    {
+      "prompt": "i — contoh",
+      "answer": "Telusuri dua klaim dan tandai sumber primer serta konteksnya."
+    },
+    {
+      "prompt": "i — remedial",
+      "answer": "Klasifikasikan kesalahan dan ulangi soal baru."
+    },
+    {
+      "prompt": "Apa bukti jawaban?",
+      "answer": "Jawaban beserta langkah dan alasan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa target evaluasi?",
+      "answer": "Berikan dasar untuk menerima atau menangguhkan masing-masing klaim."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

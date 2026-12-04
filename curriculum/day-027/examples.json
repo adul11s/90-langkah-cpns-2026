@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-027",
+  "day": 27,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga barang Rp120,000 mendapat diskon 15%. Harga setelah diskon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp102,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp119,985"
+        },
+        {
+          "id": "C",
+          "text": "Rp222,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp18,000"
+        }
+      ],
+      "explanation": "Potongan = 15% × Rp120,000 = Rp18,000; harga akhir Rp102,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Potongan = 15% × Rp120,000 = Rp18,000; harga akhir Rp102,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D027-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga barang Rp250,000 mendapat diskon 20%. Harga setelah diskon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp249,980"
+        },
+        {
+          "id": "B",
+          "text": "Rp200,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp450,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp50,000"
+        }
+      ],
+      "explanation": "Potongan = 20% × Rp250,000 = Rp50,000; harga akhir Rp200,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Potongan = 20% × Rp250,000 = Rp50,000; harga akhir Rp200,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D027-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga barang Rp80,000 mendapat diskon 25%. Harga setelah diskon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp79,975"
+        },
+        {
+          "id": "B",
+          "text": "Rp140,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp60,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp20,000"
+        }
+      ],
+      "explanation": "Potongan = 25% × Rp80,000 = Rp20,000; harga akhir Rp60,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Potongan = 25% × Rp80,000 = Rp20,000; harga akhir Rp60,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D027-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga barang Rp450,000 mendapat diskon 10%. Harga setelah diskon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp449,990"
+        },
+        {
+          "id": "B",
+          "text": "Rp855,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp45,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp405,000"
+        }
+      ],
+      "explanation": "Potongan = 10% × Rp450,000 = Rp45,000; harga akhir Rp405,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Potongan = 10% × Rp450,000 = Rp45,000; harga akhir Rp405,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D027-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga barang Rp175,000 mendapat diskon 30%. Harga setelah diskon adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp122,500"
+        },
+        {
+          "id": "B",
+          "text": "Rp174,970"
+        },
+        {
+          "id": "C",
+          "text": "Rp297,500"
+        },
+        {
+          "id": "D",
+          "text": "Rp52,500"
+        }
+      ],
+      "explanation": "Potongan = 30% × Rp175,000 = Rp52,500; harga akhir Rp122,500.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Potongan = 30% × Rp175,000 = Rp52,500; harga akhir Rp122,500."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D027-GD-05"
+    }
+  ]
+}

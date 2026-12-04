@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-011",
+  "day": 11,
+  "version": 2,
+  "title": "NKRI dan lembaga negara",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-006"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-nkri",
+    "twk-lembaga"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Bedakan bentuk negara dari fungsi lembaganya"
+  ],
+  "sources": [
+    {
+      "id": "uud-1945-jdih-dpr-day-011",
+      "title": "UUD Negara Republik Indonesia Tahun 1945 — kompilasi Risalah Rapat Paripurna ke-5 Sidang Tahunan MPR Tahun 2002",
+      "locator": "Pasal 1 ayat (1)–(3), 2 ayat (1), 3 ayat (1)–(2), 4 ayat (1), 5 ayat (1)–(2), 6A ayat (1), 18 ayat (1), (2), (5), (6), 20 ayat (1)–(2), 20A ayat (1), 22D ayat (1)–(3), 23 ayat (2), 23E ayat (1)–(2), 24 ayat (2), 24A ayat (1) dan (3), 24B ayat (1), 24C ayat (1), dan 37 ayat (5)",
+      "status": "VERIFIED",
+      "url": "https://jdih.dpr.go.id/index/uu1945",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "local-day-011",
+      "title": "Materi latihan asli Hari 11",
+      "locator": "curriculum/day-011/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa bentuk negara yang dirumuskan dalam Pasal 1 ayat (1)?",
+      "answer": "Negara Kesatuan yang berbentuk Republik."
+    },
+    {
+      "prompt": "Siapa pemegang kedaulatan dan bagaimana kedaulatan dilaksanakan?",
+      "answer": "Rakyat, dengan pelaksanaan menurut UUD (Pasal 1 ayat (2))."
+    },
+    {
+      "prompt": "Lembaga apa yang melantik Presiden dan/atau Wakil Presiden?",
+      "answer": "MPR (Pasal 3 ayat (2))."
+    },
+    {
+      "prompt": "Apa tiga fungsi DPR dalam Pasal 20A ayat (1)?",
+      "answer": "Legislasi, anggaran, dan pengawasan."
+    },
+    {
+      "prompt": "Kepada siapa DPD dapat mengajukan RUU otonomi daerah?",
+      "answer": "DPR (Pasal 22D ayat (1))."
+    },
+    {
+      "prompt": "Siapa pemeriksa pengelolaan dan tanggung jawab keuangan negara?",
+      "answer": "BPK (Pasal 23E ayat (1))."
+    },
+    {
+      "prompt": "Siapa menguji peraturan di bawah UU terhadap UU?",
+      "answer": "MA (Pasal 24A ayat (1))."
+    },
+    {
+      "prompt": "Siapa menguji UU terhadap UUD?",
+      "answer": "MK (Pasal 24C ayat (1))."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "topics": [
+    "NKRI",
+    "Lembaga negara"
+  ],
+  "activities": [
+    "Gambar peta lembaga dan tandai dasar tertulis tiap fungsi"
+  ],
+  "evaluation": "Pencocokan lembaga dan fungsi",
+  "target": "Cocokkan 4 dari 5 fungsi dengan rujukan"
+}

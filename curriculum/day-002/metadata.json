@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-002",
+  "day": 2,
+  "version": 1,
+  "title": "Operasi hitung dasar",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-001"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-hitung"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Jelaskan urutan operasi hitung.",
+    "Gunakan garis bilangan untuk perubahan bertanda.",
+    "Terjemahkan soal cerita menjadi operasi dan satuan."
+  ],
+  "sources": [
+    {
+      "id": "aritmetika-lokal-day-002",
+      "title": "Materi aritmetika latihan asli Hari 2",
+      "locator": "curriculum/day-002/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa langkah pertama pada 20 − 4 × 3?",
+      "answer": "Hitung 4 × 3 dahulu."
+    },
+    {
+      "prompt": "Bagaimana menghitung 24 ÷ 3 × 2?",
+      "answer": "Dari kiri ke kanan: 8 × 2 = 16."
+    },
+    {
+      "prompt": "Apa arti −3 + 5 di garis bilangan?",
+      "answer": "Dari −3 maju 5 langkah ke kanan hingga 2."
+    },
+    {
+      "prompt": "Bagaimana memeriksa hasil pembagian?",
+      "answer": "Kalikan hasil dengan pembagi dan periksa sisa."
+    },
+    {
+      "prompt": "Kapan perlu membulatkan jumlah wadah ke atas?",
+      "answer": "Saat semua benda harus tertampung dan pembagian bersisa."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

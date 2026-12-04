@@ -1,0 +1,2356 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-038",
+  "day": 38,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat, kritik kebijakan berubah menjadi serangan terhadap identitas kelompok. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengembalikan pembahasan pada substansi dan menegaskan batas komunikasi yang menghormati.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan atas nama kebebasan bicara.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengusir semua peserta yang berbeda pendapat.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membalas serangan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghentikan rapat tanpa catatan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Kritik tetap boleh, tetapi serangan identitas perlu dihentikan dan diskusi diarahkan ke substansi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan atas nama kebebasan bicara.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengusir semua peserta yang berbeda pendapat.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas serangan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghentikan rapat tanpa catatan."
+      },
+      "explanation": "Kritik tetap boleh, tetapi serangan identitas perlu dihentikan dan diskusi diarahkan ke substansi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kritik tetap boleh, tetapi serangan identitas perlu dihentikan dan diskusi diarahkan ke substansi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang pemohon meminta layanan tetapi petugas lain menolak karena latar belakang agama pemohon. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan keputusan petugas.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memastikan layanan dinilai berdasarkan persyaratan dan melaporkan diskriminasi sesuai mekanisme.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Meminta pemohon mencari petugas lain.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikan alasan penolakan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membalas dengan menolak kelompok petugas.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan keputusan petugas.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Standar layanan harus netral dan dugaan diskriminasi perlu ditangani melalui kanal resmi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon mencari petugas lain.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyembunyikan alasan penolakan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan menolak kelompok petugas."
+      },
+      "explanation": "Standar layanan harus netral dan dugaan diskriminasi perlu ditangani melalui kanal resmi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Standar layanan harus netral dan dugaan diskriminasi perlu ditangani melalui kanal resmi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan membuat candaan stereotip tentang suku tertentu di depan tim. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikut tertawa.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan rekaman.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menegur secara proporsional dan mengingatkan standar komunikasi kerja.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menghukum seluruh tim.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membalas dengan stereotip lain.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Ikut tertawa.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan rekaman.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Koreksi langsung yang profesional mencegah normalisasi penghinaan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghukum seluruh tim.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan stereotip lain."
+      },
+      "explanation": "Koreksi langsung yang profesional mencegah normalisasi penghinaan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Koreksi langsung yang profesional mencegah normalisasi penghinaan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anggota tim meminta jadwal kerja diubah agar dapat menjalankan ibadah penting. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak semua permintaan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memberi jadwal khusus tanpa koordinasi.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan alasan pribadi anggota.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menilai kebutuhan dan mengatur penyesuaian yang tidak mengganggu layanan secara tidak adil.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Mengeluarkan anggota dari tim.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak semua permintaan.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi jadwal khusus tanpa koordinasi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan alasan pribadi anggota.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Inklusi mempertimbangkan kebutuhan agama dengan koordinasi dan standar yang transparan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengeluarkan anggota dari tim."
+      },
+      "explanation": "Inklusi mempertimbangkan kebutuhan agama dengan koordinasi dan standar yang transparan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Inklusi mempertimbangkan kebutuhan agama dengan koordinasi dan standar yang transparan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menerima pesan anonim berisi ancaman terhadap kelompok tertentu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meneruskan ke grup.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mencari pelaku sendiri.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Membalas ancaman.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus pesan tanpa laporan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyimpan bukti, tidak memancing konflik, dan melaporkan kepada kanal keamanan atau atasan.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan ke grup.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mencari pelaku sendiri.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas ancaman.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus pesan tanpa laporan.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Ancaman membutuhkan perlindungan dan pelaporan, bukan konfrontasi pribadi."
+      },
+      "explanation": "Ancaman membutuhkan perlindungan dan pelaporan, bukan konfrontasi pribadi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Ancaman membutuhkan perlindungan dan pelaporan, bukan konfrontasi pribadi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan meminta Anda tidak mengundang anggota tertentu ke rapat karena identitasnya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memastikan undangan berdasarkan peran dan kebutuhan kerja, lalu mengeskalasi pengucilan bila berlanjut.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Mengikuti permintaan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengundang semua orang tanpa tujuan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyebut identitasnya di grup.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membatalkan rapat.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Akses rapat harus ditentukan secara objektif, bukan identitas pribadi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti permintaan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengundang semua orang tanpa tujuan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebut identitasnya di grup.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membatalkan rapat."
+      },
+      "explanation": "Akses rapat harus ditentukan secara objektif, bukan identitas pribadi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akses rapat harus ditentukan secara objektif, bukan identitas pribadi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pernyataan berbeda pendapat disalahartikan sebagai tidak nasionalis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melarang kritik.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memisahkan kritik substansi dari serangan identitas dan mengembalikan dialog pada bukti.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Memaksa permintaan maaf.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membalas label.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengakhiri diskusi selamanya.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melarang kritik.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Perbedaan pendapat dapat dikelola dengan fokus pada fakta dan tujuan bersama.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa permintaan maaf.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas label.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengakhiri diskusi selamanya."
+      },
+      "explanation": "Perbedaan pendapat dapat dikelola dengan fokus pada fakta dan tujuan bersama.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Perbedaan pendapat dapat dikelola dengan fokus pada fakta dan tujuan bersama."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Poster kegiatan internal memuat simbol yang dapat ditafsirkan merendahkan kelompok tertentu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan karena hanya desain.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan lebih luas.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Meminta peninjauan dan mengganti materi agar inklusif sebelum disebarkan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan pembuat di depan umum.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghapus seluruh kegiatan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena hanya desain.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan lebih luas.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Pencegahan materi diskriminatif lebih baik daripada memperbaiki dampak setelah tersebar.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan pembuat di depan umum.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus seluruh kegiatan."
+      },
+      "explanation": "Pencegahan materi diskriminatif lebih baik daripada memperbaiki dampak setelah tersebar.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pencegahan materi diskriminatif lebih baik daripada memperbaiki dampak setelah tersebar."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dua pegawai berselisih tentang praktik keagamaan di ruang kerja. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memihak yang paling senior.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan konflik.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh keduanya diam tanpa proses.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengingatkan aturan ruang kerja, mendengar kebutuhan, dan memakai mekanisme penyelesaian yang tersedia.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Meminta salah satu mengundurkan diri.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memihak yang paling senior.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan konflik.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh keduanya diam tanpa proses.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Aturan dan dialog membantu menyelesaikan konflik tanpa menghakimi keyakinan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta salah satu mengundurkan diri."
+      },
+      "explanation": "Aturan dan dialog membantu menyelesaikan konflik tanpa menghakimi keyakinan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Aturan dan dialog membantu menyelesaikan konflik tanpa menghakimi keyakinan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diskusi daring mulai dipenuhi komentar yang menggeneralisasi suatu kelompok. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti agar diskusi ramai.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyimpan komentar tanpa tindakan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menghapus semua pendapat.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membalas dengan generalisasi lain.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghentikan generalisasi, meminta dasar faktual, dan memoderasi sesuai aturan forum.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti agar diskusi ramai.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan komentar tanpa tindakan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua pendapat.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan generalisasi lain.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Moderasi berbasis aturan menjaga diskusi tanpa membungkam kritik yang sah."
+      },
+      "explanation": "Moderasi berbasis aturan menjaga diskusi tanpa membungkam kritik yang sah.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Moderasi berbasis aturan menjaga diskusi tanpa membungkam kritik yang sah."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon meminta petugas perempuan karena alasan kenyamanan dan privasi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa kebutuhan dan mengupayakan penyesuaian bila tersedia tanpa menghambat layanan.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menolak tanpa bertanya.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengumumkan alasan pemohon.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menunda tanpa batas.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memaksa dilayani petugas mana pun.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Kebutuhan privasi dapat dipertimbangkan secara wajar sambil menjaga akses layanan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak tanpa bertanya.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengumumkan alasan pemohon.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menunda tanpa batas.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa dilayani petugas mana pun."
+      },
+      "explanation": "Kebutuhan privasi dapat dipertimbangkan secara wajar sambil menjaga akses layanan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kebutuhan privasi dapat dipertimbangkan secara wajar sambil menjaga akses layanan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anggota tim berbeda bahasa daerah dan sering salah memahami instruksi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggapnya tidak kompeten.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menggunakan bahasa kerja yang jelas, meminta konfirmasi pemahaman, dan menyediakan catatan tertulis.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Memindahkannya tanpa alasan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menertawakan logatnya.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengurangi tugas tanpa diskusi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggapnya tidak kompeten.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Komunikasi yang jelas menyelesaikan hambatan tanpa mendiskriminasi latar belakang.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memindahkannya tanpa alasan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menertawakan logatnya.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengurangi tugas tanpa diskusi."
+      },
+      "explanation": "Komunikasi yang jelas menyelesaikan hambatan tanpa mendiskriminasi latar belakang.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Komunikasi yang jelas menyelesaikan hambatan tanpa mendiskriminasi latar belakang."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda melihat komentar yang mengajak kekerasan terhadap kelompok tertentu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membalas untuk menunjukkan keberanian.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengundang debat terbuka.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menyimpan informasi yang relevan, tidak menyebarkan, dan melapor segera melalui kanal keamanan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menghapus akun pelaku sendiri.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan karena daring.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas untuk menunjukkan keberanian.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengundang debat terbuka.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Ajakan kekerasan membutuhkan respons keamanan dan pelaporan, bukan amplifikasi.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus akun pelaku sendiri.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena daring."
+      },
+      "explanation": "Ajakan kekerasan membutuhkan respons keamanan dan pelaporan, bukan amplifikasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Ajakan kekerasan membutuhkan respons keamanan dan pelaporan, bukan amplifikasi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pimpinan meminta acara kantor hanya menampilkan satu kelompok budaya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti tanpa pertanyaan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memilih kelompok lain secara acak.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Membatalkan acara.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyampaikan pertimbangan inklusi dan menawarkan representasi yang relevan dengan tujuan acara.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan kritik ke media sosial.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti tanpa pertanyaan.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memilih kelompok lain secara acak.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membatalkan acara.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Masukan berbasis tujuan dan inklusi lebih konstruktif daripada penolakan atau publikasi konflik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan kritik ke media sosial."
+      },
+      "explanation": "Masukan berbasis tujuan dan inklusi lebih konstruktif daripada penolakan atau publikasi konflik.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Masukan berbasis tujuan dan inklusi lebih konstruktif daripada penolakan atau publikasi konflik."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan mengedarkan daftar pegawai berdasarkan agama untuk candaan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meneruskan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikan karena hanya candaan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menambahkan data lain.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyimpan untuk koleksi.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta penghentian, mengingatkan privasi, dan melaporkan bila tidak dihentikan.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan karena hanya candaan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menambahkan data lain.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan untuk koleksi.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Data identitas sensitif tidak boleh dipakai untuk candaan atau disebarkan tanpa dasar."
+      },
+      "explanation": "Data identitas sensitif tidak boleh dipakai untuk candaan atau disebarkan tanpa dasar.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Data identitas sensitif tidak boleh dipakai untuk candaan atau disebarkan tanpa dasar."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon dari kelompok minoritas menunggu lebih lama daripada pemohon lain dengan syarat sama. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa urutan dan standar layanan, memperbaiki bila ada penyimpangan, dan mencatat tindak lanjut.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menganggap kebetulan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Meminta pemohon menunggu lagi.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikan antrean.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mendahulukan semua pemohon minoritas tanpa dasar.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Kesetaraan diuji melalui data dan standar yang sama, bukan asumsi atau kompensasi acak.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap kebetulan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menunggu lagi.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyembunyikan antrean.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukan semua pemohon minoritas tanpa dasar."
+      },
+      "explanation": "Kesetaraan diuji melalui data dan standar yang sama, bukan asumsi atau kompensasi acak.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kesetaraan diuji melalui data dan standar yang sama, bukan asumsi atau kompensasi acak."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan meminta Anda menandatangani pernyataan yang menyudutkan kelompok tertentu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menandatangani demi solidaritas.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menolak secara profesional dan meminta dokumen berbasis fakta serta aturan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Mengubah nama penandatangan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Meneruskan ke semua unit.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menandatangani tanpa membaca.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menandatangani demi solidaritas.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Dokumen kedinasan harus faktual dan tidak menjadi alat diskriminasi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah nama penandatangan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan ke semua unit.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menandatangani tanpa membaca."
+      },
+      "explanation": "Dokumen kedinasan harus faktual dan tidak menjadi alat diskriminasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Dokumen kedinasan harus faktual dan tidak menjadi alat diskriminasi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam pelatihan, peserta membuat pertanyaan kritis tentang kebijakan inklusi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melarang pertanyaan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menganggap peserta pembangkang.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Membuka ruang dialog dan menjawab berdasarkan kebijakan serta fakta.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengakhiri pelatihan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan nama penanya.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melarang pertanyaan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap peserta pembangkang.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kritik berbasis substansi dapat memperbaiki pemahaman dan tidak boleh dilabeli sebagai ancaman.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengakhiri pelatihan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan nama penanya."
+      },
+      "explanation": "Kritik berbasis substansi dapat memperbaiki pemahaman dan tidak boleh dilabeli sebagai ancaman.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kritik berbasis substansi dapat memperbaiki pemahaman dan tidak boleh dilabeli sebagai ancaman."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pihak luar meminta daftar kelompok keagamaan pegawai untuk acara. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim daftar lengkap.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membuat daftar baru dari ingatan.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Mengirim lewat akun pribadi.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memeriksa dasar kebutuhan dan perlindungan data; gunakan data agregat atau kanal resmi bila sah.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan tanpa respons.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim daftar lengkap.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat daftar baru dari ingatan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim lewat akun pribadi.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Data identitas hanya dibagikan bila ada dasar, kebutuhan, dan perlindungan yang memadai.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan tanpa respons."
+      },
+      "explanation": "Data identitas hanya dibagikan bila ada dasar, kebutuhan, dan perlindungan yang memadai.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Data identitas hanya dibagikan bila ada dasar, kebutuhan, dan perlindungan yang memadai."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan mengusulkan pemohon dari daerah tertentu diberi syarat tambahan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyetujui agar aman.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan pemohon.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Memberi syarat tambahan diam-diam.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus syarat untuk semua.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta dasar hukum yang relevan dan menolak persyaratan diskriminatif.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyetujui agar aman.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan pemohon.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi syarat tambahan diam-diam.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus syarat untuk semua.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Persyaratan harus berbasis aturan dan kondisi relevan, bukan stereotip daerah."
+      },
+      "explanation": "Persyaratan harus berbasis aturan dan kondisi relevan, bukan stereotip daerah.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Persyaratan harus berbasis aturan dan kondisi relevan, bukan stereotip daerah."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menjadi moderator forum yang memuat ujaran merendahkan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus atau membatasi sesuai aturan forum, memberi peringatan, dan menyimpan catatan moderasi.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan agar bebas.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Membalas ujaran.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menutup forum tanpa alasan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan pengguna terdampak menangani sendiri.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Moderasi terukur melindungi peserta dan tetap meninggalkan alasan tindakan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan agar bebas.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas ujaran.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup forum tanpa alasan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan pengguna terdampak menangani sendiri."
+      },
+      "explanation": "Moderasi terukur melindungi peserta dan tetap meninggalkan alasan tindakan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Moderasi terukur melindungi peserta dan tetap meninggalkan alasan tindakan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang pegawai meminta waktu ibadah yang tidak mengganggu layanan, tetapi rekan menolaknya karena prasangka. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti penolakan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memeriksa pengaturan jadwal dan memastikan keputusan berbasis kebutuhan layanan, bukan prasangka.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan perdebatan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membatalkan jadwal semua orang.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh pegawai memilih pekerjaan atau ibadah.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti penolakan.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Akomodasi yang wajar dan berbasis pengaturan kerja mendukung kerukunan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan perdebatan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membatalkan jadwal semua orang.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pegawai memilih pekerjaan atau ibadah."
+      },
+      "explanation": "Akomodasi yang wajar dan berbasis pengaturan kerja mendukung kerukunan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akomodasi yang wajar dan berbasis pengaturan kerja mendukung kerukunan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam seleksi kegiatan, panitia mengecualikan peserta karena stereotip etnis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan demi kekompakan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengganti etnis peserta secara acak.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Meminta kriteria objektif dan memperbaiki proses yang diskriminatif.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menutup pendaftaran.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyimpan bukti tanpa melapor.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan demi kekompakan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengganti etnis peserta secara acak.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kriteria harus relevan dengan tujuan kegiatan dan dapat diterapkan setara.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup pendaftaran.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan bukti tanpa melapor."
+      },
+      "explanation": "Kriteria harus relevan dengan tujuan kegiatan dan dapat diterapkan setara.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kriteria harus relevan dengan tujuan kegiatan dan dapat diterapkan setara."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Peserta rapat menggunakan istilah yang merendahkan kelompok difabel. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengabaikan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengeluarkan peserta tanpa penjelasan.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Membalas dengan istilah lain.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengoreksi istilah dengan sopan dan mengarahkan pembahasan pada bahasa yang inklusif.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Merekam untuk hiburan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengeluarkan peserta tanpa penjelasan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan istilah lain.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Koreksi edukatif mengurangi stigma tanpa mempermalukan atau memperbesar konflik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Merekam untuk hiburan."
+      },
+      "explanation": "Koreksi edukatif mengurangi stigma tanpa mempermalukan atau memperbesar konflik.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Koreksi edukatif mengurangi stigma tanpa mempermalukan atau memperbesar konflik."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menerima laporan pengucilan dari anggota tim. Langkah awal Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggapnya sensitif berlebihan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus pesan pelapor.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan laporan untuk meminta suara.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memaksa pelapor berkonfrontasi.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mendengarkan secara privat, mencatat fakta, dan mengarahkan ke mekanisme penanganan.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggapnya sensitif berlebihan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus pesan pelapor.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan laporan untuk meminta suara.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa pelapor berkonfrontasi.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Kerahasiaan awal dan pencatatan fakta melindungi pelapor serta kualitas tindak lanjut."
+      },
+      "explanation": "Kerahasiaan awal dan pencatatan fakta melindungi pelapor serta kualitas tindak lanjut.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kerahasiaan awal dan pencatatan fakta melindungi pelapor serta kualitas tindak lanjut."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pesan provokatif menyebut kelompok tertentu sebagai musuh negara tanpa bukti. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak mengamplifikasi, memeriksa sumber, dan melaporkan melalui kanal yang tepat.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membagikan agar dibahas.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Membalas dengan tuduhan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus semua berita.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan karena pendapat pribadi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Klaim provokatif perlu verifikasi dan penanganan berbasis risiko, bukan penyebaran.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan agar dibahas.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan tuduhan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua berita.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena pendapat pribadi."
+      },
+      "explanation": "Klaim provokatif perlu verifikasi dan penanganan berbasis risiko, bukan penyebaran.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Klaim provokatif perlu verifikasi dan penanganan berbasis risiko, bukan penyebaran."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Atasan meminta Anda menutup pengaduan intoleransi agar citra unit tetap baik. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menutup tanpa catatan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menjelaskan kewajiban penanganan, menjaga kerahasiaan, dan memakai jalur eskalasi resmi.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Membocorkan identitas pelapor.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus bukti.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan konflik ke publik.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup tanpa catatan.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Citra tidak boleh mengalahkan perlindungan pihak terdampak dan proses akuntabel.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membocorkan identitas pelapor.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus bukti.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan konflik ke publik."
+      },
+      "explanation": "Citra tidak boleh mengalahkan perlindungan pihak terdampak dan proses akuntabel.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Citra tidak boleh mengalahkan perlindungan pihak terdampak dan proses akuntabel."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan baru tidak diikutkan makan bersama karena latar belakangnya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggap itu urusan pribadi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memaksa semua orang berteman.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mengajak secara inklusif tanpa memaksa dan mengingatkan bahwa kerja tim tidak boleh mengucilkan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Membalas dengan mengucilkan pelaku.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Melaporkan tanpa fakta.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap itu urusan pribadi.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa semua orang berteman.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Pencegahan pengucilan dilakukan dengan inklusi dan fakta yang proporsional.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan mengucilkan pelaku.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melaporkan tanpa fakta."
+      },
+      "explanation": "Pencegahan pengucilan dilakukan dengan inklusi dan fakta yang proporsional.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pencegahan pengucilan dilakukan dengan inklusi dan fakta yang proporsional."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam layanan, pemohon meminta petugas tidak menyebut identitas agamanya di depan umum. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebutnya agar antrean paham.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membagikan ke rekan tanpa kebutuhan.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menolak layanan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menggunakan area privat dan hanya mencatat informasi yang diperlukan.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Meminta bukti ibadah.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebutnya agar antrean paham.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan ke rekan tanpa kebutuhan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak layanan.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Privasi identitas dihormati tanpa meminta informasi yang tidak relevan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta bukti ibadah."
+      },
+      "explanation": "Privasi identitas dihormati tanpa meminta informasi yang tidak relevan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Privasi identitas dihormati tanpa meminta informasi yang tidak relevan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Perbedaan pendapat dalam tim mulai menghambat pekerjaan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksa pendapat senior.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan percakapan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menghindari semua diskusi.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membuat kubu.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Merangkum titik beda, memakai data, dan menyepakati keputusan sesuai kewenangan.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa pendapat senior.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan percakapan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghindari semua diskusi.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat kubu.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Dialog berbasis data mengelola perbedaan tanpa mengubahnya menjadi konflik identitas."
+      },
+      "explanation": "Dialog berbasis data mengelola perbedaan tanpa mengubahnya menjadi konflik identitas.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Dialog berbasis data mengelola perbedaan tanpa mengubahnya menjadi konflik identitas."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-11",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda melihat ajakan untuk menolak layanan kepada kelompok tertentu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak ajakan, menegaskan standar layanan setara, dan melaporkan risiko diskriminasi.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan karena bukan instruksi resmi.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengikuti agar diterima.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyebarkan ajakan untuk kritik.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghapus semua standar layanan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Standar layanan setara harus ditegakkan dan risiko diskriminasi ditangani.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena bukan instruksi resmi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti agar diterima.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan ajakan untuk kritik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua standar layanan."
+      },
+      "explanation": "Standar layanan setara harus ditegakkan dan risiko diskriminasi ditangani.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Standar layanan setara harus ditegakkan dan risiko diskriminasi ditangani."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-12",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan mengirim ucapan hari raya kepada tim dan meminta semua orang menghormati perbedaan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melarang semua ucapan pribadi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Merespons secara hormat tanpa memaksa keyakinan atau membuat candaan tentang kelompok lain.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Mengubahnya menjadi debat agama.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyebarkan identitas agama anggota.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan dengan komentar sinis.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melarang semua ucapan pribadi.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Saling menghormati tidak berarti memaksakan keyakinan atau membuka data pribadi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubahnya menjadi debat agama.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan identitas agama anggota.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan dengan komentar sinis."
+      },
+      "explanation": "Saling menghormati tidak berarti memaksakan keyakinan atau membuka data pribadi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Saling menghormati tidak berarti memaksakan keyakinan atau membuka data pribadi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-13",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang pemohon mengeluhkan komentar diskriminatif petugas lain tetapi meminta identitasnya dirahasiakan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebut identitasnya agar laporan dianggap kuat.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus laporan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mencatat laporan secara privat, menjelaskan batas kerahasiaan, dan meneruskan ke kanal penanganan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Meminta pemohon mengonfrontasi petugas.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan ke grup layanan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebut identitasnya agar laporan dianggap kuat.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus laporan.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kerahasiaan dan penjelasan proses melindungi pelapor tanpa menjanjikan kerahasiaan absolut yang tidak dapat dijamin.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon mengonfrontasi petugas.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan ke grup layanan."
+      },
+      "explanation": "Kerahasiaan dan penjelasan proses melindungi pelapor tanpa menjanjikan kerahasiaan absolut yang tidak dapat dijamin.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kerahasiaan dan penjelasan proses melindungi pelapor tanpa menjanjikan kerahasiaan absolut yang tidak dapat dijamin."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Panitia acara kantor memilih pengisi acara hanya karena stereotip gender. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan karena tradisi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan tuduhan.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Mengganti semua pengisi tanpa konsultasi.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengusulkan kriteria berbasis kompetensi dan tujuan acara, lalu meninjau keputusan panitia.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menghapus acara.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena tradisi.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan tuduhan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengganti semua pengisi tanpa konsultasi.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Kriteria objektif mencegah stereotip dan tetap menjaga kebutuhan acara.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus acara."
+      },
+      "explanation": "Kriteria objektif mencegah stereotip dan tetap menjaga kebutuhan acara.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kriteria objektif mencegah stereotip dan tetap menjaga kebutuhan acara."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-DG-15",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pesan anonim menuduh kelompok tertentu tidak loyal tanpa bukti. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meneruskan agar menjadi bahan diskusi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus semua pesan kantor.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Membalas dengan tuduhan lain.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mencari identitas pengirim sendiri.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Tidak mengamplifikasi, memeriksa sumber, dan melaporkan bila melanggar aturan komunikasi.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan agar menjadi bahan diskusi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua pesan kantor.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan tuduhan lain.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mencari identitas pengirim sendiri.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Klaim tanpa bukti tidak boleh menjadi dasar pelabelan atau penyebaran konflik."
+      },
+      "explanation": "Klaim tanpa bukti tidak boleh menjadi dasar pelabelan atau penyebaran konflik.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Klaim tanpa bukti tidak boleh menjadi dasar pelabelan atau penyebaran konflik."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

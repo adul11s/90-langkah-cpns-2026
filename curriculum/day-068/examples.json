@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-068",
+  "day": 68,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Naskah dinas yang digunakan untuk komunikasi resmi internal antarpejabat dalam satu instansi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nota Dinas"
+        },
+        {
+          "id": "B",
+          "text": "Surat Edaran Eksternal"
+        },
+        {
+          "id": "C",
+          "text": "Akta Notaris"
+        },
+        {
+          "id": "D",
+          "text": "Peraturan Pemerintah"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Nota Dinas adalah naskah resmi antarpejabat dalam satu instansi. Kunci A pada soal ini adalah Nota Dinas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci internal satu instansi."
+      ],
+      "solutionSteps": [
+        "Komunikasi internal tidak memerlukan format surat eksternal.",
+        "Nota Dinas adalah naskah resmi antarpejabat dalam satu instansi. Kunci A pada soal ini adalah Nota Dinas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Internal satu instansi = Nota Dinas.",
+      "commonTrap": "Memakai Surat Dinas eksternal untuk komunikasi internal.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D068-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Paraf koordinasi pada konsep naskah dinas dibubuhkan oleh...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kurir pengantar surat"
+        },
+        {
+          "id": "B",
+          "text": "Unit terkait yang ikut menelaah substansi sebelum ditandatangani pimpinan"
+        },
+        {
+          "id": "C",
+          "text": "Penerima surat di luar instansi"
+        },
+        {
+          "id": "D",
+          "text": "Petugas keamanan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pimpinan menandatangani setelah paraf koordinasi lengkap. Kunci B pada soal ini adalah Unit terkait yang ikut menelaah substansi sebelum ditandatangani pimpinan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Siapa yang memeriksa keselarasan isi sebelum pimpinan menandatangani?"
+      ],
+      "solutionSteps": [
+        "Paraf koordinasi menjamin substansi sudah disepakati unit terkait.",
+        "Pimpinan menandatangani setelah paraf koordinasi lengkap. Kunci B pada soal ini adalah Unit terkait yang ikut menelaah substansi sebelum ditandatangani pimpinan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Paraf koordinasi = tanda persetujuan substansi unit terkait.",
+      "commonTrap": "Mengajukan konsep ke pimpinan tanpa paraf unit terkait.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D068-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian Lampiran pada surat dinas diisi apabila...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surat dikirim lewat pos"
+        },
+        {
+          "id": "B",
+          "text": "Surat lebih dari satu halaman"
+        },
+        {
+          "id": "C",
+          "text": "Ada dokumen atau berkas pendukung yang menyertai surat"
+        },
+        {
+          "id": "D",
+          "text": "Selalu wajib diisi angka 1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jika tidak ada berkas penyerta, bagian lampiran tidak perlu diisi. Kunci C pada soal ini adalah Ada dokumen atau berkas pendukung yang menyertai surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek apakah ada berkas penyerta."
+      ],
+      "solutionSteps": [
+        "Lampiran menunjukkan jumlah berkas pendukung yang disertakan.",
+        "Jika tidak ada berkas penyerta, bagian lampiran tidak perlu diisi. Kunci C pada soal ini adalah Ada dokumen atau berkas pendukung yang menyertai surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Ada berkas penyerta = isi Lampiran.",
+      "commonTrap": "Mengisi Lampiran dengan jumlah halaman surat utama.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D068-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Fungsi utama pencantuman Tembusan pada bagian akhir surat dinas adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghias bagian bawah surat"
+        },
+        {
+          "id": "B",
+          "text": "Menggantikan tanda tangan pimpinan"
+        },
+        {
+          "id": "C",
+          "text": "Menambah jumlah halaman"
+        },
+        {
+          "id": "D",
+          "text": "Memberitahukan pihak terkait yang perlu mengetahui isi surat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Penerima tembusan tidak harus mengeksekusi langsung, tetapi perlu tahu. Kunci D pada soal ini adalah Memberitahukan pihak terkait yang perlu mengetahui isi surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan siapa yang menerima tembusan."
+      ],
+      "solutionSteps": [
+        "Tembusan ditujukan kepada pejabat/unit yang berkepentingan mengetahui isi surat.",
+        "Penerima tembusan tidak harus mengeksekusi langsung, tetapi perlu tahu. Kunci D pada soal ini adalah Memberitahukan pihak terkait yang perlu mengetahui isi surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tembusan = info bagi pihak terkait.",
+      "commonTrap": "Mencantumkan pihak yang tidak ada kaitannya di tembusan.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D068-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penomoran surat dinas yang tertib bertujuan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tertib administrasi, registrasi, dan kemudahan temu kembali arsip"
+        },
+        {
+          "id": "B",
+          "text": "Mempersulit pembaca"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti tanggal surat"
+        },
+        {
+          "id": "D",
+          "text": "Menambah panjang kop surat"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ini memudahkan pelacakan dan temu kembali arsip. Kunci A pada soal ini adalah Tertib administrasi, registrasi, dan kemudahan temu kembali arsip; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan nomor surat dengan kearsipan."
+      ],
+      "solutionSteps": [
+        "Nomor surat membedakan setiap surat resmi secara unik.",
+        "Ini memudahkan pelacakan dan temu kembali arsip. Kunci A pada soal ini adalah Tertib administrasi, registrasi, dan kemudahan temu kembali arsip; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Nomor surat = registrasi & temu kembali arsip.",
+      "commonTrap": "Mengirim surat dinas resmi tanpa nomor registrasi.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D068-GD-05"
+    }
+  ]
+}

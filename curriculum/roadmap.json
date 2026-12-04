@@ -1,0 +1,2515 @@
+{
+  "schemaVersion": "1.0",
+  "scheduling": {
+    "dayNumberBasis": "Urutan sesi belajar, terpisah dari tanggal kalender.",
+    "defaultStartDate": "2026-12-03",
+    "timezone": "Asia/Jakarta",
+    "weekdayMinutes": 120,
+    "weekendMinutes": 240,
+    "rescheduling": "Hari libur atau sesi terlewat menggeser tanggal sesi. Pertahankan nomor hari dan prasyarat.",
+    "transitionAfterSkd": "Gunakan tanggal SKD peserta yang telah diverifikasi. Naikkan fokus SKB segera setelah SKD dan pindahkan review SKD yang belum tuntas sesuai kebutuhan."
+  },
+  "extensionPlan": {
+    "startAfterDay": 90,
+    "endCondition": "Tanggal ujian SKB peserta yang sudah diverifikasi.",
+    "weeklyCycle": [
+      "Pilih dua kompetensi prioritas dan ulang konsep di awal pekan.",
+      "Kerjakan satu studi kasus baru dan periksa sumber resminya.",
+      "Jika pool cukup, jadwalkan satu simulasi SKB baru per pekan. Gunakan mini tryout bila pool belum cukup.",
+      "Review bukti kemajuan, atur remedial, lalu sesuaikan pekan berikutnya."
+    ],
+    "sourceStatus": "UNVERIFIED"
+  },
+  "days": [
+    {
+      "day": 1,
+      "phase": "Fundamental",
+      "title": "Diagnostik awal SKD dan pengantar analisis kebijakan",
+      "objectives": [
+        "Ukur titik awal TWK, TIU, dan TKP dengan 30 soal baru.",
+        "Jelaskan satu cara pengerjaan untuk tiap kategori SKD.",
+        "Pisahkan fakta, dugaan, dan opsi dalam satu kasus kebijakan sederhana."
+      ],
+      "topics": [
+        "Diagnostik SKD",
+        "Fakta dan penerapan kewarganegaraan",
+        "Numerik, verbal, dan logika dasar",
+        "Respons situasional",
+        "Pengantar kebijakan"
+      ],
+      "prerequisiteDays": [],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-pancasila",
+        "twk-uud",
+        "tiu-hitung",
+        "tiu-persen",
+        "tiu-verbal",
+        "tiu-logika",
+        "tkp-layanan",
+        "tkp-integritas",
+        "tkp-jejaring",
+        "tkp-inklusi",
+        "skb-analisis-dasar"
+      ],
+      "activities": [
+        "Kerjakan diagnostik 30 soal sebelum membuka pembahasan.",
+        "Pelajari contoh dan kerjakan latihan terbimbing.",
+        "Tandai kompetensi prioritas dan susun jadwal review."
+      ],
+      "evaluation": "Catat hasil diagnostik per kompetensi dan pisahkan poin TKP dari benar/salah TWK dan TIU.",
+      "target": "Selesaikan pengukuran awal dan tetapkan dua prioritas belajar dari hasil sendiri.",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 2,
+      "phase": "Fundamental",
+      "title": "Operasi hitung dasar",
+      "objectives": [
+        "Urutkan operasi sebelum menghitung"
+      ],
+      "topics": [
+        "Bilangan bulat",
+        "Urutan operasi"
+      ],
+      "prerequisiteDays": [
+        1
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-hitung"
+      ],
+      "activities": [
+        "Modelkan transaksi masuk dan keluar dengan garis bilangan"
+      ],
+      "evaluation": "Kuis operasi campuran",
+      "target": "8 dari 10 tepat dan mampu menjelaskan urutannya",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 3,
+      "phase": "Fundamental",
+      "title": "Pancasila dalam kasus",
+      "objectives": [
+        "Hubungkan tindakan dengan sila yang paling relevan"
+      ],
+      "topics": [
+        "Rumusan sila",
+        "Penerapan"
+      ],
+      "prerequisiteDays": [
+        1
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-pancasila"
+      ],
+      "activities": [
+        "Bandingkan dua tindakan yang tampak mewakili sila berdekatan"
+      ],
+      "evaluation": "Kuis kasus dengan alasan",
+      "target": "Jelaskan alasan untuk 4 dari 5 kasus",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 4,
+      "phase": "Fundamental",
+      "title": "Pecahan, desimal, dan pengantar ASN",
+      "objectives": [
+        "Konversikan bentuk bilangan dan petakan kebutuhan satu layanan"
+      ],
+      "topics": [
+        "Pecahan",
+        "Desimal",
+        "Peran ASN"
+      ],
+      "prerequisiteDays": [
+        2
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-pecahan",
+        "skb-asn"
+      ],
+      "activities": [
+        "Arsir bagian dari satu utuh lalu petakan pengguna dan tujuan layanan"
+      ],
+      "evaluation": "Konversi dan catatan kasus singkat",
+      "target": "8 dari 10 konversi tepat dan satu peta layanan lengkap",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 5,
+      "phase": "Fundamental",
+      "title": "Persentase dan respons TKP",
+      "objectives": [
+        "Hitung perubahan dari nilai dasar dan bandingkan respons pelayanan"
+      ],
+      "topics": [
+        "Persentase",
+        "Pelayanan publik"
+      ],
+      "prerequisiteDays": [
+        4
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-persen",
+        "tkp-layanan"
+      ],
+      "activities": [
+        "Buat tabel sebelum dan sesudah lalu beri alasan dua pilihan tindakan"
+      ],
+      "evaluation": "Kuis persentase dan pemeringkatan opsi",
+      "target": "8 dari 10 hitungan tepat serta dasar pemeringkatan jelas",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 6,
+      "phase": "Fundamental",
+      "title": "UUD dan hubungan verbal",
+      "objectives": [
+        "Temukan dasar satu fakta UUD dan jelaskan arah hubungan kata"
+      ],
+      "topics": [
+        "Pembukaan",
+        "Batang tubuh",
+        "Analogi kata"
+      ],
+      "prerequisiteDays": [
+        3
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-uud",
+        "tiu-verbal"
+      ],
+      "activities": [
+        "Cocokkan fakta dengan bagian sumber dan tulis relasi subjek–objek"
+      ],
+      "evaluation": "Kuis sumber dan analogi",
+      "target": "Telusuri 4 dari 5 fakta dan jawab 4 dari 5 analogi",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 7,
+      "phase": "Fundamental",
+      "title": "Mini tryout dan review awal",
+      "objectives": [
+        "Bandingkan kinerja dari tiga kategori pada soal baru"
+      ],
+      "topics": [
+        "TWK",
+        "TIU",
+        "TKP",
+        "Review mingguan"
+      ],
+      "prerequisiteDays": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi",
+        "skd-review"
+      ],
+      "activities": [
+        "Kerjakan mini tryout campuran lalu tandai tebakan dan soal lambat"
+      ],
+      "evaluation": "Ringkasan per kategori dan kompetensi",
+      "target": "Catat tiga prioritas berdasarkan bukti dari jawaban",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 8,
+      "phase": "Fundamental",
+      "title": "FPB dan KPK",
+      "objectives": [
+        "Pilih FPB atau KPK berdasarkan jenis masalah"
+      ],
+      "topics": [
+        "Faktor",
+        "Kelipatan",
+        "Faktorisasi"
+      ],
+      "prerequisiteDays": [
+        2
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-fpb-kpk"
+      ],
+      "activities": [
+        "Kelompokkan paket sama isi dan selaraskan jadwal berulang"
+      ],
+      "evaluation": "Kuis masalah campuran FPB dan KPK",
+      "target": "8 dari 10 tepat termasuk alasan memilih operasi",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 9,
+      "phase": "Fundamental",
+      "title": "Sejarah pergerakan nasional",
+      "objectives": [
+        "Susun peristiwa dan jelaskan hubungan yang didukung sumber"
+      ],
+      "topics": [
+        "Pergerakan nasional",
+        "Kronologi"
+      ],
+      "prerequisiteDays": [
+        6
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-sejarah"
+      ],
+      "activities": [
+        "Buat garis waktu dengan catatan sumber untuk tiap peristiwa"
+      ],
+      "evaluation": "Urutan peristiwa dan dua alasan",
+      "target": "Urutkan empat peristiwa dan jelaskan satu hubungan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 10,
+      "phase": "Fundamental",
+      "title": "Bahasa Indonesia efektif",
+      "objectives": [
+        "Perbaiki kalimat yang kabur subjek, rujukan, atau pilihan katanya"
+      ],
+      "topics": [
+        "Kalimat efektif",
+        "Rujukan kata"
+      ],
+      "prerequisiteDays": [
+        6
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-bahasa"
+      ],
+      "activities": [
+        "Sunting pengumuman layanan menjadi kalimat singkat dan jelas"
+      ],
+      "evaluation": "Penyuntingan lima kalimat",
+      "target": "Empat kalimat jelas dengan makna asal terjaga",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 11,
+      "phase": "Fundamental",
+      "title": "NKRI dan lembaga negara",
+      "objectives": [
+        "Bedakan bentuk negara dari fungsi lembaganya"
+      ],
+      "topics": [
+        "NKRI",
+        "Lembaga negara"
+      ],
+      "prerequisiteDays": [
+        6
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-nkri",
+        "twk-lembaga"
+      ],
+      "activities": [
+        "Gambar peta lembaga dan tandai dasar tertulis tiap fungsi"
+      ],
+      "evaluation": "Pencocokan lembaga dan fungsi",
+      "target": "Cocokkan 4 dari 5 fungsi dengan rujukan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 12,
+      "phase": "Fundamental",
+      "title": "Etika pelayanan dasar",
+      "objectives": [
+        "Temukan konflik antara kecepatan layanan dan perlakuan adil"
+      ],
+      "topics": [
+        "Pelayanan publik",
+        "Integritas"
+      ],
+      "prerequisiteDays": [
+        5
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "tkp-integritas"
+      ],
+      "activities": [
+        "Beri bobot pada pilihan dari dua kasus antrean"
+      ],
+      "evaluation": "Alasan pemeringkatan opsi",
+      "target": "Jelaskan manfaat dan risiko dua opsi teratas pada tiap kasus",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 13,
+      "phase": "Fundamental",
+      "title": "Bhinneka dan akses layanan",
+      "objectives": [
+        "Kenali hambatan akses dalam situasi lintas kelompok"
+      ],
+      "topics": [
+        "Bhinneka Tunggal Ika",
+        "Inklusi"
+      ],
+      "prerequisiteDays": [
+        3,
+        12
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-bhinneka",
+        "tkp-inklusi"
+      ],
+      "activities": [
+        "Ubah satu materi layanan agar bisa dipakai dua kelompok pengguna"
+      ],
+      "evaluation": "Pemeriksaan akses pada satu kasus",
+      "target": "Catat dua hambatan dan tanggapan yang terkait langsung",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 14,
+      "phase": "Fundamental",
+      "title": "Review fundamental",
+      "objectives": [
+        "Pilih fondasi yang harus diulang sebelum masuk fase inti"
+      ],
+      "topics": [
+        "Hitung",
+        "Civics",
+        "Layanan"
+      ],
+      "prerequisiteDays": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review"
+      ],
+      "activities": [
+        "Kerjakan soal paralel pada tiga kompetensi terlemah"
+      ],
+      "evaluation": "Mini tryout kedua dan catatan remedial",
+      "target": "Perbaiki minimal satu pola kesalahan yang berulang",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 15,
+      "phase": "Core",
+      "title": "Rasio dan proporsi",
+      "objectives": [
+        "Tentukan skala dari dua besaran yang sebanding"
+      ],
+      "topics": [
+        "Rasio",
+        "Proporsi"
+      ],
+      "prerequisiteDays": [
+        4,
+        8
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-rasio"
+      ],
+      "activities": [
+        "Buat tabel perbandingan bahan dan jumlah penerima"
+      ],
+      "evaluation": "Kuis rasio dengan satuan berbeda",
+      "target": "8 dari 10 tepat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 16,
+      "phase": "Core",
+      "title": "Aljabar satu variabel",
+      "objectives": [
+        "Ubah pernyataan menjadi persamaan sederhana"
+      ],
+      "topics": [
+        "Variabel",
+        "Persamaan linear"
+      ],
+      "prerequisiteDays": [
+        2,
+        15
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-aljabar"
+      ],
+      "activities": [
+        "Modelkan soal umur dan jumlah barang dalam persamaan"
+      ],
+      "evaluation": "Empat model dan penyelesaian",
+      "target": "Selesaikan 3 dari 4 persamaan dan cek hasil substitusi",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 17,
+      "phase": "Core",
+      "title": "Deret aritmetika dan pola",
+      "objectives": [
+        "Tentukan aturan paling sederhana yang konsisten"
+      ],
+      "topics": [
+        "Selisih tetap",
+        "Selisih bertingkat"
+      ],
+      "prerequisiteDays": [
+        2
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-deret"
+      ],
+      "activities": [
+        "Uji prediksi pola pada dua posisi berbeda"
+      ],
+      "evaluation": "Latihan deret baru",
+      "target": "8 dari 10 pola tepat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 18,
+      "phase": "Core",
+      "title": "Silogisme dasar",
+      "objectives": [
+        "Tarik simpulan yang harus mengikuti premis"
+      ],
+      "topics": [
+        "Semua",
+        "Sebagian",
+        "Tidak ada"
+      ],
+      "prerequisiteDays": [
+        1,
+        6
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-logika"
+      ],
+      "activities": [
+        "Gambar diagram himpunan dan cari contoh pembantah"
+      ],
+      "evaluation": "Kuis simpulan valid",
+      "target": "8 dari 10 validitas tepat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 19,
+      "phase": "Core",
+      "title": "Analogi dan padanan",
+      "objectives": [
+        "Jelaskan hubungan kata sebelum melihat opsi"
+      ],
+      "topics": [
+        "Analogi",
+        "Sinonim kontekstual"
+      ],
+      "prerequisiteDays": [
+        6,
+        10
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-verbal"
+      ],
+      "activities": [
+        "Tulis kalimat relasi untuk pasangan proses, alat, dan fungsi"
+      ],
+      "evaluation": "Kuis analogi lintas relasi",
+      "target": "8 dari 10 tepat dengan arah relasi konsisten",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 20,
+      "phase": "Core",
+      "title": "Penalaran analitis",
+      "objectives": [
+        "Susun urutan dari beberapa batasan"
+      ],
+      "topics": [
+        "Urutan",
+        "Penjadwalan"
+      ],
+      "prerequisiteDays": [
+        18
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-analitis"
+      ],
+      "activities": [
+        "Buat tabel posisi dan coret posisi yang mustahil"
+      ],
+      "evaluation": "Tiga kasus urutan",
+      "target": "Selesaikan 2 dari 3 tanpa melanggar aturan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 21,
+      "phase": "Core",
+      "title": "Figural dasar",
+      "objectives": [
+        "Bedakan rotasi, pencerminan, dan perpindahan bentuk"
+      ],
+      "topics": [
+        "Rotasi",
+        "Refleksi",
+        "Pola figural"
+      ],
+      "prerequisiteDays": [
+        17
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-figural"
+      ],
+      "activities": [
+        "Lacak satu titik acuan pada bentuk asimetris"
+      ],
+      "evaluation": "Mini tryout campuran dan cek figural",
+      "target": "Kenali transformasi pada 4 dari 5 pola",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 22,
+      "phase": "Core",
+      "title": "Nasionalisme dalam praktik",
+      "objectives": [
+        "Hubungkan kepentingan publik dengan pilihan tindakan"
+      ],
+      "topics": [
+        "Nasionalisme",
+        "Kewarganegaraan"
+      ],
+      "prerequisiteDays": [
+        9,
+        13
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-nasionalisme"
+      ],
+      "activities": [
+        "Bandingkan alasan dua opsi yang sama-sama memakai simbol nasional"
+      ],
+      "evaluation": "Kuis kasus nasionalisme",
+      "target": "Pilih dan pertahankan 4 dari 5 jawaban dengan alasan kasus",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 23,
+      "phase": "Core",
+      "title": "Integritas dan konflik kepentingan",
+      "objectives": [
+        "Kenali konflik dan pilih tindakan yang dapat ditelusuri"
+      ],
+      "topics": [
+        "Integritas",
+        "Konflik kepentingan"
+      ],
+      "prerequisiteDays": [
+        12
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-integritas",
+        "tkp-integritas"
+      ],
+      "activities": [
+        "Buat alur penanganan konflik pada proses seleksi fiktif"
+      ],
+      "evaluation": "Catatan keputusan atas dua kasus",
+      "target": "Identifikasi konflik dan tindak lanjut pada dua kasus",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 24,
+      "phase": "Core",
+      "title": "Bela negara dan literasi informasi",
+      "objectives": [
+        "Bedakan tindakan kewargaan dari klaim yang belum diperiksa"
+      ],
+      "topics": [
+        "Bela negara",
+        "Verifikasi informasi"
+      ],
+      "prerequisiteDays": [
+        11,
+        22
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-bela-negara"
+      ],
+      "activities": [
+        "Telusuri dua klaim dan tandai sumber primer serta konteksnya"
+      ],
+      "evaluation": "Pemeriksaan bukti dua klaim",
+      "target": "Berikan dasar untuk menerima atau menangguhkan masing-masing klaim",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 25,
+      "phase": "Core",
+      "title": "Layanan publik berbasis kebutuhan",
+      "objectives": [
+        "Petakan kebutuhan, proses, dan hambatan pengguna"
+      ],
+      "topics": [
+        "Alur layanan",
+        "Umpan balik"
+      ],
+      "prerequisiteDays": [
+        12,
+        13
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "skb-layanan"
+      ],
+      "activities": [
+        "Gambar perjalanan pemohon dari informasi hingga penerimaan layanan"
+      ],
+      "evaluation": "Satu peta proses dan satu perbaikan",
+      "target": "Temukan dua hambatan dan usulkan satu solusi terukur",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 26,
+      "phase": "Core",
+      "title": "Dasar kebijakan publik",
+      "objectives": [
+        "Pisahkan masalah, alternatif, dan indikator"
+      ],
+      "topics": [
+        "Formulasi",
+        "Implementasi",
+        "Evaluasi"
+      ],
+      "prerequisiteDays": [
+        1,
+        25
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-kebijakan"
+      ],
+      "activities": [
+        "Tulis rumusan masalah dan dua opsi dari kasus perpustakaan"
+      ],
+      "evaluation": "Telaah satu halaman",
+      "target": "Cantumkan problem, dua opsi, dan satu indikator",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 27,
+      "phase": "Core",
+      "title": "Aritmetika sosial",
+      "objectives": [
+        "Hitung diskon dan perubahan persentase berurutan"
+      ],
+      "topics": [
+        "Diskon",
+        "Untung rugi",
+        "Persen perubahan"
+      ],
+      "prerequisiteDays": [
+        5,
+        15
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-aritmetika-sosial"
+      ],
+      "activities": [
+        "Bandingkan dua penawaran dengan harga dasar berbeda"
+      ],
+      "evaluation": "Kuis harga akhir dan selisih",
+      "target": "8 dari 10 tepat dengan penyebut persentase jelas",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 28,
+      "phase": "Core",
+      "title": "Jarak, waktu, dan kecepatan",
+      "objectives": [
+        "Samakan satuan sebelum mencari besaran yang hilang"
+      ],
+      "topics": [
+        "Jarak",
+        "Kecepatan",
+        "Waktu"
+      ],
+      "prerequisiteDays": [
+        15,
+        16
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-jarak-waktu"
+      ],
+      "activities": [
+        "Gambar lintasan dan tabel waktu tempuh"
+      ],
+      "evaluation": "Kuis perjalanan dua tahap",
+      "target": "8 dari 10 tepat termasuk konversi satuan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 29,
+      "phase": "Core",
+      "title": "Jejaring kerja dan profesionalisme",
+      "objectives": [
+        "Pilih cara koordinasi yang jelas tanggung jawabnya"
+      ],
+      "topics": [
+        "Jejaring kerja",
+        "Profesionalisme"
+      ],
+      "prerequisiteDays": [
+        12,
+        25
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-jejaring",
+        "tkp-integritas"
+      ],
+      "activities": [
+        "Tulis pesan serah terima dengan keputusan dan tenggat"
+      ],
+      "evaluation": "Pemeringkatan respons koordinasi",
+      "target": "Pilih tindakan terbaik dan jelaskan batas tanggung jawab pada 4 dari 5 kasus",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 30,
+      "phase": "Core",
+      "title": "Tryout inti dan perbaikan",
+      "objectives": [
+        "Ukur perkembangan dari soal baru di fase inti"
+      ],
+      "topics": [
+        "Mini tryout SKD",
+        "Remedial"
+      ],
+      "prerequisiteDays": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        27,
+        28,
+        29
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi",
+        "skd-review"
+      ],
+      "activities": [
+        "Kerjakan mini tryout lalu buat peta salah konsep, salah baca, dan lambat"
+      ],
+      "evaluation": "Hasil per kompetensi dan rencana perbaikan",
+      "target": "Pilih dua prioritas berdasarkan frekuensi dan dampak",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 31,
+      "phase": "Advanced",
+      "title": "Kerja bersama dan debit",
+      "objectives": [
+        "Jumlahkan laju dan ubah kembali menjadi waktu atau volume"
+      ],
+      "topics": [
+        "Laju kerja",
+        "Debit"
+      ],
+      "prerequisiteDays": [
+        15,
+        16,
+        28
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-laju"
+      ],
+      "activities": [
+        "Buat tabel output per satuan waktu untuk dua pekerja atau aliran"
+      ],
+      "evaluation": "Kuis laju campuran",
+      "target": "8 dari 10 tepat dengan satuan eksplisit",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 32,
+      "phase": "Advanced",
+      "title": "Perbandingan kuantitatif",
+      "objectives": [
+        "Uji apakah informasi cukup untuk menetapkan hubungan"
+      ],
+      "topics": [
+        "Perbandingan A/B",
+        "Ketidakcukupan data"
+      ],
+      "prerequisiteDays": [
+        15,
+        16
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-perbandingan"
+      ],
+      "activities": [
+        "Temukan dua contoh yang memberi hubungan berbeda bila data kurang"
+      ],
+      "evaluation": "Latihan perbandingan kuantitatif",
+      "target": "Klasifikasikan 8 dari 10 dengan alasan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 33,
+      "phase": "Advanced",
+      "title": "Soal cerita numerik kompleks",
+      "objectives": [
+        "Pilih informasi relevan untuk model bertahap"
+      ],
+      "topics": [
+        "Aljabar cerita",
+        "Rasio",
+        "Persentase"
+      ],
+      "prerequisiteDays": [
+        16,
+        27,
+        31
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-aljabar",
+        "tiu-rasio"
+      ],
+      "activities": [
+        "Ringkas narasi ke tabel lalu cek hasil terhadap kondisi soal"
+      ],
+      "evaluation": "Empat soal multilangkah",
+      "target": "Selesaikan 3 dari 4 dengan model dan satuan jelas",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 34,
+      "phase": "Advanced",
+      "title": "Analitis dan figural lanjutan",
+      "objectives": [
+        "Lacak dua perubahan sekaligus tanpa mengabaikan aturan"
+      ],
+      "topics": [
+        "Matriks aturan",
+        "Pola bentuk ganda"
+      ],
+      "prerequisiteDays": [
+        20,
+        21
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-analitis",
+        "tiu-figural"
+      ],
+      "activities": [
+        "Tandai aturan tiap baris dan kolom dengan simbol sederhana"
+      ],
+      "evaluation": "Kuis pola dan batasan baru",
+      "target": "8 dari 10 tepat dan jelaskan satu jebakan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 35,
+      "phase": "Advanced",
+      "title": "TWK berbasis bukti",
+      "objectives": [
+        "Bedakan isi norma dari kesimpulan yang ditarik"
+      ],
+      "topics": [
+        "UUD",
+        "Integritas",
+        "Analisis kasus"
+      ],
+      "prerequisiteDays": [
+        11,
+        23,
+        24
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-uud",
+        "twk-integritas"
+      ],
+      "activities": [
+        "Pasangkan setiap klaim dengan rujukan dan batas penafsirannya"
+      ],
+      "evaluation": "Telaah empat klaim dengan sumber",
+      "target": "Klasifikasikan 3 dari 4 klaim secara tepat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 36,
+      "phase": "Advanced",
+      "title": "TKP dilema layanan",
+      "objectives": [
+        "Bandingkan tindakan ketika ada dua kepentingan sah"
+      ],
+      "topics": [
+        "Akses",
+        "Keadilan",
+        "Tenggat"
+      ],
+      "prerequisiteDays": [
+        25,
+        29
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "tkp-inklusi"
+      ],
+      "activities": [
+        "Ranking respons dan jelaskan dampak bagi setiap pihak"
+      ],
+      "evaluation": "Lima kasus dengan rubrik tertulis",
+      "target": "Capai 80% poin latihan dan jelaskan satu peringkat yang sulit",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 37,
+      "phase": "Advanced",
+      "title": "TKP dan penggunaan TIK",
+      "objectives": [
+        "Pilih cara berbagi data dan memberi informasi yang proporsional"
+      ],
+      "topics": [
+        "TIK",
+        "Privasi layanan"
+      ],
+      "prerequisiteDays": [
+        23,
+        29
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-tik",
+        "tkp-integritas"
+      ],
+      "activities": [
+        "Saring kolom dari contoh berkas publik dan pilih kanal pengiriman"
+      ],
+      "evaluation": "Kuis respons dan daftar pemeriksaan",
+      "target": "Identifikasi 4 dari 5 risiko serta tindakan yang sesuai",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 38,
+      "phase": "Advanced",
+      "title": "TKP menghadapi intoleransi",
+      "objectives": [
+        "Pilih respons proporsional ketika ada tindakan diskriminatif"
+      ],
+      "topics": [
+        "Antiradikalisme",
+        "Sosial budaya"
+      ],
+      "prerequisiteDays": [
+        13,
+        24,
+        36
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-inklusi",
+        "tkp-antiradikalisme"
+      ],
+      "activities": [
+        "Analisis fakta dan pihak yang terdampak dalam kasus fiktif"
+      ],
+      "evaluation": "Pemeringkatan respons dengan alasan",
+      "target": "Jelaskan respons yang menjaga akses, keselamatan, dan jalur penanganan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 39,
+      "phase": "Advanced",
+      "title": "Administrasi pemerintahan",
+      "objectives": [
+        "Petakan pelaku, dokumen, dan alur keputusan"
+      ],
+      "topics": [
+        "Kewenangan",
+        "Proses administratif"
+      ],
+      "prerequisiteDays": [
+        26
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi"
+      ],
+      "activities": [
+        "Susun diagram dari usulan sampai tindak lanjut keputusan"
+      ],
+      "evaluation": "Peta alur satu kasus",
+      "target": "Cantumkan pelaku, dasar, dokumen, dan keluaran tiap tahap",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 40,
+      "phase": "Advanced",
+      "title": "Tata naskah dinas pengantar",
+      "objectives": [
+        "Pilih format naskah yang cocok dengan tujuan komunikasi"
+      ],
+      "topics": [
+        "Surat",
+        "Nota dinas",
+        "Disposisi"
+      ],
+      "prerequisiteDays": [
+        10,
+        39
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tata-naskah"
+      ],
+      "activities": [
+        "Bandingkan tiga contoh fiktif berdasarkan tujuan dan penerima"
+      ],
+      "evaluation": "Pemilihan format dan draf singkat",
+      "target": "Pilih 4 dari 5 format secara tepat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 41,
+      "phase": "Advanced",
+      "title": "Struktur kementerian dan unit kerja",
+      "objectives": [
+        "Telusuri peran unit melalui sumber resmi yang berlaku"
+      ],
+      "topics": [
+        "Kemendikdasmen",
+        "Rantai koordinasi"
+      ],
+      "prerequisiteDays": [
+        11,
+        39
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-organisasi"
+      ],
+      "activities": [
+        "Buat bagan unit dari dokumen organisasi yang telah diperiksa"
+      ],
+      "evaluation": "Bagan dan daftar sumber",
+      "target": "Tandai fungsi tiga unit serta tanggal dan status sumber",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 42,
+      "phase": "Advanced",
+      "title": "Kecepatan numerik",
+      "objectives": [
+        "Pilih hitung cepat yang sah dan cek kembali hasil"
+      ],
+      "topics": [
+        "Estimasi",
+        "Pecahan ekuivalen"
+      ],
+      "prerequisiteDays": [
+        17,
+        31,
+        32,
+        33
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-kecepatan"
+      ],
+      "activities": [
+        "Bandingkan waktu pengerjaan langsung dan dengan estimasi"
+      ],
+      "evaluation": "Latihan waktu dua ronde",
+      "target": "Kurangi median waktu sambil menjaga akurasi minimal 80%",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 43,
+      "phase": "Advanced",
+      "title": "TWK dan tafsir kasus",
+      "objectives": [
+        "Terapkan prinsip kebangsaan dengan alasan yang terikat fakta"
+      ],
+      "topics": [
+        "NKRI",
+        "Bhinneka",
+        "Nasionalisme"
+      ],
+      "prerequisiteDays": [
+        22,
+        24,
+        35
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-nasionalisme",
+        "twk-bhinneka"
+      ],
+      "activities": [
+        "Soroti fakta yang membedakan dua interpretasi kasus"
+      ],
+      "evaluation": "Kuis studi kasus",
+      "target": "Jelaskan 4 dari 5 jawaban tanpa asumsi yang tidak didukung",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 44,
+      "phase": "Advanced",
+      "title": "SKB pendidikan pengantar",
+      "objectives": [
+        "Pisahkan deskripsi masalah pendidikan dari dugaan penyebab"
+      ],
+      "topics": [
+        "Layanan pendidikan",
+        "Akses",
+        "Data dasar"
+      ],
+      "prerequisiteDays": [
+        26,
+        41
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-pendidikan"
+      ],
+      "activities": [
+        "Bedah tabel sederhana ketidakhadiran dan tulis data tambahan yang dibutuhkan"
+      ],
+      "evaluation": "Memo satu masalah",
+      "target": "Usulkan dua hipotesis dan data penguji masing-masing",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 45,
+      "phase": "Advanced",
+      "title": "Tryout lanjutan",
+      "objectives": [
+        "Uji strategi waktu pada soal campuran baru"
+      ],
+      "topics": [
+        "Tryout SKD",
+        "Kecepatan",
+        "Review"
+      ],
+      "prerequisiteDays": [
+        30,
+        34,
+        35,
+        36,
+        37,
+        38,
+        42,
+        43
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi",
+        "skd-review"
+      ],
+      "activities": [
+        "Coba strategi dua putaran lalu tandai butir yang menghabiskan waktu"
+      ],
+      "evaluation": "Hasil tryout campuran dan catatan waktu",
+      "target": "Tentukan batas waktu pindah soal berdasarkan hasil",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 46,
+      "phase": "SKD Intensive",
+      "title": "Simulasi CAT awal",
+      "objectives": [
+        "Biasakan navigasi, penanda ragu, dan pola dua putaran"
+      ],
+      "topics": [
+        "Simulasi CAT",
+        "Navigasi",
+        "Timer"
+      ],
+      "prerequisiteDays": [
+        45
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-strategi"
+      ],
+      "activities": [
+        "Simulasikan navigasi dan review jawaban pada pool baru yang memadai"
+      ],
+      "evaluation": "Catatan kesalahan navigasi",
+      "target": "Selesaikan sesi sesuai batas latihannya tanpa kehilangan jawaban",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 47,
+      "phase": "SKD Intensive",
+      "title": "Remedial numerik terarah",
+      "objectives": [
+        "Perbaiki dua jenis kesalahan hitung yang paling sering muncul"
+      ],
+      "topics": [
+        "Numerik",
+        "Remedial berbasis hasil"
+      ],
+      "prerequisiteDays": [
+        42,
+        45
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-remedial"
+      ],
+      "activities": [
+        "Kerjakan ulang pola salah lalu selesaikan soal paralel"
+      ],
+      "evaluation": "Kuis paralel dua kompetensi",
+      "target": "Minimal 80% tepat dan penjelasan langkah benar",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 48,
+      "phase": "SKD Intensive",
+      "title": "Remedial verbal dan logika",
+      "objectives": [
+        "Cegah pembalikan relasi dan simpulan terlalu luas"
+      ],
+      "topics": [
+        "Analogi",
+        "Silogisme",
+        "Negasi"
+      ],
+      "prerequisiteDays": [
+        34,
+        45
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-verbal",
+        "tiu-logika"
+      ],
+      "activities": [
+        "Cari satu contoh pembantah sebelum menerima simpulan"
+      ],
+      "evaluation": "Latihan verbal dan logika baru",
+      "target": "8 dari 10 tepat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 49,
+      "phase": "SKD Intensive",
+      "title": "Remedial TWK",
+      "objectives": [
+        "Perkuat ingatan fakta dengan rujukan yang tepat"
+      ],
+      "topics": [
+        "Fakta kewarganegaraan",
+        "Analisis kasus"
+      ],
+      "prerequisiteDays": [
+        43,
+        45
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-remedial"
+      ],
+      "activities": [
+        "Susun kartu fakta, sumber, dan contoh penerapan"
+      ],
+      "evaluation": "Kuis tanpa catatan lalu cek sumber",
+      "target": "Lacak sumber untuk 8 dari 10 jawaban",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 50,
+      "phase": "SKD Intensive",
+      "title": "Remedial TKP",
+      "objectives": [
+        "Kurangi pilihan yang sopan tetapi tidak menyelesaikan hambatan"
+      ],
+      "topics": [
+        "Bobot opsi",
+        "Rubrik",
+        "Tindak lanjut"
+      ],
+      "prerequisiteDays": [
+        38,
+        45
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-remedial"
+      ],
+      "activities": [
+        "Bandingkan poin hilang pada opsi peringkat kedua"
+      ],
+      "evaluation": "Kasus baru dengan rubrik",
+      "target": "Naikkan rasio poin pada dua topik terlemah",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 51,
+      "phase": "SKD Intensive",
+      "title": "Tryout SKD terukur",
+      "objectives": [
+        "Ukur performa pada pool baru dengan durasi latihan yang ditetapkan"
+      ],
+      "topics": [
+        "Simulasi SKD",
+        "Manajemen waktu"
+      ],
+      "prerequisiteDays": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-strategi"
+      ],
+      "activities": [
+        "Kerjakan tryout berskala sesuai isi bank soal dan catat sisa waktu"
+      ],
+      "evaluation": "Rekap skor latihan dan ketuntasan",
+      "target": "Kenali kategori yang belum stabil sebelum simulasi berikutnya",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 52,
+      "phase": "SKD Intensive",
+      "title": "Tinjau strategi waktu",
+      "objectives": [
+        "Sesuaikan alokasi waktu berdasarkan soal lambat dan kosong"
+      ],
+      "topics": [
+        "Anggaran waktu",
+        "Soal ragu"
+      ],
+      "prerequisiteDays": [
+        51
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi"
+      ],
+      "activities": [
+        "Hitung median waktu per kategori dan tinjau soal terlama"
+      ],
+      "evaluation": "Rencana putaran pertama dan kedua",
+      "target": "Buat batas waktu per kategori dan aturan pindah soal",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 53,
+      "phase": "SKD Intensive",
+      "title": "SKD paket soal baru",
+      "objectives": [
+        "Uji apakah perbaikan bertahan pada variasi soal"
+      ],
+      "topics": [
+        "TWK",
+        "TIU",
+        "TKP",
+        "Soal baru"
+      ],
+      "prerequisiteDays": [
+        51,
+        52
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review"
+      ],
+      "activities": [
+        "Kerjakan paket tanpa soal ulang lalu bandingkan menurut kompetensi"
+      ],
+      "evaluation": "Rekap hasil sejenis dengan sesi sebelumnya",
+      "target": "Pertahankan akurasi sambil mengurangi soal kosong karena waktu",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 54,
+      "phase": "SKD Intensive",
+      "title": "Review pola kesalahan",
+      "objectives": [
+        "Bedakan salah konsep, salah baca, dan tebakan benar"
+      ],
+      "topics": [
+        "Analisis kesalahan",
+        "Confidence"
+      ],
+      "prerequisiteDays": [
+        53
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review"
+      ],
+      "activities": [
+        "Label kesalahan dan bandingkan keyakinan dengan hasil"
+      ],
+      "evaluation": "Lima kartu remedial prioritas",
+      "target": "Setiap kartu memuat sebab yang teramati dan soal latihan pengganti",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 55,
+      "phase": "SKD Intensive",
+      "title": "Tryout SKD sebelum penyesuaian kalender",
+      "objectives": [
+        "Uji kesiapan menjalani durasi dan prosedur sesi"
+      ],
+      "topics": [
+        "Simulasi SKD",
+        "Ketahanan",
+        "Review"
+      ],
+      "prerequisiteDays": [
+        52,
+        53,
+        54
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-strategi"
+      ],
+      "activities": [
+        "Lakukan simulasi dengan pool baru yang memadai lalu periksa proporsi soal kosong"
+      ],
+      "evaluation": "Hasil menurut kategori dan urutan pengerjaan",
+      "target": "Selesaikan dalam batas sesi dan catat kategori yang masih perlu review",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 56,
+      "phase": "SKD Intensive",
+      "title": "TWK cepat dengan sumber",
+      "objectives": [
+        "Pilih rujukan sesuai jenis fakta yang lupa"
+      ],
+      "topics": [
+        "Pancasila",
+        "UUD",
+        "Lembaga negara"
+      ],
+      "prerequisiteDays": [
+        49,
+        55
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-uud",
+        "twk-lembaga"
+      ],
+      "activities": [
+        "Uji kartu rujukan lalu jawab pertanyaan lintas topik"
+      ],
+      "evaluation": "Kuis terbatas waktu",
+      "target": "8 dari 10 tepat dengan sumber relevan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 57,
+      "phase": "SKD Intensive",
+      "title": "TIU paket batas waktu",
+      "objectives": [
+        "Terapkan estimasi dan strategi lewati soal sulit"
+      ],
+      "topics": [
+        "Numerik",
+        "Verbal",
+        "Figural"
+      ],
+      "prerequisiteDays": [
+        47,
+        48,
+        55
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-kecepatan"
+      ],
+      "activities": [
+        "Selesaikan putaran cepat dan kembali pada soal berbatas waktu"
+      ],
+      "evaluation": "Paket TIU baru",
+      "target": "Minimal 80% tepat sambil mematuhi batas waktu latihan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 58,
+      "phase": "SKD Intensive",
+      "title": "TKP paket respons prioritas",
+      "objectives": [
+        "Konsisten memilih tindakan yang etis, dapat dijalankan, dan tuntas"
+      ],
+      "topics": [
+        "Pelayanan",
+        "Integritas",
+        "Jejaring"
+      ],
+      "prerequisiteDays": [
+        50,
+        55
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "tkp-integritas",
+        "tkp-jejaring"
+      ],
+      "activities": [
+        "Tentukan risiko, pihak terdampak, dan langkah konkret sebelum memilih"
+      ],
+      "evaluation": "Kasus TKP baru berbatas waktu",
+      "target": "Minimal 85% dari poin latihan maksimum",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 59,
+      "phase": "SKD Intensive",
+      "title": "Simulasi akhir fase SKD",
+      "objectives": [
+        "Uji ulang strategi pada paket baru dan catat batas kesiapan"
+      ],
+      "topics": [
+        "Tryout SKD",
+        "Stabilitas skor"
+      ],
+      "prerequisiteDays": [
+        56,
+        57,
+        58
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-review"
+      ],
+      "activities": [
+        "Bandingkan hingga lima hasil soal baru yang sebanding jika tersedia"
+      ],
+      "evaluation": "Rekap skor, durasi, dan variasi per kategori",
+      "target": "Identifikasi kategori yang turun atau belum cukup sampel",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 60,
+      "phase": "SKD Intensive",
+      "title": "Rencana transisi setelah SKD",
+      "objectives": [
+        "Sesuaikan sesi tersisa dengan tanggal SKD peserta dan kebutuhan SKB"
+      ],
+      "topics": [
+        "Penyesuaian kalender",
+        "Remedial",
+        "Transisi"
+      ],
+      "prerequisiteDays": [
+        59
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review",
+        "skb-perencanaan"
+      ],
+      "activities": [
+        "Susun agenda relatif terhadap tanggal ujian yang telah diperiksa"
+      ],
+      "evaluation": "Rencana transisi dengan kondisi sebelum dan sesudah SKD",
+      "target": "Pilih tiga sesi prioritas berdasarkan waktu aktual dan bukti kemampuan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 61,
+      "phase": "SKB Intensive",
+      "title": "ASN dan BerAKHLAK",
+      "objectives": [
+        "Hubungkan nilai kerja ASN dengan perilaku yang bisa diamati"
+      ],
+      "topics": [
+        "ASN",
+        "BerAKHLAK"
+      ],
+      "prerequisiteDays": [
+        4,
+        39
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-asn",
+        "skb-etika"
+      ],
+      "activities": [
+        "Cocokkan nilai dari sumber resmi dengan perilaku dalam kasus fiktif"
+      ],
+      "evaluation": "Catatan penerapan per nilai",
+      "target": "Berikan alasan berbasis perilaku untuk 5 dari 7 nilai",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 62,
+      "phase": "SKB Intensive",
+      "title": "Etika dan konflik kepentingan ASN",
+      "objectives": [
+        "Petakan risiko bias dan pilih cara mengelolanya"
+      ],
+      "topics": [
+        "Etika",
+        "Konflik kepentingan",
+        "Akuntabilitas"
+      ],
+      "prerequisiteDays": [
+        23,
+        61
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-etika"
+      ],
+      "activities": [
+        "Isi matriks pihak terdampak, konflik, dan mitigasi"
+      ],
+      "evaluation": "Analisis dua skenario",
+      "target": "Tunjukkan mitigasi yang dapat diperiksa pada dua skenario",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 63,
+      "phase": "SKB Intensive",
+      "title": "Standar dan mutu pelayanan",
+      "objectives": [
+        "Pilih ukuran yang mencerminkan kebutuhan pengguna"
+      ],
+      "topics": [
+        "Standar layanan",
+        "Keluhan",
+        "Indikator"
+      ],
+      "prerequisiteDays": [
+        25,
+        61
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-layanan"
+      ],
+      "activities": [
+        "Rancang tabel kebutuhan, standar, data, dan cara ukur"
+      ],
+      "evaluation": "Rancangan pemantauan satu layanan",
+      "target": "Tetapkan tiga ukuran dengan satuan dan sumber data",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 64,
+      "phase": "SKB Intensive",
+      "title": "Administrasi keputusan",
+      "objectives": [
+        "Bedakan bahan pertimbangan, keputusan, dan instruksi pelaksanaan"
+      ],
+      "topics": [
+        "Dokumen keputusan",
+        "Kewenangan"
+      ],
+      "prerequisiteDays": [
+        39,
+        40
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi"
+      ],
+      "activities": [
+        "Anotasi contoh keputusan fiktif berdasarkan fungsi tiap bagian"
+      ],
+      "evaluation": "Klasifikasi dokumen dan celah bukti",
+      "target": "Klasifikasikan 4 dari 5 bagian dengan alasan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 65,
+      "phase": "SKB Intensive",
+      "title": "Formulasi kebijakan",
+      "objectives": [
+        "Rumuskan masalah yang dapat dibandingkan lintas opsi"
+      ],
+      "topics": [
+        "Pohon masalah",
+        "Alternatif"
+      ],
+      "prerequisiteDays": [
+        26,
+        44
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-kebijakan"
+      ],
+      "activities": [
+        "Buat pohon masalah dengan penanda fakta dan dugaan"
+      ],
+      "evaluation": "Rumusan masalah dan tiga alternatif",
+      "target": "Setiap opsi menanggapi penyebab yang dinyatakan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 66,
+      "phase": "SKB Intensive",
+      "title": "Implementasi kebijakan",
+      "objectives": [
+        "Turunkan kebijakan menjadi kegiatan, tanggung jawab, dan jadwal"
+      ],
+      "topics": [
+        "Pelaku",
+        "Sumber daya",
+        "Risiko implementasi"
+      ],
+      "prerequisiteDays": [
+        65
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-kebijakan"
+      ],
+      "activities": [
+        "Tulis matriks kegiatan dan tanggung jawab untuk satu alternatif"
+      ],
+      "evaluation": "Rencana implementasi ringkas",
+      "target": "Cantumkan pelaku, tenggat, dan risiko untuk tiga langkah",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 67,
+      "phase": "SKB Intensive",
+      "title": "Evaluasi kebijakan",
+      "objectives": [
+        "Bedakan aktivitas, keluaran, dan hasil"
+      ],
+      "topics": [
+        "Indikator",
+        "Baseline",
+        "Evaluasi"
+      ],
+      "prerequisiteDays": [
+        63,
+        66
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-evaluasi"
+      ],
+      "activities": [
+        "Buat rantai hasil dan pilih pembanding sebelum–sesudah"
+      ],
+      "evaluation": "Klasifikasi indikator dan usulan pengukuran",
+      "target": "Klasifikasikan 4 dari 5 indikator dan jelaskan keterbatasannya",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 68,
+      "phase": "SKB Intensive",
+      "title": "Tata naskah dinas praktik",
+      "objectives": [
+        "Tulis nota dinas singkat yang jelas tujuan dan tindak lanjutnya"
+      ],
+      "topics": [
+        "Nota dinas",
+        "Surat",
+        "Disposisi"
+      ],
+      "prerequisiteDays": [
+        40,
+        64
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tata-naskah"
+      ],
+      "activities": [
+        "Ubah sebuah instruksi rapat menjadi nota dinas fiktif"
+      ],
+      "evaluation": "Draf dan pemeriksaan struktur",
+      "target": "Tujuan, penerima, dasar, dan tindakan bisa ditemukan langsung",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 69,
+      "phase": "SKB Intensive",
+      "title": "Arsip dan temu kembali",
+      "objectives": [
+        "Atur penamaan, klasifikasi, dan akses dokumen"
+      ],
+      "topics": [
+        "Kearsipan",
+        "Versi",
+        "Hak akses"
+      ],
+      "prerequisiteDays": [
+        37,
+        68
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-arsip"
+      ],
+      "activities": [
+        "Susun indeks contoh berkas dan uji proses pencarian"
+      ],
+      "evaluation": "Simulasi temu kembali berkas",
+      "target": "Temukan tiga dokumen dengan versi dan lokasi yang benar",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 70,
+      "phase": "SKB Intensive",
+      "title": "Administrasi pimpinan",
+      "objectives": [
+        "Siapkan bahan rapat dan jejak keputusan untuk tindak lanjut"
+      ],
+      "topics": [
+        "Agenda",
+        "Notula",
+        "Tindak lanjut"
+      ],
+      "prerequisiteDays": [
+        68,
+        69
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi-pimpinan"
+      ],
+      "activities": [
+        "Buat agenda, notula, dan daftar tindak lanjut dari kasus fiktif"
+      ],
+      "evaluation": "Paket bahan rapat",
+      "target": "Setiap keputusan memiliki penanggung jawab dan tenggat",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 71,
+      "phase": "SKB Intensive",
+      "title": "Organisasi dan koordinasi Kemendikdasmen",
+      "objectives": [
+        "Telusuri jalur koordinasi yang tepat untuk isu pendidikan"
+      ],
+      "topics": [
+        "Organisasi",
+        "Koordinasi",
+        "Dasar kewenangan"
+      ],
+      "prerequisiteDays": [
+        41,
+        70
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-organisasi"
+      ],
+      "activities": [
+        "Gunakan dokumen organisasi yang telah dicek untuk memetakan alur eskalasi"
+      ],
+      "evaluation": "Analisis dua alur koordinasi",
+      "target": "Sebut unit dan dasar kewenangan yang relevan di dua kasus",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 72,
+      "phase": "SKB Intensive",
+      "title": "Regulasi pendidikan",
+      "objectives": [
+        "Periksa dasar hukum, lingkup berlaku, dan riwayat perubahan"
+      ],
+      "topics": [
+        "Sumber resmi",
+        "Hierarki",
+        "Status regulasi"
+      ],
+      "prerequisiteDays": [
+        44,
+        71
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-pendidikan",
+        "skb-regulasi"
+      ],
+      "activities": [
+        "Buat catatan dua rujukan dan cek perubahan di sumber primer"
+      ],
+      "evaluation": "Kartu regulasi pendidikan",
+      "target": "Tulis nomor, bagian, status, dan tanggal cek untuk tiap rujukan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 73,
+      "phase": "SKB Intensive",
+      "title": "Analisis data dan laporan",
+      "objectives": [
+        "Hitung indikator sederhana dan tulis keterbatasannya"
+      ],
+      "topics": [
+        "Tabel",
+        "Persentase",
+        "Interpretasi"
+      ],
+      "prerequisiteDays": [
+        33,
+        67
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-data",
+        "skb-laporan"
+      ],
+      "activities": [
+        "Hitung persentase dan bandingkan kelompok dengan penyebut berbeda"
+      ],
+      "evaluation": "Ringkasan temuan satu halaman",
+      "target": "Hitungan tepat, penyebut jelas, dan satu keterbatasan disebut",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 74,
+      "phase": "SKB Intensive",
+      "title": "Anggaran dasar",
+      "objectives": [
+        "Hubungkan volume, biaya satuan, dan biaya total"
+      ],
+      "topics": [
+        "Anggaran",
+        "Biaya satuan",
+        "Prioritas"
+      ],
+      "prerequisiteDays": [
+        66,
+        73
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-anggaran"
+      ],
+      "activities": [
+        "Bandingkan dua skenario biaya dengan tabel komponen"
+      ],
+      "evaluation": "Rekonsiliasi sederhana dan penjelasan selisih",
+      "target": "Total biaya konsisten dengan asumsi pada dua skenario",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 75,
+      "phase": "SKB Intensive",
+      "title": "Tryout SKB dasar",
+      "objectives": [
+        "Ukur penguasaan dari kasus baru berbasis sasaran belajar"
+      ],
+      "topics": [
+        "Kasus SKB",
+        "Review sumber",
+        "Rubrik"
+      ],
+      "prerequisiteDays": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout",
+        "skb-review"
+      ],
+      "activities": [
+        "Kerjakan kasus baru dengan rubrik dan periksa keterlacakan alasan"
+      ],
+      "evaluation": "Rekap poin per kompetensi",
+      "target": "Pilih tiga topik perbaikan dan satu sumber untuk ditelusuri",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 76,
+      "phase": "Final Mastery",
+      "title": "Telaahan staf: merumuskan masalah",
+      "objectives": [
+        "Tulis fakta, masalah, dan tujuan keputusan secara ringkas"
+      ],
+      "topics": [
+        "Telaahan staf",
+        "Definisi masalah"
+      ],
+      "prerequisiteDays": [
+        65,
+        73,
+        75
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan"
+      ],
+      "activities": [
+        "Ubah berkas kasus menjadi ringkasan fakta dan paragraf masalah"
+      ],
+      "evaluation": "Draf masalah untuk pembaca pimpinan",
+      "target": "Bedakan informasi terverifikasi, dugaan, dan informasi yang kurang",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 77,
+      "phase": "Final Mastery",
+      "title": "Telaahan staf: membandingkan opsi",
+      "objectives": [
+        "Bandingkan alternatif berdasarkan kriteria yang dapat dijelaskan"
+      ],
+      "topics": [
+        "Kriteria",
+        "Biaya",
+        "Risiko"
+      ],
+      "prerequisiteDays": [
+        74,
+        76
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan",
+        "skb-anggaran"
+      ],
+      "activities": [
+        "Bangun matriks opsi memakai dampak, biaya, dan keterlaksanaan"
+      ],
+      "evaluation": "Matriks dan justifikasi",
+      "target": "Bandingkan minimal dua alternatif dengan tiga kriteria",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 78,
+      "phase": "Final Mastery",
+      "title": "Telaahan staf: rekomendasi",
+      "objectives": [
+        "Usulkan tindakan, pelaksana, dan cara ukur hasil"
+      ],
+      "topics": [
+        "Rekomendasi",
+        "Implementasi",
+        "Indikator"
+      ],
+      "prerequisiteDays": [
+        66,
+        67,
+        77
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan"
+      ],
+      "activities": [
+        "Tulis rekomendasi beserta risiko, mitigasi, dan indikator"
+      ],
+      "evaluation": "Memo rekomendasi satu halaman",
+      "target": "Setiap rekomendasi punya penanggung jawab dan waktu tinjau",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 79,
+      "phase": "Final Mastery",
+      "title": "Kasus mutu layanan pendidikan",
+      "objectives": [
+        "Tentukan perbaikan layanan yang mengurangi hambatan akses"
+      ],
+      "topics": [
+        "Pendidikan",
+        "Pelayanan",
+        "Inklusi"
+      ],
+      "prerequisiteDays": [
+        63,
+        72,
+        78
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-pendidikan",
+        "skb-layanan"
+      ],
+      "activities": [
+        "Bandingkan alternatif dari data pemohon dan hambatan pengguna"
+      ],
+      "evaluation": "Telaah kasus dan rencana ukur",
+      "target": "Usulkan dua tindakan dengan satu indikator akses",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 80,
+      "phase": "Final Mastery",
+      "title": "Kasus arus kerja pimpinan",
+      "objectives": [
+        "Perbaiki proses disposisi dan pemantauan tugas"
+      ],
+      "topics": [
+        "Administrasi pimpinan",
+        "Disposisi",
+        "Arsip"
+      ],
+      "prerequisiteDays": [
+        69,
+        70,
+        78
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi-pimpinan",
+        "skb-arsip"
+      ],
+      "activities": [
+        "Petakan titik penundaan dan susun langkah pemantauan"
+      ],
+      "evaluation": "Bagan saat ini dan usulan perbaikan",
+      "target": "Tentukan pemilik proses dan cara deteksi keterlambatan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 81,
+      "phase": "Final Mastery",
+      "title": "Kasus data dan anggaran",
+      "objectives": [
+        "Bandingkan manfaat program dengan sumber daya yang tersedia"
+      ],
+      "topics": [
+        "Analisis data",
+        "Anggaran program"
+      ],
+      "prerequisiteDays": [
+        73,
+        74,
+        77
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-data",
+        "skb-anggaran"
+      ],
+      "activities": [
+        "Hitung biaya per penerima dan uji perubahan asumsi volume"
+      ],
+      "evaluation": "Tabel biaya dan uji sensitivitas",
+      "target": "Sajikan dua skenario serta batas interpretasinya",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 82,
+      "phase": "Final Mastery",
+      "title": "Review regulasi dan perubahan",
+      "objectives": [
+        "Identifikasi rujukan yang perlu diperbarui sebelum dijadikan dasar"
+      ],
+      "topics": [
+        "Status regulasi",
+        "Revisi",
+        "Pasal kunci"
+      ],
+      "prerequisiteDays": [
+        72,
+        79
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-regulasi"
+      ],
+      "activities": [
+        "Cek kembali rujukan sebelumnya dan tandai rujukan tercabut atau belum pasti"
+      ],
+      "evaluation": "Daftar sumber bertanggal",
+      "target": "Semua klaim baru punya rujukan yang bisa ditelusuri",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 83,
+      "phase": "Final Mastery",
+      "title": "Tryout SKB studi kasus",
+      "objectives": [
+        "Selesaikan kasus baru dengan alasan ringkas dalam waktu latihan"
+      ],
+      "topics": [
+        "Simulasi SKB",
+        "Kasus administrasi dan kebijakan"
+      ],
+      "prerequisiteDays": [
+        75,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout"
+      ],
+      "activities": [
+        "Jawab kasus baru dengan rubrik tetap dan catat waktu per kasus"
+      ],
+      "evaluation": "Rekap poin menurut kompetensi",
+      "target": "Ambil dua prioritas remedial dari poin dan waktu",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 84,
+      "phase": "Final Mastery",
+      "title": "Remedial SKB berdasarkan bukti",
+      "objectives": [
+        "Perbaiki kompetensi dengan poin terendah di kasus baru"
+      ],
+      "topics": [
+        "Remedial",
+        "Poin hilang",
+        "Kasus sejenis"
+      ],
+      "prerequisiteDays": [
+        83
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-review"
+      ],
+      "activities": [
+        "Tulis ulang respons lemah dan kerjakan alternatif kasus"
+      ],
+      "evaluation": "Perbandingan rubrik dua jawaban",
+      "target": "Perbaiki dua kriteria yang paling banyak kehilangan poin",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 85,
+      "phase": "Final Mastery",
+      "title": "Presentasi rekomendasi singkat",
+      "objectives": [
+        "Sampaikan keputusan yang diminta dan dasar terpilihnya opsi"
+      ],
+      "topics": [
+        "Briefing lisan",
+        "Pertanyaan klarifikasi"
+      ],
+      "prerequisiteDays": [
+        78,
+        84
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-komunikasi"
+      ],
+      "activities": [
+        "Latih paparan tiga menit dan jawab pertanyaan pembanding"
+      ],
+      "evaluation": "Rekaman atau catatan briefing",
+      "target": "Sebut masalah, alasan, risiko, dan tindak lanjut dalam tiga menit",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 86,
+      "phase": "Final Mastery",
+      "title": "Tryout SKB paket baru",
+      "objectives": [
+        "Uji kestabilan hasil dengan skenario dan opsi yang belum pernah dipakai"
+      ],
+      "topics": [
+        "Simulasi SKB",
+        "Waktu",
+        "Akurasi"
+      ],
+      "prerequisiteDays": [
+        83,
+        84,
+        85
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout",
+        "skb-review"
+      ],
+      "activities": [
+        "Kerjakan pool baru dan bandingkan performa tiap kompetensi"
+      ],
+      "evaluation": "Rekap poin dan variasi hasil",
+      "target": "Bidik 90% poin latihan pada kasus relevan dan catat celahnya",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 87,
+      "phase": "Final Mastery",
+      "title": "Kasus terpadu pendidikan dan kebijakan",
+      "objectives": [
+        "Rangkai analisis masalah, data, opsi, dan implementasi"
+      ],
+      "topics": [
+        "Analisis kebijakan",
+        "Data pendidikan",
+        "Rekomendasi"
+      ],
+      "prerequisiteDays": [
+        79,
+        81,
+        82,
+        86
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan",
+        "skb-pendidikan"
+      ],
+      "activities": [
+        "Susun memo kasus terpadu beserta lampiran asumsi"
+      ],
+      "evaluation": "Memo lengkap dan daftar bukti",
+      "target": "Rekomendasi bisa dilacak sampai data dan asumsi",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 88,
+      "phase": "Final Mastery",
+      "title": "Review final lintas kompetensi",
+      "objectives": [
+        "Pilih materi yang perlu diingat kembali dari data terbaru"
+      ],
+      "topics": [
+        "Spaced repetition",
+        "Regulasi",
+        "Error notebook"
+      ],
+      "prerequisiteDays": [
+        84,
+        86,
+        87
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-review",
+        "skb-regulasi"
+      ],
+      "activities": [
+        "Jawab kartu tanpa catatan dan tinjau pola kesalahan yang tersisa"
+      ],
+      "evaluation": "Daftar prioritas dengan tanggal review",
+      "target": "Setiap prioritas punya bukti dan tindakan perbaikan",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 89,
+      "phase": "Final Mastery",
+      "title": "Tryout SKB akhir roadmap",
+      "objectives": [
+        "Uji kembali performa pada kasus baru dan interval waktu yang konsisten"
+      ],
+      "topics": [
+        "Simulasi SKB",
+        "Akurasi",
+        "Stabilitas"
+      ],
+      "prerequisiteDays": [
+        86,
+        87,
+        88
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout",
+        "skb-review"
+      ],
+      "activities": [
+        "Kerjakan pool baru yang berbeda dari sesi sebelumnya dan skoring dengan rubrik yang sama"
+      ],
+      "evaluation": "Perbandingan performa lintas sesi",
+      "target": "Bidik 90% poin latihan dan identifikasi kompetensi yang belum stabil",
+      "status": "VALIDATED"
+    },
+    {
+      "day": 90,
+      "phase": "Final Mastery",
+      "title": "Evaluasi final dan penjadwalan lanjutan",
+      "objectives": [
+        "Tetapkan program belajar sampai tanggal ujian SKB peserta"
+      ],
+      "topics": [
+        "Evaluasi kesiapan",
+        "Extension",
+        "Penjadwalan"
+      ],
+      "prerequisiteDays": [
+        88,
+        89
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-perencanaan",
+        "skb-review"
+      ],
+      "activities": [
+        "Susun siklus soal baru, review sumber, dan remedial berdasarkan hasil aktual"
+      ],
+      "evaluation": "Agenda lanjutan dengan kriteria evaluasi",
+      "target": "Tetapkan satu target terukur per kompetensi prioritas serta tanggal evaluasinya",
+      "status": "VALIDATED"
+    }
+  ]
+}

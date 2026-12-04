@@ -1,0 +1,287 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-005",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-EXAMPLES-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari bagian",
+      "competencyId": "tiu-persen",
+      "difficulty": 1,
+      "question": "Dari 360 botol di gudang, 12,5% akan dikirim pagi ini. Berapa botol yang dikirim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36 botol"
+        },
+        {
+          "id": "B",
+          "text": "45 botol"
+        },
+        {
+          "id": "C",
+          "text": "48 botol"
+        },
+        {
+          "id": "D",
+          "text": "72 botol"
+        }
+      ],
+      "explanation": "Cek lewat perkalian balik: 45 × 8 = 360, jadi 45 botol adalah 12,5% dari stok.",
+      "solutionSteps": [
+        "Diketahui 360 botol adalah jumlah penuh. Ditanya bagian yang dikirim.",
+        "Ubah 12,5% menjadi 12,5/100 = 1/8.",
+        "Hitung 360 ÷ 8 = 45 botol.",
+        "Cek lewat perkalian balik: 45 × 8 = 360, jadi 45 botol adalah 12,5% dari stok."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Apa yang mewakili 100%?",
+        "Pecahan apa yang setara dengan 12,5%?"
+      ],
+      "quickMethod": "Bagi dua tiga kali: 360 → 180 → 90 → 45.",
+      "commonTrap": "Memakai 0,125 sebagai pembagi saat yang dicari bagian.",
+      "similarQuestionId": "D005-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-EXAMPLES-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembalikan diskon",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Harga jaket sesudah diskon 35% adalah Rp156.000. Berapa harga sebelum diskon?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp202.800"
+        },
+        {
+          "id": "B",
+          "text": "Rp210.600"
+        },
+        {
+          "id": "C",
+          "text": "Rp222.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp240.000"
+        }
+      ],
+      "explanation": "Cek: 35% dari Rp240.000 adalah Rp84.000. Harga setelah dikurangi diskon kembali menjadi Rp156.000.",
+      "solutionSteps": [
+        "Harga awal adalah 100%. Harga akhir adalah bagian yang dibayar.",
+        "Faktor harga setelah diskon adalah 1 − 0,35 = 0,65.",
+        "Cari dasar dengan membagi Rp156.000 ÷ 0,65 = Rp240.000.",
+        "Cek: 35% dari Rp240.000 adalah Rp84.000. Harga setelah dikurangi diskon kembali menjadi Rp156.000."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D",
+      "hints": [
+        "Berapa persen yang dibayar?",
+        "Balikkan perkalian dengan pembagian."
+      ],
+      "quickMethod": "Gunakan 65% = 13/20, lalu hitung 156.000 ÷ 13 × 20.",
+      "commonTrap": "Menambah 35% dari harga akhir karena berpikir itu membalik diskon.",
+      "similarQuestionId": "D005-GUIDED-05"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-EXAMPLES-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perubahan bertahap",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Pemakaian kertas awal 500 lembar per minggu. Minggu kedua turun 20% dari minggu pertama, lalu minggu ketiga naik 15% dari minggu kedua. Berapa perubahan bersih dari minggu pertama ke minggu ketiga?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turun 8%"
+        },
+        {
+          "id": "B",
+          "text": "Turun 5%"
+        },
+        {
+          "id": "C",
+          "text": "Naik 8%"
+        },
+        {
+          "id": "D",
+          "text": "Naik 15%"
+        }
+      ],
+      "explanation": "Perubahan total adalah turun 40 ÷ 500 = 8%.",
+      "solutionSteps": [
+        "Dasar tahap pertama 500 lembar. Turun 20% menyisakan 500 × 0,80 = 400.",
+        "Dasar tahap kedua 400 lembar. Naik 15% memberi 400 × 1,15 = 460.",
+        "Selisihnya 500 − 460 = 40 lembar lebih sedikit.",
+        "Perubahan total adalah turun 40 ÷ 500 = 8%."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A",
+      "hints": [
+        "Tulis dasar untuk masing-masing tahap.",
+        "Bandingkan 460 dengan 500."
+      ],
+      "quickMethod": "Kalikan 0,80 × 1,15 = 0,92, sehingga tersisa 92% dari awal.",
+      "commonTrap": "Menghitung −20% + 15% = −5% meski dasar tahap kedua sudah berubah.",
+      "similarQuestionId": "D005-GUIDED-06"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-EXAMPLES-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akses layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Seorang pemohon dengan penglihatan rendah meminta bantuan membaca formulir. Kamu boleh membantu membaca dan menuliskan jawaban yang ia diktekan. Ia perlu meninjau isinya sendiri sebelum menyetujui. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bacakan pertanyaan pertama lalu minta pemohon melanjutkan sendiri."
+        },
+        {
+          "id": "B",
+          "text": "Tawarkan membaca dan mencatat sesuai dikte, lalu bacakan kembali isian untuk diperiksa."
+        },
+        {
+          "id": "C",
+          "text": "Berikan formulir standar dan sarankan meminta orang lain membacanya."
+        },
+        {
+          "id": "D",
+          "text": "Isi berdasarkan perkiraanmu agar cepat selesai."
+        },
+        {
+          "id": "E",
+          "text": "Bacakan pertanyaan dan catat jawaban sesuai dikte."
+        }
+      ],
+      "explanation": "Opsi terbaik menawarkan bantuan sesuai kebutuhan dan membacakan kembali isinya sebelum pemohon menyetujui.",
+      "solutionSteps": [
+        "Tandai hambatan: membaca formulir dan memeriksa isinya.",
+        "Periksa batas peran: boleh membaca dan mencatat, persetujuan tetap dari pemohon.",
+        "Bandingkan bantuan parsial dengan bantuan yang memungkinkan pemohon memeriksa setiap isian.",
+        "Opsi terbaik menawarkan bantuan sesuai kebutuhan dan membacakan kembali isinya sebelum pemohon menyetujui."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "hints": [
+        "Apa bantuan yang diizinkan?",
+        "Bagaimana pemohon bisa memeriksa isian?"
+      ],
+      "quickMethod": "Cari opsi yang menjaga hak pemohon memeriksa isian.",
+      "commonTrap": "Mengambil alih jawaban dengan alasan mempercepat layanan.",
+      "similarQuestionId": "D005-GUIDED-07",
+      "optionScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "optionExplanations": {
+        "A": "Ada bantuan awal, tetapi hambatan membaca bagian berikutnya tetap ada.",
+        "B": "Seluruh langkah mengurangi hambatan dan menjaga kendali pemohon atas isi formulir.",
+        "C": "Bantuan yang dapat diberikan di loket tidak dimanfaatkan dan pemohon harus mencari sendiri.",
+        "D": "Isian berisiko salah karena pemohon tidak menentukan jawabannya.",
+        "E": "Membantu pengisian, tetapi belum memberi cara untuk meninjau isian secara mandiri dari tebakan petugas."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-EXAMPLES-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Informasi saat gangguan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Mesin pencetak bukti sedang rusak tanpa estimasi pulih. Sebagai petugas, kamu boleh memberikan bukti elektronik melalui portal resmi setelah konfirmasi pemohon. Beberapa pemohon sudah lama menunggu. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta pemohon menunggu tanpa kabar sampai mesin berhasil diperbaiki."
+        },
+        {
+          "id": "B",
+          "text": "Jelaskan gangguan dan tawarkan bukti elektronik melalui portal resmi atas persetujuan pemohon."
+        },
+        {
+          "id": "C",
+          "text": "Janjikan cetakan pasti siap dalam lima menit."
+        },
+        {
+          "id": "D",
+          "text": "Jelaskan gangguan, tawarkan bukti elektronik resmi atas persetujuan, lalu bantu pemohon menemukan bukti di portal."
+        },
+        {
+          "id": "E",
+          "text": "Umumkan gangguan dan sampaikan bahwa waktu pulih belum diketahui."
+        }
+      ],
+      "explanation": "Opsi terbaik memberi informasi jujur, menawarkan jalur resmi dengan persetujuan, dan membantu pemohon mengaksesnya.",
+      "solutionSteps": [
+        "Tentukan kebutuhan mendesak: bukti pelayanan.",
+        "Pisahkan fakta mesin rusak dari waktu pulih yang belum diketahui.",
+        "Bandingkan opsi yang hanya mengabarkan gangguan dengan opsi yang menyediakan bukti yang sah dalam skenario.",
+        "Opsi terbaik memberi informasi jujur, menawarkan jalur resmi dengan persetujuan, dan membantu pemohon mengaksesnya."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "D",
+      "hints": [
+        "Informasi apa yang pasti?",
+        "Alternatif apa yang diizinkan sekarang?"
+      ],
+      "quickMethod": "Cari opsi yang menyelesaikan kebutuhan bukti tanpa janji waktu.",
+      "commonTrap": "Mengira komunikasi saja sudah menyelesaikan kebutuhan bukti.",
+      "similarQuestionId": "D005-GUIDED-08",
+      "optionScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "optionExplanations": {
+        "A": "Antrean tertahan dan pemohon tidak tahu pilihan yang tersedia.",
+        "B": "Memberi alternatif yang sah dalam kasus, tetapi belum membantu pemohon yang belum tahu cara membukanya.",
+        "C": "Janji tanpa dasar bisa membuat pemohon menunggu lebih lama.",
+        "D": "Pemohon bisa menilai pilihannya dan memperoleh bukti yang dapat diakses sekarang.",
+        "E": "Informasinya jujur, tetapi kebutuhan bukti masih belum ditangani."
+      }
+    }
+  ]
+}

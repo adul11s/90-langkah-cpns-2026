@@ -1,0 +1,1466 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-014",
+  "day": 14,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Hitung 24 ÷ 3 × 2. [D014-GD-01]",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "24 ÷ 3 = 8, lalu 8 × 2 = 16.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 1."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi C tepat karena 16."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "24 ÷ 3 = 8, lalu 8 × 2 = 16.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "KPK dari 12 dan 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "180"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "KPK(12, 15) = 60.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 2."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi C tepat karena 60."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "KPK(12, 15) = 60.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Hari Kebangkitan Nasional diperingati setiap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 Juni"
+        },
+        {
+          "id": "B",
+          "text": "20 Mei"
+        },
+        {
+          "id": "C",
+          "text": "28 Oktober"
+        },
+        {
+          "id": "D",
+          "text": "17 Agustus"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "20 Mei 1908 berdirinya Budi Utomo.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 3."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena 20 mei."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "20 Mei 1908 berdirinya Budi Utomo.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Bentuk negara Indonesia adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Federal"
+        },
+        {
+          "id": "B",
+          "text": "Kesatuan berbentuk Republik"
+        },
+        {
+          "id": "C",
+          "text": "Serikat"
+        },
+        {
+          "id": "D",
+          "text": "Monarki"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 1 ayat (1) UUD 1945.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 4."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena kesatuan berbentuk republik."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pasal 1 ayat (1) UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penulisan kata baku yang tepat adalah... [D014-GD-05]",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aktifitas"
+        },
+        {
+          "id": "B",
+          "text": "Aktivitas"
+        },
+        {
+          "id": "C",
+          "text": "Aktipitas"
+        },
+        {
+          "id": "D",
+          "text": "Activitas"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk baku KBBI adalah 'aktivitas'.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 5."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena aktivitas."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bentuk baku KBBI adalah 'aktivitas'.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Hitung 15 − 3 × 4 + 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "3×4 = 12, lalu 15 − 12 + 2 = 5. Fokus variasi ini adalah memeriksa [latihan terbimbing] hitung 15 − 3 × 4 + 2 sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 6."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "3×4 = 12, lalu 15 − 12 + 2 = 5. Fokus variasi ini adalah memeriksa [latihan terbimbing] hitung 15 − 3 × 4 + 2 sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "3×4 = 12, lalu 15 − 12 + 2 = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Berapa FPB dari 18 dan 24?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FPB(18, 24) = 6. Fokus variasi ini adalah memeriksa [latihan terbimbing] berapa fpb dari 18 dan 24 sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 7."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "FPB(18, 24) = 6. Fokus variasi ini adalah memeriksa [latihan terbimbing] berapa fpb dari 18 dan 24 sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "FPB(18, 24) = 6.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Rumusan Pancasila tercantum dalam Pembukaan UUD 1945 alinea ke-...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satu"
+        },
+        {
+          "id": "B",
+          "text": "Dua"
+        },
+        {
+          "id": "C",
+          "text": "Tiga"
+        },
+        {
+          "id": "D",
+          "text": "Empat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alinea keempat Pembukaan UUD 1945. Fokus variasi ini adalah memeriksa [latihan terbimbing] rumusan pancasila tercantum dalam pembukaan uud 1945 alinea ke- sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 8."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Alinea keempat Pembukaan UUD 1945. Fokus variasi ini adalah memeriksa [latihan terbimbing] rumusan pancasila tercantum dalam pembukaan uud 1945 alinea ke- sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Alinea keempat Pembukaan UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Lembaga yang menguji UU terhadap UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "MA"
+        },
+        {
+          "id": "B",
+          "text": "MK"
+        },
+        {
+          "id": "C",
+          "text": "DPR"
+        },
+        {
+          "id": "D",
+          "text": "KY"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mahkamah Konstitusi (MK). Fokus variasi ini adalah memeriksa [latihan terbimbing] lembaga yang menguji uu terhadap uud 1945 adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 9."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Mahkamah Konstitusi (MK). Fokus variasi ini adalah memeriksa [latihan terbimbing] lembaga yang menguji uu terhadap uud 1945 adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mahkamah Konstitusi (MK).",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-GD-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Kalimat yang paling hemat kata adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Para hadirin sekalian berdiri."
+        },
+        {
+          "id": "B",
+          "text": "Hadirin dimohon berdiri."
+        },
+        {
+          "id": "C",
+          "text": "Kepada para hadirin berdiri."
+        },
+        {
+          "id": "D",
+          "text": "Semua hadirin sekalian berdiri."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "'Hadirin' sudah bermakna jamak. Fokus variasi ini adalah memeriksa [latihan terbimbing] kalimat yang paling hemat kata adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 10."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "'Hadirin' sudah bermakna jamak. Fokus variasi ini adalah memeriksa [latihan terbimbing] kalimat yang paling hemat kata adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "'Hadirin' sudah bermakna jamak.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Hitung 24 ÷ 3 × 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "24 ÷ 3 = 8, lalu 8 × 2 = 16. Fokus variasi ini adalah memeriksa [latihan terbimbing] hitung 24 ÷ 3 × 2 sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 1."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "24 ÷ 3 = 8, lalu 8 × 2 = 16. Fokus variasi ini adalah memeriksa [latihan terbimbing] hitung 24 ÷ 3 × 2 sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "24 ÷ 3 = 8, lalu 8 × 2 = 16.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] KPK dari 12 dan 15 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "180"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "KPK(12, 15) = 60. Fokus variasi ini adalah memeriksa [latihan terbimbing] kpk dari 12 dan 15 adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 2."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "KPK(12, 15) = 60. Fokus variasi ini adalah memeriksa [latihan terbimbing] kpk dari 12 dan 15 adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "KPK(12, 15) = 60.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Hari Kebangkitan Nasional diperingati setiap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 Juni"
+        },
+        {
+          "id": "B",
+          "text": "20 Mei"
+        },
+        {
+          "id": "C",
+          "text": "28 Oktober"
+        },
+        {
+          "id": "D",
+          "text": "17 Agustus"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "20 Mei 1908 berdirinya Budi Utomo. Fokus variasi ini adalah memeriksa [latihan terbimbing] hari kebangkitan nasional diperingati setiap sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 3."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "20 Mei 1908 berdirinya Budi Utomo. Fokus variasi ini adalah memeriksa [latihan terbimbing] hari kebangkitan nasional diperingati setiap sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "20 Mei 1908 berdirinya Budi Utomo.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Bentuk negara Indonesia adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Federal"
+        },
+        {
+          "id": "B",
+          "text": "Kesatuan berbentuk Republik"
+        },
+        {
+          "id": "C",
+          "text": "Serikat"
+        },
+        {
+          "id": "D",
+          "text": "Monarki"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 1 ayat (1) UUD 1945. Fokus variasi ini adalah memeriksa [latihan terbimbing] bentuk negara indonesia adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 4."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Pasal 1 ayat (1) UUD 1945. Fokus variasi ini adalah memeriksa [latihan terbimbing] bentuk negara indonesia adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pasal 1 ayat (1) UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Penulisan kata baku yang tepat adalah... [D014-IN-05]",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aktifitas"
+        },
+        {
+          "id": "B",
+          "text": "Aktivitas"
+        },
+        {
+          "id": "C",
+          "text": "Aktipitas"
+        },
+        {
+          "id": "D",
+          "text": "Activitas"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk baku KBBI adalah 'aktivitas'. Fokus variasi ini adalah memeriksa [latihan terbimbing] penulisan kata baku yang tepat adalah... [d014-in-05] sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 5."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bentuk baku KBBI adalah 'aktivitas'. Fokus variasi ini adalah memeriksa [latihan terbimbing] penulisan kata baku yang tepat adalah... [d014-in-05] sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bentuk baku KBBI adalah 'aktivitas'.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Hitung 15 − 3 × 4 + 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "3×4 = 12, lalu 15 − 12 + 2 = 5. Fokus variasi ini adalah memeriksa [latihan mandiri] hitung 15 − 3 × 4 + 2 sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 6."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "3×4 = 12, lalu 15 − 12 + 2 = 5. Fokus variasi ini adalah memeriksa [latihan mandiri] hitung 15 − 3 × 4 + 2 sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "3×4 = 12, lalu 15 − 12 + 2 = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Berapa FPB dari 18 dan 24?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FPB(18, 24) = 6. Fokus variasi ini adalah memeriksa [latihan mandiri] berapa fpb dari 18 dan 24 sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 7."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "FPB(18, 24) = 6. Fokus variasi ini adalah memeriksa [latihan mandiri] berapa fpb dari 18 dan 24 sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "FPB(18, 24) = 6.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Rumusan Pancasila tercantum dalam Pembukaan UUD 1945 alinea ke-...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satu"
+        },
+        {
+          "id": "B",
+          "text": "Dua"
+        },
+        {
+          "id": "C",
+          "text": "Tiga"
+        },
+        {
+          "id": "D",
+          "text": "Empat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alinea keempat Pembukaan UUD 1945. Fokus variasi ini adalah memeriksa [latihan mandiri] rumusan pancasila tercantum dalam pembukaan uud 1945 alinea ke- sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 8."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Alinea keempat Pembukaan UUD 1945. Fokus variasi ini adalah memeriksa [latihan mandiri] rumusan pancasila tercantum dalam pembukaan uud 1945 alinea ke- sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Alinea keempat Pembukaan UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Lembaga yang menguji UU terhadap UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "MA"
+        },
+        {
+          "id": "B",
+          "text": "MK"
+        },
+        {
+          "id": "C",
+          "text": "DPR"
+        },
+        {
+          "id": "D",
+          "text": "KY"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mahkamah Konstitusi (MK). Fokus variasi ini adalah memeriksa [latihan mandiri] lembaga yang menguji uu terhadap uud 1945 adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 9."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Mahkamah Konstitusi (MK). Fokus variasi ini adalah memeriksa [latihan mandiri] lembaga yang menguji uu terhadap uud 1945 adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mahkamah Konstitusi (MK).",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-IN-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Kalimat yang paling hemat kata adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Para hadirin sekalian berdiri."
+        },
+        {
+          "id": "B",
+          "text": "Hadirin dimohon berdiri."
+        },
+        {
+          "id": "C",
+          "text": "Kepada para hadirin berdiri."
+        },
+        {
+          "id": "D",
+          "text": "Semua hadirin sekalian berdiri."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "'Hadirin' sudah bermakna jamak. Fokus variasi ini adalah memeriksa [latihan mandiri] kalimat yang paling hemat kata adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 10."
+      ],
+      "solutionSteps": [
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "'Hadirin' sudah bermakna jamak. Fokus variasi ini adalah memeriksa [latihan mandiri] kalimat yang paling hemat kata adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "'Hadirin' sudah bermakna jamak.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Diagnosis pola kesalahan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Diagnostik TIU] Saat meninjau operasi 24 ÷ 3 × 2, hasil yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "24 ÷ 3 = 8, lalu 8 × 2 = 16. Fokus variasi ini adalah memeriksa [diagnostik tiu] saat meninjau operasi 24 ÷ 3 × 2, hasil yang benar adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Tulis dulu aturan hitung, fakta civics, atau kaidah bahasa yang relevan sebelum melihat pilihan."
+      ],
+      "solutionSteps": [
+        "Tentukan aturan atau fakta yang perlu diperiksa dari kata kunci pertanyaan.",
+        "24 ÷ 3 = 8, lalu 8 × 2 = 16. Fokus variasi ini adalah memeriksa [diagnostik tiu] saat meninjau operasi 24 ÷ 3 × 2, hasil yang benar adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "24 ÷ 3 = 8, lalu 8 × 2 = 16.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Diagnosis pola kesalahan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Diagnostik TIU] Catatan remedial tentang KPK 12 dan 15 harus menghasilkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "60"
+        },
+        {
+          "id": "D",
+          "text": "180"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "KPK(12, 15) = 60. Fokus variasi ini adalah memeriksa [diagnostik tiu] catatan remedial tentang kpk 12 dan 15 harus menghasilkan sebelum menetapkan jawaban.",
+      "hints": [
+        "Tulis dulu aturan hitung, fakta civics, atau kaidah bahasa yang relevan sebelum melihat pilihan."
+      ],
+      "solutionSteps": [
+        "Tentukan aturan atau fakta yang perlu diperiksa dari kata kunci pertanyaan.",
+        "KPK(12, 15) = 60. Fokus variasi ini adalah memeriksa [diagnostik tiu] catatan remedial tentang kpk 12 dan 15 harus menghasilkan sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "KPK(12, 15) = 60.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Diagnosis pola kesalahan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Diagnostik TWK] Pada catatan sejarah, Hari Kebangkitan Nasional diperingati pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 Juni"
+        },
+        {
+          "id": "B",
+          "text": "20 Mei"
+        },
+        {
+          "id": "C",
+          "text": "28 Oktober"
+        },
+        {
+          "id": "D",
+          "text": "17 Agustus"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "20 Mei 1908 berdirinya Budi Utomo. Fokus variasi ini adalah memeriksa [diagnostik twk] pada catatan sejarah, hari kebangkitan nasional diperingati pada sebelum menetapkan jawaban.",
+      "hints": [
+        "Tulis dulu aturan hitung, fakta civics, atau kaidah bahasa yang relevan sebelum melihat pilihan."
+      ],
+      "solutionSteps": [
+        "Tentukan aturan atau fakta yang perlu diperiksa dari kata kunci pertanyaan.",
+        "20 Mei 1908 berdirinya Budi Utomo. Fokus variasi ini adalah memeriksa [diagnostik twk] pada catatan sejarah, hari kebangkitan nasional diperingati pada sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "20 Mei 1908 berdirinya Budi Utomo.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Diagnosis pola kesalahan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Diagnostik TWK] Untuk memperbaiki catatan civics, bentuk negara Indonesia adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Federal"
+        },
+        {
+          "id": "B",
+          "text": "Kesatuan berbentuk Republik"
+        },
+        {
+          "id": "C",
+          "text": "Serikat"
+        },
+        {
+          "id": "D",
+          "text": "Monarki"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 1 ayat (1) UUD 1945. Fokus variasi ini adalah memeriksa [diagnostik twk] untuk memperbaiki catatan civics, bentuk negara indonesia adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Tulis dulu aturan hitung, fakta civics, atau kaidah bahasa yang relevan sebelum melihat pilihan."
+      ],
+      "solutionSteps": [
+        "Tentukan aturan atau fakta yang perlu diperiksa dari kata kunci pertanyaan.",
+        "Pasal 1 ayat (1) UUD 1945. Fokus variasi ini adalah memeriksa [diagnostik twk] untuk memperbaiki catatan civics, bentuk negara indonesia adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pasal 1 ayat (1) UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Diagnosis pola kesalahan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Diagnostik TWK] Saat memeriksa bahasa resmi, kalimat yang paling hemat kata adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aktifitas"
+        },
+        {
+          "id": "B",
+          "text": "Aktivitas"
+        },
+        {
+          "id": "C",
+          "text": "Aktipitas"
+        },
+        {
+          "id": "D",
+          "text": "Activitas"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk baku KBBI adalah 'aktivitas'. Fokus variasi ini adalah memeriksa [diagnostik twk] saat memeriksa bahasa resmi, kalimat yang paling hemat kata adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Tulis dulu aturan hitung, fakta civics, atau kaidah bahasa yang relevan sebelum melihat pilihan."
+      ],
+      "solutionSteps": [
+        "Tentukan aturan atau fakta yang perlu diperiksa dari kata kunci pertanyaan.",
+        "Bentuk baku KBBI adalah 'aktivitas'. Fokus variasi ini adalah memeriksa [diagnostik twk] saat memeriksa bahasa resmi, kalimat yang paling hemat kata adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bentuk baku KBBI adalah 'aktivitas'.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Remedial dan layanan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Peserta tryout sering salah karena langsung memilih jawaban tanpa membaca kata kunci. Tindakan remedial terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah jumlah soal tanpa meninjau proses"
+        },
+        {
+          "id": "B",
+          "text": "Mewajibkan menandai kata kunci dan alasan pilihan pada setiap soal"
+        },
+        {
+          "id": "C",
+          "text": "Menghafal semua kunci jawaban"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi waktu pengerjaan tanpa evaluasi"
+        }
+      ],
+      "explanation": "Catatan kata kunci dan alasan membuat pola kesalahan dapat ditelusuri.",
+      "solutionSteps": [
+        "Identifikasi pola kesalahan yang harus diperbaiki dari skenario peserta.",
+        "Pilih opsi B karena tindakannya langsung menargetkan pola tersebut dan dapat dievaluasi."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "24 ÷ 3 = 8, lalu 8 × 2 = 16.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Jumlah soal tidak memperbaiki proses membaca.",
+        "B": "Catatan kata kunci dan alasan membuat pola kesalahan dapat ditelusuri.",
+        "C": "Hafalan kunci tidak membantu ketika bentuk soal berubah.",
+        "D": "Waktu lebih singkat tanpa diagnosis dapat memperbesar kesalahan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Remedial dan layanan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Peserta berulang kali salah pada operasi hitung karena mencampur urutan operasi. Pendekatan review yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengulang rumus civics"
+        },
+        {
+          "id": "B",
+          "text": "Mengerjakan soal acak tanpa menulis langkah"
+        },
+        {
+          "id": "C",
+          "text": "Mengulang aturan urutan operasi lalu mengecek hasil dengan langkah terpisah"
+        },
+        {
+          "id": "D",
+          "text": "Menghafal hasil dari contoh yang sama"
+        }
+      ],
+      "explanation": "Latihan aturan dan pengecekan langkah langsung menargetkan penyebabnya.",
+      "solutionSteps": [
+        "Identifikasi pola kesalahan yang harus diperbaiki dari skenario peserta.",
+        "Pilih opsi C karena tindakannya langsung menargetkan pola tersebut dan dapat dievaluasi."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "KPK(12, 15) = 60.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Materi civics tidak menjawab pola salah hitung.",
+        "B": "Tanpa langkah, sumber kesalahan tetap tidak terlihat.",
+        "C": "Latihan aturan dan pengecekan langkah langsung menargetkan penyebabnya.",
+        "D": "Hafalan contoh rapuh ketika angka berubah."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Remedial dan layanan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan peserta menunjukkan banyak jawaban TKP memilih tindakan cepat tetapi melewati prosedur. Fokus remedial yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membandingkan dampak, prosedur, dan kebutuhan pengguna pada setiap opsi"
+        },
+        {
+          "id": "B",
+          "text": "Selalu memilih opsi yang paling cepat"
+        },
+        {
+          "id": "C",
+          "text": "Mengabaikan penjelasan karena skor sudah cukup"
+        },
+        {
+          "id": "D",
+          "text": "Menghafal opsi A sebagai jawaban aman"
+        }
+      ],
+      "explanation": "Perbandingan dampak dan prosedur melatih penilaian TKP yang utuh.",
+      "solutionSteps": [
+        "Identifikasi pola kesalahan yang harus diperbaiki dari skenario peserta.",
+        "Pilih opsi A karena tindakannya langsung menargetkan pola tersebut dan dapat dievaluasi."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "20 Mei 1908 berdirinya Budi Utomo.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01",
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Perbandingan dampak dan prosedur melatih penilaian TKP yang utuh.",
+        "B": "Kecepatan saja dapat mengorbankan prosedur dan keadilan.",
+        "C": "Tanpa penjelasan, pola pengambilan keputusan tidak berubah.",
+        "D": "Tidak ada huruf opsi yang selalu benar."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Remedial dan layanan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam review TWK, peserta mencampur fakta sejarah dengan opini. Tindakan pendamping yang paling membantu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta peserta menebak dari pilihan terpanjang"
+        },
+        {
+          "id": "B",
+          "text": "Membuat tabel fakta, sumber, dan alasan sebelum mengerjakan soal baru"
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh peserta menghafal semua tanggal tanpa konteks"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus soal yang dianggap sulit"
+        }
+      ],
+      "explanation": "Tabel memisahkan fakta dan alasan sehingga kesalahan mudah dilacak.",
+      "solutionSteps": [
+        "Identifikasi pola kesalahan yang harus diperbaiki dari skenario peserta.",
+        "Pilih opsi B karena tindakannya langsung menargetkan pola tersebut dan dapat dievaluasi."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pasal 1 ayat (1) UUD 1945.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Panjang opsi bukan indikator kebenaran.",
+        "B": "Tabel memisahkan fakta dan alasan sehingga kesalahan mudah dilacak.",
+        "C": "Hafalan tanpa konteks tidak menguji pemahaman.",
+        "D": "Menghapus soal menyembunyikan pola yang perlu diperbaiki."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D014-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Remedial dan layanan",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Peserta hanya melihat skor total sehingga tidak tahu kompetensi terlemahnya. Langkah review yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencatat skor per kompetensi dan memilih tiga kesalahan berulang untuk diremediasi"
+        },
+        {
+          "id": "B",
+          "text": "Mengulang seluruh materi secara acak"
+        },
+        {
+          "id": "C",
+          "text": "Membandingkan skor dengan peserta lain saja"
+        },
+        {
+          "id": "D",
+          "text": "Menambah target skor tanpa rencana"
+        }
+      ],
+      "explanation": "Rincian per kompetensi dan kesalahan berulang menghasilkan rencana yang terarah.",
+      "solutionSteps": [
+        "Identifikasi pola kesalahan yang harus diperbaiki dari skenario peserta.",
+        "Pilih opsi A karena tindakannya langsung menargetkan pola tersebut dan dapat dievaluasi."
+      ],
+      "source": "curriculum/day-014/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bentuk baku KBBI adalah 'aktivitas'.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D014-GD-01",
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Rincian per kompetensi dan kesalahan berulang menghasilkan rencana yang terarah.",
+        "B": "Pengulangan acak dapat membuang waktu pada area yang sudah kuat.",
+        "C": "Perbandingan sosial tidak menunjukkan kebutuhan belajar pribadi.",
+        "D": "Target tanpa rencana tidak memberi tindakan perbaikan."
+      }
+    }
+  ]
+}

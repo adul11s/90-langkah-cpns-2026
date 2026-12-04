@@ -1,0 +1,332 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-025",
+  "day": 25,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D025-EX-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Pemohon bingung mengisi formulir daring baru. Tindakan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat panduan singkat bergambar dan membuka bantuan"
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan"
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan pemohon"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus formulir"
+        },
+        {
+          "id": "E",
+          "text": "Menunggu keluhan"
+        }
+      ],
+      "explanation": "Panduan dan bantuan langsung mengurangi hambatan tanpa menghapus kontrol layanan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Panduan dan bantuan langsung mengurangi hambatan tanpa menghapus kontrol layanan."
+      ],
+      "source": "curriculum/day-025/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Panduan dan bantuan langsung mengurangi hambatan tanpa menghapus kontrol layanan.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan pemohon",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus formulir",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu keluhan"
+      },
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D025-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D025-EX-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Pemohon tunanetra datang mengurus dokumen. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyuruh membawa pendamping"
+        },
+        {
+          "id": "B",
+          "text": "Menawarkan bantuan aksesibel dan memastikan data dibacakan dengan persetujuan"
+        },
+        {
+          "id": "C",
+          "text": "Menunda layanan"
+        },
+        {
+          "id": "D",
+          "text": "Menyuruh mengisi sendiri"
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan"
+        }
+      ],
+      "explanation": "Layanan inklusif membantu tanpa mengambil alih keputusan atau melanggar privasi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Layanan inklusif membantu tanpa mengambil alih keputusan atau melanggar privasi."
+      ],
+      "source": "curriculum/day-025/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh membawa pendamping",
+        "B": "Pilihan ini paling tepat karena Layanan inklusif membantu tanpa mengambil alih keputusan atau melanggar privasi.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunda layanan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh mengisi sendiri",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan"
+      },
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D025-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D025-EX-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Antrean melebihi standar karena lonjakan pemohon. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menutup antrean tanpa info"
+        },
+        {
+          "id": "B",
+          "text": "Diam saja"
+        },
+        {
+          "id": "C",
+          "text": "Memberi estimasi jujur dan berkoordinasi menambah kapasitas"
+        },
+        {
+          "id": "D",
+          "text": "Memarahi warga"
+        },
+        {
+          "id": "E",
+          "text": "Melayani kenalan dulu"
+        }
+      ],
+      "explanation": "Transparansi dan koordinasi mengelola harapan sekaligus menjaga keadilan antrean.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Transparansi dan koordinasi mengelola harapan sekaligus menjaga keadilan antrean."
+      ],
+      "source": "curriculum/day-025/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menutup antrean tanpa info",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Diam saja",
+        "C": "Pilihan ini paling tepat karena Transparansi dan koordinasi mengelola harapan sekaligus menjaga keadilan antrean.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memarahi warga",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Melayani kenalan dulu"
+      },
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D025-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D025-EX-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Situs mencantumkan syarat yang sudah berubah. Tindakan Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak tanpa arahan"
+        },
+        {
+          "id": "B",
+          "text": "Memproses berkas salah"
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan admin"
+        },
+        {
+          "id": "D",
+          "text": "Menjelaskan syarat terbaru dan melaporkan pembaruan situs"
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh mencari sendiri"
+        }
+      ],
+      "explanation": "Pemohon perlu solusi saat ini dan perbaikan sumber informasi untuk kasus berikutnya.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pemohon perlu solusi saat ini dan perbaikan sumber informasi untuk kasus berikutnya."
+      ],
+      "source": "curriculum/day-025/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak tanpa arahan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memproses berkas salah",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan admin",
+        "D": "Pilihan ini paling tepat karena Pemohon perlu solusi saat ini dan perbaikan sumber informasi untuk kasus berikutnya.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh mencari sendiri"
+      },
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D025-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D025-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Warga menyampaikan kritik keras atas layanan. Respons Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membantah"
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikan"
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh diam"
+        },
+        {
+          "id": "D",
+          "text": "Memanggil keamanan tanpa risiko"
+        },
+        {
+          "id": "E",
+          "text": "Mendengar, mencatat, menjelaskan langkah tindak lanjut, dan menjaga nada tenang"
+        }
+      ],
+      "explanation": "Keluhan ditangani dengan empati, fakta, dan tindak lanjut proporsional.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keluhan ditangani dengan empati, fakta, dan tindak lanjut proporsional."
+      ],
+      "source": "curriculum/day-025/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membantah",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh diam",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memanggil keamanan tanpa risiko",
+        "E": "Pilihan ini paling tepat karena Keluhan ditangani dengan empati, fakta, dan tindak lanjut proporsional."
+      },
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D025-GD-05"
+    }
+  ]
+}

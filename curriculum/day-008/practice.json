@@ -1,0 +1,1322 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-008",
+  "day": 8,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-01",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Tali sepanjang 32 dan 56 cm akan dipotong seragam tanpa sisa. Berapa panjang potongan terbesar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 cm"
+        },
+        {
+          "id": "B",
+          "text": "8 cm"
+        },
+        {
+          "id": "C",
+          "text": "16 cm"
+        },
+        {
+          "id": "D",
+          "text": "28 cm"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Panjang potongan harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 8 cm.",
+      "solutionSteps": [
+        "Panjang potongan harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 32 = 2⁵, 56 = 2³ × 7.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2³ = 8.",
+        "Cek pembagian dengan 32 ÷ 8 = 4 dan 56 ÷ 8 = 7. Hasil akhirnya 8 cm."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk panjang potongan. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 32 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-02",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua sensor mengirim sinyal bersamaan pada awal pengamatan. Setelah itu keduanya mengirim tiap 9 dan 21 detik. Berapa detik hingga keduanya mengirim bersamaan lagi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 detik"
+        },
+        {
+          "id": "B",
+          "text": "42 detik"
+        },
+        {
+          "id": "C",
+          "text": "63 detik"
+        },
+        {
+          "id": "D",
+          "text": "189 detik"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selang pengiriman harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 63 detik.",
+      "solutionSteps": [
+        "Selang pengiriman harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 9 = 3², 21 = 3 × 7.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 3² × 7 = 63.",
+        "Cek pembagian dengan 63 ÷ 9 = 7 dan 63 ÷ 21 = 3. Hasil akhirnya 63 detik."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk selang pengiriman. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 21 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-03",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Panitia menggunakan semua 40 buku tulis, 100 stiker, dan 140 kartu untuk mengisi kotak identik. Berapa kotak terbanyak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 kotak"
+        },
+        {
+          "id": "B",
+          "text": "10 kotak"
+        },
+        {
+          "id": "C",
+          "text": "40 kotak"
+        },
+        {
+          "id": "D",
+          "text": "20 kotak"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jumlah kotak harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 20 kotak.",
+      "solutionSteps": [
+        "Jumlah kotak harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 40 = 2³ × 5, 100 = 2² × 5², 140 = 2² × 5 × 7.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2² × 5 = 20.",
+        "Cek pembagian dengan 40 ÷ 20 = 2 dan 100 ÷ 20 = 5 dan 140 ÷ 20 = 7. Hasil akhirnya 20 kotak."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk jumlah kotak. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 40 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-04",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Tiga animasi dimulai bersamaan dan kembali ke awal masing-masing tiap 4, 9, dan 10 menit. Berapa menit hingga ketiganya kembali ke awal bersamaan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180 menit"
+        },
+        {
+          "id": "B",
+          "text": "36 menit"
+        },
+        {
+          "id": "C",
+          "text": "90 menit"
+        },
+        {
+          "id": "D",
+          "text": "360 menit"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selang kembali ke awal harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 180 menit.",
+      "solutionSteps": [
+        "Selang kembali ke awal harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 4 = 2², 9 = 3², 10 = 2 × 5.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2² × 3² × 5 = 180.",
+        "Cek pembagian dengan 180 ÷ 4 = 45 dan 180 ÷ 9 = 20 dan 180 ÷ 10 = 18. Hasil akhirnya 180 menit."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk selang kembali ke awal. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 10 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-05",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua kegiatan pemeliharaan kebun diulang tiap 13 dan 39 hari. Hari ini keduanya dilakukan. Berapa hari lagi keduanya dilakukan bersamaan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 hari"
+        },
+        {
+          "id": "B",
+          "text": "39 hari"
+        },
+        {
+          "id": "C",
+          "text": "26 hari"
+        },
+        {
+          "id": "D",
+          "text": "52 hari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selang pemeliharaan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 39 hari.",
+      "solutionSteps": [
+        "Selang pemeliharaan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 13 = 13, 39 = 3 × 13.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 3 × 13 = 39.",
+        "Cek pembagian dengan 39 ÷ 13 = 3 dan 39 ÷ 39 = 1. Hasil akhirnya 39 hari."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk selang pemeliharaan. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 39 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-06",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Semua 27 bibit cabai dan 63 bibit tomat ditanam dalam baris dengan komposisi identik. Berapa baris terbanyak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 baris"
+        },
+        {
+          "id": "B",
+          "text": "7 baris"
+        },
+        {
+          "id": "C",
+          "text": "9 baris"
+        },
+        {
+          "id": "D",
+          "text": "21 baris"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jumlah baris harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 9 baris.",
+      "solutionSteps": [
+        "Jumlah baris harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 27 = 3³, 63 = 3² × 7.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 3² = 9.",
+        "Cek pembagian dengan 27 ÷ 9 = 3 dan 63 ÷ 9 = 7. Hasil akhirnya 9 baris."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk jumlah baris. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 27 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-07",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Robot menandai setiap langkah kelipatan 12 dengan warna biru dan setiap kelipatan 17 dengan warna putih. Di langkah positif ke berapa kedua warna pertama kali muncul bersama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "29 langkah"
+        },
+        {
+          "id": "B",
+          "text": "102 langkah"
+        },
+        {
+          "id": "C",
+          "text": "408 langkah"
+        },
+        {
+          "id": "D",
+          "text": "204 langkah"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Nomor langkah harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 204 langkah.",
+      "solutionSteps": [
+        "Nomor langkah harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 12 = 2² × 3, 17 = 17.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2² × 3 × 17 = 204.",
+        "Cek pembagian dengan 204 ÷ 12 = 17 dan 204 ÷ 17 = 12. Hasil akhirnya 204 langkah."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk nomor langkah. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 17 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-08",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Sebanyak 44 penghapus dan 66 rautan dibagi habis ke paket identik sebanyak mungkin. Berapa penghapus di tiap paket?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 penghapus per paket"
+        },
+        {
+          "id": "B",
+          "text": "3 penghapus per paket"
+        },
+        {
+          "id": "C",
+          "text": "11 penghapus per paket"
+        },
+        {
+          "id": "D",
+          "text": "22 penghapus per paket"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jumlah paket harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 2 penghapus per paket.",
+      "solutionSteps": [
+        "Jumlah paket harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 44 = 2² × 11, 66 = 2 × 3 × 11.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2 × 11 = 22.",
+        "Cek bahwa kedua stok habis dibagi ke wadah dengan 44 ÷ 22 = 2 dan 66 ÷ 22 = 3. Stok yang ditanya adalah 44, jadi hasilnya 44 ÷ 22 = 2 penghapus per paket."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk jumlah paket. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 44 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa.",
+        "Setelah tahu jumlah paket, bagi stok penghapus dengan jumlah paket itu."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-09",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Semua 25 peserta kelas utara dan 49 peserta kelas selatan dibagi ke kelompok berkomposisi identik. Berapa kelompok terbanyak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 kelompok"
+        },
+        {
+          "id": "B",
+          "text": "1 kelompok"
+        },
+        {
+          "id": "C",
+          "text": "7 kelompok"
+        },
+        {
+          "id": "D",
+          "text": "14 kelompok"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jumlah kelompok harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 1 kelompok.",
+      "solutionSteps": [
+        "Jumlah kelompok harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 25 = 5², 49 = 7².",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. Karena tidak ada prima bersama, faktor bersama terbesar adalah 1. FPB = 1.",
+        "Cek pembagian dengan 25 ÷ 1 = 25 dan 49 ÷ 1 = 49. Hasil akhirnya 1 kelompok."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk jumlah kelompok. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 25 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-GD-10",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Satu alat menakar tepat 7 biji dan alat lain tepat 12 biji. Berapa jumlah positif biji terkecil yang bisa ditakar habis baik dengan alat pertama saja maupun alat kedua saja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 biji"
+        },
+        {
+          "id": "B",
+          "text": "42 biji"
+        },
+        {
+          "id": "C",
+          "text": "84 biji"
+        },
+        {
+          "id": "D",
+          "text": "168 biji"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jumlah biji harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 84 biji.",
+      "solutionSteps": [
+        "Jumlah biji harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 7 = 7, 12 = 2² × 3.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2² × 3 × 7 = 84.",
+        "Cek pembagian dengan 84 ÷ 7 = 12 dan 84 ÷ 12 = 7. Hasil akhirnya 84 biji."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk jumlah biji. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 12 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-01",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Relawan membuat paket identik dari 46 buku saku dan 69 kartu petunjuk. Semua barang terpakai. Berapa paket terbanyak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 paket"
+        },
+        {
+          "id": "B",
+          "text": "13 paket"
+        },
+        {
+          "id": "C",
+          "text": "23 paket"
+        },
+        {
+          "id": "D",
+          "text": "46 paket"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jumlah paket harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 23 paket.",
+      "solutionSteps": [
+        "Jumlah paket harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 46 = 2 × 23, 69 = 3 × 23.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 23.",
+        "Cek pembagian dengan 46 ÷ 23 = 2 dan 69 ÷ 23 = 3. Hasil akhirnya 23 paket."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-02",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua lonceng berbunyi bersama sekarang lalu berulang tiap 22 dan 30 menit. Berapa menit hingga bunyi bersama berikutnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 menit"
+        },
+        {
+          "id": "B",
+          "text": "110 menit"
+        },
+        {
+          "id": "C",
+          "text": "660 menit"
+        },
+        {
+          "id": "D",
+          "text": "330 menit"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Selang bunyi harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 330 menit.",
+      "solutionSteps": [
+        "Selang bunyi harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 22 = 2 × 11, 30 = 2 × 3 × 5.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2 × 3 × 5 × 11 = 330.",
+        "Cek pembagian dengan 330 ÷ 22 = 15 dan 330 ÷ 30 = 11. Hasil akhirnya 330 menit."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-03",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Tiga kabel sepanjang 54, 90, dan 126 meter dipotong menjadi segmen seragam tanpa sisa. Berapa panjang maksimum tiap segmen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 meter"
+        },
+        {
+          "id": "B",
+          "text": "6 meter"
+        },
+        {
+          "id": "C",
+          "text": "9 meter"
+        },
+        {
+          "id": "D",
+          "text": "27 meter"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Panjang segmen harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 18 meter.",
+      "solutionSteps": [
+        "Panjang segmen harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 54 = 2 × 3³, 90 = 2 × 3² × 5, 126 = 2 × 3² × 7.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2 × 3² = 18.",
+        "Cek pembagian dengan 54 ÷ 18 = 3 dan 90 ÷ 18 = 5 dan 126 ÷ 18 = 7. Hasil akhirnya 18 meter."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-04",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Tiga tim memulai pemeriksaan hari ini lalu kembali setiap 7, 8, dan 18 hari. Setelah berapa hari ketiganya kembali pada hari yang sama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "56 hari"
+        },
+        {
+          "id": "B",
+          "text": "504 hari"
+        },
+        {
+          "id": "C",
+          "text": "72 hari"
+        },
+        {
+          "id": "D",
+          "text": "1008 hari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selang pemeriksaan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 504 hari.",
+      "solutionSteps": [
+        "Selang pemeriksaan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 7 = 7, 8 = 2³, 18 = 2 × 3².",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2³ × 3² × 7 = 504.",
+        "Cek pembagian dengan 504 ÷ 7 = 72 dan 504 ÷ 8 = 63 dan 504 ÷ 18 = 28. Hasil akhirnya 504 hari."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-05",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Pedagang membagi habis 35 apel dan 55 pir ke keranjang identik sebanyak mungkin. Berapa apel per keranjang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 apel per keranjang"
+        },
+        {
+          "id": "B",
+          "text": "9 apel per keranjang"
+        },
+        {
+          "id": "C",
+          "text": "7 apel per keranjang"
+        },
+        {
+          "id": "D",
+          "text": "11 apel per keranjang"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jumlah keranjang harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 7 apel per keranjang.",
+      "solutionSteps": [
+        "Jumlah keranjang harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 35 = 5 × 7, 55 = 5 × 11.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 5.",
+        "Cek bahwa kedua stok habis dibagi ke wadah dengan 35 ÷ 5 = 7 dan 55 ÷ 5 = 11. Stok yang ditanya adalah 35, jadi hasilnya 35 ÷ 5 = 7 apel per keranjang."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-06",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Komponen bisa dikemas dalam paket penuh dengan isi 16 atau 28. Berapa jumlah komponen positif terkecil yang habis dikemas baik dengan paket isi 16 saja maupun paket isi 28 saja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 komponen"
+        },
+        {
+          "id": "B",
+          "text": "56 komponen"
+        },
+        {
+          "id": "C",
+          "text": "448 komponen"
+        },
+        {
+          "id": "D",
+          "text": "112 komponen"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jumlah komponen harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 112 komponen.",
+      "solutionSteps": [
+        "Jumlah komponen harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 16 = 2⁴, 28 = 2² × 7.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2⁴ × 7 = 112.",
+        "Cek pembagian dengan 112 ÷ 16 = 7 dan 112 ÷ 28 = 4. Hasil akhirnya 112 komponen."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-07",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Semua 64 baut pendek dan 96 baut panjang disusun menjadi set dengan komposisi identik. Berapa set terbanyak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "32 set"
+        },
+        {
+          "id": "B",
+          "text": "8 set"
+        },
+        {
+          "id": "C",
+          "text": "16 set"
+        },
+        {
+          "id": "D",
+          "text": "64 set"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jumlah set harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 32 set.",
+      "solutionSteps": [
+        "Jumlah set harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 64 = 2⁶, 96 = 2⁵ × 3.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2⁵ = 32.",
+        "Cek pembagian dengan 64 ÷ 32 = 2 dan 96 ÷ 32 = 3. Hasil akhirnya 32 set."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-08",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua bel uji berbunyi tiap 20 dan 100 detik sejak bunyi awal bersama. Berapa detik sampai keduanya berbunyi bersama lagi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 detik"
+        },
+        {
+          "id": "B",
+          "text": "100 detik"
+        },
+        {
+          "id": "C",
+          "text": "80 detik"
+        },
+        {
+          "id": "D",
+          "text": "200 detik"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selang bunyi harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 100 detik.",
+      "solutionSteps": [
+        "Selang bunyi harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 20 = 2² × 5, 100 = 2² × 5².",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2² × 5² = 100.",
+        "Cek pembagian dengan 100 ÷ 20 = 5 dan 100 ÷ 100 = 1. Hasil akhirnya 100 detik."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-09",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Pengrajin membagi bambu sepanjang 33 cm dan 77 cm menjadi potongan terpanjang dengan ukuran seragam tanpa sisa. Berapa panjang potongan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 cm"
+        },
+        {
+          "id": "B",
+          "text": "22 cm"
+        },
+        {
+          "id": "C",
+          "text": "11 cm"
+        },
+        {
+          "id": "D",
+          "text": "33 cm"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Panjang potongan harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 11 cm.",
+      "solutionSteps": [
+        "Panjang potongan harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 33 = 3 × 11, 77 = 7 × 11.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 11.",
+        "Cek pembagian dengan 33 ÷ 11 = 3 dan 77 ÷ 11 = 7. Hasil akhirnya 11 cm."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-IN-10",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua alat mencatat bersama saat dipasang. Setelah itu alat pertama mencatat tiap 15 jam dan alat kedua tiap 26 jam. Berapa jam sampai catatan bersama berikutnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "41 jam"
+        },
+        {
+          "id": "B",
+          "text": "130 jam"
+        },
+        {
+          "id": "C",
+          "text": "780 jam"
+        },
+        {
+          "id": "D",
+          "text": "390 jam"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Selang pencatatan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 390 jam.",
+      "solutionSteps": [
+        "Selang pencatatan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 15 = 3 × 5, 26 = 2 × 13.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2 × 3 × 5 × 13 = 390.",
+        "Cek pembagian dengan 390 ÷ 15 = 26 dan 390 ÷ 26 = 15. Hasil akhirnya 390 jam."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-01",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Kedai menata seluruh 52 roti gandum dan 78 roti susu ke baki dengan komposisi sama. Berapa baki terbanyak? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 baki"
+        },
+        {
+          "id": "B",
+          "text": "39 baki"
+        },
+        {
+          "id": "C",
+          "text": "52 baki"
+        },
+        {
+          "id": "D",
+          "text": "26 baki"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jumlah baki harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 26 baki.",
+      "solutionSteps": [
+        "Jumlah baki harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 52 = 2² × 13, 78 = 2 × 3 × 13.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2 × 13 = 26.",
+        "Cek pembagian dengan 52 ÷ 26 = 2 dan 78 ÷ 26 = 3. Hasil akhirnya 26 baki."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-02",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Dua penanda digital berubah warna bersama sekarang lalu berulang tiap 14 dan 20 detik. Berapa detik hingga perubahan warna bersama berikutnya? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "140 detik"
+        },
+        {
+          "id": "B",
+          "text": "35 detik"
+        },
+        {
+          "id": "C",
+          "text": "70 detik"
+        },
+        {
+          "id": "D",
+          "text": "280 detik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selang perubahan warna harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 140 detik.",
+      "solutionSteps": [
+        "Selang perubahan warna harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 14 = 2 × 7, 20 = 2² × 5.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2² × 5 × 7 = 140.",
+        "Cek pembagian dengan 140 ÷ 14 = 10 dan 140 ÷ 20 = 7. Hasil akhirnya 140 detik."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-03",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Penjahit membagi semua 50 kancing hitam dan 80 kancing putih ke kantong identik sebanyak mungkin. Berapa kancing hitam dalam satu kantong? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 kancing hitam per kantong"
+        },
+        {
+          "id": "B",
+          "text": "5 kancing hitam per kantong"
+        },
+        {
+          "id": "C",
+          "text": "8 kancing hitam per kantong"
+        },
+        {
+          "id": "D",
+          "text": "10 kancing hitam per kantong"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jumlah kantong harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 5 kancing hitam per kantong.",
+      "solutionSteps": [
+        "Jumlah kantong harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 50 = 2 × 5², 80 = 2⁴ × 5.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2 × 5 = 10.",
+        "Cek bahwa kedua stok habis dibagi ke wadah dengan 50 ÷ 10 = 5 dan 80 ÷ 10 = 8. Stok yang ditanya adalah 50, jadi hasilnya 50 ÷ 10 = 5 kancing hitam per kantong."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-04",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Tiga timer berdering bersamaan sekarang lalu berulang tiap 8, 12, dan 21 menit. Berapa menit sampai ketiganya berdering bersamaan lagi? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 menit"
+        },
+        {
+          "id": "B",
+          "text": "84 menit"
+        },
+        {
+          "id": "C",
+          "text": "168 menit"
+        },
+        {
+          "id": "D",
+          "text": "336 menit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selang dering harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 168 menit.",
+      "solutionSteps": [
+        "Selang dering harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 8 = 2³, 12 = 2² × 3, 21 = 3 × 7.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2³ × 3 × 7 = 168.",
+        "Cek pembagian dengan 168 ÷ 8 = 21 dan 168 ÷ 12 = 14 dan 168 ÷ 21 = 8. Hasil akhirnya 168 menit."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-05",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Batang aluminium sepanjang 66, 99, dan 120 cm dipotong menjadi ruas seragam tanpa sisa. Berapa panjang maksimum satu ruas? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 cm"
+        },
+        {
+          "id": "B",
+          "text": "6 cm"
+        },
+        {
+          "id": "C",
+          "text": "33 cm"
+        },
+        {
+          "id": "D",
+          "text": "3 cm"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Panjang ruas harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 3 cm.",
+      "solutionSteps": [
+        "Panjang ruas harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 66 = 2 × 3 × 11, 99 = 3² × 11, 120 = 2³ × 3 × 5.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 3.",
+        "Cek pembagian dengan 66 ÷ 3 = 22 dan 99 ÷ 3 = 33 dan 120 ÷ 3 = 40. Hasil akhirnya 3 cm."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-06",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Keping permainan harus habis dikemas jika semua paket berisi 18 keping. Jika semua paket diganti menjadi isi 25 keping, semuanya juga harus habis. Berapa jumlah keping positif terkecil? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "450 keping"
+        },
+        {
+          "id": "B",
+          "text": "43 keping"
+        },
+        {
+          "id": "C",
+          "text": "150 keping"
+        },
+        {
+          "id": "D",
+          "text": "900 keping"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jumlah keping harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 450 keping.",
+      "solutionSteps": [
+        "Jumlah keping harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 18 = 2 × 3², 25 = 5².",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2 × 3² × 5² = 450.",
+        "Cek pembagian dengan 450 ÷ 18 = 25 dan 450 ÷ 25 = 18. Hasil akhirnya 450 keping."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-07",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Tiga gudang mengirim 39, 65, dan 91 rompi. Seluruh rompi dibagikan ke regu dengan jatah dari tiap gudang yang sama antaregu. Berapa regu paling banyak? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 regu"
+        },
+        {
+          "id": "B",
+          "text": "13 regu"
+        },
+        {
+          "id": "C",
+          "text": "7 regu"
+        },
+        {
+          "id": "D",
+          "text": "39 regu"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jumlah regu harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 13 regu.",
+      "solutionSteps": [
+        "Jumlah regu harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 39 = 3 × 13, 65 = 5 × 13, 91 = 7 × 13.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 13.",
+        "Cek pembagian dengan 39 ÷ 13 = 3 dan 65 ÷ 13 = 5 dan 91 ÷ 13 = 7. Hasil akhirnya 13 regu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-08",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Penyaring pertama diperiksa tiap 11 minggu dan yang kedua tiap 44 minggu. Hari ini keduanya diperiksa. Berapa minggu hingga keduanya diperiksa bersama lagi? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 minggu"
+        },
+        {
+          "id": "B",
+          "text": "33 minggu"
+        },
+        {
+          "id": "C",
+          "text": "44 minggu"
+        },
+        {
+          "id": "D",
+          "text": "55 minggu"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selang pemeriksaan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 44 minggu.",
+      "solutionSteps": [
+        "Selang pemeriksaan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 11 = 11, 44 = 2² × 11.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2² × 11 = 44.",
+        "Cek pembagian dengan 44 ÷ 11 = 4 dan 44 ÷ 44 = 1. Hasil akhirnya 44 minggu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-09",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Petugas membagi seluruh 48 kursi lipat dan 125 kursi susun ke kelompok dengan komposisi identik. Berapa kelompok terbanyak yang bisa dibuat? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 kelompok"
+        },
+        {
+          "id": "B",
+          "text": "4 kelompok"
+        },
+        {
+          "id": "C",
+          "text": "5 kelompok"
+        },
+        {
+          "id": "D",
+          "text": "1 kelompok"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jumlah kelompok harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 1 kelompok. Fokus variasi ini adalah memeriksa petugas membagi seluruh 48 kursi lipat dan 125 kursi susun ke kelompok dengan komposisi identik. berapa kelompok terbanyak yang bisa dibuat? tulis juga alasan memilih operasinya sebelum menetapkan jawaban.",
+      "solutionSteps": [
+        "Jumlah kelompok harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 48 = 2⁴ × 3, 125 = 5³.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. Karena tidak ada prima bersama, faktor bersama terbesar adalah 1. FPB = 1.",
+        "Jumlah kelompok harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 1 kelompok. Fokus variasi ini adalah memeriksa petugas membagi seluruh 48 kursi lipat dan 125 kursi susun ke kelompok dengan komposisi identik. berapa kelompok terbanyak yang bisa dibuat? tulis juga alasan memilih operasinya sebelum menetapkan jawaban."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-DG-10",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Lintasan harus bisa dibagi menjadi ruas utuh sepanjang 24 meter dan, pada pengukuran terpisah, ruas utuh sepanjang 35 meter. Berapa panjang lintasan positif paling pendek? Tulis juga alasan memilih operasinya.",
+      "options": [
+        {
+          "id": "A",
+          "text": "840 meter"
+        },
+        {
+          "id": "B",
+          "text": "59 meter"
+        },
+        {
+          "id": "C",
+          "text": "420 meter"
+        },
+        {
+          "id": "D",
+          "text": "1680 meter"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Panjang lintasan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 840 meter.",
+      "solutionSteps": [
+        "Panjang lintasan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 24 = 2³ × 3, 35 = 5 × 7.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2³ × 3 × 5 × 7 = 840.",
+        "Cek pembagian dengan 840 ÷ 24 = 35 dan 840 ÷ 35 = 24. Hasil akhirnya 840 meter."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

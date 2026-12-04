@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-028",
+  "day": 28,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Kendaraan melaju 60 km/jam selama 2 jam. Jarak yang ditempuh adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "120 km"
+        },
+        {
+          "id": "B",
+          "text": "60 km"
+        },
+        {
+          "id": "C",
+          "text": "180 km"
+        },
+        {
+          "id": "D",
+          "text": "62 km"
+        }
+      ],
+      "explanation": "Jarak = kecepatan × waktu = 60 × 2 = 120 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak = kecepatan × waktu = 60 × 2 = 120 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D028-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Kendaraan melaju 45 km/jam selama 3 jam. Jarak yang ditempuh adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "90 km"
+        },
+        {
+          "id": "B",
+          "text": "135 km"
+        },
+        {
+          "id": "C",
+          "text": "180 km"
+        },
+        {
+          "id": "D",
+          "text": "48 km"
+        }
+      ],
+      "explanation": "Jarak = kecepatan × waktu = 45 × 3 = 135 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak = kecepatan × waktu = 45 × 3 = 135 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D028-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Kendaraan melaju 80 km/jam selama 1 jam. Jarak yang ditempuh adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0 km"
+        },
+        {
+          "id": "B",
+          "text": "160 km"
+        },
+        {
+          "id": "C",
+          "text": "80 km"
+        },
+        {
+          "id": "D",
+          "text": "81 km"
+        }
+      ],
+      "explanation": "Jarak = kecepatan × waktu = 80 × 1 = 80 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak = kecepatan × waktu = 80 × 1 = 80 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D028-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Kendaraan melaju 72 km/jam selama 2 jam. Jarak yang ditempuh adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "72 km"
+        },
+        {
+          "id": "B",
+          "text": "216 km"
+        },
+        {
+          "id": "C",
+          "text": "74 km"
+        },
+        {
+          "id": "D",
+          "text": "144 km"
+        }
+      ],
+      "explanation": "Jarak = kecepatan × waktu = 72 × 2 = 144 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak = kecepatan × waktu = 72 × 2 = 144 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D028-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Kendaraan melaju 50 km/jam selama 4 jam. Jarak yang ditempuh adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "200 km"
+        },
+        {
+          "id": "B",
+          "text": "150 km"
+        },
+        {
+          "id": "C",
+          "text": "250 km"
+        },
+        {
+          "id": "D",
+          "text": "54 km"
+        }
+      ],
+      "explanation": "Jarak = kecepatan × waktu = 50 × 4 = 200 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak = kecepatan × waktu = 50 × 4 = 200 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D028-GD-05"
+    }
+  ]
+}

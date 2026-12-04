@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-062",
+  "day": 62,
+  "version": 1,
+  "title": "Etika dan konflik kepentingan ASN",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-023",
+    "day-061"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-etika"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 16
+  },
+  "objectives": [
+    "Petakan risiko bias dan pilih cara mengelolanya",
+    "Bedakan pencatatan kepentingan potensial dari deklarasi konflik aktual.",
+    "Tunjukkan mitigasi yang dapat diperiksa pada dua skenario dengan pelaksana dan bukti."
+  ],
+  "sources": [
+    {
+      "id": "permenpanrb-17-2024-day-062",
+      "title": "PermenPANRB Nomor 17 Tahun 2024 tentang Pengelolaan Konflik Kepentingan",
+      "locator": "Pasal 1 angka 1; Pasal 4 huruf a–b; Pasal 5 ayat (1)–(2); Pasal 6 huruf a–c; Pasal 22 ayat (1)–(2); Pasal 23 ayat (3)–(5), (7)–(8); Pasal 24 ayat (1) huruf a–c dan ayat (2); Pasal 25 ayat (1)–(2); Pasal 26 ayat (1)–(3)",
+      "status": "VERIFIED",
+      "url": "https://peraturan.go.id/files/permenpanrb-no-17-tahun-2024.pdf",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "latihan-asli-day-062",
+      "title": "Materi, matriks, skenario, dan soal asli Hari 62",
+      "locator": "curriculum/day-062/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa uji sederhana untuk mendeteksi bias identitas?",
+      "answer": "Tukar identitas pemohon sambil mempertahankan data substantif. Jika hasil berubah, telusuri kriteria atau perlakuan yang menjelaskannya."
+    },
+    {
+      "prompt": "Apa dua jenis konflik dalam Pasal 4?",
+      "answer": "Aktual dan Potensial. Periksa apakah kepentingan sudah bertemu dengan tugas konkret atau baru mungkin bertemu."
+    },
+    {
+      "prompt": "Apa fungsi daftar kepentingan berkala bagi instansi?",
+      "answer": "Memberi bahan pertimbangan untuk penempatan, penugasan, atau pemberian kewenangan."
+    },
+    {
+      "prompt": "Apa yang dihubungkan dalam uraian deklarasi?",
+      "answer": "Sumber kepentingan pribadi dan keputusan atau tindakan konkret yang bisa dipengaruhi."
+    },
+    {
+      "prompt": "Siapa menetapkan bentuk pengendalian setelah deklarasi?",
+      "answer": "Atasan Pejabat, berdasarkan analisis atas deklarasi."
+    },
+    {
+      "prompt": "Bagaimana memeriksa risiko dari tahap sebelum penetapan?",
+      "answer": "Telusuri akses informasi, penyaringan berkas, pemberian skor, dan penyusunan rekomendasi."
+    },
+    {
+      "prompt": "Bukti apa yang menunjukkan pembatasan akses benar-benar berjalan?",
+      "answer": "Log perubahan izin yang menyebut akun dan waktu, dibandingkan dengan waktu tahap yang harus dilindungi."
+    },
+    {
+      "prompt": "Kapan Pasal 25 memungkinkan deklarasi sesudah tindakan?",
+      "answer": "Jika kepentingan pelayanan publik tidak bisa ditunda. Deklarasi tetap disampaikan kepada Atasan Pejabat."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

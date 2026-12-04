@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-015",
+  "day": 15,
+  "version": 2,
+  "title": "Rasio dan proporsi",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-004",
+    "day-008"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-rasio"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Tentukan skala dari dua besaran yang sebanding"
+  ],
+  "sources": [
+    {
+      "id": "local-day-015",
+      "title": "Materi latihan asli Hari 15",
+      "locator": "curriculum/day-015/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa arti rasio merah terhadap biru 2 : 3?",
+      "answer": "Setiap dua bagian merah berpasangan dengan tiga bagian biru. Merah ditulis di kiri."
+    },
+    {
+      "prompt": "Bagaimana menyederhanakan 24 : 36?",
+      "answer": "Bagi kedua angka dengan FPB-nya, yaitu 12, sehingga diperoleh 2 : 3."
+    },
+    {
+      "prompt": "Bagaimana memulai rasio antara 2 m dan 50 cm?",
+      "answer": "Samakan satuan. Ubah 2 m menjadi 200 cm, lalu sederhanakan 200 : 50 menjadi 4 : 1."
+    },
+    {
+      "prompt": "Apa yang tetap pada dua besaran berbanding senilai?",
+      "answer": "Nilai satuan tetap, misalnya gram per orang. Jika jumlah orang dikali k, jumlah bahan juga dikali k."
+    },
+    {
+      "prompt": "Bagaimana mencari faktor dari 12 ke 18 penerima?",
+      "answer": "Bagi jumlah baru dengan jumlah awal. 18 ÷ 12 = 1,5, lalu kalikan bahan awal dengan 1,5 jika sajian tetap."
+    },
+    {
+      "prompt": "Apa arti skala denah 1 : 50?",
+      "answer": "Satu satuan panjang di denah mewakili 50 satuan panjang yang sama pada ukuran sebenarnya."
+    },
+    {
+      "prompt": "Pada skala 1 : 40, bagaimana mencari panjang di denah dari ukuran asli?",
+      "answer": "Bagi ukuran asli dengan 40. Misalnya, 160 cm sebenarnya menjadi 4 cm pada denah."
+    },
+    {
+      "prompt": "Jika bagian merah dan biru berasio 2 : 3, berapa rasio merah terhadap total?",
+      "answer": "2 : 5, karena totalnya mencakup 2 + 3 bagian."
+    },
+    {
+      "prompt": "Bagaimana memeriksa satu baris tabel bahan dan penerima?",
+      "answer": "Bagi jumlah bahan dengan jumlah penerima. Pada tabel senilai, takaran per orang sama di setiap baris."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

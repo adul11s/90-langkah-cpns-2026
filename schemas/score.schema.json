@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/score.schema.json",
+  "title": "CPNS SKD Score Snapshot",
+  "type": "object",
+  "required": ["schemaVersion", "scoringConfigSnapshot", "summary", "categoryScores", "answers"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "scoringConfigSnapshot": { "$ref": "config.schema.json" },
+    "summary": {
+      "type": "object",
+      "required": ["totalPoints", "maximumPoints", "objective", "tkpPoints", "thresholdStatus"],
+      "properties": {
+        "totalPoints": { "$ref": "#/$defs/points" },
+        "maximumPoints": { "$ref": "#/$defs/points" },
+        "objective": {
+          "type": "object",
+          "required": ["correct", "wrong", "blank"],
+          "properties": {
+            "correct": { "$ref": "#/$defs/points" },
+            "wrong": { "$ref": "#/$defs/points" },
+            "blank": { "$ref": "#/$defs/points" }
+          }
+        },
+        "tkpPoints": { "$ref": "#/$defs/points" },
+        "thresholdStatus": { "$ref": "#/$defs/thresholdStatus" }
+      }
+    },
+    "categoryScores": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/category" },
+      "additionalProperties": { "$ref": "#/$defs/categoryScore" }
+    },
+    "answers": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/answer" }
+    }
+  },
+  "$defs": {
+    "points": { "type": "integer", "minimum": 0 },
+    "category": { "enum": ["TWK", "TIU", "TKP"] },
+    "thresholdStatus": {
+      "enum": ["UNVERIFIED", "SUPERSEDED", "NOT_APPLICABLE", "PASS", "BELOW_THRESHOLD"]
+    },
+    "optionId": { "type": "string", "minLength": 1 },
+    "categoryScore": {
+      "type": "object",
+      "required": ["questionCount", "earnedPoints", "maximumPoints", "thresholdStatus"],
+      "properties": {
+        "questionCount": { "type": "integer", "minimum": 1 },
+        "earnedPoints": { "$ref": "#/$defs/points" },
+        "maximumPoints": { "$ref": "#/$defs/points" },
+        "thresholdStatus": { "$ref": "#/$defs/thresholdStatus" }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": [
+        "questionId", "questionVersion", "category", "question", "options",
+        "selectedOptionId", "outcome", "earnedPoints", "maximumPoints"
+      ],
+      "properties": {
+        "questionId": { "type": "string", "minLength": 1 },
+        "questionVersion": { "type": "integer", "minimum": 1 },
+        "category": { "$ref": "#/$defs/category" },
+        "question": { "type": "string", "minLength": 1 },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["id", "text"],
+            "properties": {
+              "id": { "$ref": "#/$defs/optionId" },
+              "text": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "selectedOptionId": {
+          "anyOf": [{ "$ref": "#/$defs/optionId" }, { "type": "null" }]
+        },
+        "correctOptionId": { "$ref": "#/$defs/optionId" },
+        "bestOptionId": { "$ref": "#/$defs/optionId" },
+        "optionScores": {
+          "type": "object",
+          "minProperties": 2,
+          "additionalProperties": { "type": "integer", "minimum": 1 }
+        },
+        "outcome": { "enum": ["correct", "wrong", "blank", "weighted"] },
+        "earnedPoints": { "$ref": "#/$defs/points" },
+        "maximumPoints": { "$ref": "#/$defs/points" }
+      },
+      "if": { "properties": { "category": { "const": "TKP" } } },
+      "then": {
+        "required": ["bestOptionId", "optionScores"],
+        "properties": { "outcome": { "enum": ["weighted", "blank"] } }
+      },
+      "else": {
+        "required": ["correctOptionId"],
+        "properties": { "outcome": { "enum": ["correct", "wrong", "blank"] } }
+      }
+    }
+  }
+}

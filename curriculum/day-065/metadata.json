@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-065",
+  "day": 65,
+  "version": 1,
+  "title": "Formulasi kebijakan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-026",
+    "day-044"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-kebijakan"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 16
+  },
+  "objectives": [
+    "Rumuskan masalah yang dapat dibandingkan lintas opsi",
+    "Rumuskan masalah yang dapat dibandingkan lintas opsi.",
+    "Susun tiga alternatif yang masing-masing menanggapi penyebab yang dinyatakan.",
+    "Bandingkan tradeoff dan tentukan ukuran hasil bersama beserta cara mengevaluasinya."
+  ],
+  "sources": [
+    {
+      "id": "latihan-asli-day-065",
+      "title": "Metode, skenario, dan rubrik latihan asli Hari 65",
+      "locator": "curriculum/day-065/lesson.md, bagian 1–4 dan Evaluasi tertulis dan review",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Di mana meletakkan kondisi yang hendak diperbaiki pada pohon masalah?",
+      "answer": "Di batang, dengan indikator dan cakupan yang jelas."
+    },
+    {
+      "prompt": "Apa arti panah dari akar ke batang?",
+      "answer": "Panah menyatakan dugaan mekanisme pengaruh yang perlu dicocokkan dengan bukti."
+    },
+    {
+      "prompt": "Apa batas informasi dari survei sukarela?",
+      "answer": "Frekuensi laporan menggambarkan responden. Perlu bukti tambahan untuk memperkirakan pola di seluruh sasaran."
+    },
+    {
+      "prompt": "Bagaimana menguji apakah rumusan bisa dipakai lintas opsi?",
+      "answer": "Ganti cara penanganannya dan lihat apakah kondisi, cakupan, serta patokannya masih dapat dipakai."
+    },
+    {
+      "prompt": "Apa isi rantai mekanisme alternatif?",
+      "answer": "Sebab yang disasar, tindakan pada penyebab itu, dan perubahan hasil yang diharapkan."
+    },
+    {
+      "prompt": "Bagaimana melihat tradeoff yang tertutup rata-rata?",
+      "answer": "Bandingkan ukuran hasil dan beban bagi kelompok yang terkena dampak berbeda."
+    },
+    {
+      "prompt": "Apa beda indikator pelaksanaan dan indikator hasil?",
+      "answer": "Pelaksanaan mengukur tindakan yang dilakukan. Hasil mengukur perubahan pada kondisi sasaran."
+    },
+    {
+      "prompt": "Mengapa perlu mencatat kelompok pembanding dan perubahan lain?",
+      "answer": "Keduanya membantu menilai apakah hasil berubah bersamaan dengan uji coba karena mekanisme lain."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

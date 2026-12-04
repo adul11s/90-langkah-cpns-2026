@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-034",
+  "day": 34,
+  "version": 2,
+  "title": "Analitis dan figural lanjutan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-020",
+    "day-021"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-analitis",
+    "tiu-figural"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Lacak dua perubahan sekaligus tanpa mengabaikan aturan",
+    "Tandai aturan tiap baris dan kolom dengan simbol sederhana",
+    "Uji aturan terhadap seluruh data dan batasannya"
+  ],
+  "sources": [
+    {
+      "id": "local-day-034",
+      "title": "Materi latihan asli Hari 34",
+      "locator": "curriculum/day-034/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Bagaimana membuktikan aturan baris dan kolom sebuah matriks konsisten?",
+      "answer": "Hitung sel yang sama dari arah baris dan arah kolom; bila hasilnya sama, kedua aturan konsisten."
+    },
+    {
+      "prompt": "Apa gunanya menandai aturan dengan simbol seperti R+2 dan K+5?",
+      "answer": "Simbol membuat aturan berupa objek yang bisa diperiksa, bukan anggapan yang lewat begitu saja."
+    },
+    {
+      "prompt": "Bagaimana menangani deret yang mengubah dua ciri sekaligus?",
+      "answer": "Pisahkan tiap ciri ke baris catatan sendiri, lalu lacak aturannya masing-masing."
+    },
+    {
+      "prompt": "Kapan sebuah aturan pola harus berhenti dipakai?",
+      "answer": "Saat hasil lanjutannya tidak lagi menjadi objek yang sah atau orientasinya kembali ke awal."
+    },
+    {
+      "prompt": "Pada siapa aturan diuji setelah disusun dari sel awal?",
+      "answer": "Pada sel atau bentuk yang belum dipakai menyusun aturan itu."
+    },
+    {
+      "prompt": "Apa yang dilakukan bila dua aturan memberi hasil berbeda pada satu sel?",
+      "answer": "Periksa aturan yang bukan aturan utama; biasanya kesalahan ada di aturan kedua itu."
+    },
+    {
+      "prompt": "Mengapa satu baris per ciri lebih aman daripada satu baris tercampur?",
+      "answer": "Karena campuran ciri membuat pola tiap ciri tidak terlihat dan terkesan acak."
+    },
+    {
+      "prompt": "Apa tiga bagian penjelasan jebakan yang benar?",
+      "answer": "Aturan yang tampak cocok pada awalnya, titik di mana aturan itu gugur, dan aturan benar yang menggantikannya."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/question.schema.json",
+  "title": "CPNS Question",
+  "type": "object",
+  "required": ["schemaVersion", "id", "version", "category", "question", "options", "status"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0" },
+    "id": { "type": "string", "minLength": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "category": { "type": "string", "enum": ["TWK", "TIU", "TKP", "SKB"] },
+    "question": { "type": "string", "minLength": 1 },
+    "options": { "type": "array", "minItems": 2 },
+    "status": { "type": "string", "enum": ["PLANNED", "DRAFT", "VALIDATED", "PUBLISHED"] }
+  },
+  "additionalProperties": true
+}

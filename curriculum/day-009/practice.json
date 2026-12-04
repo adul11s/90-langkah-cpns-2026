@@ -1,0 +1,1348 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-009",
+  "day": 9,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-01",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika kartu pendirian Budi Utomo sudah bertanggal 20 Mei 1908, rentang mana yang perlu dicatat untuk kartu kongres pertamanya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 April–2 Mei 1926"
+        },
+        {
+          "id": "B",
+          "text": "3–5 Oktober 1908"
+        },
+        {
+          "id": "C",
+          "text": "27–28 Oktober 1928"
+        },
+        {
+          "id": "D",
+          "text": "22–25 Desember 1928"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R1 mencatat kongres pertama Budi Utomo pada 3–5 Oktober 1908 di Yogyakarta.",
+      "hints": [
+        "Cari kartu berdasarkan nama organisasi sekaligus jenis kegiatannya."
+      ],
+      "solutionSteps": [
+        "Cari catatan kongres Budi Utomo di bagian B R1.",
+        "Salin tanggal mulai dan tanggal akhir untuk kartu kongres."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-02",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tindakan apa yang dicatat R2 pada 22 Agustus 1914?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muhammadiyah berdiri di Yogyakarta."
+        },
+        {
+          "id": "B",
+          "text": "Perguruan Kebangsaan Taman Siswa didirikan."
+        },
+        {
+          "id": "C",
+          "text": "Muhammadiyah memperoleh pengesahan badan hukum."
+        },
+        {
+          "id": "D",
+          "text": "Budi Utomo mengadakan kongres pertamanya."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tanggal Agustus 1914 pada akhir deskripsi R2 merujuk pada pengesahan oleh Gubernur Jenderal Hindia Belanda.",
+      "hints": [
+        "Lihat bagian akhir deskripsi sebelum Metadata."
+      ],
+      "solutionSteps": [
+        "Temukan tanggal 22 Agustus 1914 pada R2.",
+        "Baca tindakan yang dikaitkan dengan tanggal itu."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-03",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kartu persiapan Kongres Pemuda II kehilangan tanggal pertemuan kedua. Tanggal mana yang perlu dipulihkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 Mei 1928"
+        },
+        {
+          "id": "B",
+          "text": "27 Oktober 1928"
+        },
+        {
+          "id": "C",
+          "text": "12 November 1928"
+        },
+        {
+          "id": "D",
+          "text": "12 Agustus 1928"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "R5 mencatat pertemuan pada 3 Mei dan 12 Agustus 1928. Pertemuan Agustus berlangsung belakangan.",
+      "hints": [
+        "Batasi pencarian pada paragraf sebelum daftar panitia."
+      ],
+      "solutionSteps": [
+        "Ambil kedua tanggal persiapan dari R5.",
+        "Urutkan Mei dan Agustus untuk menentukan pertemuan kedua."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-04",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian sumber mana yang perlu diperiksa untuk menentukan kapan Kongres Pemuda II berlangsung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pembuka R5 yang mencatat rentang kongres."
+        },
+        {
+          "id": "B",
+          "text": "Keterangan kliping R6 yang mencatat pemuatan putusan."
+        },
+        {
+          "id": "C",
+          "text": "Deskripsi sebelum Metadata pada R2."
+        },
+        {
+          "id": "D",
+          "text": "Bagian Abstract pada R3."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pembuka R5 mendukung rentang 27–28 Oktober 1928 untuk kongres di Jakarta.",
+      "hints": [
+        "Cari bagian yang memberi waktu penyelenggaraan rapat."
+      ],
+      "solutionSteps": [
+        "Tentukan bahwa kartu yang diperiksa mencatat kongres.",
+        "Pilih pembuka R5 dan cocokkan kedua ujung rentang."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-05",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seseorang menulis “Putusan Oktober menjadi satu-satunya penyebab kongres Desember”. Bagaimana menilai klaim itu dari lesson?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terima klaim karena kedua kongres berlangsung pada 1928."
+        },
+        {
+          "id": "B",
+          "text": "Beri status UNVERIFIED pada klaim sebab tunggal."
+        },
+        {
+          "id": "C",
+          "text": "Terima klaim karena kongres Desember terjadi belakangan."
+        },
+        {
+          "id": "D",
+          "text": "Terima klaim karena kongres Desember membentuk federasi."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R7 menyebut inspirasi sekaligus prakarsa. Keterangan itu belum membuktikan bahwa putusan menjadi satu-satunya penyebab.",
+      "hints": [
+        "Uji apakah bukti yang ada memenuhi frasa “satu-satunya”."
+      ],
+      "solutionSteps": [
+        "Tandai unsur sebab tunggal dalam klaim.",
+        "Periksa apa saja yang disebut R7 tentang inspirasi dan prakarsa.",
+        "Nilai apakah R7 menetapkan sebab tunggal."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-06",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian R3 yang mendukung tujuan pendidikan nasional dalam pendirian Taman Siswa ada di mana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bagian B Yogyakarta dalam Lintasan Sejarah."
+        },
+        {
+          "id": "B",
+          "text": "Deskripsi katalog Muhammadiyah sebelum Metadata."
+        },
+        {
+          "id": "C",
+          "text": "Bagian Abstract buku Ki Hajar Dewantara."
+        },
+        {
+          "id": "D",
+          "text": "Lampiran 5 pedoman KemenPPPA."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Abstrak R3 menempatkan pendirian Taman Siswa dalam upaya Ki Hajar Dewantara menyelenggarakan pendidikan nasional.",
+      "hints": [
+        "Cocokkan nama tokoh dengan daftar referensi pada lesson."
+      ],
+      "solutionSteps": [
+        "Cari rujukan yang membahas Ki Hajar Dewantara.",
+        "Cocokkan bagian Abstract dengan keterangan tentang tujuan pendirian Taman Siswa."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-07",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Untuk menulis satu kartu Kongres Pemuda I, bagaimana mencatat tanggalnya agar kedua ujung rentang terlihat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 April 1926"
+        },
+        {
+          "id": "B",
+          "text": "2 Mei 1926"
+        },
+        {
+          "id": "C",
+          "text": "April 1926"
+        },
+        {
+          "id": "D",
+          "text": "30 April–2 Mei 1926"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kongres Pemuda I berlangsung dari 30 April sampai 2 Mei 1926 menurut R4.",
+      "hints": [
+        "Periksa apakah acara berlanjut ke bulan berikutnya."
+      ],
+      "solutionSteps": [
+        "Ambil tanggal mulai dari R4 pada hlm. cetak 12–13.",
+        "Tambahkan tanggal akhir dan tulis keduanya sebagai rentang."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-08",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika catatan persiapan Kongres Pemuda II menyebut PPPI, kepanjangan apa yang dipakai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perhimpunan Pelajar-Pelajar Indonesia."
+        },
+        {
+          "id": "B",
+          "text": "Perikatan Perkoempoelan Perempoean Indonesia."
+        },
+        {
+          "id": "C",
+          "text": "Perguruan Kebangsaan Taman Siswa."
+        },
+        {
+          "id": "D",
+          "text": "Persatoean Indonesia."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pada narasi penggagas di R5, PPPI menunjuk Perhimpunan Pelajar-Pelajar Indonesia.",
+      "hints": [
+        "Cek peran pelaku di paragraf penggagas R5."
+      ],
+      "solutionSteps": [
+        "Temukan PPPI pada narasi persiapan Kongres Pemuda II.",
+        "Cocokkan singkatan dengan kepanjangan pada konteks tersebut."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-09",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa hasil Kongres Perempuan Indonesia I yang dicatat pada kartu 22–25 Desember 1928?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Usul penyatuan organisasi dalam Kongres Pemuda I."
+        },
+        {
+          "id": "B",
+          "text": "Keputusan membentuk federasi."
+        },
+        {
+          "id": "C",
+          "text": "Pemuatan putusan dalam Persatoean Indonesia."
+        },
+        {
+          "id": "D",
+          "text": "Pengesahan badan hukum Muhammadiyah."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R7 mencatat keputusan pembentukan federasi pada Kongres Perempuan Indonesia I di Yogyakarta.",
+      "hints": [
+        "Baca catatan hasil kongres dalam Lampiran 5."
+      ],
+      "solutionSteps": [
+        "Cocokkan tanggal dan nama kongres dengan R7.",
+        "Ambil tindakan yang dicatat sebagai keputusan kongres."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-GD-10",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dua kartu hanya mencantumkan “1928” untuk masing-masing peristiwa. Apa yang dapat diputuskan tentang urutan keduanya dari kartu itu saja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peristiwa dengan nama lebih pendek terjadi dahulu."
+        },
+        {
+          "id": "B",
+          "text": "Kartu yang dicatat pertama selalu terjadi dahulu."
+        },
+        {
+          "id": "C",
+          "text": "Urutannya belum dapat ditentukan."
+        },
+        {
+          "id": "D",
+          "text": "Kedua peristiwa berlangsung pada hari yang sama."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tahun yang sama belum memberi informasi bulan atau hari untuk menetapkan urutan.",
+      "hints": [
+        "Periksa tingkat ketelitian waktu yang tersedia."
+      ],
+      "solutionSteps": [
+        "Bandingkan tahun pada kedua kartu.",
+        "Cari bulan atau hari pada masing-masing kartu.",
+        "Tunda keputusan urutan jika penanda tambahan itu belum tersedia."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-01",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Urutan mana yang benar untuk empat kartu yang berawal dari pengesahan Muhammadiyah dan berakhir pada pertemuan Mei 1928?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengesahan Muhammadiyah → Kongres Pemuda I → pendirian Taman Siswa → pertemuan Mei 1928."
+        },
+        {
+          "id": "B",
+          "text": "Pengesahan Muhammadiyah → pendirian Taman Siswa → pertemuan Mei 1928 → Kongres Pemuda I."
+        },
+        {
+          "id": "C",
+          "text": "Pengesahan Muhammadiyah → pendirian Taman Siswa → Kongres Pemuda I → pertemuan Mei 1928."
+        },
+        {
+          "id": "D",
+          "text": "Pengesahan Muhammadiyah → pertemuan Mei 1928 → Kongres Pemuda I → pendirian Taman Siswa."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tahun 1914, 1922, 1926, dan 1928 dari R2–R5 menempatkan Taman Siswa sebelum Kongres Pemuda I.",
+      "hints": [
+        "Periksa urutan dua kartu di tengah terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "Ambil tahun tiap kejadian dari tabel lesson.",
+        "Urutkan tahun dari yang terkecil.",
+        "Cocokkan kartu dalam urutan itu dengan opsi."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-02",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Jika patokannya adalah pembukaan Kongres Pemuda I, tanggal mana yang dipakai untuk membandingkannya dengan pendirian Taman Siswa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 Mei 1926"
+        },
+        {
+          "id": "B",
+          "text": "3 Juli 1922"
+        },
+        {
+          "id": "C",
+          "text": "3 Mei 1928"
+        },
+        {
+          "id": "D",
+          "text": "30 April 1926"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tanggal awal rentang R4 adalah 30 April 1926 dan menjadi patokan pembukaan.",
+      "hints": [
+        "Fokus pada ujung rentang yang sesuai dengan tindakan “pembukaan”."
+      ],
+      "solutionSteps": [
+        "Ambil rentang Kongres Pemuda I dari R4.",
+        "Pilih tanggal mulai pada rentang 30 April–2 Mei."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-03",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Kalimat mana yang membandingkan peran pendidikan pada Muhammadiyah dan Taman Siswa secara tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muhammadiyah memakai sekolah sebagai salah satu sarana memajukan dan menyebarkan ajaran Islam, sementara pendirian Taman Siswa terkait pendidikan nasional."
+        },
+        {
+          "id": "B",
+          "text": "Kedua sumber menyatakan bahwa tujuan pendirian kedua lembaga adalah memperoleh pengesahan badan hukum."
+        },
+        {
+          "id": "C",
+          "text": "Kedua rujukan menyebut penyebaran ajaran Islam sebagai tujuan pendirian Taman Siswa."
+        },
+        {
+          "id": "D",
+          "text": "R2 menjelaskan bahwa sekolah Muhammadiyah didirikan sebagai hasil pendirian Taman Siswa."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "R2 menjelaskan peran sekolah di Muhammadiyah. R3 mengaitkan pendirian Taman Siswa dengan upaya pendidikan nasional.",
+      "hints": [
+        "Ambil tujuan dari masing-masing sumber sebelum mencari bidang yang sama."
+      ],
+      "solutionSteps": [
+        "Tandai fungsi sekolah dalam deskripsi R2.",
+        "Tandai tujuan pendirian Taman Siswa pada R3.",
+        "Padukan keduanya lewat bidang pendidikan sambil mempertahankan tujuan masing-masing."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-04",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Apa pokok yang tercantum pada butir ketiga putusan Kongres Pemuda II dalam R5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tanah Indonesia."
+        },
+        {
+          "id": "B",
+          "text": "Bahasa persatuan Indonesia."
+        },
+        {
+          "id": "C",
+          "text": "Bangsa Indonesia."
+        },
+        {
+          "id": "D",
+          "text": "Pembentukan federasi."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R5 menempatkan bahasa persatuan sebagai pokok ketiga setelah tanah dan bangsa Indonesia.",
+      "hints": [
+        "Perhatikan susunan tiga butir pada bagian putusan."
+      ],
+      "solutionSteps": [
+        "Temukan bagian putusan pada R5.",
+        "Baca butir pertama hingga ketiga dan catat pokok pada butir terakhir."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-05",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Pasangan bukti mana yang mengaitkan harapan penyiaran putusan dengan satu pemuatan yang diketahui?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paragraf persiapan R5 dan abstrak R3."
+        },
+        {
+          "id": "B",
+          "text": "Deskripsi katalog R2 dan paragraf pembuka R1."
+        },
+        {
+          "id": "C",
+          "text": "Paragraf terakhir putusan di R5 dan keterangan kliping di R6."
+        },
+        {
+          "id": "D",
+          "text": "Pembicaraan Kongres Pemuda I di R4 dan Lampiran 5 R7."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Akhir putusan menyatakan harapan penyiaran. Keterangan kliping mencatat pemuatan dalam Persatoean Indonesia.",
+      "hints": [
+        "Cari rujukan untuk harapan dan rujukan terpisah untuk tindakan yang tercatat."
+      ],
+      "solutionSteps": [
+        "Temukan pernyataan harapan penyiaran di akhir putusan R5.",
+        "Telusuri bukti pemuatan di keterangan kliping R6.",
+        "Pasangkan dua bagian sesuai perannya."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-06",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Apa yang perlu dilakukan untuk memeriksa klaim bahwa seluruh surat kabar saat itu memuat putusan Kongres Pemuda II?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hitung jarak waktu antara kongres dan satu kliping yang ada."
+        },
+        {
+          "id": "B",
+          "text": "Tambahkan catatan pembahasan panitia dari R5."
+        },
+        {
+          "id": "C",
+          "text": "Cocokkan kota kongres dengan kota pendirian Budi Utomo."
+        },
+        {
+          "id": "D",
+          "text": "Tentukan cakupan surat kabar dan cari bukti terbit tambahan."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keterangan satu kliping mendukung satu pemuatan. Klaim tentang seluruh surat kabar memerlukan cakupan yang jelas dan bukti tambahan.",
+      "hints": [
+        "Uji seberapa luas kata “seluruh” dalam klaim tersebut."
+      ],
+      "solutionSteps": [
+        "Identifikasi bukti yang sudah ada dalam R6.",
+        "Tentukan surat kabar yang masuk cakupan klaim.",
+        "Cari bukti penerbitan tambahan untuk mengecek cakupan itu."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-07",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Apa makna PPPI pada kartu hasil Kongres Perempuan Indonesia I?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perikatan Perkoempoelan Perempoean Indonesia."
+        },
+        {
+          "id": "B",
+          "text": "Perhimpunan Pelajar-Pelajar Indonesia."
+        },
+        {
+          "id": "C",
+          "text": "Persatoean Indonesia."
+        },
+        {
+          "id": "D",
+          "text": "Perguruan Kebangsaan Taman Siswa."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Dalam R7, PPPI merujuk pada perikatan yang dicatat pada hasil Kongres Perempuan I.",
+      "hints": [
+        "Cocokkan konteks hasil kongres dengan Lampiran 5."
+      ],
+      "solutionSteps": [
+        "Temukan catatan hasil Kongres Perempuan I dalam R7.",
+        "Ambil kepanjangan PPPI dari catatan pembentukan federasi."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-08",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Jika September dipasang sebagai penanda pada garis waktu 1928, di mana posisi pertemuan persiapan Agustus dan pembukaan Kongres Pemuda II?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kedua peristiwa di kiri September."
+        },
+        {
+          "id": "B",
+          "text": "Pertemuan Agustus di kiri September dan pembukaan kongres di kanan September."
+        },
+        {
+          "id": "C",
+          "text": "Kedua peristiwa di kanan September."
+        },
+        {
+          "id": "D",
+          "text": "Pembukaan kongres di kiri September dan pertemuan Agustus di kanan September."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pada garis waktu dari kiri ke kanan, Agustus mendahului September, dan pembukaan 27 Oktober menyusulnya.",
+      "hints": [
+        "Pakai urutan bulan tanpa menghitung jarak hari."
+      ],
+      "solutionSteps": [
+        "Cari bulan pertemuan kedua dan bulan pembukaan di R5.",
+        "Urutkan Agustus, September, dan Oktober.",
+        "Tetapkan posisi kedua kartu terhadap penanda."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-09",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Pada R4, bagaimana mencatat penyatuan organisasi yang dibicarakan dalam Kongres Pemuda I?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebagai keputusan pembentukan federasi."
+        },
+        {
+          "id": "B",
+          "text": "Sebagai putusan tiga pokok Kongres Pemuda II."
+        },
+        {
+          "id": "C",
+          "text": "Sebagai usul yang muncul dalam pembicaraan."
+        },
+        {
+          "id": "D",
+          "text": "Sebagai pengesahan badan hukum."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Panduan Museum mencatat munculnya usul penyatuan organisasi dalam pembicaraan Kongres Pemuda I.",
+      "hints": [
+        "Periksa kata kerja dan tahap kegiatan yang dipakai sumber."
+      ],
+      "solutionSteps": [
+        "Temukan bagian pembicaraan persatuan pada R4.",
+        "Tandai bahwa penyatuan organisasi muncul sebagai usul.",
+        "Pilih opsi yang mempertahankan tahap tersebut."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-IN-10",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Kartu “3 Juli 1922 — Perguruan Kebangsaan Taman Siswa didirikan” belum memiliki penunjuk sumber. Isian mana yang melengkapinya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R2, akhir deskripsi sebelum Metadata."
+        },
+        {
+          "id": "B",
+          "text": "R4, hlm. cetak 12–13."
+        },
+        {
+          "id": "C",
+          "text": "R7, Lampiran 5."
+        },
+        {
+          "id": "D",
+          "text": "R3, bagian Abstract."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tabel lesson menunjuk abstrak buku Ki Hajar Dewantara untuk tanggal pendirian Taman Siswa.",
+      "hints": [
+        "Cocokkan nama peristiwa dengan kolom bukti pada tabel."
+      ],
+      "solutionSteps": [
+        "Temukan baris 3 Juli 1922 pada tabel.",
+        "Salin rujukan dan bagian sumber dari baris itu."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-01",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Seorang siswa menulis dua kartu Budi Utomo dengan lokasi Jakarta. Koreksi lokasi mana yang sesuai dengan catatan R1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pendirian di Yogyakarta dan kongres pertama di Jakarta."
+        },
+        {
+          "id": "B",
+          "text": "Pendirian dan kongres pertama sama-sama di Yogyakarta."
+        },
+        {
+          "id": "C",
+          "text": "Pendirian dan kongres pertama sama-sama di Jakarta."
+        },
+        {
+          "id": "D",
+          "text": "Pendirian di Jakarta dan kongres pertama di Yogyakarta."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "R1 mencatat Jakarta sebagai lokasi pendirian dan Yogyakarta sebagai lokasi kongres pertama pada 1908.",
+      "hints": [
+        "Periksa tempat untuk setiap tindakan secara terpisah."
+      ],
+      "solutionSteps": [
+        "Temukan catatan pendirian di R1 bagian B.",
+        "Temukan catatan kongres pertama pada bagian yang sama.",
+        "Cocokkan kota masing-masing dengan kartu."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-02",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Manakah alasan paling kuat untuk menempatkan pendirian Taman Siswa setelah pengesahan Muhammadiyah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R2 menulis pengesahan pada 22 Agustus 1914 dan R3 menulis pendirian pada 3 Juli 1922."
+        },
+        {
+          "id": "B",
+          "text": "Juli berada sebelum Agustus sehingga urutannya mengikuti nama bulan saja."
+        },
+        {
+          "id": "C",
+          "text": "Kedua peristiwa tercantum dalam sumber tentang organisasi sehingga urutannya sama."
+        },
+        {
+          "id": "D",
+          "text": "Pembahasan pendidikan menunjukkan bahwa dua tindakan berlangsung pada hari yang sama."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tahun 1922 berada sesudah 1914. Kedua tanggal mendukung urutan waktu antara tindakan yang berbeda.",
+      "hints": [
+        "Tentukan satuan waktu yang perlu dibandingkan terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "Ambil tanggal pengesahan dari R2 dan pendirian dari R3.",
+        "Bandingkan tahun kedua tindakan.",
+        "Pilih alasan yang menyebut tanggal sesuai rujukannya."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-03",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Kesimpulan apa yang dapat ditarik dengan membandingkan isi pembicaraan Kongres Pemuda I dan isi putusan Kongres Pemuda II?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Butir bahasa persatuan sudah disahkan sebagai putusan Kongres Pemuda I."
+        },
+        {
+          "id": "B",
+          "text": "Persatuan dibahas pada 1926 dan dirumuskan dalam putusan pada 1928."
+        },
+        {
+          "id": "C",
+          "text": "Kongres Pemuda I mencatat pemuatan keputusan di Persatoean Indonesia."
+        },
+        {
+          "id": "D",
+          "text": "Putusan Kongres Pemuda II mencatat pembentukan federasi Kongres Perempuan I."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R4 mencatat pembicaraan tentang persatuan. R5 merumuskan pokok tanah, bangsa, dan bahasa persatuan, sehingga keduanya mendukung hubungan tema.",
+      "hints": [
+        "Bandingkan isi sumber sekaligus jenis tindakan pada masing-masing kongres."
+      ],
+      "solutionSteps": [
+        "Cari tema pembicaraan dalam R4.",
+        "Baca tiga pokok putusan di R5.",
+        "Nyatakan tema yang sama dengan membedakan pembicaraan dan rumusan putusan."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-04",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Susunan mana yang benar untuk kartu pertemuan persiapan kedua, kongres yang menghasilkan putusan, pemuatan putusan, dan kongres yang membentuk federasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pertemuan Agustus → pemuatan di Persatoean Indonesia → Kongres Pemuda II → Kongres Perempuan I."
+        },
+        {
+          "id": "B",
+          "text": "Pertemuan Agustus → Kongres Pemuda II → Kongres Perempuan I → pemuatan di Persatoean Indonesia."
+        },
+        {
+          "id": "C",
+          "text": "Pertemuan Agustus → Kongres Pemuda II → pemuatan di Persatoean Indonesia → Kongres Perempuan I."
+        },
+        {
+          "id": "D",
+          "text": "Kongres Pemuda II → pertemuan Agustus → pemuatan di Persatoean Indonesia → Kongres Perempuan I."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "R5–R7 menempatkan keempat tindakan berturut-turut pada Agustus, Oktober, November, dan Desember 1928.",
+      "hints": [
+        "Karena tahunnya sama, cocokkan bulan tiap kartu."
+      ],
+      "solutionSteps": [
+        "Ambil bulan kedua pertemuan persiapan dan pilih yang paling akhir.",
+        "Cocokkan bulan kongres pemuda, pemuatan putusan, dan kongres perempuan.",
+        "Urutkan empat bulan untuk memilih rangkaiannya."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-05",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Setelah menyalin dua tanggal persiapan Kongres Pemuda II, siswa harus mengisi kolom bukti tempat kedua tanggal itu ditemukan. Penunjuk mana yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "R5, paragraf terakhir putusan."
+        },
+        {
+          "id": "B",
+          "text": "R6, keterangan kliping pada hlm. cetak 27."
+        },
+        {
+          "id": "C",
+          "text": "R7, Lampiran 5, hlm. cetak 19."
+        },
+        {
+          "id": "D",
+          "text": "R5, paragraf sebelum daftar panitia."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tabel lesson menunjuk paragraf sebelum daftar panitia untuk pertemuan 3 Mei dan 12 Agustus 1928.",
+      "hints": [
+        "Cari penunjuk berdasarkan tindakan persiapan yang tercatat pada tabel."
+      ],
+      "solutionSteps": [
+        "Temukan baris kedua pertemuan dalam tabel.",
+        "Catat rujukan dan letaknya pada kolom bukti."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-06",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah soal meminta bukti bahwa pemuatan pada 12 November terjadi setelah penutupan kongres. Pembandingan mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bandingkan 28 Oktober dengan 12 November 1928."
+        },
+        {
+          "id": "B",
+          "text": "Bandingkan 27 Oktober dengan 12 November 1928."
+        },
+        {
+          "id": "C",
+          "text": "Bandingkan 12 Agustus dengan 27 Oktober 1928."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan 12 November dengan 25 Desember 1928."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Penutupan memakai ujung akhir rentang R5, yaitu 28 Oktober. Tanggal pemuatan dari R6 adalah 12 November sesudahnya.",
+      "hints": [
+        "Tentukan ujung rentang kongres yang diminta soal."
+      ],
+      "solutionSteps": [
+        "Ambil tanggal terakhir kongres dari R5.",
+        "Ambil tanggal pemuatan dari R6.",
+        "Bandingkan kedua tanggal pada tahun yang sama."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-07",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Dua kartu mencatat “PPPI — penggagas dalam narasi persiapan Kongres Pemuda II” dan “PPPI — federasi dari Kongres Perempuan I”. Bagaimana memperlakukan kedua kartu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satukan keduanya karena singkatan dan tahun peristiwanya sama."
+        },
+        {
+          "id": "B",
+          "text": "Pertahankan dua entri dengan kepanjangan dan peran sesuai sumber masing-masing."
+        },
+        {
+          "id": "C",
+          "text": "Pakai kepanjangan dalam R5 untuk kedua kartu karena kongres pemuda berlangsung lebih dulu."
+        },
+        {
+          "id": "D",
+          "text": "Pakai kepanjangan dalam R7 untuk kedua kartu karena hasil kongres perempuan dicatat belakangan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R5 mengacu pada Perhimpunan Pelajar-Pelajar Indonesia dalam narasi penggagas. R7 mengacu pada Perikatan Perkoempoelan Perempoean Indonesia dalam catatan federasi.",
+      "hints": [
+        "Uji identitas dengan nama lengkap sekaligus perannya."
+      ],
+      "solutionSteps": [
+        "Ambil kepanjangan PPPI dari paragraf penggagas R5.",
+        "Ambil kepanjangan dari catatan hasil di R7.",
+        "Pertahankan dua kartu sesuai pelaku dan perannya."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-08",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Seorang siswa menyimpulkan bahwa pengesahan Muhammadiyah menyebabkan Taman Siswa berdiri karena kedua rujukan membahas pendidikan. Bagaimana menilai alasannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kesamaan bidang cukup membuktikan sebab-akibat."
+        },
+        {
+          "id": "B",
+          "text": "Keterangan tanggal yang lebih awal membuktikan pengesahan sebagai penyebab."
+        },
+        {
+          "id": "C",
+          "text": "Bidang pendidikan mendukung perbandingan, sedangkan klaim sebab-akibat itu berstatus UNVERIFIED."
+        },
+        {
+          "id": "D",
+          "text": "Keterangan pendidikan nasional di R3 sudah mencatat pengesahan Muhammadiyah sebagai penyebab."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "R2 membahas pengesahan Muhammadiyah dan R3 menerangkan upaya pendidikan nasional dalam pendirian Taman Siswa. Keduanya mendukung perbandingan bidang pendidikan saja.",
+      "hints": [
+        "Cari apakah ada tindakan yang menghubungkan pengesahan dengan pendirian."
+      ],
+      "solutionSteps": [
+        "Catat tindakan dan lingkup R2.",
+        "Periksa konteks pendirian pada R3.",
+        "Uji apakah ada bukti yang mendukung kaitan sebab-akibat di antara kedua tindakan."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-09",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Garis waktu mencantumkan “Budi Utomo berdiri → Muhammadiyah berdiri → Kongres pertama Budi Utomo → Muhammadiyah disahkan”. Pasangan kartu bertetangga mana yang harus ditukar agar urutan benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pendirian Budi Utomo dan pendirian Muhammadiyah."
+        },
+        {
+          "id": "B",
+          "text": "Kongres pertama Budi Utomo dan pengesahan Muhammadiyah."
+        },
+        {
+          "id": "C",
+          "text": "Pendirian Budi Utomo dan kongres pertama Budi Utomo."
+        },
+        {
+          "id": "D",
+          "text": "Pendirian Muhammadiyah dan kongres pertama Budi Utomo."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Titik yang terbalik adalah pendirian Muhammadiyah pada November 1912 yang diletakkan sebelum kongres Budi Utomo pada Oktober 1908.",
+      "hints": [
+        "Periksa setiap pasangan di tengah meski kartu awal dan akhir tampak tepat."
+      ],
+      "solutionSteps": [
+        "Ambil tanggal dua tindakan Budi Utomo dari R1 dan dua tindakan Muhammadiyah dari R2.",
+        "Periksa arah waktu tiap pasangan bertetangga.",
+        "Tukar pasangan yang bergerak dari 1912 kembali ke 1908."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D009-DG-10",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-009/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Pada ringkasan hasil Kongres Pemuda II, daftar pokok mana yang dapat diperiksa langsung pada tiga butir putusan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tanah Indonesia, bangsa Indonesia, dan bahasa persatuan Indonesia."
+        },
+        {
+          "id": "B",
+          "text": "Panitia, susunan acara, dan biaya."
+        },
+        {
+          "id": "C",
+          "text": "Sekolah, pengesahan badan hukum, dan pendidikan nasional."
+        },
+        {
+          "id": "D",
+          "text": "Penyatuan organisasi, pemuatan kliping, dan pembentukan federasi."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "R5 mencatat tiga pokok tentang tanah, bangsa, dan bahasa persatuan. Pembahasan panitia dan biaya tercatat pada bagian persiapan.",
+      "hints": [
+        "Pastikan rujukan berada di bagian hasil keputusan."
+      ],
+      "solutionSteps": [
+        "Buka bagian putusan R5 yang dirujuk lesson.",
+        "Ambil pokok dari masing-masing tiga butir.",
+        "Cocokkan rangkaian pokok itu dengan opsi."
+      ],
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED"
+    }
+  ]
+}

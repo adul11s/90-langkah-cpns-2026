@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-016",
+  "day": 16,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika x dikurangi 5 menghasilkan 12, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "explanation": "Operasi inversnya adalah penjumlahan: x = 12 + 5 = 17.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Operasi inversnya adalah penjumlahan: x = 12 + 5 = 17."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika x dikurangi 8 menghasilkan 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "explanation": "Operasi inversnya adalah penjumlahan: x = 9 + 8 = 17.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Operasi inversnya adalah penjumlahan: x = 9 + 8 = 17."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika x dikurangi 6 menghasilkan 14, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "explanation": "Operasi inversnya adalah penjumlahan: x = 14 + 6 = 20.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Operasi inversnya adalah penjumlahan: x = 14 + 6 = 20."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika x dikurangi 9 menghasilkan 15, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "explanation": "Operasi inversnya adalah penjumlahan: x = 15 + 9 = 24.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Operasi inversnya adalah penjumlahan: x = 15 + 9 = 24."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika x dikurangi 7 menghasilkan 18, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "explanation": "Operasi inversnya adalah penjumlahan: x = 18 + 7 = 25.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Operasi inversnya adalah penjumlahan: x = 18 + 7 = 25."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tentukan x dari 2(x − 3) = 12.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "explanation": "Bagi 12 dengan 2: x − 3 = 6; tambahkan 3, jadi x = 9.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bagi 12 dengan 2: x − 3 = 6; tambahkan 3, jadi x = 9."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tentukan x dari 3(x − 2) = 18.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "explanation": "Bagi 18 dengan 3: x − 2 = 6; tambahkan 2, jadi x = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bagi 18 dengan 3: x − 2 = 6; tambahkan 2, jadi x = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tentukan x dari 4(x − 1) = 20.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "explanation": "Bagi 20 dengan 4: x − 1 = 5; tambahkan 1, jadi x = 6.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bagi 20 dengan 4: x − 1 = 5; tambahkan 1, jadi x = 6."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tentukan x dari 5(x − 4) = 30.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "explanation": "Bagi 30 dengan 5: x − 4 = 6; tambahkan 4, jadi x = 10.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bagi 30 dengan 5: x − 4 = 6; tambahkan 4, jadi x = 10."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tentukan x dari 6(x − 2) = 30.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "explanation": "Bagi 30 dengan 6: x − 2 = 5; tambahkan 2, jadi x = 7.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bagi 30 dengan 6: x − 2 = 5; tambahkan 2, jadi x = 7."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Raka 4 tahun lebih tua daripada Dina; jumlah usia mereka 26. Usia Dina adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 tahun"
+        },
+        {
+          "id": "B",
+          "text": "12 tahun"
+        },
+        {
+          "id": "C",
+          "text": "22 tahun"
+        },
+        {
+          "id": "D",
+          "text": "11 tahun"
+        }
+      ],
+      "explanation": "Modelnya x + (x + 4) = 26; 2x = 22, sehingga x = 11 tahun.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Modelnya x + (x + 4) = 26; 2x = 22, sehingga x = 11 tahun."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Bima 5 tahun lebih tua daripada Sari; jumlah usia mereka 31. Usia Sari adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 tahun"
+        },
+        {
+          "id": "B",
+          "text": "12 tahun"
+        },
+        {
+          "id": "C",
+          "text": "14 tahun"
+        },
+        {
+          "id": "D",
+          "text": "26 tahun"
+        }
+      ],
+      "explanation": "Modelnya x + (x + 5) = 31; 2x = 26, sehingga x = 13 tahun.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Modelnya x + (x + 5) = 31; 2x = 26, sehingga x = 13 tahun."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tono 3 tahun lebih tua daripada Lina; jumlah usia mereka 27. Usia Lina adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 tahun"
+        },
+        {
+          "id": "B",
+          "text": "12 tahun"
+        },
+        {
+          "id": "C",
+          "text": "13 tahun"
+        },
+        {
+          "id": "D",
+          "text": "24 tahun"
+        }
+      ],
+      "explanation": "Modelnya x + (x + 3) = 27; 2x = 24, sehingga x = 12 tahun.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Modelnya x + (x + 3) = 27; 2x = 24, sehingga x = 12 tahun."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rudi 6 tahun lebih tua daripada Maya; jumlah usia mereka 30. Usia Maya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 tahun"
+        },
+        {
+          "id": "B",
+          "text": "13 tahun"
+        },
+        {
+          "id": "C",
+          "text": "12 tahun"
+        },
+        {
+          "id": "D",
+          "text": "24 tahun"
+        }
+      ],
+      "explanation": "Modelnya x + (x + 6) = 30; 2x = 24, sehingga x = 12 tahun.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Modelnya x + (x + 6) = 30; 2x = 24, sehingga x = 12 tahun."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Arif 2 tahun lebih tua daripada Nia; jumlah usia mereka 24. Usia Nia adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 tahun"
+        },
+        {
+          "id": "B",
+          "text": "12 tahun"
+        },
+        {
+          "id": "C",
+          "text": "22 tahun"
+        },
+        {
+          "id": "D",
+          "text": "11 tahun"
+        }
+      ],
+      "explanation": "Modelnya x + (x + 2) = 24; 2x = 22, sehingga x = 11 tahun.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Modelnya x + (x + 2) = 24; 2x = 22, sehingga x = 11 tahun."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ada 4 kotak dengan isi sama. Setelah tiap kotak dikurangi 2, total tersisa 28. Isi awal satu kotak adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "explanation": "Persamaan 4(x − 2) = 28; diperoleh x − 2 = 7, jadi x = 9.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Persamaan 4(x − 2) = 28; diperoleh x − 2 = 7, jadi x = 9."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ada 3 kotak dengan isi sama. Setelah tiap kotak dikurangi 1, total tersisa 21. Isi awal satu kotak adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "explanation": "Persamaan 3(x − 1) = 21; diperoleh x − 1 = 7, jadi x = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Persamaan 3(x − 1) = 21; diperoleh x − 1 = 7, jadi x = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ada 5 kotak dengan isi sama. Setelah tiap kotak dikurangi 3, total tersisa 35. Isi awal satu kotak adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "explanation": "Persamaan 5(x − 3) = 35; diperoleh x − 3 = 7, jadi x = 10.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Persamaan 5(x − 3) = 35; diperoleh x − 3 = 7, jadi x = 10."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ada 6 kotak dengan isi sama. Setelah tiap kotak dikurangi 2, total tersisa 48. Isi awal satu kotak adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "explanation": "Persamaan 6(x − 2) = 48; diperoleh x − 2 = 8, jadi x = 10.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Persamaan 6(x − 2) = 48; diperoleh x − 2 = 8, jadi x = 10."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Ada 2 kotak dengan isi sama. Setelah tiap kotak dikurangi 4, total tersisa 18. Isi awal satu kotak adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "explanation": "Persamaan 2(x − 4) = 18; diperoleh x − 4 = 9, jadi x = 13.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Persamaan 2(x − 4) = 18; diperoleh x − 4 = 9, jadi x = 13."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 26 = 34 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "26"
+        },
+        {
+          "id": "B",
+          "text": "33"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 26; x = 34 − 26 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 26; x = 34 − 26 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 27 = 35 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "27"
+        },
+        {
+          "id": "B",
+          "text": "34"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 27; x = 35 − 27 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 27; x = 35 − 27 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 28 = 36 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 28; x = 36 − 28 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 28; x = 36 − 28 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 29 = 37 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "29"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "38"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 29; x = 37 − 29 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 29; x = 37 − 29 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 30 = 38 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "37"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "39"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 30; x = 38 − 30 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 30; x = 38 − 30 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 31 = 39 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "31"
+        },
+        {
+          "id": "B",
+          "text": "38"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 31; x = 39 − 31 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 31; x = 39 − 31 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 32 = 40 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "41"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 32; x = 40 − 32 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 32; x = 40 − 32 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 33 = 41 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 33; x = 41 − 33 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 33; x = 41 − 33 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 34 = 42 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "41"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "43"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 34; x = 42 − 34 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 34; x = 42 − 34 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan x + 35 = 43 memiliki solusi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "explanation": "Kurangi kedua ruas dengan 35; x = 43 − 35 = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi kedua ruas dengan 35; x = 43 − 35 = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ]
+}

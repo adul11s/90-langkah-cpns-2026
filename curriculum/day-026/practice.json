@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-026",
+  "day": 26,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Alternatif kebijakan dibandingkan menggunakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Popularitas saja"
+        },
+        {
+          "id": "B",
+          "text": "Kriteria manfaat, biaya, risiko, dan kelayakan"
+        },
+        {
+          "id": "C",
+          "text": "Urutan abjad"
+        },
+        {
+          "id": "D",
+          "text": "Lama dokumen"
+        }
+      ],
+      "explanation": "Perbandingan multi-kriteria mengurangi keputusan yang hanya berbasis intuisi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Perbandingan multi-kriteria mengurangi keputusan yang hanya berbasis intuisi."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Konsultasi publik berguna untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengganti semua data"
+        },
+        {
+          "id": "B",
+          "text": "Menghindari keputusan"
+        },
+        {
+          "id": "C",
+          "text": "Menguji masalah dan dampak dari perspektif pihak terdampak"
+        },
+        {
+          "id": "D",
+          "text": "Mencari pujian"
+        }
+      ],
+      "explanation": "Konsultasi melengkapi bukti dan menemukan dampak yang mungkin terlewat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konsultasi melengkapi bukti dan menemukan dampak yang mungkin terlewat."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Regulasi perlu dievaluasi ketika...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dokumen sudah tebal"
+        },
+        {
+          "id": "B",
+          "text": "Pejabat berganti"
+        },
+        {
+          "id": "C",
+          "text": "Ada kritik tanpa bukti saja"
+        },
+        {
+          "id": "D",
+          "text": "Tujuan tidak tercapai atau dampak tidak diharapkan muncul"
+        }
+      ],
+      "explanation": "Evaluasi berbasis tujuan dan bukti menentukan kebutuhan perbaikan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Evaluasi berbasis tujuan dan bukti menentukan kebutuhan perbaikan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kebijakan berbasis bukti berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keputusan menggunakan data, analisis, dan konteks yang dapat ditelusuri"
+        },
+        {
+          "id": "B",
+          "text": "Mengikuti mayoritas"
+        },
+        {
+          "id": "C",
+          "text": "Menyalin kebijakan"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan pengalaman"
+        }
+      ],
+      "explanation": "Evidence-based policy menggabungkan bukti dengan pertimbangan konteks.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Evidence-based policy menggabungkan bukti dengan pertimbangan konteks."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Risiko kebijakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua ketidaksetujuan"
+        },
+        {
+          "id": "B",
+          "text": "Kemungkinan kejadian yang menghambat tujuan"
+        },
+        {
+          "id": "C",
+          "text": "Biaya yang pasti"
+        },
+        {
+          "id": "D",
+          "text": "Opini publik"
+        }
+      ],
+      "explanation": "Risiko perlu dinilai berdasarkan kemungkinan dan dampaknya terhadap tujuan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Risiko perlu dinilai berdasarkan kemungkinan dan dampaknya terhadap tujuan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Mitigasi risiko dilakukan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus semua ketidakpastian"
+        },
+        {
+          "id": "B",
+          "text": "Menunda keputusan"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi kemungkinan atau dampak risiko"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikan risiko"
+        }
+      ],
+      "explanation": "Mitigasi merancang tindakan pengendalian yang proporsional.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Mitigasi merancang tindakan pengendalian yang proporsional."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Baseline dalam evaluasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Target akhir"
+        },
+        {
+          "id": "B",
+          "text": "Opini evaluator"
+        },
+        {
+          "id": "C",
+          "text": "Anggaran tambahan"
+        },
+        {
+          "id": "D",
+          "text": "Kondisi awal pembanding"
+        }
+      ],
+      "explanation": "Baseline membantu melihat perubahan setelah intervensi berjalan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Baseline membantu melihat perubahan setelah intervensi berjalan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Outcome berbeda dari output karena outcome adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perubahan atau manfaat yang terjadi pada sasaran"
+        },
+        {
+          "id": "B",
+          "text": "Barang yang dihasilkan"
+        },
+        {
+          "id": "C",
+          "text": "Daftar kegiatan"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah rapat"
+        }
+      ],
+      "explanation": "Outcome menunjukkan perubahan pada penerima atau kondisi yang dituju.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Outcome menunjukkan perubahan pada penerima atau kondisi yang dituju."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kebijakan pilot dipakai untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari evaluasi"
+        },
+        {
+          "id": "B",
+          "text": "Menguji pendekatan dalam ruang lingkup terbatas"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti hukum otomatis"
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikan kegagalan"
+        }
+      ],
+      "explanation": "Pilot memberi ruang belajar sebelum perluasan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pilot memberi ruang belajar sebelum perluasan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kriteria kebijakan harus ditetapkan sebelum memilih opsi agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dokumen lebih panjang"
+        },
+        {
+          "id": "B",
+          "text": "Keputusan pasti populer"
+        },
+        {
+          "id": "C",
+          "text": "Penilaian antaropsi konsisten"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu data"
+        }
+      ],
+      "explanation": "Kriteria di awal mengurangi bias setelah melihat hasil.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kriteria di awal mengurangi bias setelah melihat hasil."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Analisis cost-benefit membandingkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nama program"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah halaman"
+        },
+        {
+          "id": "C",
+          "text": "Opini pejabat"
+        },
+        {
+          "id": "D",
+          "text": "Biaya dan manfaat yang relevan"
+        }
+      ],
+      "explanation": "Analisis ini menilai apakah manfaat sepadan dengan sumber daya yang digunakan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Analisis ini menilai apakah manfaat sepadan dengan sumber daya yang digunakan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Analisis cost-effectiveness cocok ketika...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tujuan sama tetapi alternatif memiliki biaya berbeda"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada tujuan"
+        },
+        {
+          "id": "C",
+          "text": "Semua data hilang"
+        },
+        {
+          "id": "D",
+          "text": "Hanya ingin slogan"
+        }
+      ],
+      "explanation": "Cost-effectiveness membandingkan biaya untuk mencapai hasil yang sejenis.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Cost-effectiveness membandingkan biaya untuk mencapai hasil yang sejenis."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Data administratif perlu diperiksa kualitasnya dari sisi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warna tabel"
+        },
+        {
+          "id": "B",
+          "text": "Kelengkapan, konsistensi, dan ketepatan"
+        },
+        {
+          "id": "C",
+          "text": "Nama pembuat"
+        },
+        {
+          "id": "D",
+          "text": "Panjang laporan"
+        }
+      ],
+      "explanation": "Data yang cacat dapat menyesatkan indikator dan keputusan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Data yang cacat dapat menyesatkan indikator dan keputusan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kebijakan yang adil perlu memperhatikan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rata-rata saja"
+        },
+        {
+          "id": "B",
+          "text": "Kepentingan mayoritas saja"
+        },
+        {
+          "id": "C",
+          "text": "Dampak berbeda pada kelompok yang berbeda"
+        },
+        {
+          "id": "D",
+          "text": "Kecepatan publikasi"
+        }
+      ],
+      "explanation": "Analisis distribusi mencegah kelompok rentan menanggung dampak tidak proporsional.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Analisis distribusi mencegah kelompok rentan menanggung dampak tidak proporsional."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Implementasi kebijakan menuntut kejelasan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slogan"
+        },
+        {
+          "id": "B",
+          "text": "Logo"
+        },
+        {
+          "id": "C",
+          "text": "Pendapat pribadi"
+        },
+        {
+          "id": "D",
+          "text": "Peran, sumber daya, prosedur, dan koordinasi"
+        }
+      ],
+      "explanation": "Kebijakan menjadi tindakan melalui peran dan sumber daya yang jelas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kebijakan menjadi tindakan melalui peran dan sumber daya yang jelas."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Monitoring dilakukan selama program untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendeteksi deviasi dan memperbaiki pelaksanaan"
+        },
+        {
+          "id": "B",
+          "text": "Menghukum otomatis"
+        },
+        {
+          "id": "C",
+          "text": "Menutup data"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti tujuan"
+        }
+      ],
+      "explanation": "Monitoring memberi umpan balik sebelum masalah menjadi lebih besar.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Monitoring memberi umpan balik sebelum masalah menjadi lebih besar."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Evaluasi dampak berusaha mengetahui...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah kegiatan saja"
+        },
+        {
+          "id": "B",
+          "text": "Perubahan yang dapat dikaitkan dengan intervensi"
+        },
+        {
+          "id": "C",
+          "text": "Pendapat penyusun"
+        },
+        {
+          "id": "D",
+          "text": "Besarnya dokumen"
+        }
+      ],
+      "explanation": "Evaluasi dampak melampaui output untuk melihat perubahan pada sasaran.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Evaluasi dampak melampaui output untuk melihat perubahan pada sasaran."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Masalah kebijakan harus dirumuskan secara tepat agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Program mudah diberi nama"
+        },
+        {
+          "id": "B",
+          "text": "Anggaran selalu naik"
+        },
+        {
+          "id": "C",
+          "text": "Intervensi menyasar akar atau mekanisme yang relevan"
+        },
+        {
+          "id": "D",
+          "text": "Kritik hilang"
+        }
+      ],
+      "explanation": "Rumusan masalah menentukan pilihan instrumen dan ukuran keberhasilan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rumusan masalah menentukan pilihan instrumen dan ukuran keberhasilan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika data antarinstansi berbeda, penelaah sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih angka terbesar"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus data"
+        },
+        {
+          "id": "C",
+          "text": "Mengambil rata-rata tanpa cek"
+        },
+        {
+          "id": "D",
+          "text": "Memeriksa definisi, periode, dan sumber sebelum menyimpulkan"
+        }
+      ],
+      "explanation": "Perbedaan dapat berasal dari definisi atau cakupan yang tidak sama.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Perbedaan dapat berasal dari definisi atau cakupan yang tidak sama."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekomendasi kebijakan yang baik menyebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Opsi, alasan, risiko, dan langkah pelaksanaan"
+        },
+        {
+          "id": "B",
+          "text": "Kesimpulan satu kalimat"
+        },
+        {
+          "id": "C",
+          "text": "Nama pejabat"
+        },
+        {
+          "id": "D",
+          "text": "Klaim tanpa bukti"
+        }
+      ],
+      "explanation": "Rekomendasi harus dapat ditindaklanjuti dan dipertanggungjawabkan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Rekomendasi harus dapat ditindaklanjuti dan dipertanggungjawabkan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Partisipasi publik yang bermakna membutuhkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Undangan formal saja"
+        },
+        {
+          "id": "B",
+          "text": "Informasi cukup, kesempatan menyampaikan pandangan, dan respons"
+        },
+        {
+          "id": "C",
+          "text": "Keputusan sudah final"
+        },
+        {
+          "id": "D",
+          "text": "Komentar tanpa tindak lanjut"
+        }
+      ],
+      "explanation": "Partisipasi bukan sekadar hadir, tetapi memberi ruang dan umpan balik.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Partisipasi bukan sekadar hadir, tetapi memberi ruang dan umpan balik."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Kebijakan adaptif berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak punya tujuan"
+        },
+        {
+          "id": "B",
+          "text": "Berubah setiap hari"
+        },
+        {
+          "id": "C",
+          "text": "Dapat disesuaikan berdasarkan bukti pelaksanaan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu aturan"
+        }
+      ],
+      "explanation": "Adaptasi tetap memakai tujuan, bukti, dan prosedur perubahan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Adaptasi tetap memakai tujuan, bukti, dan prosedur perubahan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Indikator yang baik harus memiliki definisi operasional agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mudah diperdebatkan"
+        },
+        {
+          "id": "B",
+          "text": "Tidak perlu data"
+        },
+        {
+          "id": "C",
+          "text": "Bisa diubah bebas"
+        },
+        {
+          "id": "D",
+          "text": "Cara pengukuran konsisten"
+        }
+      ],
+      "explanation": "Definisi operasional menjelaskan apa, siapa, kapan, dan bagaimana mengukur.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Definisi operasional menjelaskan apa, siapa, kapan, dan bagaimana mengukur."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Confounding dalam evaluasi dapat membuat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hubungan sebab-akibat terlihat keliru"
+        },
+        {
+          "id": "B",
+          "text": "Data lebih lengkap"
+        },
+        {
+          "id": "C",
+          "text": "Program lebih murah"
+        },
+        {
+          "id": "D",
+          "text": "Tujuan lebih jelas"
+        }
+      ],
+      "explanation": "Faktor lain yang tidak dikendalikan dapat menjelaskan perubahan yang diamati.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Faktor lain yang tidak dikendalikan dapat menjelaskan perubahan yang diamati."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Transparansi kebijakan berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua data dibuka tanpa batas"
+        },
+        {
+          "id": "B",
+          "text": "Informasi relevan dibuka sesuai hukum dan dapat dipahami"
+        },
+        {
+          "id": "C",
+          "text": "Tidak perlu privasi"
+        },
+        {
+          "id": "D",
+          "text": "Hanya slogan"
+        }
+      ],
+      "explanation": "Transparansi diseimbangkan dengan perlindungan informasi yang dikecualikan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Transparansi diseimbangkan dengan perlindungan informasi yang dikecualikan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Akuntabilitas program memerlukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Janji lisan"
+        },
+        {
+          "id": "B",
+          "text": "Popularitas"
+        },
+        {
+          "id": "C",
+          "text": "Penanggung jawab, target, bukti, dan mekanisme pelaporan"
+        },
+        {
+          "id": "D",
+          "text": "Anggaran tanpa output"
+        }
+      ],
+      "explanation": "Akuntabilitas membuat hasil dan keputusan dapat diperiksa.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Akuntabilitas membuat hasil dan keputusan dapat diperiksa."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika target terlalu tinggi dibanding kapasitas, tindakan analitis adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah data hasil"
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan pelaksana"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus indikator"
+        },
+        {
+          "id": "D",
+          "text": "Meninjau asumsi, sumber daya, dan tahapan target"
+        }
+      ],
+      "explanation": "Target perlu realistis dan tetap menantang berdasarkan kapasitas yang tersedia.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Target perlu realistis dan tetap menantang berdasarkan kapasitas yang tersedia."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pelajaran dari kebijakan perlu didokumentasikan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keputusan berikutnya tidak mengulang kesalahan yang sama"
+        },
+        {
+          "id": "B",
+          "text": "Laporan bertambah"
+        },
+        {
+          "id": "C",
+          "text": "Kritik dihapus"
+        },
+        {
+          "id": "D",
+          "text": "Anggaran pasti naik"
+        }
+      ],
+      "explanation": "Dokumentasi pengetahuan organisasi mendukung perbaikan berkelanjutan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dokumentasi pengetahuan organisasi mendukung perbaikan berkelanjutan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menetapkan penanggung jawab dan tenggat pada rencana kebijakan 34 memperkuat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ambiguitas"
+        },
+        {
+          "id": "B",
+          "text": "Kerahasiaan"
+        },
+        {
+          "id": "C",
+          "text": "Akuntabilitas implementasi"
+        },
+        {
+          "id": "D",
+          "text": "Popularitas"
+        }
+      ],
+      "explanation": "PIC dan tenggat membuat pelaksanaan kebijakan 34 dapat dipantau dan dipertanggungjawabkan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "PIC dan tenggat membuat pelaksanaan kebijakan 34 dapat dipantau dan dipertanggungjawabkan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D026-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Dasar kebijakan publik",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menetapkan penanggung jawab dan tenggat pada rencana kebijakan 35 memperkuat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ambiguitas"
+        },
+        {
+          "id": "B",
+          "text": "Kerahasiaan"
+        },
+        {
+          "id": "C",
+          "text": "Popularitas"
+        },
+        {
+          "id": "D",
+          "text": "Akuntabilitas implementasi"
+        }
+      ],
+      "explanation": "PIC dan tenggat membuat pelaksanaan kebijakan 35 dapat dipantau dan dipertanggungjawabkan.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "PIC dan tenggat membuat pelaksanaan kebijakan 35 dapat dipantau dan dipertanggungjawabkan."
+      ],
+      "source": "curriculum/day-026/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-026/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ]
+}

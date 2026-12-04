@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-027",
+  "day": 27,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barang modal Rp80,000 dijual Rp100,000. Persentase keuntungan terhadap modal adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "25%"
+        },
+        {
+          "id": "C",
+          "text": "30%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "explanation": "Untung Rp20,000; persentase = 20000 ÷ 80000 × 100% = 25%.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untung Rp20,000; persentase = 20000 ÷ 80000 × 100% = 25%."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barang modal Rp120,000 dijual Rp150,000. Persentase keuntungan terhadap modal adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "explanation": "Untung Rp30,000; persentase = 30000 ÷ 120000 × 100% = 25%.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untung Rp30,000; persentase = 30000 ÷ 120000 × 100% = 25%."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barang modal Rp200,000 dijual Rp230,000. Persentase keuntungan terhadap modal adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "85%"
+        },
+        {
+          "id": "D",
+          "text": "15%"
+        }
+      ],
+      "explanation": "Untung Rp30,000; persentase = 30000 ÷ 200000 × 100% = 15%.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untung Rp30,000; persentase = 30000 ÷ 200000 × 100% = 15%."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barang modal Rp150,000 dijual Rp180,000. Persentase keuntungan terhadap modal adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "15%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "explanation": "Untung Rp30,000; persentase = 30000 ÷ 150000 × 100% = 20%.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untung Rp30,000; persentase = 30000 ÷ 150000 × 100% = 20%."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barang modal Rp250,000 dijual Rp300,000. Persentase keuntungan terhadap modal adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "80%"
+        }
+      ],
+      "explanation": "Untung Rp50,000; persentase = 50000 ÷ 250000 × 100% = 20%.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untung Rp50,000; persentase = 50000 ÷ 250000 × 100% = 20%."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga modal Rp100,000 mengalami kerugian 10%. Harga jualnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp190,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp99,990"
+        },
+        {
+          "id": "C",
+          "text": "Rp90,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp100,000"
+        }
+      ],
+      "explanation": "Harga jual = 90% × Rp100,000 = Rp90,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Harga jual = 90% × Rp100,000 = Rp90,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga modal Rp240,000 mengalami kerugian 15%. Harga jualnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp444,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp239,985"
+        },
+        {
+          "id": "C",
+          "text": "Rp214,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp204,000"
+        }
+      ],
+      "explanation": "Harga jual = 85% × Rp240,000 = Rp204,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Harga jual = 85% × Rp240,000 = Rp204,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga modal Rp500,000 mengalami kerugian 12%. Harga jualnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp440,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp940,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp499,988"
+        },
+        {
+          "id": "D",
+          "text": "Rp450,000"
+        }
+      ],
+      "explanation": "Harga jual = 88% × Rp500,000 = Rp440,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Harga jual = 88% × Rp500,000 = Rp440,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga modal Rp75,000 mengalami kerugian 20%. Harga jualnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp135,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp60,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp74,980"
+        },
+        {
+          "id": "D",
+          "text": "Rp70,000"
+        }
+      ],
+      "explanation": "Harga jual = 80% × Rp75,000 = Rp60,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Harga jual = 80% × Rp75,000 = Rp60,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga modal Rp360,000 mengalami kerugian 25%. Harga jualnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp630,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp359,975"
+        },
+        {
+          "id": "C",
+          "text": "Rp270,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp280,000"
+        }
+      ],
+      "explanation": "Harga jual = 75% × Rp360,000 = Rp270,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Harga jual = 75% × Rp360,000 = Rp270,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga sebelum pajak Rp100,000; tarif pajak 11%. Total bayar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp99,989"
+        },
+        {
+          "id": "B",
+          "text": "Rp100,011"
+        },
+        {
+          "id": "C",
+          "text": "Rp11,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp111,000"
+        }
+      ],
+      "explanation": "Pajak = 11% × Rp100,000; total = Rp100,000 + pajak = Rp111,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pajak = 11% × Rp100,000; total = Rp100,000 + pajak = Rp111,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga sebelum pajak Rp250,000; tarif pajak 10%. Total bayar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp275,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp249,990"
+        },
+        {
+          "id": "C",
+          "text": "Rp250,010"
+        },
+        {
+          "id": "D",
+          "text": "Rp25,000"
+        }
+      ],
+      "explanation": "Pajak = 10% × Rp250,000; total = Rp250,000 + pajak = Rp275,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pajak = 10% × Rp250,000; total = Rp250,000 + pajak = Rp275,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga sebelum pajak Rp80,000; tarif pajak 5%. Total bayar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp79,995"
+        },
+        {
+          "id": "B",
+          "text": "Rp84,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp80,005"
+        },
+        {
+          "id": "D",
+          "text": "Rp4,000"
+        }
+      ],
+      "explanation": "Pajak = 5% × Rp80,000; total = Rp80,000 + pajak = Rp84,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pajak = 5% × Rp80,000; total = Rp80,000 + pajak = Rp84,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga sebelum pajak Rp450,000; tarif pajak 12%. Total bayar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp449,988"
+        },
+        {
+          "id": "B",
+          "text": "Rp450,012"
+        },
+        {
+          "id": "C",
+          "text": "Rp504,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp54,000"
+        }
+      ],
+      "explanation": "Pajak = 12% × Rp450,000; total = Rp450,000 + pajak = Rp504,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pajak = 12% × Rp450,000; total = Rp450,000 + pajak = Rp504,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Harga sebelum pajak Rp150,000; tarif pajak 8%. Total bayar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp149,992"
+        },
+        {
+          "id": "B",
+          "text": "Rp150,008"
+        },
+        {
+          "id": "C",
+          "text": "Rp12,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp162,000"
+        }
+      ],
+      "explanation": "Pajak = 8% × Rp150,000; total = Rp150,000 + pajak = Rp162,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pajak = 8% × Rp150,000; total = Rp150,000 + pajak = Rp162,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Total biaya Rp240,000 dibagi rata untuk 3 orang. Iuran per orang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp80,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp90,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp160,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp241,000"
+        }
+      ],
+      "explanation": "Iuran = Rp240,000 ÷ 3 = Rp80,000 per orang.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Iuran = Rp240,000 ÷ 3 = Rp80,000 per orang."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Total biaya Rp360,000 dibagi rata untuk 4 orang. Iuran per orang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp100,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp90,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp270,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp361,000"
+        }
+      ],
+      "explanation": "Iuran = Rp360,000 ÷ 4 = Rp90,000 per orang.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Iuran = Rp360,000 ÷ 4 = Rp90,000 per orang."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Total biaya Rp525,000 dibagi rata untuk 5 orang. Iuran per orang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp115,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp420,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp105,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp526,000"
+        }
+      ],
+      "explanation": "Iuran = Rp525,000 ÷ 5 = Rp105,000 per orang.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Iuran = Rp525,000 ÷ 5 = Rp105,000 per orang."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Total biaya Rp640,000 dibagi rata untuk 8 orang. Iuran per orang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp90,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp560,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp641,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp80,000"
+        }
+      ],
+      "explanation": "Iuran = Rp640,000 ÷ 8 = Rp80,000 per orang.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Iuran = Rp640,000 ÷ 8 = Rp80,000 per orang."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Total biaya Rp900,000 dibagi rata untuk 6 orang. Iuran per orang adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp150,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp160,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp750,000"
+        },
+        {
+          "id": "D",
+          "text": "Rp901,000"
+        }
+      ],
+      "explanation": "Iuran = Rp900,000 ÷ 6 = Rp150,000 per orang.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Iuran = Rp900,000 ÷ 6 = Rp150,000 per orang."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp210,000 naik 5%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp220,500"
+        },
+        {
+          "id": "B",
+          "text": "Rp199,500"
+        },
+        {
+          "id": "C",
+          "text": "Rp210,005"
+        },
+        {
+          "id": "D",
+          "text": "Rp10,500"
+        }
+      ],
+      "explanation": "Kenaikan = 5% × Rp210,000; nilai baru = Rp210,000 + kenaikan = Rp220,500.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 5% × Rp210,000; nilai baru = Rp210,000 + kenaikan = Rp220,500."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp220,000 naik 6%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp206,800"
+        },
+        {
+          "id": "B",
+          "text": "Rp233,200"
+        },
+        {
+          "id": "C",
+          "text": "Rp220,006"
+        },
+        {
+          "id": "D",
+          "text": "Rp13,200"
+        }
+      ],
+      "explanation": "Kenaikan = 6% × Rp220,000; nilai baru = Rp220,000 + kenaikan = Rp233,200.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 6% × Rp220,000; nilai baru = Rp220,000 + kenaikan = Rp233,200."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp230,000 naik 7%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp213,900"
+        },
+        {
+          "id": "B",
+          "text": "Rp230,007"
+        },
+        {
+          "id": "C",
+          "text": "Rp246,100"
+        },
+        {
+          "id": "D",
+          "text": "Rp16,100"
+        }
+      ],
+      "explanation": "Kenaikan = 7% × Rp230,000; nilai baru = Rp230,000 + kenaikan = Rp246,100.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 7% × Rp230,000; nilai baru = Rp230,000 + kenaikan = Rp246,100."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp240,000 naik 8%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp220,800"
+        },
+        {
+          "id": "B",
+          "text": "Rp240,008"
+        },
+        {
+          "id": "C",
+          "text": "Rp19,200"
+        },
+        {
+          "id": "D",
+          "text": "Rp259,200"
+        }
+      ],
+      "explanation": "Kenaikan = 8% × Rp240,000; nilai baru = Rp240,000 + kenaikan = Rp259,200.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 8% × Rp240,000; nilai baru = Rp240,000 + kenaikan = Rp259,200."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp250,000 naik 5%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp262,500"
+        },
+        {
+          "id": "B",
+          "text": "Rp237,500"
+        },
+        {
+          "id": "C",
+          "text": "Rp250,005"
+        },
+        {
+          "id": "D",
+          "text": "Rp12,500"
+        }
+      ],
+      "explanation": "Kenaikan = 5% × Rp250,000; nilai baru = Rp250,000 + kenaikan = Rp262,500.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 5% × Rp250,000; nilai baru = Rp250,000 + kenaikan = Rp262,500."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp260,000 naik 6%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp244,400"
+        },
+        {
+          "id": "B",
+          "text": "Rp275,600"
+        },
+        {
+          "id": "C",
+          "text": "Rp260,006"
+        },
+        {
+          "id": "D",
+          "text": "Rp15,600"
+        }
+      ],
+      "explanation": "Kenaikan = 6% × Rp260,000; nilai baru = Rp260,000 + kenaikan = Rp275,600.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 6% × Rp260,000; nilai baru = Rp260,000 + kenaikan = Rp275,600."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp270,000 naik 7%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp251,100"
+        },
+        {
+          "id": "B",
+          "text": "Rp270,007"
+        },
+        {
+          "id": "C",
+          "text": "Rp288,900"
+        },
+        {
+          "id": "D",
+          "text": "Rp18,900"
+        }
+      ],
+      "explanation": "Kenaikan = 7% × Rp270,000; nilai baru = Rp270,000 + kenaikan = Rp288,900.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 7% × Rp270,000; nilai baru = Rp270,000 + kenaikan = Rp288,900."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp280,000 naik 8%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp257,600"
+        },
+        {
+          "id": "B",
+          "text": "Rp280,008"
+        },
+        {
+          "id": "C",
+          "text": "Rp22,400"
+        },
+        {
+          "id": "D",
+          "text": "Rp302,400"
+        }
+      ],
+      "explanation": "Kenaikan = 8% × Rp280,000; nilai baru = Rp280,000 + kenaikan = Rp302,400.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 8% × Rp280,000; nilai baru = Rp280,000 + kenaikan = Rp302,400."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp290,000 naik 5%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp304,500"
+        },
+        {
+          "id": "B",
+          "text": "Rp275,500"
+        },
+        {
+          "id": "C",
+          "text": "Rp290,005"
+        },
+        {
+          "id": "D",
+          "text": "Rp14,500"
+        }
+      ],
+      "explanation": "Kenaikan = 5% × Rp290,000; nilai baru = Rp290,000 + kenaikan = Rp304,500.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 5% × Rp290,000; nilai baru = Rp290,000 + kenaikan = Rp304,500."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D027-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aritmetika sosial",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah biaya Rp300,000 naik 6%. Nilai barunya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp282,000"
+        },
+        {
+          "id": "B",
+          "text": "Rp318,000"
+        },
+        {
+          "id": "C",
+          "text": "Rp300,006"
+        },
+        {
+          "id": "D",
+          "text": "Rp18,000"
+        }
+      ],
+      "explanation": "Kenaikan = 6% × Rp300,000; nilai baru = Rp300,000 + kenaikan = Rp318,000.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kenaikan = 6% × Rp300,000; nilai baru = Rp300,000 + kenaikan = Rp318,000."
+      ],
+      "source": "curriculum/day-027/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-027/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    }
+  ]
+}

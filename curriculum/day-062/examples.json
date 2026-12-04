@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-062",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D062-EXAMPLES-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Bias",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Dua pengajuan punya data kerusakan yang setara. Penelaah menaikkan skor satu sekolah karena akrab dengan nama sekolahnya dari berita, tanpa hubungan pribadi dengan sekolah tersebut. Apa koreksi paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nilai ulang keduanya dengan indikator kerusakan dan bukti yang sama"
+        },
+        {
+          "id": "B",
+          "text": "Nyatakan otomatis ada konflik finansial"
+        },
+        {
+          "id": "C",
+          "text": "Samakan skor semua sekolah tanpa memeriksa berkas"
+        },
+        {
+          "id": "D",
+          "text": "Tetapkan sekolah terkenal sebagai prioritas jika beritanya positif"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Familiaritas menggeser bobot bukti. Pakai indikator yang relevan dan rekam alasan tiap nilai. Kunci A pada soal ini adalah Nilai ulang keduanya dengan indikator kerusakan dan bukti yang sama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan reputasi sekolah dari bukti kerusakan.",
+        "Bandingkan perlakuan atas dua berkas dengan data yang sepadan.",
+        "Familiaritas menggeser bobot bukti. Pakai indikator yang relevan dan rekam alasan tiap nilai. Kunci A pada soal ini adalah Nilai ulang keduanya dengan indikator kerusakan dan bukti yang sama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-062",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pisahkan reputasi sekolah dari bukti kerusakan.",
+        "Bandingkan perlakuan atas dua berkas dengan data yang sepadan."
+      ],
+      "quickMethod": "Tukar nama sekolah sambil menahan data tetap.",
+      "commonTrap": "Menganggap familiaritas membuktikan kepentingan pribadi.",
+      "similarQuestionId": "D062-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D062-EXAMPLES-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Jenis konflik",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Pejabat memiliki usaha pelatihan. Semula ia mengurus arsip, lalu menerima kewenangan menilai permohonan kerja sama yang diajukan usahanya. Bagaimana membaca perubahan situasinya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Risiko hilang karena usaha sudah dimiliki sebelum penugasan"
+        },
+        {
+          "id": "B",
+          "text": "Risiko potensial berubah menjadi aktual saat ia mendapat kewenangan atas permohonan usahanya"
+        },
+        {
+          "id": "C",
+          "text": "Konflik aktual baru muncul jika kerja sama disetujui"
+        },
+        {
+          "id": "D",
+          "text": "Situasinya tetap potensial sampai ada pengaduan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kepentingan finansial kini bersinggungan dengan keputusan konkret. Deklarasi aktual diperlukan tanpa menunggu hasil. Kunci B pada soal ini adalah Risiko potensial berubah menjadi aktual saat ia mendapat kewenangan atas permohonan usahanya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan kepentingan finansial yang tetap sama.",
+        "Tandai perubahan kewenangan atas berkas konkret.",
+        "Kepentingan finansial kini bersinggungan dengan keputusan konkret. Deklarasi aktual diperlukan tanpa menunggu hasil. Kunci B pada soal ini adalah Risiko potensial berubah menjadi aktual saat ia mendapat kewenangan atas permohonan usahanya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-062",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Temukan kepentingan finansial yang tetap sama.",
+        "Tandai perubahan kewenangan atas berkas konkret."
+      ],
+      "quickMethod": "Cari titik saat kepentingan bertemu tugas nyata.",
+      "commonTrap": "Menunggu bukti keuntungan masuk.",
+      "similarQuestionId": "D062-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D062-EXAMPLES-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Deklarasi",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Pejabat baru tahu saudaranya masuk daftar pemohon yang akan ia seleksi besok. Datanya sudah masuk daftar kepentingan tahunan. Apa langkahnya sekarang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beri tahu tim secara lisan dan lanjutkan penilaian"
+        },
+        {
+          "id": "B",
+          "text": "Minta saudara menyampaikan deklarasi menggantikannya"
+        },
+        {
+          "id": "C",
+          "text": "Deklarasikan konflik aktual kepada atasan dan hentikan sementara seleksi yang terkait"
+        },
+        {
+          "id": "D",
+          "text": "Tunggu pembaruan daftar tahunan sambil meneruskan seleksi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 5 ayat (1) serta Pasal 23 ayat (3) membedakan penanganan peristiwa aktual dari pencatatan periodik. Kunci C pada soal ini adalah Deklarasikan konflik aktual kepada atasan dan hentikan sementara seleksi yang terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hubungkan posisi saudara dengan kewenangan seleksi.",
+        "Kenali bahwa daftar tahunan sudah ada tetapi peristiwanya baru.",
+        "Pasal 5 ayat (1) serta Pasal 23 ayat (3) membedakan penanganan peristiwa aktual dari pencatatan periodik. Kunci C pada soal ini adalah Deklarasikan konflik aktual kepada atasan dan hentikan sementara seleksi yang terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "permenpanrb-17-2024-day-062",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Hubungkan posisi saudara dengan kewenangan seleksi.",
+        "Kenali bahwa daftar tahunan sudah ada tetapi peristiwanya baru."
+      ],
+      "quickMethod": "Tanya apakah ada berkas konkret yang sedang menjadi tugasnya.",
+      "commonTrap": "Mengira satu daftar tahunan mencakup tindak lanjut semua kasus.",
+      "similarQuestionId": "D062-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D062-EXAMPLES-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Pengendalian",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Atasan bebas konflik menetapkan pengambilalihan keputusan setelah petugas mengungkap kepemilikan usaha peserta. Petugas masih menyusun rekomendasi pemeringkatan di belakang layar. Apa yang perlu diperiksa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apakah peserta mau menandatangani pernyataan hasil adil"
+        },
+        {
+          "id": "B",
+          "text": "Apakah formulir deklarasi bisa dihapus setelah keputusan"
+        },
+        {
+          "id": "C",
+          "text": "Apakah nama penandatangan akhir terlihat jelas tanpa memeriksa rekomendasi"
+        },
+        {
+          "id": "D",
+          "text": "Apakah pengambilalihan juga menutup jalur pengaruh atas rekomendasi dan siapa yang menyusun ulang jika perlu"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pengambilalihan perlu ditelusuri sampai tahap yang membentuk keputusan. Rekomendasi yang masih dipengaruhi petugas perlu diperiksa. Kunci D pada soal ini adalah Apakah pengambilalihan juga menutup jalur pengaruh atas rekomendasi dan siapa yang menyusun ulang jika perlu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan tanda tangan dan pembentukan rekomendasi.",
+        "Cari siapa yang memilih data dan memberi nilai.",
+        "Pengambilalihan perlu ditelusuri sampai tahap yang membentuk keputusan. Rekomendasi yang masih dipengaruhi petugas perlu diperiksa. Kunci D pada soal ini adalah Apakah pengambilalihan juga menutup jalur pengaruh atas rekomendasi dan siapa yang menyusun ulang jika perlu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-062",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bedakan tanda tangan dan pembentukan rekomendasi.",
+        "Cari siapa yang memilih data dan memberi nilai."
+      ],
+      "quickMethod": "Lacak siapa yang memengaruhi keputusan dari awal.",
+      "commonTrap": "Berhenti memeriksa pada tanda tangan terakhir.",
+      "similarQuestionId": "D062-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D062-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Akuntabilitas",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Auditor internal hendak memastikan konflik pada pemilihan mitra ditangani sebelum keputusan dibuat. Paket bukti mana yang paling mendukung pemeriksaan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Formulir bertanggal, penetapan pengendalian, serta riwayat penilai dan keputusan"
+        },
+        {
+          "id": "B",
+          "text": "Surat hasil akhir dan janji integritas umum"
+        },
+        {
+          "id": "C",
+          "text": "Rekap biaya perjalanan dan daftar peserta seleksi"
+        },
+        {
+          "id": "D",
+          "text": "Foto rapat dan daftar hadir tanpa pembagian peran"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kronologi, dasar pengendalian, dan identitas pelaksana memungkinkan auditor menguji apakah tindakan benar-benar berjalan. Kunci A pada soal ini adalah Formulir bertanggal, penetapan pengendalian, serta riwayat penilai dan keputusan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan bukti pelaporan dari bukti pelaksanaan.",
+        "Susun urutan waktu sampai keputusan.",
+        "Kronologi, dasar pengendalian, dan identitas pelaksana memungkinkan auditor menguji apakah tindakan benar-benar berjalan. Kunci A pada soal ini adalah Formulir bertanggal, penetapan pengendalian, serta riwayat penilai dan keputusan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-062",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pisahkan bukti pelaporan dari bukti pelaksanaan.",
+        "Susun urutan waktu sampai keputusan."
+      ],
+      "quickMethod": "Cari bukti siapa, kapan, dan tindakan apa.",
+      "commonTrap": "Mengira banyak lampiran berarti bukti sudah relevan.",
+      "similarQuestionId": "D062-GUIDED-05"
+    }
+  ]
+}

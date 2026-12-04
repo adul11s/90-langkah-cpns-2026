@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-004",
+  "day": 4,
+  "version": 1,
+  "title": "Pecahan, desimal, dan pengantar ASN",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-002"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-pecahan",
+    "skb-asn"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 18
+  },
+  "objectives": [
+    "Konversikan pecahan dan desimal dengan target minimal 8 dari 10 soal konversi tepat.",
+    "Gunakan pecahan dan desimal dalam perbandingan serta operasi hitung.",
+    "Bedakan jenis, fungsi, tugas, dan peran Pegawai ASN berdasarkan UU 20/2023.",
+    "Petakan pengguna, tujuan, hambatan, perbaikan, dan indikator satu layanan."
+  ],
+  "sources": [
+    {
+      "id": "aritmetika-day-004",
+      "title": "Materi aritmetika latihan asli Hari 4",
+      "locator": "curriculum/day-004/lesson.md, submateri 1–3",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "uu20-2023-entri",
+      "title": "Entri Ditjen PP UU Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara",
+      "locator": "Tabel identitas: jenis, nomor, tahun, judul, LN 2023 No. 141 dan TLN No. 6897",
+      "status": "VERIFIED",
+      "url": "https://peraturan.go.id/id/uu-no-20-tahun-2023",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "id": "uu20-2023-naskah",
+      "title": "Naskah UU Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara, JDIH BPK",
+      "locator": "Pasal 1 angka 1–4 (hlm. 2), Pasal 5 (hlm. 6), Pasal 10 (hlm. 7), Pasal 11 huruf b dan Pasal 12 (hlm. 8)",
+      "status": "VERIFIED",
+      "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "id": "uu25-2009-layanan",
+      "title": "Naskah UU Nomor 25 Tahun 2009 tentang Pelayanan Publik, Ditjen PP",
+      "locator": "Pasal 20 ayat (1) serta Pasal 21 huruf b, c, d (hlm. 17) dan j (hlm. 18)",
+      "status": "VERIFIED",
+      "url": "https://www.peraturan.go.id/files/uu25-2009bt.pdf#page=17",
+      "verifiedOn": "2026-12-03"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa arti penyebut 8 dalam 3/8?",
+      "answer": "Satu utuh dibagi menjadi delapan bagian sama besar."
+    },
+    {
+      "prompt": "Mengapa 6/10 = 3/5?",
+      "answer": "Pembilang dan penyebut sama-sama dibagi 2, sehingga nilainya tetap."
+    },
+    {
+      "prompt": "Bagaimana mengubah 0,064 menjadi pecahan paling sederhana?",
+      "answer": "Tulis 64/1000 lalu bagi keduanya dengan 8, menghasilkan 8/125."
+    },
+    {
+      "prompt": "Bagaimana membedakan 0,62 dan 0,602?",
+      "answer": "Tulis 0,620 dan 0,602. Di tempat perseratusan 2 lebih besar dari 0, jadi 0,62 lebih besar."
+    },
+    {
+      "prompt": "Apa langkah sebelum menambah 1/4 dan 1/6?",
+      "answer": "Samakan penyebut, misalnya ke 12. Lalu jumlahkan 3/12 + 2/12."
+    },
+    {
+      "prompt": "Pecahan mana yang dibalik pada pembagian?",
+      "answer": "Pembagi. Setelah itu kalikan pecahan pertama dengan kebalikan pembagi."
+    },
+    {
+      "prompt": "Apa dua jenis Pegawai ASN menurut Pasal 5 UU 20/2023?",
+      "answer": "PNS dan PPPK."
+    },
+    {
+      "prompt": "Apa tiga peran menurut Pasal 12 UU 20/2023?",
+      "answer": "Perencana, pelaksana, dan pengawas."
+    },
+    {
+      "prompt": "Apa lima unsur peta layanan dalam latihan?",
+      "answer": "Pengguna, tujuan, hambatan dengan bukti, perbaikan, dan indikator hasil."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

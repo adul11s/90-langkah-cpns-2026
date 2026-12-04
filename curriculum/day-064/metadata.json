@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-064",
+  "day": 64,
+  "version": 1,
+  "title": "Administrasi keputusan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-039",
+    "day-040"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-administrasi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 16
+  },
+  "objectives": [
+    "Bedakan bahan pertimbangan, keputusan, dan instruksi pelaksanaan",
+    "Telusuri dasar dan batas kewenangan pejabat terkait objek, wilayah, dan tanggal kasus.",
+    "Klasifikasikan minimal empat dari lima bagian kasus fiktif dengan alasan berbasis teks dan sebutkan satu bukti yang diperlukan untuk menutup celah."
+  ],
+  "sources": [
+    {
+      "id": "uu-30-2014-day-064",
+      "title": "UU Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan (naskah pengundangan)",
+      "locator": "Pasal 1 angka 5–8, 17, 22–24; Pasal 8–15; Pasal 52 ayat (1)–(2)",
+      "status": "VERIFIED",
+      "url": "https://www.peraturan.go.id/files/uu30-2014bt.pdf#page=27",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "seleksi-cpns-day-064",
+      "title": "Aturan seleksi dan kisi-kisi formasi target",
+      "locator": "Jadwal, scoring, dan kisi-kisi resmi belum diperiksa dalam paket latihan ini.",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa yang membedakan opsi dalam telaahan dari hasil penetapan?",
+      "answer": "Opsi diajukan untuk dinilai. Hasil penetapan menunjukkan pilihan yang ditetapkan dalam naskah final."
+    },
+    {
+      "prompt": "Apa cek paling cepat atas sebuah instruksi pelaksanaan?",
+      "answer": "Cocokkan tugas, pelaksana, objek, tempat, dan periode dengan penetapan yang dijalankan."
+    },
+    {
+      "prompt": "Apa tiga batas wewenang pada Pasal 15 ayat (1)?",
+      "answer": "Waktu, wilayah, dan bidang atau materi."
+    },
+    {
+      "prompt": "Apa bedanya tanggung jawab pada delegasi dan mandat?",
+      "answer": "Pada delegasi tanggung jawab beralih kepada penerima. Pada mandat tanggung jawab tetap pada pemberi."
+    },
+    {
+      "prompt": "Apa tiga unsur yang diperiksa di Pasal 52 ayat (1)?",
+      "answer": "Pejabat berwenang, kesesuaian prosedur, dan kesesuaian substansi dengan objek keputusan."
+    },
+    {
+      "prompt": "Apa perbedaan dasar kewenangan dan dasar penetapan dalam telaah?",
+      "answer": "Dasar kewenangan menjawab siapa boleh bertindak. Dasar penetapan menjawab ketentuan yang mendasari pilihan untuk objek kasus."
+    },
+    {
+      "prompt": "Bagaimana menilai klaim yang periodenya lebih panjang dari log pendukung?",
+      "answer": "Batasi kesimpulan pada periode yang tercatat dan minta data untuk periode klaim."
+    },
+    {
+      "prompt": "Apa isi alasan yang mendapat poin pada anotasi tertulis Hari 64?",
+      "answer": "Label fungsi yang tepat dan petunjuk dalam potongan yang membuktikan fungsi tersebut, misalnya lokasi yang dikunci dalam penetapan."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

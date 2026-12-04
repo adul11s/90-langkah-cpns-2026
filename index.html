@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CPNS Learning Center</title>
+    <link rel="stylesheet" href="/assets/css/app.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+    <div id="welcome-screen" class="welcome-overlay" hidden>
+      <div class="welcome-card">
+        <div class="brand-logo" aria-hidden="true">C</div>
+        <h2>Selamat Datang di CPNS Learning Center</h2>
+        <p>Masukkan nama Anda untuk memulai sesi belajar lokal.</p>
+        <form id="welcome-form" class="welcome-form">
+          <label for="user-name-input" style="font-size:0.85rem;font-weight:600;">Nama Anda</label>
+          <input id="user-name-input" type="text" placeholder="Contoh: Chairunnisa" required autocomplete="name" />
+          <button type="submit">Mulai Belajar →</button>
+        </form>
+      </div>
+    </div>
+    <div class="app-shell">
+      <aside class="site-header sidebar">
+        <div class="site-bar">
+          <a class="brand" href="#dashboard">
+            <span class="brand-logo" aria-hidden="true">C</span>
+            <span class="brand-text">
+              <strong>CPNS Learning</strong>
+              <small>Offline Local Center</small>
+            </span>
+          </a>
+          <nav aria-label="Navigasi utama">
+            <a href="#dashboard" aria-current="page">📊 Dashboard</a>
+            <a href="#perpustakaan">📚 Perpustakaan</a>
+            <a href="#tryout">⏱️ Tryout</a>
+            <a href="#review">📝 Review</a>
+            <a href="#absensi">📅 Absensi</a>
+            <a href="#analisis">📈 Analisis</a>
+            <a href="#laporan">💾 Laporan &amp; backup</a>
+            <a href="#pengaturan">⚙️ Rencana &amp; sumber</a>
+          </nav>
+        </div>
+        <div class="sidebar-footer">
+          <strong>Kemendikdasmen</strong>
+          <small>Penelaah Teknis Kebijakan</small>
+          <span class="badge-unverified">⚠ Jadwal &amp; Skor: UNVERIFIED</span>
+        </div>
+      </aside>
+      <div class="main-area">
+        <div class="topbar">
+          <div class="topbar-left">
+            <h1 id="page-title" tabindex="-1">Dashboard</h1>
+            <p id="loading" role="status"></p>
+          </div>
+          <div class="topbar-actions">
+            <button type="button" class="user-pill" id="user-pill" title="Ubah nama"></button>
+            <button type="button" class="icon-btn" id="theme-toggle">🌙 Mode Gelap</button>
+          </div>
+        </div>
+        <main id="main" tabindex="-1">
+          <div id="view"></div>
+          <noscript><p>Aktifkan JavaScript untuk membuka dashboard dan materi lokal.</p></noscript>
+        </main>
+      </div>
+    </div>
+    <script>
+      (() => {
+        const btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        btn.addEventListener("click", () => {
+          const root = document.documentElement;
+          const dark = root.getAttribute("data-theme") === "dark";
+          root.setAttribute("data-theme", dark ? "light" : "dark");
+          btn.textContent = dark ? "🌙 Mode Gelap" : "☀️ Mode Terang";
+        });
+
+        const KEY = "cpns_user_name";
+        const screen = document.getElementById("welcome-screen");
+        const form = document.getElementById("welcome-form");
+        const input = document.getElementById("user-name-input");
+        const pill = document.getElementById("user-pill");
+
+        function syncName() {
+          const name = (localStorage.getItem(KEY) || "").trim();
+          if (!name) {
+            screen.hidden = false;
+            pill.hidden = true;
+            input.focus();
+          } else {
+            screen.hidden = true;
+            pill.hidden = false;
+            pill.textContent = `👤 ${name}`;
+          }
+        }
+
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const val = input.value.trim();
+          if (!val) return;
+          localStorage.setItem(KEY, val);
+          syncName();
+          if (!location.hash || location.hash === "#") location.hash = "#dashboard";
+        });
+
+        pill.addEventListener("click", () => {
+          input.value = localStorage.getItem(KEY) || "";
+          screen.hidden = false;
+          input.focus();
+        });
+
+        syncName();
+      })();
+    </script>
+    <script type="module">
+      import { renderDashboard } from "/app/dashboard/index.js";
+      import { renderLibrary } from "/app/library/index.js";
+      import { renderDayOne } from "/app/lessons/day-001.js";
+
+      const pages = new Map([
+        ["pengaturan", ["Rencana belajar dan sumber", async c => (await import("/app/settings/index.js")).mount(c)]],
+        ["dashboard", ["Dashboard", renderDashboard]],
+        ["perpustakaan", ["Perpustakaan Materi", renderLibrary]],
+        ["tryout", ["Tryout", async c => (await import("/app/tryout/index.js")).mount(c)]],
+        ["review", ["Review dan remedial", async c => (await import("/app/reviews/index.js")).mount(c)]],
+        ["absensi", ["Absensi", async c => (await import("/app/attendance/index.js")).mount(c)]],
+        ["analisis", ["Analisis belajar", async c => (await import("/app/analytics/index.js")).mount(c)]],
+        ["laporan", ["Laporan dan backup", async c => (await import("/app/reports/index.js")).mount(c)]],
+      ]);
+      const main = document.getElementById("main");
+      const title = document.getElementById("page-title");
+      const view = document.getElementById("view");
+      const loading = document.getElementById("loading");
+      let currentPage = "";
+      let pendingView;
+      let cleanup;
+
+      async function navigate(focus = false) {
+        const fragment = location.hash.slice(1);
+        if (fragment === "main" && currentPage) {
+          main.focus();
+          return;
+        }
+        const lesson = /^hari-([1-9][0-9]?)(?:\/([\w-]+))?$/.exec(fragment);
+        const practice = /^latih-([1-9][0-9]?)-(guided|independent|diagnostic)$/.exec(fragment);
+        const page = lesson ? "hari-" + lesson[1] : practice || pages.has(fragment) ? fragment : "dashboard";
+        if (page !== currentPage) {
+          if (typeof cleanup === "function") cleanup();
+          cleanup = undefined;
+          currentPage = page;
+          const [heading, render] = lesson ? ["Hari " + lesson[1], c => renderDayOne(c, Number(lesson[1]))]
+            : practice ? ["Latihan Hari " + practice[1], async c => (await import("/app/practice/index.js")).mount(c, Number(practice[1]), practice[2])]
+            : pages.get(page);
+          title.textContent = heading;
+          document.title = `${heading} · CPNS Learning Center`;
+          for (const item of document.querySelectorAll(".site-bar nav a")) {
+            if (item.hash === `#${page}`) item.setAttribute("aria-current", "page");
+            else item.removeAttribute("aria-current");
+          }
+          view.replaceChildren();
+          loading.textContent = "Memuat…";
+          const content = document.createElement("div");
+          pendingView = content;
+          view.replaceChildren(content);
+          try {
+            const release = await render(content);
+            if (pendingView === content) cleanup = release;
+            else if (typeof release === "function") release();
+          } catch {
+            content.textContent = "Konten tidak dapat dimuat.";
+          }
+          if (pendingView !== content) return;
+          view.replaceChildren(content);
+          loading.textContent = "";
+        }
+        if (location.hash.slice(1) !== fragment) return;
+        if (lesson?.[2]) {
+          const target = document.getElementById(lesson[2]);
+          if (target) {
+            const disclosure = target.closest("details") || target.querySelector("details");
+            if (disclosure) disclosure.open = true;
+            (target.querySelector("h2") || target).focus();
+            return;
+          }
+        }
+        if (focus) title.focus();
+      }
+
+      window.addEventListener("hashchange", () => navigate(true));
+      navigate();
+    </script>
+  </body>
+</html>

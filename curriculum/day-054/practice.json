@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-054",
+  "day": 54,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "B",
+          "text": "Salah konsep urutan operasi"
+        },
+        {
+          "id": "C",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "D",
+          "text": "Tidak tahu angka"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "C",
+          "text": "Latihan kecepatan dengan timer"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ikut tryout"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus riwayat"
+        },
+        {
+          "id": "B",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "C",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "D",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        },
+        {
+          "id": "B",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "C",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "D",
+          "text": "Fokus di hitung saja"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 5: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "B",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        },
+        {
+          "id": "C",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "D",
+          "text": "Menambah hafalan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "B",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "C",
+          "text": "Salah konsep urutan operasi"
+        },
+        {
+          "id": "D",
+          "text": "Tidak tahu angka"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 7: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak ikut tryout"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "D",
+          "text": "Latihan kecepatan dengan timer"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        },
+        {
+          "id": "B",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "C",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus riwayat"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 9: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "B",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        },
+        {
+          "id": "C",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "D",
+          "text": "Fokus di hitung saja"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "B",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "C",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        },
+        {
+          "id": "D",
+          "text": "Menambah hafalan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak tahu angka"
+        },
+        {
+          "id": "B",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "C",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "D",
+          "text": "Salah konsep urutan operasi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci D pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci D pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Latihan kecepatan dengan timer"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ikut tryout"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci A pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci A pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "B",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        },
+        {
+          "id": "C",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus riwayat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci B pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci B pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "B",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "C",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        },
+        {
+          "id": "D",
+          "text": "Fokus di hitung saja"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci C pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci C pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah hafalan"
+        },
+        {
+          "id": "B",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "C",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "D",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci D pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci D pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salah konsep urutan operasi"
+        },
+        {
+          "id": "B",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "C",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "D",
+          "text": "Tidak tahu angka"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci A pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci A pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-06."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 7: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "B",
+          "text": "Latihan kecepatan dengan timer"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ikut tryout"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci B pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci B pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-07."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 8: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "B",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "C",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus riwayat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci C pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci C pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-08."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 9: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fokus di hitung saja"
+        },
+        {
+          "id": "B",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "C",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "D",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci D pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci D pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-09."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        },
+        {
+          "id": "B",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "C",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "D",
+          "text": "Menambah hafalan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci A pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci A pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-10."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "B",
+          "text": "Salah konsep urutan operasi"
+        },
+        {
+          "id": "C",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "D",
+          "text": "Tidak tahu angka"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-01.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-01."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "C",
+          "text": "Latihan kecepatan dengan timer"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ikut tryout"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-02.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-02."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus riwayat"
+        },
+        {
+          "id": "B",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "C",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "D",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-03.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-03."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        },
+        {
+          "id": "B",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "C",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "D",
+          "text": "Fokus di hitung saja"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-04.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-04."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 5: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "B",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        },
+        {
+          "id": "C",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "D",
+          "text": "Menambah hafalan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-05.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-05."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 6: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "B",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "C",
+          "text": "Salah konsep urutan operasi"
+        },
+        {
+          "id": "D",
+          "text": "Tidak tahu angka"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-06."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak ikut tryout"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "D",
+          "text": "Latihan kecepatan dengan timer"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-07."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        },
+        {
+          "id": "B",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "C",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus riwayat"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-08."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "B",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        },
+        {
+          "id": "C",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "D",
+          "text": "Fokus di hitung saja"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-09."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "B",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "C",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        },
+        {
+          "id": "D",
+          "text": "Menambah hafalan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-10."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D054-GD-01"
+    }
+  ]
+}

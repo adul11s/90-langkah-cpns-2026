@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-027",
+  "day": 27,
+  "version": 2,
+  "title": "Aritmetika sosial",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-005",
+    "day-015"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-aritmetika-sosial"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Hitung diskon dan perubahan persentase berurutan"
+  ],
+  "sources": [
+    {
+      "id": "local-day-027",
+      "title": "Materi latihan asli Hari 27",
+      "locator": "curriculum/day-027/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "D — prinsip inti",
+      "answer": "Diskon berurutan dikalikan sebagai faktor sisa; untung dan rugi dibandingkan dengan harga beli; persen perubahan memakai nilai awal."
+    },
+    {
+      "prompt": "D — langkah pertama",
+      "answer": "Tentukan harga awal, penyebut, dan faktor perubahan sebelum menghitung harga akhir."
+    },
+    {
+      "prompt": "D — jebakan umum",
+      "answer": "Periksa aturan, satuan, arah, atau dampak yang relevan."
+    },
+    {
+      "prompt": "D — cara cek",
+      "answer": "Uji hasil dengan metode kedua atau checklist."
+    },
+    {
+      "prompt": "n — contoh",
+      "answer": "Bandingkan dua penawaran dengan harga dasar berbeda."
+    },
+    {
+      "prompt": "n — remedial",
+      "answer": "Klasifikasikan kesalahan dan ulangi soal baru."
+    },
+    {
+      "prompt": "Apa bukti jawaban?",
+      "answer": "Jawaban beserta langkah dan alasan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa target evaluasi?",
+      "answer": "8 dari 10 tepat dengan penyebut persentase jelas."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

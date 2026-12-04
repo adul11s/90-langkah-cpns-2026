@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-061",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-EXAMPLES-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Jejak perubahan",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Sebelum nota dikirim, Sari menemukan total penerima berasal dari dua versi daftar. Apa tindakan yang paling bisa dipertanggungjawabkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cocokkan daftar dengan register, catat versi yang dipakai, dan ajukan nota yang dikoreksi."
+        },
+        {
+          "id": "B",
+          "text": "Pakai angka yang sama dengan nota bulan lalu."
+        },
+        {
+          "id": "C",
+          "text": "Ambil daftar terbaru tanpa mencocokkan isinya."
+        },
+        {
+          "id": "D",
+          "text": "Ambil rata-rata kedua total dan beri label perkiraan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Register memberi dasar pemilihan angka. Catatan versi membantu pemeriksa mengulang penelusuran sebelum nota disetujui. Kunci A pada soal ini adalah Cocokkan daftar dengan register, catat versi yang dipakai, dan ajukan nota yang dikoreksi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan isu tenggat dari isu keabsahan angka.",
+        "Buka register untuk melihat daftar yang mendasari total.",
+        "Register memberi dasar pemilihan angka. Catatan versi membantu pemeriksa mengulang penelusuran sebelum nota disetujui. Kunci A pada soal ini adalah Cocokkan daftar dengan register, catat versi yang dipakai, dan ajukan nota yang dikoreksi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa yang diperlukan orang lain untuk memeriksa ulang angka?",
+        "Tanggal berkas saja belum menunjukkan daftar mana yang sah."
+      ],
+      "quickMethod": "Cari sumber, rekonsiliasi, lalu jejak revisi.",
+      "commonTrap": "Menganggap berkas paling baru pasti paling benar.",
+      "similarQuestionId": "D061-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-EXAMPLES-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Akses layanan",
+      "competencyId": "skb-etika",
+      "difficulty": 2,
+      "question": "Pemohon berkali-kali gagal mengisi kolom alamat karena contoh di layar tidak jelas. Loket tetap wajib memeriksa alamat. Respons mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terima formulir kosong agar antrean lebih cepat."
+        },
+        {
+          "id": "B",
+          "text": "Jelaskan format dengan contoh, minta pemohon memperbaiki kolom, lalu lanjutkan pemeriksaan yang sama."
+        },
+        {
+          "id": "C",
+          "text": "Minta pemohon mencari contoh sendiri dan kembali besok."
+        },
+        {
+          "id": "D",
+          "text": "Isi alamat dengan menyalin salah satu formulir yang pernah diterima."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menjelaskan format mengatasi hambatan nyata tanpa menghilangkan pemeriksaan alamat. Mengisi dengan data orang lain justru membuat data pemohon keliru. Kunci B pada soal ini adalah Jelaskan format dengan contoh, minta pemohon memperbaiki kolom, lalu lanjutkan pemeriksaan yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kenali hambatan pada format isian.",
+        "Pertahankan syarat alamat sebagai batas bantuan.",
+        "Menjelaskan format mengatasi hambatan nyata tanpa menghilangkan pemeriksaan alamat. Mengisi dengan data orang lain justru membuat data pemohon keliru. Kunci B pada soal ini adalah Jelaskan format dengan contoh, minta pemohon memperbaiki kolom, lalu lanjutkan pemeriksaan yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pisahkan tujuan pemeriksaan dari cara menjelaskan syaratnya.",
+        "Cari opsi yang langsung mengatasi hambatan."
+      ],
+      "quickMethod": "Tanyakan kebutuhan pengguna dan syarat yang tetap berlaku.",
+      "commonTrap": "Menyamakan pelayanan cepat dengan melewati pemeriksaan.",
+      "similarQuestionId": "D061-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-EXAMPLES-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Kemampuan saat terjadi perubahan",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Format lembar pembayaran berubah. Rika menguji konversi sebelum berlaku, lalu mendampingi staf sampai mereka bisa mendeteksi baris yang gagal sendiri. Apa alasan terkuat untuk menyebut bagian pendampingan sebagai Kompeten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tim sudah menyusun strategi sebelum pergantian format."
+        },
+        {
+          "id": "B",
+          "text": "Rika menjaga hubungan baik dengan memberi sambutan ramah."
+        },
+        {
+          "id": "C",
+          "text": "Staf memperoleh kemampuan memeriksa kegagalan konversi secara mandiri."
+        },
+        {
+          "id": "D",
+          "text": "Penyelenggara rapat membagikan undangan kepada banyak unit."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kemampuan yang dapat diperagakan setelah pendampingan mendukung Kompeten. Antisipasi terhadap format yang berubah mendukung Adaptif. Kunci C pada soal ini adalah Staf memperoleh kemampuan memeriksa kegagalan konversi secara mandiri.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Garisbawahi bagian pendampingan sebagai fokus pertanyaan.",
+        "Cari kemampuan yang muncul pada orang yang didampingi.",
+        "Kemampuan yang dapat diperagakan setelah pendampingan mendukung Kompeten. Antisipasi terhadap format yang berubah mendukung Adaptif. Kunci C pada soal ini adalah Staf memperoleh kemampuan memeriksa kegagalan konversi secara mandiri.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Perhatikan siapa yang mampu mengerjakan apa sesudah dibantu.",
+        "Uji apakah alasan membahas orang atau perubahan sistem."
+      ],
+      "quickMethod": "Untuk Kompeten, cari kemampuan yang bisa ditunjukkan kembali.",
+      "commonTrap": "Memilih Adaptif karena skenario menyebut perubahan format.",
+      "similarQuestionId": "D061-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-EXAMPLES-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Dua bukti dari satu rapat",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Ketua rapat menghentikan ejekan terhadap staf daerah. Setelah itu unit daerah dan pusat menyepakati satu panduan dari dua jenis data yang mereka miliki. Apa pasangan tindakan dan nilai yang paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghentikan ejekan menunjukkan Akuntabel dan menyatukan data menunjukkan Loyal."
+        },
+        {
+          "id": "B",
+          "text": "Kedua tindakan menunjukkan Adaptif karena rapat menghasilkan panduan."
+        },
+        {
+          "id": "C",
+          "text": "Kedua tindakan menunjukkan Kompeten karena ketua menguasai materi."
+        },
+        {
+          "id": "D",
+          "text": "Menghentikan ejekan menunjukkan Harmonis dan menyatukan kontribusi ke satu panduan menunjukkan Kolaboratif."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tindakan pertama memulihkan penghargaan terhadap staf. Tindakan kedua menggabungkan sumber daya unit untuk keluaran yang sama. Kunci D pada soal ini adalah Menghentikan ejekan menunjukkan Harmonis dan menyatukan kontribusi ke satu panduan menunjukkan Kolaboratif.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari siapa yang dirugikan oleh ejekan.",
+        "Kenali kontribusi yang diberikan unit masing-masing.",
+        "Tindakan pertama memulihkan penghargaan terhadap staf. Tindakan kedua menggabungkan sumber daya unit untuk keluaran yang sama. Kunci D pada soal ini adalah Menghentikan ejekan menunjukkan Harmonis dan menyatukan kontribusi ke satu panduan menunjukkan Kolaboratif.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pisahkan dua tindakan dalam cerita.",
+        "Periksa apakah ada keluaran bersama setelah kontribusi diberikan."
+      ],
+      "quickMethod": "Hormati orang untuk Harmonis, padukan kontribusi untuk Kolaboratif.",
+      "commonTrap": "Menilai seluruh rapat dengan satu label.",
+      "similarQuestionId": "D061-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D061-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Etika ASN",
+      "topic": "Rahasia jabatan",
+      "competencyId": "skb-etika",
+      "difficulty": 3,
+      "question": "Atasan meminta pegawai mengirim lampiran yang ditetapkan sebagai rahasia jabatan ke pengurus acara yang tidak berwenang. Pengurus hanya perlu memastikan waktu rapat. Apa respons terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tahan lampiran, berikan jadwal yang telah diizinkan untuk dibagikan, dan arahkan permintaan isi ke pejabat berwenang."
+        },
+        {
+          "id": "B",
+          "text": "Kirim tangkapan layar lampiran sebagai pengganti berkas."
+        },
+        {
+          "id": "C",
+          "text": "Kirim lampiran dengan pesan agar penerima menghapusnya setelah membaca."
+        },
+        {
+          "id": "D",
+          "text": "Tutup seluruh komunikasi, termasuk informasi jadwal yang sudah diizinkan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Loyal tampak dalam menjaga rahasia jabatan. Kebutuhan jadwal dapat dipenuhi dengan informasi yang memang boleh dibagikan. Kunci A pada soal ini adalah Tahan lampiran, berikan jadwal yang telah diizinkan untuk dibagikan, dan arahkan permintaan isi ke pejabat berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kenali status lampiran dan kewenangan penerima.",
+        "Pisahkan data yang diperlukan pengurus dari isi lampiran.",
+        "Loyal tampak dalam menjaga rahasia jabatan. Kebutuhan jadwal dapat dipenuhi dengan informasi yang memang boleh dibagikan. Kunci A pada soal ini adalah Tahan lampiran, berikan jadwal yang telah diizinkan untuk dibagikan, dan arahkan permintaan isi ke pejabat berwenang.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-20-2023-day-061",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa yang sesungguhnya dibutuhkan pengurus?",
+        "Siapa yang berwenang mengizinkan isi lampiran?"
+      ],
+      "quickMethod": "Periksa status, penerima, dan informasi minimum yang dibutuhkan.",
+      "commonTrap": "Mengira pesan hapus atau format tangkapan layar memberi izin pengungkapan.",
+      "similarQuestionId": "D061-GUIDED-05"
+    }
+  ]
+}

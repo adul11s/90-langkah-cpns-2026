@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-061",
+  "day": 61,
+  "version": 1,
+  "title": "ASN dan BerAKHLAK",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-004",
+    "day-039"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-asn",
+    "skb-etika"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 16
+  },
+  "objectives": [
+    "Hubungkan nilai kerja ASN dengan perilaku yang bisa diamati"
+  ],
+  "sources": [
+    {
+      "id": "uu-20-2023-day-061",
+      "title": "Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara, naskah resmi JDIH BPK",
+      "locator": "Pasal 1 angka 1–4, Pasal 3 ayat (2), Pasal 4 ayat (1) dan (2) huruf a–g, Pasal 5, Pasal 9–12, dan Pasal 39",
+      "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf",
+      "status": "VERIFIED",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "uu-20-2023-ditjen-pp-day-061",
+      "title": "Entri UU No. 20 Tahun 2023, Ditjen Peraturan Perundang-undangan",
+      "locator": "Identitas peraturan dan tanggal pengundangan 31 Oktober 2023",
+      "url": "https://peraturan.go.id/id/uu-no-20-tahun-2023",
+      "status": "VERIFIED",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "ppid-panrb-berakhlak-day-061",
+      "title": "Core Value BERAKHLAK, PPID Kementerian PANRB",
+      "locator": "Judul halaman Core Value BERAKHLAK dan tautan Panduan Perilaku Core Values ASN BerAKHLAK",
+      "url": "https://ppid.menpan.go.id/profil/nilai-nilai-kemenpanrb/",
+      "status": "VERIFIED",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa beda PNS dan PPPK dari dasar pengangkatan, dan siapa yang menerapkan nilai dasar?",
+      "answer": "PNS diangkat tetap dan PPPK diangkat berdasarkan perjanjian kerja berjangka. Keduanya Pegawai ASN dan menerapkan nilai dasar."
+    },
+    {
+      "prompt": "Pemohon bingung mengisi kolom. Bagaimana membantunya sambil menjaga syarat layanan?",
+      "answer": "Cari kolom yang membingungkan, jelaskan dengan contoh, lalu terapkan pemeriksaan yang sama. Perilaku ini mendukung Berorientasi Pelayanan."
+    },
+    {
+      "prompt": "Versi angka berubah. Bukti apa yang diperlukan agar koreksinya Akuntabel?",
+      "answer": "Tunjukkan data dasar, angka yang berubah, alasan koreksi, dan versi yang digunakan. Sampaikan perubahan kepada pihak yang memakai angka lama."
+    },
+    {
+      "prompt": "Apa bukti bahwa pendampingan membangun Kompeten?",
+      "answer": "Rekan mampu memakai keterampilan yang diajarkan pada berkas baru dan menjelaskan dasar tindakannya."
+    },
+    {
+      "prompt": "Bagaimana memperbaiki suasana diskusi ketika seseorang direndahkan?",
+      "answer": "Hentikan komentar yang menyerang orangnya, pulihkan giliran bicara, dan nilai substansi dengan kriteria yang sama. Ini perilaku Harmonis."
+    },
+    {
+      "prompt": "Informasi rahasia jabatan diminta orang tanpa akses. Apa perilaku Loyal yang bisa dilihat?",
+      "answer": "Tahan bagian rahasia, arahkan permintaan ke pihak berwenang, dan berikan informasi yang diizinkan sesuai kebutuhan."
+    },
+    {
+      "prompt": "Apa bukti Adaptif sebelum sistem berganti?",
+      "answer": "Uji penyesuaian pada proses kerja yang bakal terdampak. Catat kegagalan saat uji dan gunakan hasilnya untuk memperbaiki proses."
+    },
+    {
+      "prompt": "Apa yang perlu terlihat selain kehadiran dua unit agar kerja disebut Kolaboratif?",
+      "answer": "Masing-masing unit memberi kontribusi yang jelas dan kontribusi itu dipadukan untuk satu hasil bersama."
+    },
+    {
+      "prompt": "Ayat mana yang memuat daftar nilai dan mana yang menjabarkan perilaku?",
+      "answer": "UU No. 20 Tahun 2023 Pasal 3 ayat (2) memuat daftar nilai. Pasal 4 ayat (2) menjabarkan kode etik dan kode perilaku."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

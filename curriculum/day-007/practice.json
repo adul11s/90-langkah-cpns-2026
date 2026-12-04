@@ -1,0 +1,1762 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-007",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Pada kartu rujukan Bab XV, di pasal mana status Bahasa Indonesia sebagai bahasa negara perlu dicek?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 35"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 36"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36A"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36B"
+        }
+      ],
+      "explanation": "Pasal 36 menetapkan Bahasa Indonesia sebagai bahasa negara.",
+      "solutionSteps": [
+        "Cari ketentuan tentang bahasa dalam urutan Bab XV.",
+        "Pasal 36 menetapkan Bahasa Indonesia sebagai bahasa negara."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-dpr-day-007",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Bedakan bahasa dari bendera, lambang, dan lagu."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Dari 120 peserta, 15% memilih sesi pagi dan 54 memilih sesi siang. Sisanya memilih sesi sore. Berapa peserta sesi sore?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "text": "66"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "explanation": "Kurangkan 18 dan 54 dari 120. Hasilnya 48 peserta.",
+      "solutionSteps": [
+        "Hitung 15% dari 120, yaitu 18.",
+        "Kurangkan 18 dan 54 dari 120. Hasilnya 48 peserta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A",
+      "hints": [
+        "Hitung 10% dan 5% dari jumlah peserta seluruhnya."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Relasi dan simpulan teks",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "question": "Glosarium membantu pembaca menemukan arti istilah. Fitur mana yang berelasi dengan singkatan seperti glosarium dengan istilah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar tempat"
+        },
+        {
+          "id": "B",
+          "text": "Daftar singkatan yang memuat kepanjangannya"
+        },
+        {
+          "id": "C",
+          "text": "Nomor halaman"
+        },
+        {
+          "id": "D",
+          "text": "Daftar revisi"
+        }
+      ],
+      "explanation": "Daftar singkatan beserta kepanjangannya membantu pembaca menafsirkan singkatan.",
+      "solutionSteps": [
+        "Tentukan fungsi bagian pertama sebagai rujukan penjelas.",
+        "Daftar singkatan beserta kepanjangannya membantu pembaca menafsirkan singkatan."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Cari rujukan yang menjelaskan objek kedua."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Pemohon menanyakan pelacakan kiriman. Anda bisa membuka status resmi setelah memeriksa kode pelacakan. Apa respons terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta kode, periksa status, lalu jelaskan hasil dan jalur tindak lanjut"
+        },
+        {
+          "id": "B",
+          "text": "Berikan tautan pelacakan resmi dan petunjuk memasukkan kode"
+        },
+        {
+          "id": "C",
+          "text": "Sebutkan jam kerja saja"
+        },
+        {
+          "id": "D",
+          "text": "Sarankan mencoba kembali besok tanpa memeriksa apa pun"
+        },
+        {
+          "id": "E",
+          "text": "Tunjukkan letak kode pada bukti kirim, lalu arahkan ke halaman pelacakan"
+        }
+      ],
+      "explanation": "A menggunakan kode untuk mengecek status dan memberi langkah lanjutan sehingga paling tuntas.",
+      "solutionSteps": [
+        "Identifikasi alat yang tersedia dan kebutuhan pemohon.",
+        "A menggunakan kode untuk mengecek status dan memberi langkah lanjutan sehingga paling tuntas."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Menjawab kebutuhan saat ini melalui sumber resmi.",
+        "B": "Memberi cara mandiri yang jelas, tetapi status belum diketahui.",
+        "C": "Jam kerja mungkin relevan, tetapi masalah pelacakan belum ditangani.",
+        "D": "Menunda bantuan yang dapat diberikan saat itu.",
+        "E": "Membantu menemukan kode, tetapi petunjuk cek dan tindak lanjut kurang lengkap."
+      },
+      "hints": [
+        "Cari respons yang memanfaatkan akses resmi Anda."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pengantar kebijakan",
+      "topic": "Bukti dan evaluasi layanan",
+      "competencyId": "skb-analisis-dasar",
+      "difficulty": 2,
+      "question": "Sebuah uji coba pesan pengingat bertepatan dengan turunnya berkas terlambat. Data apa paling membantu sebelum memperluas kebijakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warna templat pesan"
+        },
+        {
+          "id": "B",
+          "text": "Judul rapat peluncuran"
+        },
+        {
+          "id": "C",
+          "text": "Data ketepatan waktu kelompok serupa tanpa pengingat pada periode yang sama"
+        },
+        {
+          "id": "D",
+          "text": "Daftar nama penyusun pesan"
+        }
+      ],
+      "explanation": "C membantu menguji apakah penurunan juga terjadi tanpa pesan pengingat.",
+      "solutionSteps": [
+        "Cari pembanding yang mengalami periode sama tanpa perlakuan.",
+        "C membantu menguji apakah penurunan juga terjadi tanpa pesan pengingat."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Pikirkan data yang membantu memisahkan dampak pesan dari perubahan umum."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Untuk satu paket perlu 2 label dan 3 klip. Panitia menyiapkan 7 paket. Berapa total label dan klip yang digunakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "explanation": "Tujuh paket memerlukan 7 × 5 = 35 benda.",
+      "solutionSteps": [
+        "Satu paket memerlukan 2 + 3 = 5 benda.",
+        "Tujuh paket memerlukan 7 × 5 = 35 benda."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Hitung isi satu paket sebelum mengalikan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pecahan dan desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Dari gulungan 2,5 meter, dipotong 3/4 meter dan 0,6 meter. Berapa panjang sisanya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,85 m"
+        },
+        {
+          "id": "B",
+          "text": "1,15 m"
+        },
+        {
+          "id": "C",
+          "text": "1,25 m"
+        },
+        {
+          "id": "D",
+          "text": "1,75 m"
+        }
+      ],
+      "explanation": "Kurangi kedua potongan dari 2,50 meter. Hasilnya 1,15 meter.",
+      "solutionSteps": [
+        "Ubah 3/4 menjadi 0,75 meter.",
+        "Kurangi kedua potongan dari 2,50 meter. Hasilnya 1,15 meter."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Samakan bentuk pecahan dan cek jumlah kedua potongan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Penerapan nilai Pancasila",
+      "competencyId": "twk-pancasila",
+      "difficulty": 1,
+      "question": "Dua kelompok warga berbeda kebiasaan hari libur hendak berbagi ruang kegiatan. Tindakan mana paling langsung menjaga persatuan di tengah perbedaan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus semua jadwal kelompok kecil"
+        },
+        {
+          "id": "B",
+          "text": "Mewajibkan kedua kelompok memilih kebiasaan yang sama"
+        },
+        {
+          "id": "C",
+          "text": "Menyusun jadwal bergilir bersama agar keduanya tetap dapat memakai ruang"
+        },
+        {
+          "id": "D",
+          "text": "Menetapkan pemakaian berdasarkan siapa yang paling dahulu menempati ruangan"
+        }
+      ],
+      "explanation": "Jadwal bergilir yang disusun bersama memenuhi kedua kebutuhan itu.",
+      "solutionSteps": [
+        "Cari solusi yang mempertahankan kerja sama sekaligus menghargai perbedaan.",
+        "Jadwal bergilir yang disusun bersama memenuhi kedua kebutuhan itu."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Periksa opsi yang memberi ruang bagi kedua kelompok."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Profesionalisme",
+      "topic": "Integritas dan akurasi",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "question": "Angka hadir pada bahan rapat berbeda dari daftar hadir yang baru Anda terima. Masih ada waktu 15 menit sebelum pengiriman. Apa tindakan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pakai angka bahan rapat karena desain sudah rapi"
+        },
+        {
+          "id": "B",
+          "text": "Tandai angka untuk dicek dan hubungi pemilik daftar untuk rekonsiliasi sebelum kirim"
+        },
+        {
+          "id": "C",
+          "text": "Ganti dengan perkiraan jumlah kursi terisi"
+        },
+        {
+          "id": "D",
+          "text": "Tunda angka yang meragukan dan kirim bagian yang sudah benar dengan catatan"
+        },
+        {
+          "id": "E",
+          "text": "Mintakan salinan daftar kepada pemilik data tanpa menandai draf"
+        }
+      ],
+      "explanation": "B mengendalikan risiko dalam draf dan mengupayakan rekonsiliasi sebelum pengiriman.",
+      "solutionSteps": [
+        "Selisih perlu ditelusuri ke data dan pemiliknya.",
+        "B mengendalikan risiko dalam draf dan mengupayakan rekonsiliasi sebelum pengiriman."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Mempertahankan angka tanpa dasar rekonsiliasi.",
+        "B": "Menjaga jejak telaah dan meminta konfirmasi sumber.",
+        "C": "Menambah angka baru tanpa bukti.",
+        "D": "Menghindari pengiriman angka meragukan, tetapi belum menyelesaikan selisih.",
+        "E": "Menghubungi sumber, tetapi selisih pada draf masih belum terlihat."
+      },
+      "hints": [
+        "Cari tindakan yang menjaga akurasi sekaligus tenggat."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-GUIDED-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Implikasi dan himpunan",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "question": "Semua usulan yang lolos seleksi tercatat di register. Usulan K tidak tercatat. Apa simpulan yang pasti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "K pasti lolos"
+        },
+        {
+          "id": "B",
+          "text": "K tidak lolos"
+        },
+        {
+          "id": "C",
+          "text": "Register hanya berisi usulan yang lolos"
+        },
+        {
+          "id": "D",
+          "text": "Semua usulan gagal"
+        }
+      ],
+      "explanation": "Karena K tidak tercatat, K tidak mungkin lolos menurut premis.",
+      "solutionSteps": [
+        "Kelulusan mengharuskan usulan ada di register.",
+        "Karena K tidak tercatat, K tidak mungkin lolos menurut premis."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Tulis panah dari lolos ke tercatat dan uji posisi K."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Pada catatan tentang pelestarian bahasa daerah, ketentuan UUD mana yang secara langsung menyebut bahasa daerah sebagai kekayaan budaya nasional?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 32 ayat (2)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 33 ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 35"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36"
+        }
+      ],
+      "explanation": "Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah sebagai kekayaan budaya nasional.",
+      "solutionSteps": [
+        "Tentukan objek yang dicari, yaitu bahasa daerah dalam konteks kebudayaan.",
+        "Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah sebagai kekayaan budaya nasional."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-dpr-day-007",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Stok kupon berubah tiga kali. Dari 32 kupon, 14 dibagikan, 5 dikembalikan, lalu 9 dibagikan lagi. Berapa stok akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "explanation": "Stok akhir 32 − 14 + 5 − 9 = 14.",
+      "solutionSteps": [
+        "Gunakan tanda minus untuk kupon keluar dan plus untuk kupon kembali.",
+        "Stok akhir 32 − 14 + 5 − 9 = 14."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Sosial budaya",
+      "topic": "Akses yang inklusif",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "question": "Peserta pelatihan kesulitan membaca materi cetak kecil. Anda boleh menyediakan versi digital dan mengatur tempat duduk. Apa tindakan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta peserta meminjam catatan setelah sesi"
+        },
+        {
+          "id": "B",
+          "text": "Tawarkan versi digital yang bisa diperbesar dan tanyakan posisi duduk yang membantu"
+        },
+        {
+          "id": "C",
+          "text": "Berikan versi digital tanpa mengecek apakah peserta dapat mengaksesnya"
+        },
+        {
+          "id": "D",
+          "text": "Minta peserta melewatkan kegiatan membaca"
+        },
+        {
+          "id": "E",
+          "text": "Tawarkan tempat duduk lebih dekat dan cek apakah membantu"
+        }
+      ],
+      "explanation": "B menawarkan format yang dapat disesuaikan dan mengecek kebutuhan tempat duduk.",
+      "solutionSteps": [
+        "Temukan hambatan pada akses isi materi.",
+        "B menawarkan format yang dapat disesuaikan dan mengecek kebutuhan tempat duduk."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bantuan baru diperoleh setelah sesi.",
+        "B": "Dua bentuk akomodasi dapat digunakan sesuai kebutuhan peserta.",
+        "C": "Format membantu sebagian peserta, tetapi aksesnya belum dipastikan.",
+        "D": "Mengurangi kesempatan belajar.",
+        "E": "Menangani posisi, tetapi ukuran teks pada kertas tetap kecil."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Relasi dan simpulan teks",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Teks menyatakan bahwa ruang diskusi boleh dipakai setelah staf menerima konfirmasi tertulis. Rani baru menerima konfirmasi lisan. Apa simpulan paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rani sudah memenuhi syarat"
+        },
+        {
+          "id": "B",
+          "text": "Rani sudah mendapat pemesanan permanen"
+        },
+        {
+          "id": "C",
+          "text": "Rani masih perlu konfirmasi tertulis"
+        },
+        {
+          "id": "D",
+          "text": "Rani harus pindah ke gedung lain"
+        }
+      ],
+      "explanation": "Konfirmasi lisan belum memenuhi syarat tertulis, jadi Rani masih memerlukan konfirmasi tertulis.",
+      "solutionSteps": [
+        "Tentukan syarat spesifik dalam teks.",
+        "Konfirmasi lisan belum memenuhi syarat tertulis, jadi Rani masih memerlukan konfirmasi tertulis."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Penerapan nilai Pancasila",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Dana warga cukup untuk satu perlengkapan bersama. Pilihan mana paling langsung menerapkan keadilan sosial dalam pembagian manfaat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendahulukan usulan penyumbang terbesar"
+        },
+        {
+          "id": "B",
+          "text": "Memberi hak pakai hanya pada pengurus"
+        },
+        {
+          "id": "C",
+          "text": "Membeli alat yang paling diminati pengurus"
+        },
+        {
+          "id": "D",
+          "text": "Memakai kriteria manfaat dan kebutuhan terbuka yang berlaku bagi semua kelompok"
+        }
+      ],
+      "explanation": "Kriteria transparan yang berlaku untuk semua kelompok memungkinkan kebutuhan dibandingkan secara adil.",
+      "solutionSteps": [
+        "Perhatikan fokus pembagian manfaat dan dasar keputusan.",
+        "Kriteria transparan yang berlaku untuk semua kelompok memungkinkan kebutuhan dibandingkan secara adil."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Jumlah pendaftar naik dari 150 menjadi 180. Berapa persen kenaikannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16⅔%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "30%"
+        }
+      ],
+      "explanation": "Gunakan jumlah awal sebagai basis. 30/150 × 100% = 20%.",
+      "solutionSteps": [
+        "Selisih jumlah pendaftar 180 − 150 = 30.",
+        "Gunakan jumlah awal sebagai basis. 30/150 × 100% = 20%."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Jejaring kerja",
+      "topic": "Koordinasi antarpetugas",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "question": "Dua tim memiliki versi berbeda dari jadwal yang akan diumumkan sore ini. Apa langkah terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pilih versi dari tim sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Tunda tanpa memberi tahu siapa pun"
+        },
+        {
+          "id": "C",
+          "text": "Buat pertemuan singkat dengan pemilik jadwal, tetapkan versi bersama, lalu kirim ringkasan keputusan"
+        },
+        {
+          "id": "D",
+          "text": "Tanya pemilik jadwal dan tahan publikasi sambil menunggu kepastian"
+        },
+        {
+          "id": "E",
+          "text": "Kirim dua versi ke grup internal untuk meminta tanggapan umum"
+        }
+      ],
+      "explanation": "C menyelesaikan perbedaan dengan pemilik data dan mencatat versi yang siap digunakan.",
+      "solutionSteps": [
+        "Kenali kebutuhan akan satu jadwal yang disepakati.",
+        "C menyelesaikan perbedaan dengan pemilik data dan mencatat versi yang siap digunakan."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Memilih tanpa memastikan sumber.",
+        "B": "Menghambat tenggat dan koordinasi.",
+        "C": "Menghasilkan keputusan dan jejak untuk kedua tim.",
+        "D": "Mencegah publikasi keliru, tetapi keputusan bersama belum ada.",
+        "E": "Mengundang masukan, tetapi tanggung jawab penetapan versi belum jelas."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pecahan dan desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Rute A panjangnya 0,375 km. Pecahan berapa kilometer yang sama dengan panjang itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/4"
+        },
+        {
+          "id": "B",
+          "text": "3/8"
+        },
+        {
+          "id": "C",
+          "text": "5/8"
+        },
+        {
+          "id": "D",
+          "text": "1/3"
+        }
+      ],
+      "explanation": "Bagi pembilang dan penyebut dengan 125 sehingga didapat 3/8.",
+      "solutionSteps": [
+        "Tulis 0,375 sebagai 375/1000.",
+        "Bagi pembilang dan penyebut dengan 125 sehingga didapat 3/8."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Profesionalisme",
+      "topic": "Integritas dan akurasi",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "question": "Anda diberi tahu bahwa rekap sementara telah dibagikan dengan satu angka ganda. Anda memegang rekap dan daftar asal. Apa tindak lanjut terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perbaiki berkas lokal secara diam-diam"
+        },
+        {
+          "id": "B",
+          "text": "Abaikan sampai ada keluhan lagi"
+        },
+        {
+          "id": "C",
+          "text": "Beri tahu penerima bahwa angka sedang diperiksa dan janjikan pembaruan setelah cek"
+        },
+        {
+          "id": "D",
+          "text": "Cocokkan dengan daftar asal, catat koreksi, dan kirim versi pengganti kepada penerima semula"
+        },
+        {
+          "id": "E",
+          "text": "Kirim angka koreksi tanpa menunjukkan versi berkas yang diganti"
+        }
+      ],
+      "explanation": "D memulihkan akurasi dan memberi jejak koreksi kepada pihak yang terdampak.",
+      "solutionSteps": [
+        "Periksa kebenaran duplikasi dan identifikasi siapa yang memakai rekap lama.",
+        "D memulihkan akurasi dan memberi jejak koreksi kepada pihak yang terdampak."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Salinan yang sudah dibagikan tetap keliru.",
+        "B": "Masalah dibiarkan memengaruhi penggunaan data.",
+        "C": "Peringatan cepat mengurangi risiko, tetapi koreksi lengkap belum dikirim.",
+        "D": "Koreksi bisa dilacak dan penerima tahu versi yang berlaku.",
+        "E": "Angka baru sampai ke penerima, tetapi versi yang harus diganti kurang jelas."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-INDEPENDENT-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Implikasi dan himpunan",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "question": "Setiap map berstiker hijau sudah dipindai. Sebagian map yang dipindai berada di rak B. Apa yang pasti tentang map berstiker hijau?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semuanya di rak B"
+        },
+        {
+          "id": "B",
+          "text": "Sebagiannya pasti di rak B"
+        },
+        {
+          "id": "C",
+          "text": "Semuanya sudah dipindai"
+        },
+        {
+          "id": "D",
+          "text": "Semuanya di luar rak B"
+        }
+      ],
+      "explanation": "Premis kedua tidak mengaitkan stiker hijau dengan rak B, jadi yang pasti hanyalah semua map hijau sudah dipindai.",
+      "solutionSteps": [
+        "Premis pertama langsung memberi kepastian tentang status pemindaian.",
+        "Premis kedua tidak mengaitkan stiker hijau dengan rak B, jadi yang pasti hanyalah semua map hijau sudah dipindai."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Penerapan nilai Pancasila",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Tim relawan dari beberapa kampung hendak memperbaiki perpustakaan bersama. Usulan mana paling langsung memperkuat kerja sama lintas kampung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membatasi relawan pada kampung dengan koleksi terbesar"
+        },
+        {
+          "id": "B",
+          "text": "Membagi relawan dalam tim campuran dengan sasaran perbaikan bersama"
+        },
+        {
+          "id": "C",
+          "text": "Mensyaratkan tiap kampung mendanai ruang terpisah"
+        },
+        {
+          "id": "D",
+          "text": "Menilai keberhasilan dari jumlah spanduk masing-masing kampung"
+        }
+      ],
+      "explanation": "Tim campuran menghubungkan relawan lintas kampung lewat sasaran yang sama.",
+      "solutionSteps": [
+        "Cari tindakan yang membuat kelompok berbeda bekerja untuk tujuan bersama.",
+        "Tim campuran menghubungkan relawan lintas kampung lewat sasaran yang sama."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pecahan dan desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 2,
+      "question": "Tiga botol masing-masing berisi 0,8 liter. Sebanyak 5/4 liter dipakai. Berapa liter yang tersisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,95"
+        },
+        {
+          "id": "B",
+          "text": "1,05"
+        },
+        {
+          "id": "C",
+          "text": "1,15"
+        },
+        {
+          "id": "D",
+          "text": "1,60"
+        }
+      ],
+      "explanation": "Lima per empat liter adalah 1,25 liter. Sisa 2,40 − 1,25 = 1,15 liter.",
+      "solutionSteps": [
+        "Hitung isi awal, yaitu 3 × 0,8 = 2,4 liter.",
+        "Lima per empat liter adalah 1,25 liter. Sisa 2,40 − 1,25 = 1,15 liter."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Sistem antrean loket mati. Prosedur cadangan mengizinkan nomor manual dan pencatatan urutan. Apa respons Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunggu perbaikan dan biarkan pengunjung membentuk baris sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Hentikan layanan tanpa memberi informasi"
+        },
+        {
+          "id": "C",
+          "text": "Umumkan gangguan, jalankan antrean manual sesuai prosedur, dan catat urutan untuk rekonsiliasi"
+        },
+        {
+          "id": "D",
+          "text": "Hubungi teknisi dan informasikan perkiraan pembaruan tanpa membuat antrean cadangan"
+        },
+        {
+          "id": "E",
+          "text": "Mulai antrean manual sesuai prosedur dan umumkan peralihan tanpa menyiapkan rekonsiliasi"
+        }
+      ],
+      "explanation": "C menjaga layanan berlangsung, memberi kabar, dan menyiapkan pencocokan urutan setelah sistem kembali.",
+      "solutionSteps": [
+        "Cek prosedur cadangan dan kebutuhan pengunjung untuk mengetahui urutan.",
+        "C menjaga layanan berlangsung, memberi kabar, dan menyiapkan pencocokan urutan setelah sistem kembali."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Baris spontan rentan perselisihan urutan.",
+        "B": "Pengunjung kehilangan informasi dan pilihan.",
+        "C": "Menjaga layanan, kejelasan urutan, dan kesinambungan data.",
+        "D": "Membantu pemulihan, tetapi antrean saat ini belum tertangani.",
+        "E": "Layanan berjalan, tetapi pengembalian data berisiko membingungkan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Di bagian tentang kesejahteraan sosial, ayat mana yang menyebut tanggung jawab negara atas fasilitas pelayanan kesehatan dan pelayanan umum yang layak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 31 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 32 ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 33 ayat (3)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 34 ayat (3)"
+        }
+      ],
+      "explanation": "Pasal 34 ayat (3) mencantumkan tanggung jawab negara atas penyediaan dua jenis fasilitas tersebut.",
+      "solutionSteps": [
+        "Kenali topik fasilitas pelayanan umum dan kesehatan.",
+        "Pasal 34 ayat (3) mencantumkan tanggung jawab negara atas penyediaan dua jenis fasilitas tersebut."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-dpr-day-007",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Sebuah agenda punya 200 kursi. Kapasitas naik 10%, lalu kapasitas baru dikurangi 10%. Berapa kursi akhirnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "180"
+        },
+        {
+          "id": "B",
+          "text": "198"
+        },
+        {
+          "id": "C",
+          "text": "200"
+        },
+        {
+          "id": "D",
+          "text": "202"
+        },
+        {
+          "id": "E",
+          "text": "220"
+        }
+      ],
+      "explanation": "Penurunan memakai basis 220. Sepuluh persen dari 220 adalah 22, sehingga tersisa 198.",
+      "solutionSteps": [
+        "Kapasitas setelah naik adalah 200 × 1,10 = 220.",
+        "Penurunan memakai basis 220. Sepuluh persen dari 220 adalah 22, sehingga tersisa 198."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Profesionalisme",
+      "topic": "Integritas dan akurasi",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "question": "Teman meminta didahulukan dalam antrean verifikasi. Urutan resmi mengikuti waktu masuk dan prosedur punya jalur prioritas berdasarkan kriteria yang sama bagi semua pemohon. Apa tindakan Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dahulukan dia jika permintaannya disampaikan pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Janjikan pemeriksaan setelah jam kerja supaya antrean resmi tidak terlihat berubah"
+        },
+        {
+          "id": "C",
+          "text": "Tolak permintaan dan jelaskan urutan resmi"
+        },
+        {
+          "id": "D",
+          "text": "Tetap gunakan urutan resmi serta jelaskan kriteria dan cara mengakses jalur prioritas jika ia memenuhi syarat"
+        },
+        {
+          "id": "E",
+          "text": "Katakan urutan tetap berlaku dan arahkan dia ke petugas lain untuk informasi lebih lanjut"
+        }
+      ],
+      "explanation": "D menjaga urutan sekaligus memberi akses yang sama ke prosedur prioritas yang sah.",
+      "solutionSteps": [
+        "Pisahkan relasi pribadi dari kriteria yang berlaku bagi pemohon.",
+        "D menjaga urutan sekaligus memberi akses yang sama ke prosedur prioritas yang sah."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Memakai hubungan pribadi untuk keuntungan khusus.",
+        "B": "Pemeriksaan khusus tetap memberi perlakuan istimewa.",
+        "C": "Menjaga keadilan antrean, tetapi opsi resmi belum dijelaskan.",
+        "D": "Menjaga konsistensi aturan dan menawarkan bantuan dalam batasnya.",
+        "E": "Urutan terjaga, tetapi pengguna perlu mencari bantuan ke pihak lain."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Verbal",
+      "topic": "Relasi dan simpulan teks",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "question": "Saringan menahan ampas agar tidak masuk ke hasil seduhan. Fungsi mana yang paling sepadan dari pemeriksa ejaan otomatis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah panjang paragraf"
+        },
+        {
+          "id": "B",
+          "text": "Mengurutkan dokumen menurut tanggal"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti gaya tampilan halaman"
+        },
+        {
+          "id": "D",
+          "text": "Menandai salah eja sebelum teks disunting akhir"
+        }
+      ],
+      "explanation": "Menandai salah eja membantu menyaring gangguan sebelum finalisasi teks.",
+      "solutionSteps": [
+        "Abstraksikan relasi sebagai menyaring unsur yang mengganggu mutu hasil.",
+        "Menandai salah eja membantu menyaring gangguan sebelum finalisasi teks."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Penerapan nilai Pancasila",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Peserta rapat saling berbeda pandangan mengenai jadwal piket. Tindakan ketua mana paling langsung menerapkan nilai permusyawaratan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta tiap pihak menjelaskan kendalanya lalu merumuskan kesepakatan bersama"
+        },
+        {
+          "id": "B",
+          "text": "Menetapkan jadwal sendiri dan membuka sesi tanya jawab setelahnya"
+        },
+        {
+          "id": "C",
+          "text": "Memakai jadwal lama agar rapat cepat selesai"
+        },
+        {
+          "id": "D",
+          "text": "Menunda keputusan sampai semua pihak mengikuti saran ketua"
+        }
+      ],
+      "explanation": "A memberi tiap pihak kesempatan didengar sebelum kesepakatan dirumuskan.",
+      "solutionSteps": [
+        "Cari ruang pertukaran alasan yang memengaruhi keputusan.",
+        "A memberi tiap pihak kesempatan didengar sebelum kesepakatan dirumuskan."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Sosial budaya",
+      "topic": "Akses yang inklusif",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "question": "Peserta konsultasi dapat berbahasa Indonesia, tetapi sulit mengikuti instruksi teknis yang dibacakan sekali. Anda punya panduan resmi dan waktu untuk mengecek pemahaman. Apa tindakan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ulangi instruksi teknis dengan suara lebih keras"
+        },
+        {
+          "id": "B",
+          "text": "Berikan panduan resmi dan minta peserta mempelajarinya sendiri"
+        },
+        {
+          "id": "C",
+          "text": "Biarkan peserta meniru orang sebelumnya tanpa penjelasan"
+        },
+        {
+          "id": "D",
+          "text": "Jelaskan langkah dengan bahasa sederhana, beri panduan, lalu minta peserta menyebut langkah pertamanya"
+        },
+        {
+          "id": "E",
+          "text": "Peragakan langkah pertama dan berikan panduan untuk langkah berikutnya"
+        }
+      ],
+      "explanation": "D membantu peserta mengakses informasi dan memastikan ia tahu cara memulai.",
+      "solutionSteps": [
+        "Kenali hambatan pada cara penyampaian instruksi.",
+        "D membantu peserta mengakses informasi dan memastikan ia tahu cara memulai."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Volume suara belum menyelesaikan kesulitan memahami istilah.",
+        "B": "Panduan memberi sumber tertulis, tetapi belum menyederhanakan instruksi.",
+        "C": "Peserta berisiko meniru prosedur yang tidak sesuai.",
+        "D": "Ada penyederhanaan, bahan rujukan, dan cek pemahaman.",
+        "E": "Peragaan membantu, tetapi pemahaman peserta belum diperiksa."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Ada 53 alat yang harus dikirim. Satu kotak menampung paling banyak 8 alat. Dua kotak sudah terisi penuh. Berapa kotak tambahan minimal yang diperlukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "explanation": "Empat kotak tambahan hanya muat 32 alat. Lima kotak cukup untuk 37 alat.",
+      "solutionSteps": [
+        "Kurangi kapasitas yang sudah terpakai, 53 − 16 = 37 alat.",
+        "Empat kotak tambahan hanya muat 32 alat. Lima kotak cukup untuk 37 alat."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Penelaah membuat indeks bagian UUD mengenai perubahan konstitusi. Ketentuan mana yang menyebut bentuk NKRI tidak dapat diubah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 37 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 37 ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 37 ayat (4)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 37 ayat (5)"
+        }
+      ],
+      "explanation": "Pasal 37 ayat (5) menyatakan bentuk NKRI tidak dapat diubah.",
+      "solutionSteps": [
+        "Cari pembatasan khusus pada perubahan bentuk negara.",
+        "Pasal 37 ayat (5) menyatakan bentuk NKRI tidak dapat diubah."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-dpr-day-007",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Jejaring kerja",
+      "topic": "Koordinasi antarpetugas",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 3,
+      "question": "Data rekap untuk rapat terkendala akses. Tim pemilik data bisa memberi angka agregat yang boleh dibagikan untuk rapat, sedangkan berkas mentah dibatasi. Apa langkah terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta angka agregat yang dibutuhkan, sepakati tenggat dan sumbernya dengan pemilik data, lalu catat batas cakupan rekap"
+        },
+        {
+          "id": "B",
+          "text": "Pakai rekap lama tanpa memberi keterangan"
+        },
+        {
+          "id": "C",
+          "text": "Minta akses berkas mentah melalui akun bersama"
+        },
+        {
+          "id": "D",
+          "text": "Beritahu pimpinan tentang hambatan dan minta waktu tambahan"
+        },
+        {
+          "id": "E",
+          "text": "Minta angka agregat yang dibutuhkan dan catat sumbernya tanpa menyepakati tenggat"
+        }
+      ],
+      "explanation": "A memperoleh data agregat melalui pemiliknya serta mengelola waktu dan batas pemakaian.",
+      "solutionSteps": [
+        "Tentukan data minimum yang sah dan cukup untuk rapat.",
+        "A memperoleh data agregat melalui pemiliknya serta mengelola waktu dan batas pemakaian."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Memenuhi kebutuhan dengan akses yang diizinkan serta jejak koordinasi.",
+        "B": "Risiko data kedaluwarsa tidak diketahui pembaca.",
+        "C": "Akun bersama menyiasati pembatasan akses.",
+        "D": "Tenggat dikelola, tetapi data yang diizinkan belum diminta.",
+        "E": "Sumber jelas dan akses sah, tetapi keterlambatan belum diantisipasi."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Implikasi dan himpunan",
+      "competencyId": "tiu-logika",
+      "difficulty": 3,
+      "question": "Semua formulir digital diberi nomor registrasi. Tidak ada formulir bernomor registrasi yang masuk keranjang dokumen anonim. Simpulan mana yang harus benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua formulir di luar keranjang bersifat digital"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada formulir digital di keranjang dokumen anonim"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian formulir digital tidak bernomor"
+        },
+        {
+          "id": "D",
+          "text": "Semua formulir kertas ada di keranjang dokumen anonim"
+        }
+      ],
+      "explanation": "Karena formulir bernomor tidak boleh berada di keranjang anonim menurut premis, formulir digital juga tidak berada di sana.",
+      "solutionSteps": [
+        "Ikuti rantai dari digital ke bernomor registrasi.",
+        "Karena formulir bernomor tidak boleh berada di keranjang anonim menurut premis, formulir digital juga tidak berada di sana."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Seorang pemohon sudah datang dua kali karena instruksi pengisian kolom yang sama kurang jelas. Anda boleh menjelaskan persyaratan dan menandai temuan untuk supervisor. Apa respons terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jelaskan kolom itu dengan contoh yang sesuai panduan, cek pengisian, dan sampaikan temuan berulang ke supervisor"
+        },
+        {
+          "id": "B",
+          "text": "Beri lembar panduan yang sama tanpa penjelasan tambahan"
+        },
+        {
+          "id": "C",
+          "text": "Jelaskan kolom dan bantu cek pengisian saat itu"
+        },
+        {
+          "id": "D",
+          "text": "Isi kolom berdasar asumsi sendiri agar pemohon cepat pulang"
+        },
+        {
+          "id": "E",
+          "text": "Tunjukkan contoh resmi tanpa mengecek bagian yang masih membingungkan"
+        }
+      ],
+      "explanation": "A membantu pemohon mengisi dengan benar dan memberi masukan untuk perbaikan layanan.",
+      "solutionSteps": [
+        "Cari respons yang menuntaskan kebutuhan saat ini dan mencatat pola hambatan.",
+        "A membantu pemohon mengisi dengan benar dan memberi masukan untuk perbaikan layanan."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Membantu pengisian dan mencegah kasus berulang melalui umpan balik.",
+        "B": "Panduan lama sudah terbukti kurang jelas dalam kasus ini.",
+        "C": "Menuntaskan kebutuhan pemohon, tetapi pola hambatan belum tercatat.",
+        "D": "Berisiko memasukkan informasi yang keliru.",
+        "E": "Contoh membantu, tetapi pemahaman dan pengisian belum diperiksa."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Pada periode pertama, 18 dari 60 berkas keliru. Pada periode kedua, 18 dari 90 berkas keliru. Bagaimana perubahan persentase berkas keliru?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turun 10 poin persentase"
+        },
+        {
+          "id": "B",
+          "text": "Tidak berubah"
+        },
+        {
+          "id": "C",
+          "text": "Naik 10 poin persentase"
+        },
+        {
+          "id": "D",
+          "text": "Turun 18 poin persentase"
+        }
+      ],
+      "explanation": "Selisih kedua tingkat adalah penurunan 10 poin persentase.",
+      "solutionSteps": [
+        "Hitung proporsi dengan penyebut masing-masing. Hasilnya 30% dan 20%.",
+        "Selisih kedua tingkat adalah penurunan 10 poin persentase."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Seorang pembaca menyimpulkan bahwa ketetapan bahasa negara menghalangi pemeliharaan bahasa daerah. Pasangan ketentuan mana yang langsung menunjukkan bahwa kedua hal diatur sekaligus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 35 dan Pasal 36B"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 33 ayat (1) dan Pasal 34 ayat (3)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 36 dan Pasal 32 ayat (2)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 36A dan Pasal 37 ayat (5)"
+        }
+      ],
+      "explanation": "Pasal 36 menetapkan bahasa negara, sedangkan Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah.",
+      "solutionSteps": [
+        "Cari ketentuan untuk dua objek, yakni bahasa negara dan bahasa daerah.",
+        "Pasal 36 menetapkan bahasa negara, sedangkan Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-1945-dpr-day-007",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-17",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Profesionalisme",
+      "topic": "Integritas dan akurasi",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "question": "Sebelum dipublikasikan, Anda melihat satu grafik memberi label total, padahal datanya hanya jumlah permohonan lewat kanal daring. Apa tindakan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unggah setelah mengecilkan label"
+        },
+        {
+          "id": "B",
+          "text": "Ubah judul menjadi jumlah permohonan daring setelah konfirmasi cakupan data dan catat koreksi"
+        },
+        {
+          "id": "C",
+          "text": "Tahan grafik dan beri tahu penanggung jawab untuk memeriksa cakupannya"
+        },
+        {
+          "id": "D",
+          "text": "Ganti angka dengan perkiraan gabungan seluruh kanal"
+        },
+        {
+          "id": "E",
+          "text": "Usulkan label kanal daring dengan catatan sumber tanpa mengonfirmasi cakupan"
+        }
+      ],
+      "explanation": "B mengonfirmasi cakupan, memperbaiki label, dan meninggalkan catatan koreksi.",
+      "solutionSteps": [
+        "Cocokkan cakupan data yang sebenarnya dengan klaim di label grafik.",
+        "B mengonfirmasi cakupan, memperbaiki label, dan meninggalkan catatan koreksi."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Label tetap menyesatkan walau diperkecil.",
+        "B": "Klaim terkonfirmasi dan proses koreksi dapat dilacak.",
+        "C": "Menghindari publikasi keliru, tetapi koreksi belum tuntas.",
+        "D": "Memasukkan angka tanpa bukti.",
+        "E": "Arah koreksi tepat, tetapi cakupan sumber belum terkonfirmasi."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D007-DIAGNOSTIC-18",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pengantar kebijakan",
+      "topic": "Bukti dan evaluasi layanan",
+      "competencyId": "skb-analisis-dasar",
+      "difficulty": 2,
+      "question": "Unit uji coba jalur konsultasi baru untuk mengurangi waktu menunggu. Indikator mana paling langsung mengukur tujuan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah poster jalur baru"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah petugas yang ikut pengarahan"
+        },
+        {
+          "id": "C",
+          "text": "Median selang waktu dari kedatangan sampai konsultasi mulai, dibandingkan dengan periode awal yang sebanding"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah komplain semua layanan tanpa membedakan topiknya"
+        }
+      ],
+      "explanation": "C mengukur waktu tunggu secara langsung dengan titik ukur jelas dan periode pembanding.",
+      "solutionSteps": [
+        "Pisahkan indikator kegiatan dari hasil yang ingin diubah.",
+        "C mengukur waktu tunggu secara langsung dengan titik ukur jelas dan periode pembanding."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-007/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    }
+  ]
+}

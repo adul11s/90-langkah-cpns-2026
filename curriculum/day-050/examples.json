@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-050",
+  "day": 50,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D050-EX-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Remedial TKP",
+      "competencyId": "tkp-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Anda melihat antrean warga menumpuk karena formulir habis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membiarkannya.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menutup loket.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan bagian logistik.",
+          "weight": 2
+        },
+        {
+          "id": "E",
+          "text": "Menunggu jam istirahat.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci A pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci A pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-050/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-050/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      },
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "bestOptionId": "A",
+      "similarQuestionId": "D050-GD-01",
+      "optionExplanations": {
+        "A": "Bobot 5: Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+        "B": "Bobot 1: Membiarkannya.",
+        "C": "Bobot 1: Menutup loket.",
+        "D": "Bobot 2: Menyalahkan bagian logistik.",
+        "E": "Bobot 1: Menunggu jam istirahat."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D050-EX-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Remedial TKP",
+      "competencyId": "tkp-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Anda melihat antrean warga menumpuk karena formulir habis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Menutup loket.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan bagian logistik.",
+          "weight": 2
+        },
+        {
+          "id": "E",
+          "text": "Menunggu jam istirahat.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci B pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci B pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-050/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-050/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 1
+      },
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "bestOptionId": "B",
+      "similarQuestionId": "D050-GD-02",
+      "optionExplanations": {
+        "A": "Bobot 1: Membiarkannya.",
+        "B": "Bobot 5: Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+        "C": "Bobot 1: Menutup loket.",
+        "D": "Bobot 2: Menyalahkan bagian logistik.",
+        "E": "Bobot 1: Menunggu jam istirahat."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D050-EX-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Remedial TKP",
+      "competencyId": "tkp-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Anda melihat antrean warga menumpuk karena formulir habis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menutup loket.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan bagian logistik.",
+          "weight": 2
+        },
+        {
+          "id": "E",
+          "text": "Menunggu jam istirahat.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci C pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci C pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-050/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-050/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "bestOptionId": "C",
+      "similarQuestionId": "D050-GD-03",
+      "optionExplanations": {
+        "A": "Bobot 1: Membiarkannya.",
+        "B": "Bobot 1: Menutup loket.",
+        "C": "Bobot 5: Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+        "D": "Bobot 2: Menyalahkan bagian logistik.",
+        "E": "Bobot 1: Menunggu jam istirahat."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D050-EX-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Remedial TKP",
+      "competencyId": "tkp-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Anda melihat antrean warga menumpuk karena formulir habis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan bagian logistik.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menutup loket.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menunggu jam istirahat.",
+          "weight": 1
+        }
+      ],
+      "explanation": "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci D pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci D pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-050/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-050/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 1
+      },
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "bestOptionId": "D",
+      "similarQuestionId": "D050-GD-04",
+      "optionExplanations": {
+        "A": "Bobot 1: Membiarkannya.",
+        "B": "Bobot 2: Menyalahkan bagian logistik.",
+        "C": "Bobot 1: Menutup loket.",
+        "D": "Bobot 5: Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+        "E": "Bobot 1: Menunggu jam istirahat."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D050-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Remedial TKP",
+      "competencyId": "tkp-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Anda melihat antrean warga menumpuk karena formulir habis. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menunggu jam istirahat.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menutup loket.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan bagian logistik.",
+          "weight": 2
+        },
+        {
+          "id": "E",
+          "text": "Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.",
+          "weight": 5
+        }
+      ],
+      "explanation": "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci E pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Tindakan cepat mengatasi kendala layanan bernilai 5. Kunci E pada soal ini adalah Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-050/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-050/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "bestOptionId": "E",
+      "similarQuestionId": "D050-GD-05",
+      "optionExplanations": {
+        "A": "Bobot 1: Membiarkannya.",
+        "B": "Bobot 1: Menunggu jam istirahat.",
+        "C": "Bobot 1: Menutup loket.",
+        "D": "Bobot 2: Menyalahkan bagian logistik.",
+        "E": "Bobot 5: Segera mencetak/mengambil stok formulir dan mengabari warga dengan ramah."
+      }
+    }
+  ]
+}

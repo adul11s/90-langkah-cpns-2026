@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-055",
+  "day": 55,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Harga Rp80.000 didiskon 25% menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp55.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp60.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp65.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp70.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "25% × 80.000 = 20.000 → Rp60.000. Kunci B pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 80.000 = 20.000 → Rp60.000. Kunci B pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% × 80.000 = 20.000 → Rp60.000.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: Jika 3x − 6 = 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "3x = 15 → x = 5. Kunci C pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3x = 15 → x = 5. Kunci C pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "3x = 15 → x = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 3: BUKU : PERPUSTAKAAN = UANG : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mahal"
+        },
+        {
+          "id": "B",
+          "text": "Kertas"
+        },
+        {
+          "id": "C",
+          "text": "Belanja"
+        },
+        {
+          "id": "D",
+          "text": "Dompet/Bank"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci D pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci D pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: Lembaga yang berwenang mengubah dan menetapkan UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR"
+        },
+        {
+          "id": "B",
+          "text": "DPR"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 5: Lanjutkan deret: 100, 92, 84, 76, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "68"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selisih −8 → 76 − 8 = 68. Kunci B pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih −8 → 76 − 8 = 68. Kunci B pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Selisih −8 → 76 − 8 = 68.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Harga Rp80.000 didiskon 25% menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp55.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp65.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp60.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp70.000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "25% × 80.000 = 20.000 → Rp60.000. Kunci C pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 80.000 = 20.000 → Rp60.000. Kunci C pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% × 80.000 = 20.000 → Rp60.000.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 7: Jika 3x − 6 = 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "3x = 15 → x = 5. Kunci D pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3x = 15 → x = 5. Kunci D pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "3x = 15 → x = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: BUKU : PERPUSTAKAAN = UANG : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dompet/Bank"
+        },
+        {
+          "id": "B",
+          "text": "Kertas"
+        },
+        {
+          "id": "C",
+          "text": "Belanja"
+        },
+        {
+          "id": "D",
+          "text": "Mahal"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci A pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci A pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 9: Lembaga yang berwenang mengubah dan menetapkan UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR"
+        },
+        {
+          "id": "B",
+          "text": "MPR"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci B pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci B pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Lanjutkan deret: 100, 92, 84, 76, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "68"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selisih −8 → 76 − 8 = 68. Kunci C pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih −8 → 76 − 8 = 68. Kunci C pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Selisih −8 → 76 − 8 = 68.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 1: Harga Rp80.000 didiskon 25% menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp55.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp70.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp65.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp60.000"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "25% × 80.000 = 20.000 → Rp60.000. Kunci D pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 80.000 = 20.000 → Rp60.000. Kunci D pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% × 80.000 = 20.000 → Rp60.000.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: Jika 3x − 6 = 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "3x = 15 → x = 5. Kunci A pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3x = 15 → x = 5. Kunci A pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "3x = 15 → x = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 3: BUKU : PERPUSTAKAAN = UANG : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kertas"
+        },
+        {
+          "id": "B",
+          "text": "Dompet/Bank"
+        },
+        {
+          "id": "C",
+          "text": "Belanja"
+        },
+        {
+          "id": "D",
+          "text": "Mahal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci B pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci B pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: Lembaga yang berwenang mengubah dan menetapkan UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Presiden"
+        },
+        {
+          "id": "B",
+          "text": "DPR"
+        },
+        {
+          "id": "C",
+          "text": "MPR"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci C pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci C pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Lanjutkan deret: 100, 92, 84, 76, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "72"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "68"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Selisih −8 → 76 − 8 = 68. Kunci D pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih −8 → 76 − 8 = 68. Kunci D pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Selisih −8 → 76 − 8 = 68.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Harga Rp80.000 didiskon 25% menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp60.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp55.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp65.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp70.000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "25% × 80.000 = 20.000 → Rp60.000. Kunci A pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 80.000 = 20.000 → Rp60.000. Kunci A pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-06."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% × 80.000 = 20.000 → Rp60.000.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 7: Jika 3x − 6 = 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "3x = 15 → x = 5. Kunci B pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3x = 15 → x = 5. Kunci B pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-07."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "3x = 15 → x = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 8: BUKU : PERPUSTAKAAN = UANG : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Belanja"
+        },
+        {
+          "id": "B",
+          "text": "Kertas"
+        },
+        {
+          "id": "C",
+          "text": "Dompet/Bank"
+        },
+        {
+          "id": "D",
+          "text": "Mahal"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci C pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci C pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-08."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 9: Lembaga yang berwenang mengubah dan menetapkan UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "MK"
+        },
+        {
+          "id": "B",
+          "text": "DPR"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MPR"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci D pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci D pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-09."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Lanjutkan deret: 100, 92, 84, 76, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "68"
+        },
+        {
+          "id": "B",
+          "text": "66"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selisih −8 → 76 − 8 = 68. Kunci A pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih −8 → 76 − 8 = 68. Kunci A pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-IN-10."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Selisih −8 → 76 − 8 = 68.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 1: Harga Rp80.000 didiskon 25% menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp55.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp60.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp65.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp70.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "25% × 80.000 = 20.000 → Rp60.000. Kunci B pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-01.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 80.000 = 20.000 → Rp60.000. Kunci B pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-01."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% × 80.000 = 20.000 → Rp60.000.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: Jika 3x − 6 = 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "3x = 15 → x = 5. Kunci C pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-02.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3x = 15 → x = 5. Kunci C pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-02."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "3x = 15 → x = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 3: BUKU : PERPUSTAKAAN = UANG : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mahal"
+        },
+        {
+          "id": "B",
+          "text": "Kertas"
+        },
+        {
+          "id": "C",
+          "text": "Belanja"
+        },
+        {
+          "id": "D",
+          "text": "Dompet/Bank"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci D pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-03.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci D pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-03."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: Lembaga yang berwenang mengubah dan menetapkan UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR"
+        },
+        {
+          "id": "B",
+          "text": "DPR"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-04.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-04."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 5: Lanjutkan deret: 100, 92, 84, 76, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "68"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selisih −8 → 76 − 8 = 68. Kunci B pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-05.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih −8 → 76 − 8 = 68. Kunci B pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-05."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Selisih −8 → 76 − 8 = 68.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 6: Harga Rp80.000 didiskon 25% menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp55.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp65.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp60.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp70.000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "25% × 80.000 = 20.000 → Rp60.000. Kunci C pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 80.000 = 20.000 → Rp60.000. Kunci C pada soal ini adalah Rp60.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-06."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "25% × 80.000 = 20.000 → Rp60.000.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: Jika 3x − 6 = 9, maka x = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "3x = 15 → x = 5. Kunci D pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3x = 15 → x = 5. Kunci D pada soal ini adalah 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-07."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "3x = 15 → x = 5.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: BUKU : PERPUSTAKAAN = UANG : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dompet/Bank"
+        },
+        {
+          "id": "B",
+          "text": "Kertas"
+        },
+        {
+          "id": "C",
+          "text": "Belanja"
+        },
+        {
+          "id": "D",
+          "text": "Mahal"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci A pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Buku disimpan di perpustakaan; uang disimpan di bank/dompet. Kunci A pada soal ini adalah Dompet/Bank; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-08."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Buku disimpan di perpustakaan; uang disimpan di bank/dompet.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: Lembaga yang berwenang mengubah dan menetapkan UUD 1945 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR"
+        },
+        {
+          "id": "B",
+          "text": "MPR"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci B pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD. Kunci B pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-09."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pasal 3 ayat (1) UUD 1945: MPR berwenang mengubah dan menetapkan UUD.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D055-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD sebelum penyesuaian kalender",
+      "competencyId": "skd-cat",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Lanjutkan deret: 100, 92, 84, 76, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "66"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "68"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selisih −8 → 76 − 8 = 68. Kunci C pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih −8 → 76 − 8 = 68. Kunci C pada soal ini adalah 68; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D055-DG-10."
+      ],
+      "source": "curriculum/day-055/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-055/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Selisih −8 → 76 − 8 = 68.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D055-GD-01"
+    }
+  ]
+}

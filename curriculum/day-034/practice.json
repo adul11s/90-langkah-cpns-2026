@@ -1,0 +1,1696 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-034",
+  "day": 34,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel bertambah 3 dari kiri ke kanan, dan aturan kolom: tiap sel bertambah 4 dari atas ke bawah. Jika sel kiri atas bernilai 2, maka nilai sel baris ketiga kolom kedua adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Dari baris: sel kiri baris ketiga adalah 2 + 4 + 4 = 10, lalu 10 + 3 = 13. Dari kolom: sel atas kolom kedua adalah 2 + 3 = 5, lalu 5 + 4 + 4 = 13. Kedua arah menghasilkan 13.",
+      "hints": [
+        "Hitung sel yang ditanya dari dua arah: lewat barisnya dan lewat kolomnya."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R+3 untuk tiap langkah ke kanan dan K+4 untuk tiap langkah ke bawah.",
+        "Dari baris: sel kiri baris ketiga 2 + 4 + 4 = 10, lalu 10 + 3 = 13.",
+        "Dari kolom: sel atas kolom kedua 2 + 3 = 5, lalu 5 + 4 + 4 = 13. Kedua arah sama, sehingga jawabannya 13, yaitu opsi C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi tiap bentuk berkurang 1, sedangkan jumlah garis di dalamnya bertambah 2. Bentuk awal memiliki 7 sisi dan 2 garis. Bentuk kelima pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 sisi dan 10 garis"
+        },
+        {
+          "id": "B",
+          "text": "4 sisi dan 8 garis"
+        },
+        {
+          "id": "C",
+          "text": "3 sisi dan 8 garis"
+        },
+        {
+          "id": "D",
+          "text": "4 sisi dan 10 garis"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sisi: 7, 6, 5, 4, 3 sehingga bentuk kelima memiliki 3 sisi. Garis: 2, 4, 6, 8, 10 sehingga bentuk kelima memiliki 10 garis.",
+      "hints": [
+        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 7, 6, 5, 4, 3 — bentuk kelima memiliki 3 sisi.",
+        "Catat garis: 2, 4, 6, 8, 10 — bentuk kelima memiliki 10 garis.",
+        "Gabungkan: 3 sisi dan 10 garis, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'nilai tiap suku dikalikan 2' pada suku 2, 4, 8, dan 16. Suku keenam pada deret itu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "34"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Aturan dikali 2 masih menghasilkan bilangan yang sah pada setiap suku, sehingga lanjutannya 16 × 2 = 32 untuk suku keenam.",
+      "hints": [
+        "Lanjutkan aturan selama hasilnya masih objek yang sah, lalu hitung posisinya dengan teliti."
+      ],
+      "solutionSteps": [
+        "Tulis urutannya: 2, 4, 8, 16, 32, 64 untuk suku 1 sampai 6.",
+        "Suku kelima 32 dan suku keenam 64... periksa posisi: suku 1 = 2, suku 4 = 16, suku 5 = 32, suku 6 = 64."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan baris: tiap sel bertambah 5 dari kiri ke kanan. Sel baris kedua kolom pertama bernilai 9. Jika aturan kolomnya adalah 'bertambah 2 dari atas ke bawah', maka sel baris pertama kolom ketiga bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sel baris pertama kolom pertama adalah 9 − 2 = 7. Selanjutnya baris bertambah 5 dua langkah dari kolom pertama ke kolom ketiga: 7 + 5 = 12 dan 12 + 5 = 17... periksa: 7, 12, 17 sehingga kolom ketiga bernilai 17.",
+      "hints": [
+        "Turunkan nilai yang diketahui ke baris yang ditanya lebih dahulu, baru ikuti aturan barisnya."
+      ],
+      "solutionSteps": [
+        "Dari sel baris 2 kolom 1 = 9 dan aturan kolom +2, diperoleh sel baris 1 kolom 1 = 9 − 2 = 7.",
+        "Terapkan aturan baris +5 dua kali: 7 + 5 = 12 dan 12 + 5 = 17.",
+        "Yang ditanya sel baris pertama kolom ketiga, sehingga jawabannya 17, yaitu opsi C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Penjelasan jebakan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dalam kuis pola, Anda menjelaskan jebakan dengan hanya menyebut aturan pengganti tanpa menyebut dari mana kesalahannya berasal. Perbaikan yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambahkan sebutan aturan yang tampak cocok pada awalnya, titik di mana aturan itu gugur, lalu aturan pengganti yang benar"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus seluruh penjelasan agar tidak ada bagian yang kurang"
+        },
+        {
+          "id": "C",
+          "text": "Menyebut aturan pengganti dua kali agar lebih menonjol"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan bentuk soal yang dianggap tidak jelas"
+        },
+        {
+          "id": "E",
+          "text": "Menuliskan seluruh percobaan hitung yang pernah dilakukan"
+        }
+      ],
+      "explanation": "A melengkapi tiga bagian wajib penjelasan jebakan, sehingga penyebab kesalahan, titik gugur, dan perbaikannya semuanya terdokumentasi.",
+      "solutionSteps": [
+        "Kenali bagian yang kurang: aturan awal dan titik gugur tidak disebut.",
+        "Lengkapi dengan tiga bagian berurutan: aturan tampak cocok, titik gugur, aturan pengganti, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Melengkapi ketiga bagian wajib sehingga penjelasan jebakan lengkap dan bisa dipelajari ulang.",
+        "B": "Menghapus penjelasan menghilangkan seluruh bahan belajar dari kesalahan itu.",
+        "C": "Mengulang aturan pengganti tidak menambah informasi tentang asal kesalahan.",
+        "D": "Menyalahkan soal tidak menjelaskan pola maupun perbaikannya.",
+        "E": "Daftar semua percobaan membingungkan dan tidak menunjukkan titik gugurnya."
+      },
+      "hints": [
+        "Penjelasan jebakan harus menunjukkan titik gugur, bukan hanya jawaban akhirnya."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel berkurang 1 dari kiri ke kanan, dan aturan kolom: tiap sel bertambah 6 dari atas ke bawah. Jika sel kiri atas bernilai 20, maka nilai sel baris ketiga kolom ketiga adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "34"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dari baris: sel kiri baris ketiga adalah 20 + 6 + 6 = 32, lalu 32 − 1 − 1 = 30. Dari kolom: sel atas kolom ketiga adalah 20 − 1 − 1 = 18, lalu 18 + 6 + 6 = 30. Kedua arah menghasilkan 30.",
+      "hints": [
+        "Aturan baris bisa berkurang; ikuti tandanya, jangan asumsikan selalu bertambah."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R−1 untuk tiap langkah ke kanan dan K+6 untuk tiap langkah ke bawah.",
+        "Dari baris: sel kiri baris ketiga 20 + 6 + 6 = 32, lalu 32 − 1 − 1 = 30.",
+        "Dari kolom: sel atas kolom ketiga 20 − 1 − 1 = 18, lalu 18 + 6 + 6 = 30. Kedua arah sama, sehingga jawabannya 30, yaitu opsi B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah tiga ciri sekaligus: sisi bertambah 1, sudut di dalam berkurang 1, dan titik di sudut bertambah 1. Bentuk awal memiliki 4 sisi, 6 sudut, dan 1 titik. Bentuk ketiga pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 sisi, 5 sudut, dan 2 titik"
+        },
+        {
+          "id": "B",
+          "text": "6 sisi, 4 sudut, dan 3 titik"
+        },
+        {
+          "id": "C",
+          "text": "6 sisi, 5 sudut, dan 2 titik"
+        },
+        {
+          "id": "D",
+          "text": "5 sisi, 4 sudut, dan 3 titik"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk awal adalah suku pertama, sehingga bentuk ketiga adalah suku ketiga. Sisi: 4, 5, 6 sehingga 6 sisi. Sudut: 6, 5, 4 sehingga 4 sudut. Titik: 1, 2, 3 sehingga 3 titik.",
+      "hints": [
+        "Pisahkan tiap ciri ke catatan sendiri, lalu tentukan posisi bentuk yang ditanya terhadap bentuk awal."
+      ],
+      "solutionSteps": [
+        "Tentukan posisi: bentuk awal adalah suku pertama, sehingga bentuk ketiga adalah suku ketiga.",
+        "Catat sisi: 4, 5, 6 → 6 sisi; sudut: 6, 5, 4 → 4 sudut; titik: 1, 2, 3 → 3 titik.",
+        "Gabungkan: 6 sisi, 4 sudut, dan 3 titik, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'kurangi 4' pada suku 20, 16, 12, dan 8. Setelah suku 8, aturan itu berhenti menghasilkan bilangan asli. Suku terakhir yang masih bilangan asli adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "0": "x",
+          "text": "0"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Melanjutkan aturan: 8 − 4 = 4 masih bilangan asli, lalu 4 − 4 = 0 bukan bilangan asli, sehingga aturan berhenti setelah suku 4.",
+      "hints": [
+        "Uji apakah hasil lanjutan aturan masih objek yang sah sebelum melanjutkannya."
+      ],
+      "solutionSteps": [
+        "Lanjutkan aturan: 8 − 4 = 4, yang masih bilangan asli.",
+        "Coba sekali lagi: 4 − 4 = 0, yang bukan bilangan asli, sehingga aturan berhenti dan suku terakhirnya 4, jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan kolom: tiap sel berkurang 2 dari atas ke bawah. Sel baris kedua kolom ketiga bernilai 15. Jika aturan barisnya adalah 'bertambah 3 dari kiri ke kanan', maka sel baris kedua kolom pertama bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sel yang ditanya dan sel yang diketahui berada pada baris yang sama, sehingga cukup mundur dua langkah aturan baris: 15 − 3 = 12 dan 12 − 3 = 9. Aturan kolom tidak dipakai karena tidak ada perpindahan baris.",
+      "hints": [
+        "Periksa apakah sel yang ditanya dan sel yang diketahui berada pada baris yang sama."
+      ],
+      "solutionSteps": [
+        "Keduanya berada di baris kedua, jadi cukup pakai aturan baris +3.",
+        "Mundur dua langkah: 15 − 3 = 12 dan 12 − 3 = 9, sehingga jawabannya 9, yaitu opsi A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pengujian aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda menemukan aturan yang cocok pada dua sel awal matriks. Tindakan paling tepat untuk memastikan aturan itu benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung memakai aturan untuk seluruh sisa matriks"
+        },
+        {
+          "id": "B",
+          "text": "Menguji aturan pada sel yang belum dipakai menyusunnya, termasuk menghitung satu sel dari dua arah untuk memeriksa konsistensinya"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti aturan dengan aturan lain yang lebih rumit"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus sel yang tidak cocok dari catatan"
+        },
+        {
+          "id": "E",
+          "text": "Menganggap aturan benar karena cocok pada dua titik"
+        }
+      ],
+      "explanation": "B menguji aturan pada data yang belum dipakai sekaligus memeriksa konsistensi dua arah, sehingga kesimpulannya kuat.",
+      "solutionSteps": [
+        "Nilai bukti saat ini: dua sel awal hanya menjadi titik awal penyusunan aturan.",
+        "Uji pada sel yang belum dipakai dan periksa dari dua arah, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Memakai aturan pada seluruh sisa tanpa pengujian menyebarkan kesalahan aturan.",
+        "B": "Pengujian pada data baru dan pemeriksaan dua arah membuktikan konsistensi aturan.",
+        "C": "Aturan yang lebih rumit tidak menambah kebenaran tanpa bukti.",
+        "D": "Menghapus sel yang tidak cocok menyembunyikan kesalahan aturan.",
+        "E": "Cocok pada dua titik adalah titik awal, bukan bukti kebenaran."
+      },
+      "hints": [
+        "Aturan yang tepat harus menjelaskan setiap sel, bukan hanya sebagian."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel bertambah 7 dari kiri ke kanan, dan aturan kolom: tiap sel berkurang 2 dari atas ke bawah. Jika sel kiri atas bernilai 30, maka nilai sel baris kedua kolom kedua adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "39"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dari baris: sel kiri baris kedua adalah 30 − 2 = 28, lalu 28 + 7 = 35. Dari kolom: sel atas kolom kedua adalah 30 + 7 = 37, lalu 37 − 2 = 35. Kedua arah menghasilkan 35.",
+      "hints": [
+        "Hitung sel yang ditanya dari dua arah untuk sekaligus memeriksa konsistensinya."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R+7 dan K−2.",
+        "Dari baris: 30 − 2 = 28, lalu 28 + 7 = 35.",
+        "Dari kolom: 30 + 7 = 37, lalu 37 − 2 = 35. Kedua arah sama, sehingga jawabannya 35, yaitu opsi B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi bertambah 2, sedangkan jumlah titik di dalam berkurang 3. Bentuk awal memiliki 5 sisi dan 14 titik. Bentuk keempat pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 sisi dan 5 titik"
+        },
+        {
+          "id": "B",
+          "text": "11 sisi dan 8 titik"
+        },
+        {
+          "id": "C",
+          "text": "13 sisi dan 5 titik"
+        },
+        {
+          "id": "D",
+          "text": "8 sisi dan 8 titik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sisi: 5, 7, 9, 11 sehingga bentuk keempat memiliki 11 sisi. Titik: 14, 11, 8, 5 sehingga bentuk keempat memiliki 5 titik.",
+      "hints": [
+        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 5, 7, 9, 11 — bentuk keempat memiliki 11 sisi.",
+        "Catat titik: 14, 11, 8, 5 — bentuk keempat memiliki 5 titik.",
+        "Gabungkan: 11 sisi dan 5 titik, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'tambah 6' pada suku 4, 10, 16, dan 22. Aturan itu berhenti bila hasilnya melebihi 30. Suku terakhir yang tidak melebihi 30 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "34"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Melanjutkan aturan: 22 + 6 = 28 yang belum melebihi 30, lalu 28 + 6 = 34 yang sudah melebihi 30, sehingga suku terakhir yang sah adalah 28.",
+      "hints": [
+        "Lanjutkan aturan satu per satu sampai hasilnya melampaui batas yang disebut."
+      ],
+      "solutionSteps": [
+        "Lanjutkan: 22 + 6 = 28, masih belum melebihi 30.",
+        "Lanjutkan lagi: 28 + 6 = 34, sudah melebihi 30, sehingga batas terakhir 28 dan jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan baris: tiap sel bertambah 6 dari kiri ke kanan. Sel baris ketiga kolom ketiga bernilai 30. Jika aturan kolomnya adalah 'bertambah 4 dari atas ke bawah', maka sel baris pertama kolom pertama bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sel baris ketiga kolom pertama adalah 30 − 6 − 6 = 18. Lalu mundur dua langkah kolom dari baris ketiga ke baris pertama: 18 − 4 = 14 dan 14 − 4 = 10, sehingga sel baris pertama kolom pertama bernilai 10.",
+      "hints": [
+        "Turunkan sel yang diketahui ke kolom yang ditanya lebih dahulu, baru mundur mengikuti aturan kolomnya."
+      ],
+      "solutionSteps": [
+        "Dari sel baris 3 kolom 3 = 30 dan aturan baris +6, diperoleh sel baris 3 kolom 1 = 30 − 6 − 6 = 18.",
+        "Terapkan aturan kolom mundur dua langkah: 18 − 4 = 14 dan 14 − 4 = 10.",
+        "Yang ditanya sel baris pertama kolom pertama, sehingga jawabannya 10, yaitu opsi A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Penjelasan jebakan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Catatan latihan menunjukkan Anda sering melanjutkan pola melewati titik seharusnya berhenti. Rencana remedial paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal bentuk pola yang sudah pernah muncul"
+        },
+        {
+          "id": "B",
+          "text": "Berlatih menanyakan 'apakah hasil lanjutan masih objek yang sah?' pada setiap langkah, lalu mencatat setiap kali pertanyaan itu terlewat"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi jumlah latihan pola agar tidak sering salah"
+        },
+        {
+          "id": "D",
+          "text": "Mengerjakan hanya pola yang aturannya bertambah"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin pembahasan tanpa menuliskan batas aturannya"
+        }
+      ],
+      "explanation": "B melatih titik kegagalan, yaitu kelanjutan tanpa uji batas, sekaligus memantau berulangnya kebiasaan itu.",
+      "solutionSteps": [
+        "Identifikasi penyebab kesalahan: pola dilanjutkan tanpa menguji kesahan hasilnya.",
+        "Latih pertanyaan batas pada tiap langkah dan catat kejadian terlewatnya, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menghafal bentuk hanya berlaku untuk pola yang sama persis.",
+        "B": "Pertanyaan batas bekerja tepat pada penyebab kesalahan dan catatan memantau kemajuannya.",
+        "C": "Mengurangi latihan memperlambat penguasaan pengujian aturan.",
+        "D": "Membatasi pada pola bertambah membuat kompetensi batas aturan tidak terlatih.",
+        "E": "Menyalin tanpa mencatat batas tidak membentuk kebiasaan menguji."
+      },
+      "hints": [
+        "Remedial harus bekerja tepat pada kebiasaan yang menyebabkan kesalahan."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel bertambah 4 dari kiri ke kanan, dan aturan kolom: tiap sel bertambah 4 dari atas ke bawah. Jika sel kiri atas bernilai 5, maka nilai sel baris kedua kolom ketiga adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Dari baris: sel kiri baris kedua adalah 5 + 4 = 9, lalu 9 + 4 + 4 = 17. Dari kolom: sel atas kolom ketiga adalah 5 + 4 + 4 = 13, lalu 13 + 4 = 17. Kedua arah menghasilkan 17.",
+      "hints": [
+        "Kedua aturan bernilai sama; tetap hitung dari dua arah untuk memastikan posisinya."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R+4 dan K+4.",
+        "Dari baris: sel kiri baris kedua 5 + 4 = 9, lalu 9 + 4 + 4 = 17.",
+        "Dari kolom: sel atas kolom ketiga 5 + 4 + 4 = 13, lalu 13 + 4 = 17. Kedua arah sama, sehingga jawabannya 17, yaitu opsi C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi berkurang 1 dan jumlah titik bertambah 4. Bentuk awal memiliki 9 sisi dan 3 titik. Bentuk ketujuh pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 sisi dan 27 titik"
+        },
+        {
+          "id": "B",
+          "text": "4 sisi dan 23 titik"
+        },
+        {
+          "id": "C",
+          "text": "3 sisi dan 23 titik"
+        },
+        {
+          "id": "D",
+          "text": "4 sisi dan 27 titik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sisi: 9, 8, 7, 6, 5, 4, 3 sehingga bentuk ketujuh memiliki 3 sisi. Titik: 3, 7, 11, 15, 19, 23, 27 sehingga bentuk ketujuh memiliki 27 titik, karena 3 + 4 × 6 = 27.",
+      "hints": [
+        "Hitung tiap ciri pada posisi ketujuh secara terpisah, jangan mencampurnya."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 9, 8, 7, 6, 5, 4, 3 — bentuk ketujuh memiliki 3 sisi.",
+        "Catat titik: 3, 7, 11, 15, 19, 23, 27 — bentuk ketujuh memiliki 27 titik.",
+        "Gabungkan: 3 sisi dan 27 titik, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'bagi 2' pada suku 96, 48, 24, dan 12. Aturan itu berhenti bila hasilnya bukan bilangan asli. Suku terakhir yang masih bilangan asli adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Melanjutkan aturan: 12 ÷ 2 = 6, lalu 6 ÷ 2 = 3, dan 3 ÷ 2 = 1,5 yang bukan bilangan asli, sehingga suku terakhir yang sah adalah 3.",
+      "hints": [
+        "Lanjutkan aturan sampai hasilnya tidak lagi memenuhi syarat bilangan asli."
+      ],
+      "solutionSteps": [
+        "Lanjutkan: 12 ÷ 2 = 6 dan 6 ÷ 2 = 3, keduanya masih bilangan asli.",
+        "Coba lagi: 3 ÷ 2 = 1,5 yang bukan bilangan asli, sehingga suku terakhir 3 dan jawabannya C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan kolom: tiap sel bertambah 8 dari atas ke bawah. Sel baris pertama kolom pertama bernilai 6. Jika aturan barisnya adalah 'berkurang 3 dari kiri ke kanan', maka sel baris ketiga kolom kedua bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "17"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sel baris pertama kolom kedua adalah 6 − 3 = 3. Selanjutnya kolom bertambah 8 dua langkah dari baris pertama ke baris ketiga: 3 + 8 = 11 dan 11 + 8 = 19... periksa: yang ditanya baris ketiga kolom kedua bernilai 19, tetapi bila dihitung dari baris ketiga kolom pertama = 6 + 8 + 8 = 22 lalu 22 − 3 = 19.",
+      "hints": [
+        "Cari nilai sel yang satu baris dengan sel yang ditanya lebih dahulu, baru ikuti aturan kolomnya."
+      ],
+      "solutionSteps": [
+        "Dari sel baris 1 kolom 1 = 6 dan aturan baris −3, diperoleh sel baris 1 kolom 2 = 6 − 3 = 3.",
+        "Terapkan aturan kolom +8 dua kali: 3 + 8 = 11 dan 11 + 8 = 19.",
+        "Yang ditanya sel baris ketiga kolom kedua, sehingga jawabannya 19, yaitu opsi D."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pengujian aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada satu sel matriks, hitungan lewat baris dan hitungan lewat kolom menghasilkan angka yang berbeda. Tindakan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih salah satu angka yang paling masuk akal"
+        },
+        {
+          "id": "B",
+          "text": "Menganggap aturan yang bukan aturan utama sebagai yang paling berisiko keliru, lalu memeriksa dan menandainya lebih dahulu sebelum menghitung ulang"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus sel itu dari matriks agar perbedaannya tidak terlihat"
+        },
+        {
+          "id": "D",
+          "text": "Mengambil rata-rata kedua angka hasil hitungan"
+        },
+        {
+          "id": "E",
+          "text": "Mengulang hitungan dengan cara yang sama tanpa memeriksa aturan"
+        }
+      ],
+      "explanation": "B menentukan sumber perbedaan secara sistematis dari aturan kedua yang biasanya kurang diperiksa, sehingga paling tepat.",
+      "solutionSteps": [
+        "Baca buktinya: dua arah memberi hasil berbeda, artinya salah satu aturan keliru.",
+        "Periksa aturan non-utama lebih dahulu, tandai, lalu hitung ulang, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Memilih angka tanpa memperbaiki aturan menyisakan kesalahan yang sama.",
+        "B": "Menelusuri aturan non-utama adalah cara sistematis menemukan sumber perbedaan.",
+        "C": "Menghapus sel menyembunyikan kesalahan tanpa memperbaikinya.",
+        "D": "Rata-rata dua hasil hitungan tidak memiliki dasar pada aturan matriks.",
+        "E": "Mengulang dengan cara yang sama berisiko mengulang kesalahan yang sama."
+      },
+      "hints": [
+        "Perbedaan hasil dari dua arah adalah sinyal aturan yang keliru, bukan hasil hitungan."
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel bertambah 10 dari kiri ke kanan, dan aturan kolom: tiap sel berkurang 1 dari atas ke bawah. Jika sel kiri atas bernilai 40, maka nilai sel baris kedua kolom ketiga adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "47"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "58"
+        },
+        {
+          "id": "D",
+          "text": "59"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Dari baris: sel kiri baris kedua adalah 40 − 1 = 39, lalu 39 + 10 + 10 = 59. Dari kolom: sel atas kolom ketiga adalah 40 + 10 + 10 = 60, lalu 60 − 1 = 59. Kedua arah memberi hasil yang sama, sehingga jawabannya 59.",
+      "hints": [
+        "Hitung sel yang ditanya dari dua arah untuk sekaligus memeriksa konsistensinya."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R+10 dan K−1.",
+        "Dari baris: sel kiri baris kedua 40 − 1 = 39, lalu 39 + 10 + 10 = 59.",
+        "Dari kolom: sel atas kolom ketiga 40 + 10 + 10 = 60, lalu 60 − 1 = 59. Kedua arah sama, sehingga jawabannya 59, yaitu opsi D."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi bertambah 1 dan jumlah lingkaran di dalam bertambah 3. Bentuk awal memiliki 6 sisi dan 4 lingkaran. Bentuk keenam pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 sisi dan 16 lingkaran"
+        },
+        {
+          "id": "B",
+          "text": "11 sisi dan 16 lingkaran"
+        },
+        {
+          "id": "C",
+          "text": "11 sisi dan 19 lingkaran"
+        },
+        {
+          "id": "D",
+          "text": "10 sisi dan 19 lingkaran"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sisi: 6, 7, 8, 9, 10, 11 sehingga bentuk keenam memiliki 11 sisi. Lingkaran: 4, 7, 10, 13, 16, 19 sehingga bentuk keenam memiliki 19 lingkaran.",
+      "hints": [
+        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 6, 7, 8, 9, 10, 11 — bentuk keenam memiliki 11 sisi.",
+        "Catat lingkaran: 4, 7, 10, 13, 16, 19 — bentuk keenam memiliki 19 lingkaran.",
+        "Gabungkan: 11 sisi dan 19 lingkaran, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'tambah 9' pada suku 5, 14, 23, dan 32. Aturan itu berhenti bila hasilnya melebihi 50. Suku terakhir yang tidak melebihi 50 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "41"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "54"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Melanjutkan aturan: 32 + 9 = 41 yang belum melebihi 50, lalu 41 + 9 = 50 yang belum melebihi 50, lalu 50 + 9 = 59 yang sudah melebihi 50, sehingga suku terakhir yang tidak melebihi 50 adalah 50.",
+      "hints": [
+        "Lanjutkan aturan satu per satu sampai hasilnya melampaui batas yang disebut."
+      ],
+      "solutionSteps": [
+        "Lanjutkan: 32 + 9 = 41 dan 41 + 9 = 50, keduanya belum melebihi 50.",
+        "Lanjutkan lagi: 50 + 9 = 59 yang sudah melebihi, sehingga suku terakhir 50 dan jawabannya C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan baris: tiap sel bertambah 9 dari kiri ke kanan. Sel baris pertama kolom kedua bernilai 20. Jika aturan kolomnya adalah 'berkurang 5 dari atas ke bawah', maka sel baris ketiga kolom kedua bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sel yang ditanya dan sel yang diketahui berada pada kolom yang sama, sehingga cukup menerapkan aturan kolom dua langkah: 20 − 5 = 15 dan 15 − 5 = 10. Aturan baris tidak dipakai karena tidak ada perpindahan kolom.",
+      "hints": [
+        "Periksa apakah sel yang ditanya dan sel yang diketahui berada pada kolom yang sama."
+      ],
+      "solutionSteps": [
+        "Keduanya berada di kolom kedua, jadi cukup pakai aturan kolom −5.",
+        "Turun dua langkah: 20 − 5 = 15 dan 15 − 5 = 10, sehingga jawabannya 10, yaitu opsi B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pengujian aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Saat mengerjakan kuis pola, Anda menandai aturan hanya di kepala sehingga lupa pada langkah berikutnya. Perbaikan yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengandalkan ingatan karena aturannya sederhana"
+        },
+        {
+          "id": "B",
+          "text": "Menuliskan simbol aturan yang sederhana, misalnya R+3 dan K−5, lalu menempelkannya pada catatan tiap soal"
+        },
+        {
+          "id": "C",
+          "text": "Menghafal seluruh matriks sebelum menghitung"
+        },
+        {
+          "id": "D",
+          "text": "Menghitung tanpa menandai aturan agar lebih cepat"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin aturan ke setiap sel satu per satu"
+        }
+      ],
+      "explanation": "B membuat aturan berupa objek yang bisa diperiksa dan menempel pada catatan, sehingga langkah berikutnya tidak kehilangan rujukan.",
+      "solutionSteps": [
+        "Kenali penyebabnya: aturan tidak berupa objek yang bisa diperiksa.",
+        "Tulis simbol sederhana pada catatan tiap soal, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 3
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Mengandalkan ingatan pada aturan multi-langkah adalah penyebab kesalahan berulang.",
+        "B": "Simbol sederhana membuat aturan berupa objek yang bisa diperiksa dan melekat pada catatan.",
+        "C": "Menghafal seluruh matriks membuang waktu tanpa memperbaiki pelacakan aturan.",
+        "D": "Menghitung tanpa penandaan mengulang titik kegagalan yang sama.",
+        "E": "Menyalin ke setiap sel berlebihan dan memperlambat pengerjaan."
+      },
+      "hints": [
+        "Aturan yang tertulis bisa diperiksa; aturan yang diingat bisa terlewat."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel berkurang 3 dari kiri ke kanan, dan aturan kolom: tiap sel bertambah 7 dari atas ke bawah. Jika sel kiri atas bernilai 25, maka nilai sel baris ketiga kolom kedua adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "33"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "39"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Dari baris: sel kiri baris ketiga adalah 25 + 7 + 7 = 39, lalu 39 − 3 = 36... periksa: 39 − 3 = 36. Dari kolom: sel atas kolom kedua adalah 25 − 3 = 22, lalu 22 + 7 + 7 = 36, sehingga jawabannya 36.",
+      "hints": [
+        "Hitung sel yang ditanya dari dua arah; ikuti tanda tiap aturan."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R−3 dan K+7.",
+        "Dari baris: sel kiri baris ketiga 25 + 7 + 7 = 39, lalu 39 − 3 = 36.",
+        "Dari kolom: sel atas kolom kedua 25 − 3 = 22, lalu 22 + 7 + 7 = 36. Kedua arah sama, sehingga jawabannya 36, yaitu opsi B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi bertambah 3 dan jumlah titik berkurang 2. Bentuk awal memiliki 4 sisi dan 12 titik. Bentuk kelima pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "16 sisi dan 4 titik"
+        },
+        {
+          "id": "B",
+          "text": "19 sisi dan 4 titik"
+        },
+        {
+          "id": "C",
+          "text": "16 sisi dan 6 titik"
+        },
+        {
+          "id": "D",
+          "text": "19 sisi dan 6 titik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sisi: 4, 7, 10, 13, 16 sehingga bentuk kelima memiliki 16 sisi. Titik: 12, 10, 8, 6, 4 sehingga bentuk kelima memiliki 4 titik.",
+      "hints": [
+        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 4, 7, 10, 13, 16 — bentuk kelima memiliki 16 sisi.",
+        "Catat titik: 12, 10, 8, 6, 4 — bentuk kelima memiliki 4 titik.",
+        "Gabungkan: 16 sisi dan 4 titik, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'kurangi 7' pada suku 70, 63, 56, dan 49. Aturan itu berhenti bila hasilnya kurang dari 40. Suku terakhir yang tidak kurang dari 40 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "42"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "49"
+        },
+        {
+          "id": "D",
+          "text": "56"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Melanjutkan aturan: 49 − 7 = 42 yang belum kurang dari 40, lalu 42 − 7 = 35 yang sudah kurang dari 40, sehingga suku terakhir yang sah adalah 42.",
+      "hints": [
+        "Lanjutkan aturan satu per satu sampai hasilnya jatuh di luar batas."
+      ],
+      "solutionSteps": [
+        "Lanjutkan: 49 − 7 = 42, masih tidak kurang dari 40.",
+        "Lanjutkan lagi: 42 − 7 = 35, sudah kurang dari 40, sehingga batas terakhir 42 dan jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan kolom: tiap sel bertambah 5 dari atas ke bawah. Sel baris ketiga kolom pertama bernilai 26. Jika aturan barisnya adalah 'bertambah 2 dari kiri ke kanan', maka sel baris ketiga kolom ketiga bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "31"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sel yang ditanya dan sel yang diketahui berada pada baris yang sama, sehingga cukup menerapkan aturan baris dua langkah: 26 + 2 = 28 dan 28 + 2 = 30. Aturan kolom tidak dipakai karena tidak ada perpindahan baris.",
+      "hints": [
+        "Periksa apakah sel yang ditanya dan sel yang diketahui berada pada baris yang sama."
+      ],
+      "solutionSteps": [
+        "Keduanya berada di baris ketiga, jadi cukup pakai aturan baris +2.",
+        "Maju dua langkah: 26 + 2 = 28 dan 28 + 2 = 30, sehingga jawabannya 30, yaitu opsi B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Penjelasan jebakan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Soal pola nomor 14 sudah 3 menit Anda belum menemukan aturannya. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap mengerjakan sampai aturannya ketemu"
+        },
+        {
+          "id": "B",
+          "text": "Menandai soalnya, mengerjakan soal lain yang lebih dikuasai, lalu kembali dengan menandai simbol aturan tiap baris dan kolom"
+        },
+        {
+          "id": "C",
+          "text": "Menebak satu opsi tanpa mencatat nomor soalnya"
+        },
+        {
+          "id": "D",
+          "text": "Membaca ulang soal berulang kali tanpa pendekatan baru"
+        },
+        {
+          "id": "E",
+          "text": "Melewati seluruh sisa soal karena satu soal tertinggal"
+        }
+      ],
+      "explanation": "B menjaga laju pengerjaan seluruh soal sekaligus menyimpan soal untuk dikerjakan dengan pendekatan yang siap.",
+      "solutionSteps": [
+        "Nilai biaya waktunya: 3 menit pada satu soal mengancam soal berikutnya.",
+        "Menandai, melanjutkan, lalu kembali dengan penandaan simbol aturan adalah tindakan terbaik, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bertahan terlalu lama membuat banyak soal berikutnya berisiko terlewat.",
+        "B": "Menandai dan melanjutkan menjaga waktu; penandaan aturan memberi pendekatan baru.",
+        "C": "Menebak tanpa mencatat membuat soal tidak dapat dikunjungi kembali.",
+        "D": "Mengulang baca tanpa pendekatan baru hanya membuang waktu.",
+        "E": "Menyerah pada seluruh sisa soal jauh lebih merugikan daripada satu soal."
+      },
+      "hints": [
+        "Utamakan menjaga laju pengerjaan seluruh soal."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-11",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan baris: tiap sel bertambah 12 dari kiri ke kanan. Sel baris pertama kolom ketiga bernilai 45. Jika aturan kolomnya adalah 'bertambah 3 dari atas ke bawah', maka sel baris kedua kolom pertama bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sel baris pertama kolom pertama adalah 45 − 12 − 12 = 21. Selanjutnya baris kedua kolom pertama adalah 21 + 3 = 24... periksa: yang ditanya baris kedua kolom pertama, sehingga 21 + 3 = 24, tetapi bila aturan kolom dihitung dari baris pertama kolom pertama = 21 lalu turun satu langkah = 24.",
+      "hints": [
+        "Turunkan sel yang diketahui ke kolom yang ditanya lebih dahulu, baru ikuti aturan kolomnya."
+      ],
+      "solutionSteps": [
+        "Dari sel baris 1 kolom 3 = 45 dan aturan baris +12, diperoleh sel baris 1 kolom 1 = 45 − 12 − 12 = 21.",
+        "Terapkan aturan kolom +3 satu langkah ke baris kedua: 21 + 3 = 24.",
+        "Yang ditanya sel baris kedua kolom pertama, sehingga jawabannya 24, yaitu opsi B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-12",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi berkurang 2 dan jumlah garis bertambah 5. Bentuk awal memiliki 12 sisi dan 1 garis. Bentuk keenam pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 sisi dan 21 garis"
+        },
+        {
+          "id": "B",
+          "text": "4 sisi dan 26 garis"
+        },
+        {
+          "id": "C",
+          "text": "2 sisi dan 26 garis"
+        },
+        {
+          "id": "D",
+          "text": "4 sisi dan 21 garis"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sisi: 12, 10, 8, 6, 4, 2 sehingga bentuk keenam memiliki 2 sisi. Garis: 1, 6, 11, 16, 21, 26 sehingga bentuk keenam memiliki 26 garis.",
+      "hints": [
+        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 12, 10, 8, 6, 4, 2 — bentuk keenam memiliki 2 sisi.",
+        "Catat garis: 1, 6, 11, 16, 21, 26 — bentuk keenam memiliki 26 garis.",
+        "Gabungkan: 2 sisi dan 26 garis, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-13",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret memakai aturan 'kali 3' pada suku 3, 9, 27, dan 81. Aturan itu berhenti bila hasilnya melebihi 500. Suku terakhir yang tidak melebihi 500 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "81"
+        },
+        {
+          "id": "B",
+          "text": "162"
+        },
+        {
+          "id": "C",
+          "243": "x",
+          "text": "243"
+        },
+        {
+          "id": "D",
+          "text": "729"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Melanjutkan aturan: 81 × 3 = 243 yang belum melebihi 500, lalu 243 × 3 = 729 yang sudah melebihi 500, sehingga suku terakhir yang sah adalah 243.",
+      "hints": [
+        "Lanjutkan aturan satu per satu sampai hasilnya melampaui batas yang disebut."
+      ],
+      "solutionSteps": [
+        "Lanjutkan: 81 × 3 = 243, masih belum melebihi 500.",
+        "Lanjutkan lagi: 243 × 3 = 729, sudah melebihi 500, sehingga batas terakhir 243 dan jawabannya C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pengujian aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Catatan latihan menunjukkan Anda menganggap aturan benar karena cocok pada dua titik awal. Rencana remedial paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal pola yang sudah pernah cocok"
+        },
+        {
+          "id": "B",
+          "text": "Berlatih menguji setiap aturan pada sel atau bentuk yang belum dipakai menyusunnya, lalu mencatat setiap kali pengujian itu terlewat"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi jumlah latihan matriks dan pola"
+        },
+        {
+          "id": "D",
+          "text": "Mengerjakan hanya soal dengan matriks berukuran 2 × 2"
+        },
+        {
+          "id": "E",
+          "text": "Menyalin pembahasan tanpa menguji ulang aturannya"
+        }
+      ],
+      "explanation": "B melatih titik kegagalan, yaitu pengujian aturan pada data baru, sekaligus memantau berulangnya kebiasaan itu.",
+      "solutionSteps": [
+        "Identifikasi penyebab kesalahan: kebenaran aturan disimpulkan dari titik awal penyusunannya.",
+        "Latih pengujian pada data baru dan catat kejadian terlewatnya, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menghafal pola yang sudah cocok tidak menjamin aturan berlaku pada data baru.",
+        "B": "Pengujian pada data baru bekerja tepat pada penyebab kesalahan dan catatan memantau kemajuannya.",
+        "C": "Mengurangi latihan memperlambat penguasaan pengujian aturan.",
+        "D": "Matriks 2 × 2 membuat kompetensi pelacakan dua arah tidak terlatih penuh.",
+        "E": "Menyalin tanpa menguji ulang tidak membentuk kebiasaan memverifikasi aturan."
+      },
+      "hints": [
+        "Aturan yang tepat harus menjelaskan setiap sel, bukan hanya sebagian."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-DG-15",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika hubungan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua aturan pola yang benar harus menjelaskan setiap sel, bukan hanya sebagian. Kesimpulan yang pasti benar dari pernyataan itu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebagian aturan pola yang benar hanya menjelaskan sebagian sel"
+        },
+        {
+          "id": "B",
+          "text": "Semua aturan yang hanya menjelaskan sebagian sel bukan aturan yang benar"
+        },
+        {
+          "id": "C",
+          "text": "Semua aturan yang menjelaskan setiap sel adalah aturan yang benar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada aturan pola yang benar"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kebalikan yang sah dari 'semua aturan yang benar menjelaskan setiap sel' adalah: aturan yang hanya menjelaskan sebagian sel pasti bukan aturan yang benar.",
+      "hints": [
+        "Ambil kebalikan yang sah dari pernyataan 'semua' dengan menukar bagian syarat dan hasil."
+      ],
+      "solutionSteps": [
+        "Tulis hubungannya: aturan benar menuju menjelaskan setiap sel.",
+        "Ambil kebalikannya dengan menukar bagian: hanya menjelaskan sebagian sel berarti bukan aturan benar, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": []
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-047",
+  "day": 47,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D047-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Remedial numerik terarah",
+      "competencyId": "tiu-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Hasil 1/2 + 1/4 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/4"
+        },
+        {
+          "id": "B",
+          "text": "2/6"
+        },
+        {
+          "id": "C",
+          "text": "1/8"
+        },
+        {
+          "id": "D",
+          "text": "2/4"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "2/4 + 1/4 = 3/4. Kunci A pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "2/4 + 1/4 = 3/4. Kunci A pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-047/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-047/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D047-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D047-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Remedial numerik terarah",
+      "competencyId": "tiu-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Jika 2x = 18, maka x + 3 = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "x = 9 → 9 + 3 = 12. Kunci B pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "x = 9 → 9 + 3 = 12. Kunci B pada soal ini adalah 12; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-047/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-047/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D047-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D047-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Remedial numerik terarah",
+      "competencyId": "tiu-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: 20% dari 150 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "45"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "0,2 × 150 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,2 × 150 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-047/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-047/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D047-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D047-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Remedial numerik terarah",
+      "competencyId": "tiu-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Hasil 15 − 3 × 2 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "3×2 = 6 → 15 − 6 = 9. Kunci D pada soal ini adalah 9; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "3×2 = 6 → 15 − 6 = 9. Kunci D pada soal ini adalah 9; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-047/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-047/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D047-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D047-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Remedial numerik terarah",
+      "competencyId": "tiu-remedial",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Rasio 15 : 25 disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 : 5"
+        },
+        {
+          "id": "B",
+          "text": "2 : 3"
+        },
+        {
+          "id": "C",
+          "text": "5 : 3"
+        },
+        {
+          "id": "D",
+          "text": "1 : 5"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Bagi 5 → 3 : 5. Kunci A pada soal ini adalah 3 : 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Bagi 5 → 3 : 5. Kunci A pada soal ini adalah 3 : 5; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-047/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-047/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D047-GD-05"
+    }
+  ]
+}

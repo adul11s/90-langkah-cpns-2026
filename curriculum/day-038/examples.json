@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-038",
+  "day": 38,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-EX-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Di grup kerja ada pesan yang merendahkan keyakinan kelompok tertentu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengingatkan secara santun, meminta penghentian, dan melaporkan bila berulang atau berisiko.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Ikut menertawakan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Membalas dengan hinaan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyebarkan ke grup lain.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghapus bukti tanpa tindakan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Batas etika ditegaskan tanpa membalas, dan pelaporan digunakan sesuai tingkat risiko.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Ikut menertawakan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan hinaan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan ke grup lain.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus bukti tanpa tindakan."
+      },
+      "explanation": "Batas etika ditegaskan tanpa membalas, dan pelaporan digunakan sesuai tingkat risiko.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Batas etika ditegaskan tanpa membalas, dan pelaporan digunakan sesuai tingkat risiko."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D038-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-EX-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan menolak bekerja sama dengan anggota baru karena asal daerahnya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan agar tidak konflik.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengajak dialog profesional dan mengembalikan pembagian kerja pada kompetensi serta tujuan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Ikut mengucilkan anggota baru.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Meminta anggota baru pindah.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memarahi rekan di depan umum.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan agar tidak konflik.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Dialog dan standar kerja objektif mencegah pengucilan tanpa mempermalukan pihak.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Ikut mengucilkan anggota baru.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta anggota baru pindah.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memarahi rekan di depan umum."
+      },
+      "explanation": "Dialog dan standar kerja objektif mencegah pengucilan tanpa mempermalukan pihak.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Dialog dan standar kerja objektif mencegah pengucilan tanpa mempermalukan pihak."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D038-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-EX-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda diajak mengikuti diskusi tertutup yang memaksakan ideologi bertentangan dengan Pancasila. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti agar dianggap kompak.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Diam tetapi tetap menyebarkan materi.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menolak tegas dengan sopan dan menggunakan kanal pelaporan bila ada unsur ancaman atau pemaksaan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengajak rekan lain ikut.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Berdebat kasar.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti agar dianggap kompak.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Diam tetapi tetap menyebarkan materi.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Penolakan dan pelaporan proporsional menjaga nilai organisasi serta keselamatan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengajak rekan lain ikut.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Berdebat kasar."
+      },
+      "explanation": "Penolakan dan pelaporan proporsional menjaga nilai organisasi serta keselamatan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Penolakan dan pelaporan proporsional menjaga nilai organisasi serta keselamatan."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D038-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-EX-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jadwal rapat lintas agama bertepatan dengan waktu ibadah penting seorang anggota. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksakan jadwal.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membatalkan tanpa kabar.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menghapus anggota tersebut dari rapat.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengusulkan penyesuaian waktu setelah berkonsultasi dengan peserta.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Meminta ia memilih antara ibadah dan rapat.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksakan jadwal.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membatalkan tanpa kabar.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus anggota tersebut dari rapat.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Penyesuaian yang wajar menghormati keberagaman tanpa menghilangkan tujuan kerja.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta ia memilih antara ibadah dan rapat."
+      },
+      "explanation": "Penyesuaian yang wajar menghormati keberagaman tanpa menghilangkan tujuan kerja.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Penyesuaian yang wajar menghormati keberagaman tanpa menghilangkan tujuan kerja."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D038-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D038-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Informasi provokatif yang mengadu domba kelompok muncul di media sosial kantor. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meneruskan agar semua tahu.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan karena bukan urusan kerja.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menambahkan komentar emosional.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus semua akun kantor.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memverifikasi, tidak menyebarkan, menyimpan bukti seperlunya, dan melaporkan melalui kanal resmi.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan agar semua tahu.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena bukan urusan kerja.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menambahkan komentar emosional.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua akun kantor.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Verifikasi, pembatasan sebaran, dan pelaporan lebih aman daripada debat atau amplifikasi."
+      },
+      "explanation": "Verifikasi, pembatasan sebaran, dan pelaporan lebih aman daripada debat atau amplifikasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Verifikasi, pembatasan sebaran, dan pelaporan lebih aman daripada debat atau amplifikasi."
+      ],
+      "source": "curriculum/day-038/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D038-GD-05"
+    }
+  ]
+}

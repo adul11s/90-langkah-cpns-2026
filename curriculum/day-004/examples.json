@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-004",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-EXAMPLES-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Kapasitas wadah adalah satu utuh. Wadah terisi 7/25 kapasitasnya. Berapa bagian yang terisi dalam bentuk desimal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,07"
+        },
+        {
+          "id": "B",
+          "text": "0,025"
+        },
+        {
+          "id": "C",
+          "text": "0,72"
+        },
+        {
+          "id": "D",
+          "text": "0,28"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Diketahui bagian terisi 7/25. Yang dicari ialah bentuk desimalnya. Ubah penyebut 25 ke 100 dengan mengalikan 4. Kalikan pembilang dengan 4 juga agar nilainya tetap. Hasilnya 28/100 = 0,28. Sebagai cara lain, pembagian 7 ÷ 25 juga menghasilkan 0,28.",
+      "solutionSteps": [
+        "Diketahui bagian terisi 7/25. Yang dicari ialah bentuk desimalnya.",
+        "Ubah penyebut 25 ke 100 dengan mengalikan 4. Kalikan pembilang dengan 4 juga agar nilainya tetap.",
+        "Hasilnya 28/100 = 0,28. Sebagai cara lain, pembagian 7 ÷ 25 juga menghasilkan 0,28."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Penyebut berapa yang langsung bisa dibaca sebagai perseratusan?",
+        "Kalikan 25 dengan 4."
+      ],
+      "quickMethod": "Ubah per dua puluh lima menjadi per seratus dengan faktor 4.",
+      "commonTrap": "Mengubah penyebut saja sehingga nilai pecahan berubah.",
+      "similarQuestionId": "D004-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-EXAMPLES-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Penjumlahan pecahan",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Nara menggabungkan 5/12 liter air dengan 1/8 liter air. Berapa liter totalnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6/20"
+        },
+        {
+          "id": "B",
+          "text": "6/24"
+        },
+        {
+          "id": "C",
+          "text": "13/24"
+        },
+        {
+          "id": "D",
+          "text": "7/24"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Yang dicari adalah jumlah volume, jadi gunakan 5/12 + 1/8. KPK 12 dan 8 adalah 24. Ubah menjadi 10/24 + 3/24 agar setiap bagian sama besar. Jumlahnya 13/24 liter. Sebagai cek, 5/12 kurang dari 1/2, jadi hasil harus kurang dari 1/2 + 1/8 = 5/8.",
+      "solutionSteps": [
+        "Yang dicari adalah jumlah volume, jadi gunakan 5/12 + 1/8.",
+        "KPK 12 dan 8 adalah 24. Ubah menjadi 10/24 + 3/24 agar setiap bagian sama besar.",
+        "Jumlahnya 13/24 liter. Sebagai cek, 5/12 kurang dari 1/2, jadi hasil harus kurang dari 1/2 + 1/8 = 5/8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Kedua ukuran bagian perlu disamakan.",
+        "Cari kelipatan terkecil yang habis dibagi 12 dan 8."
+      ],
+      "quickMethod": "Gunakan KPK supaya angka perantara kecil.",
+      "commonTrap": "Menjumlahkan 12 dan 8 sebagai penyebut baru.",
+      "similarQuestionId": "D004-GUIDED-05"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-EXAMPLES-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembagian desimal",
+      "competencyId": "tiu-pecahan",
+      "difficulty": 1,
+      "question": "Pita sepanjang 1,75 meter dipotong menjadi bagian 0,25 meter tanpa sisa. Berapa potong yang dihasilkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,7"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "70"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Yang dicari adalah jumlah potong, jadi bagi panjang total dengan panjang per potong. Ubah kedua panjang menjadi sentimeter. Pembagiannya menjadi 175 ÷ 25 karena satuannya sama. Hasilnya 7 potong. Cek dengan 7 × 0,25 = 1,75 meter.",
+      "solutionSteps": [
+        "Yang dicari adalah jumlah potong, jadi bagi panjang total dengan panjang per potong.",
+        "Ubah kedua panjang menjadi sentimeter. Pembagiannya menjadi 175 ÷ 25 karena satuannya sama.",
+        "Hasilnya 7 potong. Cek dengan 7 × 0,25 = 1,75 meter."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "aritmetika-day-004",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Operasi apa yang mencari banyak kelompok berukuran sama?",
+        "Ubah kedua ukuran ke sentimeter."
+      ],
+      "quickMethod": "Satu meter memuat empat potong, dan 0,75 meter memuat tiga potong.",
+      "commonTrap": "Menggeser koma hanya pada pembagi.",
+      "similarQuestionId": "D004-GUIDED-07"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-EXAMPLES-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Jenis Pegawai ASN",
+      "competencyId": "skb-asn",
+      "difficulty": 1,
+      "question": "Dalam simulasi, Rani diangkat sebagai Pegawai ASN atas dasar perjanjian kerja untuk jangka waktu tertentu. Jenis Pegawai ASN apa yang sesuai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PNS"
+        },
+        {
+          "id": "B",
+          "text": "PPPK"
+        },
+        {
+          "id": "C",
+          "text": "Keduanya sekaligus"
+        },
+        {
+          "id": "D",
+          "text": "Tidak termasuk Pegawai ASN"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tandai informasi pengangkatan dengan perjanjian berjangka. Cocokkan dengan UU 20/2023 Pasal 1 angka 4. Pasal 5 memasukkan PPPK sebagai salah satu jenis Pegawai ASN. Pilih PPPK. Cek padanannya dengan Pasal 1 angka 3 tentang pengangkatan PNS secara tetap.",
+      "solutionSteps": [
+        "Tandai informasi pengangkatan dengan perjanjian berjangka.",
+        "Cocokkan dengan UU 20/2023 Pasal 1 angka 4. Pasal 5 memasukkan PPPK sebagai salah satu jenis Pegawai ASN.",
+        "Pilih PPPK. Cek padanannya dengan Pasal 1 angka 3 tentang pengangkatan PNS secara tetap."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "uu20-2023-naskah",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Perhatikan dasar dan jangka waktu pengangkatan.",
+        "Bandingkan Pasal 1 angka 3 dan angka 4."
+      ],
+      "quickMethod": "Cari frasa perjanjian kerja berjangka.",
+      "commonTrap": "Mengira cakupan Pegawai ASN hanya PNS.",
+      "similarQuestionId": "D004-GUIDED-09"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D004-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Dasar ASN dan layanan",
+      "topic": "Analisis kebutuhan layanan",
+      "competencyId": "skb-asn",
+      "difficulty": 2,
+      "question": "Pada layanan pengambilan dokumen, warga sering antre di loket yang salah karena nomor loket pengambilan tidak tercantum. Uji coba mana yang paling langsung menyasar penyebab itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tambahkan nomor loket pengambilan pada tanda arah dan bukti pengajuan"
+        },
+        {
+          "id": "B",
+          "text": "Tambah baki penyimpanan di belakang loket"
+        },
+        {
+          "id": "C",
+          "text": "Ganti warna map arsip internal"
+        },
+        {
+          "id": "D",
+          "text": "Perpanjang jam buka tanpa mengubah petunjuk"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Penggunanya warga yang hendak mengambil dokumen. Tujuannya menemukan loket pengambilan. Bukti kasus menunjuk informasi nomor loket yang hilang. Hubungkan hambatan dengan prosedur layanan, salah satu komponen di Pasal 21 huruf c UU 25/2009. Tambahkan nomor loket pada petunjuk yang dibaca warga. Sebagai cek usulan, ukur proporsi warga yang salah antre sebelum dan sesudah uji coba.",
+      "solutionSteps": [
+        "Penggunanya warga yang hendak mengambil dokumen. Tujuannya menemukan loket pengambilan.",
+        "Bukti kasus menunjuk informasi nomor loket yang hilang. Hubungkan hambatan dengan prosedur layanan, salah satu komponen di Pasal 21 huruf c UU 25/2009.",
+        "Tambahkan nomor loket pada petunjuk yang dibaca warga. Sebagai cek usulan, ukur proporsi warga yang salah antre sebelum dan sesudah uji coba."
+      ],
+      "estimatedTimeSeconds": 80,
+      "sourceType": "original-practice",
+      "sourceReference": "uu25-2009-layanan",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Cari informasi yang hilang dari sudut pandang warga.",
+        "Pilih perubahan yang memberi informasi itu sebelum warga antre."
+      ],
+      "quickMethod": "Pasangkan penyebab yang tertulis dengan perubahan yang langsung menanganinya.",
+      "commonTrap": "Menganggap waktu buka ekstra otomatis memperjelas lokasi.",
+      "similarQuestionId": "D004-GUIDED-10"
+    }
+  ]
+}

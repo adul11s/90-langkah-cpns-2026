@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-016",
+  "day": 16,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan 3x + 4 = 25 memiliki nilai x...",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "explanation": "Kurangi 4: 3x = 21; bagi 3, sehingga x = 7.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi 4: 3x = 21; bagi 3, sehingga x = 7."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D016-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan 5x + 2 = 32 memiliki nilai x...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "explanation": "Kurangi 2: 5x = 30; bagi 5, sehingga x = 6.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi 2: 5x = 30; bagi 5, sehingga x = 6."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D016-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan 4x + 7 = 39 memiliki nilai x...",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "explanation": "Kurangi 7: 4x = 32; bagi 4, sehingga x = 8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi 7: 4x = 32; bagi 4, sehingga x = 8."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D016-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan 6x + 3 = 33 memiliki nilai x...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "explanation": "Kurangi 3: 6x = 30; bagi 6, sehingga x = 5.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi 3: 6x = 30; bagi 6, sehingga x = 5."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D016-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D016-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Aljabar satu variabel",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Persamaan 7x + 1 = 64 memiliki nilai x...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "explanation": "Kurangi 1: 7x = 63; bagi 7, sehingga x = 9.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kurangi 1: 7x = 63; bagi 7, sehingga x = 9."
+      ],
+      "source": "curriculum/day-016/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-016/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D016-GD-05"
+    }
+  ]
+}

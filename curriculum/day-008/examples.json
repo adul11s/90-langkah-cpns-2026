@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-008",
+  "day": 8,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-EX-01",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua pita sepanjang 28 dan 42 cm dipotong menjadi ruas seragam tanpa sisa. Berapa panjang maksimum satu ruas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "21 cm"
+        },
+        {
+          "id": "D",
+          "text": "84 cm"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Panjang ruas harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 14 cm.",
+      "solutionSteps": [
+        "Panjang ruas harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 28 = 2² × 7, 42 = 2 × 3 × 7.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 2 × 7 = 14.",
+        "Cek pembagian dengan 28 ÷ 14 = 2 dan 42 ÷ 14 = 3. Hasil akhirnya 14 cm."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk panjang ruas. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 28 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa."
+      ],
+      "quickMethod": "Uji pembagi 28 dari yang terbesar. Setelah 28 gagal membagi 42, 14 berhasil.",
+      "commonTrap": "Angka 21 membagi 42 saja. Uji juga pembagiannya terhadap 28.",
+      "similarQuestionId": "D008-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-EX-02",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua lampu panggung berkedip bersama sekarang lalu mengulang tiap 10 dan 14 detik. Berapa detik sampai kedipan bersama berikutnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 detik"
+        },
+        {
+          "id": "B",
+          "text": "70 detik"
+        },
+        {
+          "id": "C",
+          "text": "35 detik"
+        },
+        {
+          "id": "D",
+          "text": "140 detik"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selang kedipan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 70 detik.",
+      "solutionSteps": [
+        "Selang kedipan harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 10 = 2 × 5, 14 = 2 × 7.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2 × 5 × 7 = 70.",
+        "Cek pembagian dengan 70 ÷ 10 = 7 dan 70 ÷ 14 = 5. Hasil akhirnya 70 detik."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk selang kedipan. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 14 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ],
+      "quickMethod": "Daftar kelipatan 14. Yang pertama berakhir dengan 0 adalah 70 dan otomatis habis dibagi 10.",
+      "commonTrap": "Detik ke-140 memang memenuhi kedua jadwal, tetapi detik ke-70 sudah memenuhi lebih dulu.",
+      "similarQuestionId": "D008-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-EX-03",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Ada 36 spidol, 54 map, dan 81 label. Semuanya dipakai untuk membuat paket identik. Berapa paket terbanyak yang bisa dibuat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 paket"
+        },
+        {
+          "id": "B",
+          "text": "18 paket"
+        },
+        {
+          "id": "C",
+          "text": "9 paket"
+        },
+        {
+          "id": "D",
+          "text": "27 paket"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jumlah paket harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB. Hasil akhirnya 9 paket.",
+      "solutionSteps": [
+        "Jumlah paket harus membagi habis semua bilangan awal dan dicari yang terbesar. Jadi, pilih FPB.",
+        "Faktorkan masing-masing bilangan. 36 = 2² × 3², 54 = 2 × 3³, 81 = 3⁴.",
+        "Ambil prima yang muncul di semua baris dengan pangkat terkecil. FPB = 3² = 9.",
+        "Cek pembagian dengan 36 ÷ 9 = 4 dan 54 ÷ 9 = 6 dan 81 ÷ 9 = 9. Hasil akhirnya 9 paket."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Bayangkan satu kandidat untuk jumlah paket. Apa syarat sisa pembagian setiap bilangan awal oleh kandidat itu?",
+        "Mulai dengan membagi 36 memakai prima terkecil yang cocok. Ulangi hingga hasil bagi 1, lalu faktorkan bilangan lainnya.",
+        "Coret prima yang absen di salah satu baris. Bandingkan pangkat yang tersisa."
+      ],
+      "quickMethod": "Karena 81 ganjil, uji hanya faktor ganjil 36. Yang terbesar, 9, membagi 54 dan 81.",
+      "commonTrap": "Angka 18 membagi dua stok pertama saja. Periksa juga stok label.",
+      "similarQuestionId": "D008-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-EX-04",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Tiga pompa mulai bersamaan dan memulai siklus baru tiap 6, 8, dan 15 menit. Berapa menit hingga ketiganya mulai bersama lagi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 menit"
+        },
+        {
+          "id": "B",
+          "text": "30 menit"
+        },
+        {
+          "id": "C",
+          "text": "60 menit"
+        },
+        {
+          "id": "D",
+          "text": "120 menit"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Selang mulai bersama harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 120 menit.",
+      "solutionSteps": [
+        "Selang mulai bersama harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 6 = 2 × 3, 8 = 2³, 15 = 3 × 5.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2³ × 3 × 5 = 120.",
+        "Cek pembagian dengan 120 ÷ 6 = 20 dan 120 ÷ 8 = 15 dan 120 ÷ 15 = 8. Hasil akhirnya 120 menit."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk selang mulai bersama. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 15 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ],
+      "quickMethod": "Selaraskan periode 6 dan 8 menjadi 24 menit. Uji 24, 48, 72, 96, lalu 120 terhadap periode 15 menit.",
+      "commonTrap": "Angka 24 hanya cocok untuk dua pompa karena belum habis dibagi 15.",
+      "similarQuestionId": "D008-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D008-EX-05",
+      "version": 2,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "FPB dan KPK",
+      "competencyId": "tiu-fpb-kpk",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Dua audit berulang tiap 18 dan 54 hari sejak audit bersama hari ini. Berapa hari hingga audit bersama berikutnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "54 hari"
+        },
+        {
+          "id": "B",
+          "text": "18 hari"
+        },
+        {
+          "id": "C",
+          "text": "36 hari"
+        },
+        {
+          "id": "D",
+          "text": "72 hari"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selang audit harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK. Hasil akhirnya 54 hari.",
+      "solutionSteps": [
+        "Selang audit harus habis dibagi semua bilangan awal dan dicari yang terkecil positif. Jadi, pilih KPK.",
+        "Faktorkan masing-masing bilangan. 18 = 2 × 3², 54 = 2 × 3³.",
+        "Ambil gabungan semua prima dengan pangkat terbesar untuk tiap prima. KPK = 2 × 3³ = 54.",
+        "Cek pembagian dengan 54 ÷ 18 = 3 dan 54 ÷ 54 = 1. Hasil akhirnya 54 hari."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-008/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "hints": [
+        "Ambil kandidat untuk selang audit. Apakah membagi kandidat dengan tiap bilangan awal menyisakan sesuatu?",
+        "Sejajarkan faktorisasi semua bilangan. Mulai dari 54 dan lingkari prima yang muncul di tiap baris.",
+        "Setiap prima yang dilingkari perlu masuk hasil. Pilih pangkat yang cukup untuk memenuhi semua baris."
+      ],
+      "quickMethod": "Cek 54 ÷ 18 = 3. Periode terbesar sudah kelipatan periode kecil dan langsung menjadi KPK.",
+      "commonTrap": "Menjumlahkan periode menghasilkan 72, yang tidak habis dibagi 54.",
+      "similarQuestionId": "D008-GD-05"
+    }
+  ]
+}

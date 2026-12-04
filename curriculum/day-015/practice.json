@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-015",
+  "day": 15,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 2 m terhadap 50 cm setelah satuan disamakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:4"
+        },
+        {
+          "id": "B",
+          "text": "4:1"
+        },
+        {
+          "id": "C",
+          "text": "2:3"
+        },
+        {
+          "id": "D",
+          "text": "3:2"
+        }
+      ],
+      "explanation": "Samakan satuan menjadi 200:50, lalu sederhanakan hasilnya menjadi 4:1.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Samakan satuan menjadi 200:50, lalu sederhanakan hasilnya menjadi 4:1."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 3 kg terhadap 750 g setelah satuan disamakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:4"
+        },
+        {
+          "id": "B",
+          "text": "2:3"
+        },
+        {
+          "id": "C",
+          "text": "4:1"
+        },
+        {
+          "id": "D",
+          "text": "3:2"
+        }
+      ],
+      "explanation": "Samakan satuan menjadi 3000:750, lalu sederhanakan hasilnya menjadi 4:1.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Samakan satuan menjadi 3000:750, lalu sederhanakan hasilnya menjadi 4:1."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 1,5 L terhadap 500 mL setelah satuan disamakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:4"
+        },
+        {
+          "id": "B",
+          "text": "2:3"
+        },
+        {
+          "id": "C",
+          "text": "3:2"
+        },
+        {
+          "id": "D",
+          "text": "3:1"
+        }
+      ],
+      "explanation": "Samakan satuan menjadi 1500:500, lalu sederhanakan hasilnya menjadi 3:1.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Samakan satuan menjadi 1500:500, lalu sederhanakan hasilnya menjadi 3:1."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 4 jam terhadap 90 menit setelah satuan disamakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8:3"
+        },
+        {
+          "id": "B",
+          "text": "1:4"
+        },
+        {
+          "id": "C",
+          "text": "2:3"
+        },
+        {
+          "id": "D",
+          "text": "3:2"
+        }
+      ],
+      "explanation": "Samakan satuan menjadi 240:90, lalu sederhanakan hasilnya menjadi 8:3.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Samakan satuan menjadi 240:90, lalu sederhanakan hasilnya menjadi 8:3."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 2,4 km terhadap 600 m setelah satuan disamakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:4"
+        },
+        {
+          "id": "B",
+          "text": "4:1"
+        },
+        {
+          "id": "C",
+          "text": "2:3"
+        },
+        {
+          "id": "D",
+          "text": "3:2"
+        }
+      ],
+      "explanation": "Samakan satuan menjadi 2400:600, lalu sederhanakan hasilnya menjadi 4:1.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Samakan satuan menjadi 2400:600, lalu sederhanakan hasilnya menjadi 4:1."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebanyak 600 gram bahan untuk 10 porsi. Kebutuhan 25 porsi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1440 gram"
+        },
+        {
+          "id": "B",
+          "text": "1560 gram"
+        },
+        {
+          "id": "C",
+          "text": "1500 gram"
+        },
+        {
+          "id": "D",
+          "text": "625 gram"
+        }
+      ],
+      "explanation": "Nilai satuan 600 ÷ 10 = 60 gram; kalikan dengan 25 sehingga 1500 gram.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Nilai satuan 600 ÷ 10 = 60 gram; kalikan dengan 25 sehingga 1500 gram."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebanyak 240 gram bahan untuk 8 porsi. Kebutuhan 14 porsi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "360 gram"
+        },
+        {
+          "id": "B",
+          "text": "480 gram"
+        },
+        {
+          "id": "C",
+          "text": "254 gram"
+        },
+        {
+          "id": "D",
+          "text": "420 gram"
+        }
+      ],
+      "explanation": "Nilai satuan 240 ÷ 8 = 30 gram; kalikan dengan 14 sehingga 420 gram.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Nilai satuan 240 ÷ 8 = 30 gram; kalikan dengan 14 sehingga 420 gram."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebanyak 900 gram bahan untuk 12 porsi. Kebutuhan 20 porsi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1500 gram"
+        },
+        {
+          "id": "B",
+          "text": "1440 gram"
+        },
+        {
+          "id": "C",
+          "text": "1560 gram"
+        },
+        {
+          "id": "D",
+          "text": "920 gram"
+        }
+      ],
+      "explanation": "Nilai satuan 900 ÷ 12 = 75 gram; kalikan dengan 20 sehingga 1500 gram.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Nilai satuan 900 ÷ 12 = 75 gram; kalikan dengan 20 sehingga 1500 gram."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebanyak 450 gram bahan untuk 15 porsi. Kebutuhan 24 porsi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "660 gram"
+        },
+        {
+          "id": "B",
+          "text": "720 gram"
+        },
+        {
+          "id": "C",
+          "text": "780 gram"
+        },
+        {
+          "id": "D",
+          "text": "474 gram"
+        }
+      ],
+      "explanation": "Nilai satuan 450 ÷ 15 = 30 gram; kalikan dengan 24 sehingga 720 gram.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Nilai satuan 450 ÷ 15 = 30 gram; kalikan dengan 24 sehingga 720 gram."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebanyak 360 gram bahan untuk 6 porsi. Kebutuhan 15 porsi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "840 gram"
+        },
+        {
+          "id": "B",
+          "text": "960 gram"
+        },
+        {
+          "id": "C",
+          "text": "900 gram"
+        },
+        {
+          "id": "D",
+          "text": "375 gram"
+        }
+      ],
+      "explanation": "Nilai satuan 360 ÷ 6 = 60 gram; kalikan dengan 15 sehingga 900 gram.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Nilai satuan 360 ÷ 6 = 60 gram; kalikan dengan 15 sehingga 900 gram."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Denah berskala 1:40 menggambar meja 240 cm menjadi 6 cm. Lemari 160 cm pada objek akan digambar sepanjang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "4 cm"
+        },
+        {
+          "id": "C",
+          "text": "160 cm"
+        },
+        {
+          "id": "D",
+          "text": "3 cm"
+        }
+      ],
+      "explanation": "Pada denah dengan skala 1:40, ukuran gambar = 160 ÷ 40 = 4 cm; faktor yang sama dipakai seperti pada meja 6 cm.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada denah dengan skala 1:40, ukuran gambar = 160 ÷ 40 = 4 cm; faktor yang sama dipakai seperti pada meja 6 cm."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Denah berskala 1:50 menggambar meja 400 cm menjadi 8 cm. Lemari 300 cm pada objek akan digambar sepanjang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 cm"
+        },
+        {
+          "id": "B",
+          "text": "300 cm"
+        },
+        {
+          "id": "C",
+          "text": "6 cm"
+        },
+        {
+          "id": "D",
+          "text": "5 cm"
+        }
+      ],
+      "explanation": "Pada denah dengan skala 1:50, ukuran gambar = 300 ÷ 50 = 6 cm; faktor yang sama dipakai seperti pada meja 8 cm.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada denah dengan skala 1:50, ukuran gambar = 300 ÷ 50 = 6 cm; faktor yang sama dipakai seperti pada meja 8 cm."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Denah berskala 1:60 menggambar meja 300 cm menjadi 5 cm. Lemari 240 cm pada objek akan digambar sepanjang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "240 cm"
+        },
+        {
+          "id": "C",
+          "text": "3 cm"
+        },
+        {
+          "id": "D",
+          "text": "4 cm"
+        }
+      ],
+      "explanation": "Pada denah dengan skala 1:60, ukuran gambar = 240 ÷ 60 = 4 cm; faktor yang sama dipakai seperti pada meja 5 cm.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada denah dengan skala 1:60, ukuran gambar = 240 ÷ 60 = 4 cm; faktor yang sama dipakai seperti pada meja 5 cm."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Denah berskala 1:50 menggambar meja 450 cm menjadi 9 cm. Lemari 300 cm pada objek akan digambar sepanjang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "300 cm"
+        },
+        {
+          "id": "D",
+          "text": "5 cm"
+        }
+      ],
+      "explanation": "Pada denah dengan skala 1:50, ukuran gambar = 300 ÷ 50 = 6 cm; faktor yang sama dipakai seperti pada meja 9 cm.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada denah dengan skala 1:50, ukuran gambar = 300 ÷ 50 = 6 cm; faktor yang sama dipakai seperti pada meja 9 cm."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Denah berskala 1:50 menggambar meja 350 cm menjadi 7 cm. Lemari 500 cm pada objek akan digambar sepanjang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 cm"
+        },
+        {
+          "id": "B",
+          "text": "10 cm"
+        },
+        {
+          "id": "C",
+          "text": "500 cm"
+        },
+        {
+          "id": "D",
+          "text": "9 cm"
+        }
+      ],
+      "explanation": "Pada denah dengan skala 1:50, ukuran gambar = 500 ÷ 50 = 10 cm; faktor yang sama dipakai seperti pada meja 7 cm.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pada denah dengan skala 1:50, ukuran gambar = 500 ÷ 50 = 10 cm; faktor yang sama dipakai seperti pada meja 7 cm."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kotak berisi 2 kartu hijau dan 3 kartu kuning. Rasio kartu hijau terhadap seluruh kartu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2:3"
+        },
+        {
+          "id": "B",
+          "text": "3:5"
+        },
+        {
+          "id": "C",
+          "text": "5:2"
+        },
+        {
+          "id": "D",
+          "text": "2:5"
+        }
+      ],
+      "explanation": "Total kartu = 2 + 3 = 5; bagian hijau dibandingkan dengan total memberi 2:5.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Total kartu = 2 + 3 = 5; bagian hijau dibandingkan dengan total memberi 2:5."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kotak berisi 3 kartu hijau dan 5 kartu kuning. Rasio kartu hijau terhadap seluruh kartu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3:8"
+        },
+        {
+          "id": "B",
+          "text": "3:5"
+        },
+        {
+          "id": "C",
+          "text": "5:8"
+        },
+        {
+          "id": "D",
+          "text": "8:3"
+        }
+      ],
+      "explanation": "Total kartu = 3 + 5 = 8; bagian hijau dibandingkan dengan total memberi 3:8.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Total kartu = 3 + 5 = 8; bagian hijau dibandingkan dengan total memberi 3:8."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kotak berisi 4 kartu hijau dan 6 kartu kuning. Rasio kartu hijau terhadap seluruh kartu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4:6"
+        },
+        {
+          "id": "B",
+          "text": "4:10"
+        },
+        {
+          "id": "C",
+          "text": "6:10"
+        },
+        {
+          "id": "D",
+          "text": "10:4"
+        }
+      ],
+      "explanation": "Total kartu = 4 + 6 = 10; bagian hijau dibandingkan dengan total memberi 4:10.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Total kartu = 4 + 6 = 10; bagian hijau dibandingkan dengan total memberi 4:10."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kotak berisi 5 kartu hijau dan 7 kartu kuning. Rasio kartu hijau terhadap seluruh kartu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5:7"
+        },
+        {
+          "id": "B",
+          "text": "7:12"
+        },
+        {
+          "id": "C",
+          "text": "5:12"
+        },
+        {
+          "id": "D",
+          "text": "12:5"
+        }
+      ],
+      "explanation": "Total kartu = 5 + 7 = 12; bagian hijau dibandingkan dengan total memberi 5:12.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Total kartu = 5 + 7 = 12; bagian hijau dibandingkan dengan total memberi 5:12."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kotak berisi 7 kartu hijau dan 9 kartu kuning. Rasio kartu hijau terhadap seluruh kartu adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "7:9"
+        },
+        {
+          "id": "B",
+          "text": "9:16"
+        },
+        {
+          "id": "C",
+          "text": "16:7"
+        },
+        {
+          "id": "D",
+          "text": "7:16"
+        }
+      ],
+      "explanation": "Total kartu = 7 + 9 = 16; bagian hijau dibandingkan dengan total memberi 7:16.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Total kartu = 7 + 9 = 16; bagian hijau dibandingkan dengan total memberi 7:16."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kendaraan menempuh 240 km dengan kecepatan 80 km/jam. Waktu tempuhnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 jam"
+        },
+        {
+          "id": "B",
+          "text": "4 jam"
+        },
+        {
+          "id": "C",
+          "text": "2 jam"
+        },
+        {
+          "id": "D",
+          "text": "320 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 240 ÷ 80 = 3 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 240 ÷ 80 = 3 jam."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kendaraan menempuh 360 km dengan kecepatan 90 km/jam. Waktu tempuhnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 jam"
+        },
+        {
+          "id": "B",
+          "text": "4 jam"
+        },
+        {
+          "id": "C",
+          "text": "3 jam"
+        },
+        {
+          "id": "D",
+          "text": "450 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 360 ÷ 90 = 4 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 360 ÷ 90 = 4 jam."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kendaraan menempuh 270 km dengan kecepatan 30 km/jam. Waktu tempuhnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 jam"
+        },
+        {
+          "id": "B",
+          "text": "8 jam"
+        },
+        {
+          "id": "C",
+          "text": "9 jam"
+        },
+        {
+          "id": "D",
+          "text": "300 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 270 ÷ 30 = 9 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 270 ÷ 30 = 9 jam."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kendaraan menempuh 300 km dengan kecepatan 75 km/jam. Waktu tempuhnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 jam"
+        },
+        {
+          "id": "B",
+          "text": "3 jam"
+        },
+        {
+          "id": "C",
+          "text": "375 jam"
+        },
+        {
+          "id": "D",
+          "text": "4 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 300 ÷ 75 = 4 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 300 ÷ 75 = 4 jam."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah kendaraan menempuh 400 km dengan kecepatan 80 km/jam. Waktu tempuhnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 jam"
+        },
+        {
+          "id": "B",
+          "text": "6 jam"
+        },
+        {
+          "id": "C",
+          "text": "4 jam"
+        },
+        {
+          "id": "D",
+          "text": "480 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 400 ÷ 80 = 5 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 400 ÷ 80 = 5 jam."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 33 terhadap 35 disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "35:33"
+        },
+        {
+          "id": "B",
+          "text": "31:34"
+        },
+        {
+          "id": "C",
+          "text": "32:36"
+        },
+        {
+          "id": "D",
+          "text": "33:35"
+        }
+      ],
+      "explanation": "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 33:35.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 33:35."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 34 terhadap 36 disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "34:36"
+        },
+        {
+          "id": "B",
+          "text": "36:34"
+        },
+        {
+          "id": "C",
+          "text": "32:35"
+        },
+        {
+          "id": "D",
+          "text": "33:37"
+        }
+      ],
+      "explanation": "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 34:36.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 34:36."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 35 terhadap 37 disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "37:35"
+        },
+        {
+          "id": "B",
+          "text": "35:37"
+        },
+        {
+          "id": "C",
+          "text": "33:36"
+        },
+        {
+          "id": "D",
+          "text": "34:38"
+        }
+      ],
+      "explanation": "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 35:37.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 35:37."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 36 terhadap 38 disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "38:36"
+        },
+        {
+          "id": "B",
+          "text": "34:37"
+        },
+        {
+          "id": "C",
+          "text": "36:38"
+        },
+        {
+          "id": "D",
+          "text": "35:39"
+        }
+      ],
+      "explanation": "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 36:38.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 36:38."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D015-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Rasio dan proporsi",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rasio 37 terhadap 39 disederhanakan menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "39:37"
+        },
+        {
+          "id": "B",
+          "text": "35:38"
+        },
+        {
+          "id": "C",
+          "text": "36:40"
+        },
+        {
+          "id": "D",
+          "text": "37:39"
+        }
+      ],
+      "explanation": "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 37:39.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kedua besaran sudah sejenis; tulis dengan urutan yang diminta, yaitu 37:39."
+      ],
+      "source": "curriculum/day-015/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-015/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ]
+}

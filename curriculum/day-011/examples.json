@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-011",
+  "day": 11,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-EX-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada poster ketatanegaraan, judul pertama berbunyi “Bentuk negara”. Isi mana yang tepat untuk kolom itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemeriksaan keuangan negara"
+        },
+        {
+          "id": "B",
+          "text": "Pembahasan rancangan undang-undang"
+        },
+        {
+          "id": "C",
+          "text": "Pengujian undang-undang"
+        },
+        {
+          "id": "D",
+          "text": "Kesatuan berbentuk republik"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kolom menanyakan bentuk negara sehingga tindakan lembaga dapat disisihkan. Rumusan pada ayat ini menyebut kesatuan dan republik dalam satu kalimat. Dasar tertulisnya UUD 1945 Pasal 1 ayat (1).",
+      "hints": [
+        "Cari sifat yang melekat pada Indonesia secara keseluruhan."
+      ],
+      "solutionSteps": [
+        "Kolom menanyakan bentuk negara sehingga tindakan lembaga dapat disisihkan.",
+        "Periksa UUD 1945 Pasal 1 ayat (1). Rumusan pada ayat ini menyebut kesatuan dan republik dalam satu kalimat."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 1 ayat (1)",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Cari kategori yang menjawab “Indonesia berbentuk apa?”.",
+      "commonTrap": "Memasukkan kegiatan lembaga ke kolom bentuk negara.",
+      "similarQuestionId": "D011-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-EX-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah undang-undang memerlukan peraturan pemerintah agar dapat dijalankan. Siapa yang menetapkan aturan pelaksana tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPD"
+        },
+        {
+          "id": "B",
+          "text": "MPR"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "BPK"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Objek yang akan ditetapkan adalah peraturan pemerintah. Ayat ini memberikan kewenangan menetapkannya kepada Presiden untuk menjalankan UU. Dasar tertulisnya UUD 1945 Pasal 5 ayat (2).",
+      "hints": [
+        "Identifikasi jenis aturan pelaksana yang disebut."
+      ],
+      "solutionSteps": [
+        "Objek yang akan ditetapkan adalah peraturan pemerintah.",
+        "Periksa UUD 1945 Pasal 5 ayat (2). Ayat ini memberikan kewenangan menetapkannya kepada Presiden untuk menjalankan UU."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 5 ayat (2)",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Tandai “menetapkan PP” untuk membuka Pasal 5 ayat (2).",
+      "commonTrap": "Menyamakan penetapan PP dengan pembentukan UU.",
+      "similarQuestionId": "D011-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-EX-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sekelompok warga menilai isi peraturan pemerintah bertentangan dengan undang-undang. Ke mana pengujian norma itu diarahkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MK"
+        },
+        {
+          "id": "B",
+          "text": "MA"
+        },
+        {
+          "id": "C",
+          "text": "KY"
+        },
+        {
+          "id": "D",
+          "text": "DPR"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Peraturan pemerintah merupakan objek di bawah undang-undang. Pengujian terhadap undang-undang untuk objek setingkat ini adalah kewenangan MA. Dasar tertulisnya UUD 1945 Pasal 24A ayat (1).",
+      "hints": [
+        "Tulis aturan yang dinilai dan aturan pembandingnya."
+      ],
+      "solutionSteps": [
+        "Peraturan pemerintah merupakan objek di bawah undang-undang.",
+        "Periksa UUD 1945 Pasal 24A ayat (1). Pengujian terhadap undang-undang untuk objek setingkat ini adalah kewenangan MA."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24A ayat (1)",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Susun pasangan PP → UU sebelum memilih mahkamah.",
+      "commonTrap": "Terpancing memilih MK hanya karena kata “pengujian”.",
+      "similarQuestionId": "D011-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-EX-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Setelah suatu program selesai, siapa memeriksa bagaimana dana negara dikelola dan dipertanggungjawabkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "BPK"
+        },
+        {
+          "id": "B",
+          "text": "Presiden"
+        },
+        {
+          "id": "C",
+          "text": "MPR"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Skenario menyebut pemeriksaan pengelolaan dan tanggung jawab dana. Ayat ini menugaskan BPK yang bebas dan mandiri untuk menjalankan pemeriksaan tersebut. Dasar tertulisnya UUD 1945 Pasal 23E ayat (1).",
+      "hints": [
+        "Perhatikan bahwa penggunaan dana sudah terjadi."
+      ],
+      "solutionSteps": [
+        "Skenario menyebut pemeriksaan pengelolaan dan tanggung jawab dana.",
+        "Periksa UUD 1945 Pasal 23E ayat (1). Ayat ini menugaskan BPK yang bebas dan mandiri untuk menjalankan pemeriksaan tersebut."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 23E ayat (1)",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pisahkan pemeriksaan pelaksanaan dari pembahasan anggaran.",
+      "commonTrap": "Menyamakan pemeriksa dana dengan pemegang fungsi anggaran.",
+      "similarQuestionId": "D011-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-EX-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah RUU tentang pemekaran daerah hendak diajukan melalui jalur perwakilan daerah. Pasangan pengusul dan penerima mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR → KY"
+        },
+        {
+          "id": "B",
+          "text": "MPR → BPK"
+        },
+        {
+          "id": "C",
+          "text": "DPD → MK"
+        },
+        {
+          "id": "D",
+          "text": "DPD → DPR"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemekaran daerah termasuk bidang pengajuan yang dirinci dalam ayat ini. Jalur yang diatur adalah DPD mengajukan RUU tersebut kepada DPR. Dasar tertulisnya UUD 1945 Pasal 22D ayat (1).",
+      "hints": [
+        "Cari kata kerja pengajuan dan bidang yang disebut."
+      ],
+      "solutionSteps": [
+        "Pemekaran daerah termasuk bidang pengajuan yang dirinci dalam ayat ini.",
+        "Periksa UUD 1945 Pasal 22D ayat (1). Jalur yang diatur adalah DPD mengajukan RUU tersebut kepada DPR."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 22D ayat (1)",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Catat bidang RUU lalu gambar arah pengajuannya.",
+      "commonTrap": "Menyamakan penerima usul dengan pengusul RUU daerah.",
+      "similarQuestionId": "D011-GD-05"
+    }
+  ]
+}

@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-069",
+  "day": 69,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Di mana arsip aktif sebaiknya disimpan agar mudah diakses saat bekerja?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Di gudang luar kota"
+        },
+        {
+          "id": "B",
+          "text": "Di unit pengolah (lemari/sistem kerja unit terkait)"
+        },
+        {
+          "id": "C",
+          "text": "Di rumah pegawai"
+        },
+        {
+          "id": "D",
+          "text": "Di tempat pemusnahan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Oleh karena itu disimpan di unit kerja masing-masing. Kunci B pada soal ini adalah Di unit pengolah (lemari/sistem kerja unit terkait); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Arsip aktif sering dipakai setiap hari."
+      ],
+      "solutionSteps": [
+        "Unit pengolah membutuhkan akses cepat terhadap arsip aktif.",
+        "Oleh karena itu disimpan di unit kerja masing-masing. Kunci B pada soal ini adalah Di unit pengolah (lemari/sistem kerja unit terkait); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Arsip aktif = simpan di unit pengolah.",
+      "commonTrap": "Memindahkan arsip aktif ke gudang jauh.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa yang dimaksud dengan 'temu kembali arsip'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghancurkan arsip lama"
+        },
+        {
+          "id": "B",
+          "text": "Membuat arsip baru"
+        },
+        {
+          "id": "C",
+          "text": "Kemampuan menemukan arsip yang dibutuhkan secara cepat dan tepat"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti sampul map"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Temu kembali mengukur kecepatan dan ketepatan pencarian. Kunci C pada soal ini adalah Kemampuan menemukan arsip yang dibutuhkan secara cepat dan tepat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan istilah 'temu kembali' (retrieval)."
+      ],
+      "solutionSteps": [
+        "Arsip hanya berguna jika bisa ditemukan saat dibutuhkan.",
+        "Temu kembali mengukur kecepatan dan ketepatan pencarian. Kunci C pada soal ini adalah Kemampuan menemukan arsip yang dibutuhkan secara cepat dan tepat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Temu kembali = menemukan arsip tepat & cepat.",
+      "commonTrap": "Menganggap arsip cukup disimpan tanpa memikirkan cara mencarinya.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Arsip yang frekuensi penggunaannya sudah menurun tetapi belum habis masa retensinya disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsip pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Arsip aktif"
+        },
+        {
+          "id": "C",
+          "text": "Arsip statis"
+        },
+        {
+          "id": "D",
+          "text": "Arsip inaktif"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kategori ini disebut arsip inaktif. Kunci D pada soal ini adalah Arsip inaktif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Posisi antara aktif dan musnah/statis."
+      ],
+      "solutionSteps": [
+        "Arsip yang jarang dipakai dipindahkan ke pusat arsip.",
+        "Kategori ini disebut arsip inaktif. Kunci D pada soal ini adalah Arsip inaktif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jarang dipakai + masih dalam masa retensi = arsip inaktif.",
+      "commonTrap": "Langsung memusnahkan arsip inaktif sebelum masa retensi habis.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dokumen yang memuat jangka waktu penyimpanan minimal dan nasib akhir suatu jenis arsip adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jadwal Retensi Arsip (JRA)"
+        },
+        {
+          "id": "B",
+          "text": "Daftar Hadir"
+        },
+        {
+          "id": "C",
+          "text": "Kuitansi"
+        },
+        {
+          "id": "D",
+          "text": "Surat Tugas"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "JRA juga menentukan apakah arsip dimusnahkan atau dipermanenkan. Kunci A pada soal ini adalah Jadwal Retensi Arsip (JRA); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa acuan resmi masa simpan arsip?"
+      ],
+      "solutionSteps": [
+        "JRA menentukan berapa lama arsip disimpan aktif dan inaktif.",
+        "JRA juga menentukan apakah arsip dimusnahkan atau dipermanenkan. Kunci A pada soal ini adalah Jadwal Retensi Arsip (JRA); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Acuan masa simpan = JRA.",
+      "commonTrap": "Menentukan masa simpan berdasarkan tebakan.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penamaan file arsip digital yang paling baik untuk memudahkan temu kembali adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "scan001.pdf"
+        },
+        {
+          "id": "B",
+          "text": "2026-12-04_NotaDinas_PermintaanData_BiroUmum.pdf"
+        },
+        {
+          "id": "C",
+          "text": "dokumen_baru_final_revisi2.pdf"
+        },
+        {
+          "id": "D",
+          "text": "aaa.pdf"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Nama acak memaksa petugas membuka file satu per satu. Kunci B pada soal ini adalah 2026-12-04_NotaDinas_PermintaanData_BiroUmum.pdf; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih nama yang langsung menjelaskan tanggal, jenis, dan isi."
+      ],
+      "solutionSteps": [
+        "Format tanggal-jenis-subjek memudahkan pengurutan dan pencarian.",
+        "Nama acak memaksa petugas membuka file satu per satu. Kunci B pada soal ini adalah 2026-12-04_NotaDinas_PermintaanData_BiroUmum.pdf; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan format: Tanggal_Jenis_Subjek.",
+      "commonTrap": "Memakai nama file generik seperti scan001.pdf.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa arsip penting sebagai bahan pertanggungjawaban kebijakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk menghias ruangan"
+        },
+        {
+          "id": "B",
+          "text": "Karena kertasnya mahal"
+        },
+        {
+          "id": "C",
+          "text": "Karena arsip merekam bukti autentik keputusan dan pelaksanaan kegiatan"
+        },
+        {
+          "id": "D",
+          "text": "Agar rapat lebih lama"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Arsip adalah memori organisasi. Kunci C pada soal ini adalah Karena arsip merekam bukti autentik keputusan dan pelaksanaan kegiatan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan arsip dengan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Tanpa arsip, instansi sulit membuktikan dasar hukum suatu keputusan.",
+        "Arsip adalah memori organisasi. Kunci C pada soal ini adalah Karena arsip merekam bukti autentik keputusan dan pelaksanaan kegiatan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Arsip = bukti autentik & memori organisasi.",
+      "commonTrap": "Menganggap arsip hanya sampah kertas.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat memindahkan arsip inaktif dari unit pengolah ke pusat arsip, hal yang wajib disertakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surat izin cuti"
+        },
+        {
+          "id": "B",
+          "text": "Kunci lemari pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Kertas kosong"
+        },
+        {
+          "id": "D",
+          "text": "Daftar pertelaan / daftar arsip yang dipindahkan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ini menjaga jejak temu kembali tetap utuh. Kunci D pada soal ini adalah Daftar pertelaan / daftar arsip yang dipindahkan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana pusat arsip tahu isi boks yang dikirim?"
+      ],
+      "solutionSteps": [
+        "Daftar pertelaan mencatat rincian berkas dalam tiap boks.",
+        "Ini menjaga jejak temu kembali tetap utuh. Kunci D pada soal ini adalah Daftar pertelaan / daftar arsip yang dipindahkan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pemindahan arsip wajib disertai daftar pertelaan.",
+      "commonTrap": "Mengirim kardus arsip tanpa daftar isi.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa fungsi kode klasifikasi pada map atau folder arsip?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menandai kelompok subjek/fungsi agar berkas tertata sistematis"
+        },
+        {
+          "id": "B",
+          "text": "Mengganti nomor telepon"
+        },
+        {
+          "id": "C",
+          "text": "Menghitung gaji"
+        },
+        {
+          "id": "D",
+          "text": "Menambah berat map"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Petugas langsung menuju kode yang dimaksud saat mencari. Kunci A pada soal ini adalah Menandai kelompok subjek/fungsi agar berkas tertata sistematis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana sistem mengenali kategori berkas?"
+      ],
+      "solutionSteps": [
+        "Kode klasifikasi memisahkan berkas kepegawaian, keuangan, kebijakan, dll.",
+        "Petugas langsung menuju kode yang dimaksud saat mencari. Kunci A pada soal ini adalah Menandai kelompok subjek/fungsi agar berkas tertata sistematis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Kode klasifikasi = penanda subjek sistematis.",
+      "commonTrap": "Menaruh semua topik berbeda dalam satu map tanpa kode.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Setelah masa retensi pada JRA berakhir dan arsip dinyatakan musnah, pemusnahan wajib disertai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Foto pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Berita acara pemusnahan arsip yang sah sesuai prosedur"
+        },
+        {
+          "id": "C",
+          "text": "Penghapusan diam-diam"
+        },
+        {
+          "id": "D",
+          "text": "Pesan singkat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ini melindungi unit dari tuduhan penghilangan dokumen. Kunci B pada soal ini adalah Berita acara pemusnahan arsip yang sah sesuai prosedur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pemusnahan resmi harus dapat dipertanggungjawabkan."
+      ],
+      "solutionSteps": [
+        "Berita acara membuktikan arsip dimusnahkan secara sah, bukan hilang.",
+        "Ini melindungi unit dari tuduhan penghilangan dokumen. Kunci B pada soal ini adalah Berita acara pemusnahan arsip yang sah sesuai prosedur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pemusnahan sah = wajib ada Berita Acara.",
+      "commonTrap": "Membakar atau membuang berkas tanpa berita acara.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika berkas fisik sudah didigitalisasi, apakah berkas fisik aslinya boleh langsung dibuang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Harus dibawa pulang"
+        },
+        {
+          "id": "B",
+          "text": "Boleh langsung dibuang hari itu juga"
+        },
+        {
+          "id": "C",
+          "text": "Tidak boleh sembarangan; tetap ikuti masa retensi JRA dan aturan alih media"
+        },
+        {
+          "id": "D",
+          "text": "Boleh dijual"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penyusutan fisik tetap harus mengikuti JRA. Kunci C pada soal ini adalah Tidak boleh sembarangan; tetap ikuti masa retensi JRA dan aturan alih media; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat kekuatan hukum dokumen asli dan JRA."
+      ],
+      "solutionSteps": [
+        "Beberapa dokumen asli memiliki nilai hukum khusus.",
+        "Penyusutan fisik tetap harus mengikuti JRA. Kunci C pada soal ini adalah Tidak boleh sembarangan; tetap ikuti masa retensi JRA dan aturan alih media; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Digitalisasi ≠ izin buang fisik sembarangan.",
+      "commonTrap": "Langsung membuang dokumen asli setelah di-scan.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Ruang kerja unit penuh oleh berkas kegiatan 6 tahun lalu yang sudah selesai. Langkah pertama yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya menumpuk di lantai"
+        },
+        {
+          "id": "B",
+          "text": "Membuang semua berkas 6 tahun lalu ke tempat sampah"
+        },
+        {
+          "id": "C",
+          "text": "Membeli 20 lemari baru di ruang kerja sempit"
+        },
+        {
+          "id": "D",
+          "text": "Memilah arsip aktif dan inaktif, lalu memindahkan arsip inaktif ke pusat arsip sesuai daftar pertelaan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pindahkan ke pusat arsip dengan daftar pertelaan, bukan dibuang. Kunci D pada soal ini adalah Memilah arsip aktif dan inaktif, lalu memindahkan arsip inaktif ke pusat arsip sesuai daftar pertelaan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Terapkan siklus arsip aktif → inaktif."
+      ],
+      "solutionSteps": [
+        "Berkas 6 tahun lalu yang jarang dipakai adalah arsip inaktif.",
+        "Pindahkan ke pusat arsip dengan daftar pertelaan, bukan dibuang. Kunci D pada soal ini adalah Memilah arsip aktif dan inaktif, lalu memindahkan arsip inaktif ke pusat arsip sesuai daftar pertelaan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pilah aktif/inaktif → pindahkan inaktif ke records center.",
+      "commonTrap": "Membuang berkas tanpa cek JRA.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang staf membutuhkan waktu 2 jam untuk mencari satu surat keputusan tahun lalu. Penyebab paling mungkin adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Belum adanya sistem klasifikasi, indeks, atau penamaan berkas yang tertib"
+        },
+        {
+          "id": "B",
+          "text": "Surat keputusan terlalu penting"
+        },
+        {
+          "id": "C",
+          "text": "Komputer terlalu baru"
+        },
+        {
+          "id": "D",
+          "text": "Ruangan terlalu terang"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Penataan sistematis memangkas waktu pencarian menjadi hitungan menit. Kunci A pada soal ini adalah Belum adanya sistem klasifikasi, indeks, atau penamaan berkas yang tertib; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Mengapa temu kembali menjadi lambat?"
+      ],
+      "solutionSteps": [
+        "Pencarian 2 jam menandakan berkas tidak diklasifikasi/diindeks.",
+        "Penataan sistematis memangkas waktu pencarian menjadi hitungan menit. Kunci A pada soal ini adalah Belum adanya sistem klasifikasi, indeks, atau penamaan berkas yang tertib; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Temu kembali lambat = sistem klasifikasi/indeks lemah.",
+      "commonTrap": "Menyalahkan ukuran gedung.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam pengelolaan arsip digital bersama di folder jaringan kantor, aturan terpenting adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membebaskan tiap orang membuat nama file sesuka hati"
+        },
+        {
+          "id": "B",
+          "text": "Menetapkan struktur folder berdasarkan fungsi/tahun dan standar penamaan file yang sama"
+        },
+        {
+          "id": "C",
+          "text": "Menyimpan semua file di Desktop"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus file lama tiap minggu"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Konsistensi adalah kunci arsip digital tim. Kunci B pada soal ini adalah Menetapkan struktur folder berdasarkan fungsi/tahun dan standar penamaan file yang sama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Agar semua anggota tim bisa menemukan file dengan mudah."
+      ],
+      "solutionSteps": [
+        "Struktur folder dan penamaan standar mencegah duplikasi dan file tersesat.",
+        "Konsistensi adalah kunci arsip digital tim. Kunci B pada soal ini adalah Menetapkan struktur folder berdasarkan fungsi/tahun dan standar penamaan file yang sama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Folder terstruktur + standar nama file.",
+      "commonTrap": "Membiarkan setiap staf memakai gaya penamaan berbeda.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Arsip yang berisi keputusan strategis pendirian lembaga atau kebijakan fundamental negara termasuk kategori...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsip duplikat"
+        },
+        {
+          "id": "B",
+          "text": "Arsip sementara"
+        },
+        {
+          "id": "C",
+          "text": "Arsip statis yang harus dilestarikan permanen"
+        },
+        {
+          "id": "D",
+          "text": "Arsip yang langsung dimusnahkan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kategori ini adalah arsip statis. Kunci C pada soal ini adalah Arsip statis yang harus dilestarikan permanen; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Nilainya berkelanjutan bagi sejarah dan negara."
+      ],
+      "solutionSteps": [
+        "Dokumen fundamental bernilai guna permanen.",
+        "Kategori ini adalah arsip statis. Kunci C pada soal ini adalah Arsip statis yang harus dilestarikan permanen; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Nilai sejarah/fundamental = arsip statis.",
+      "commonTrap": "Menganggap semua arsip lama boleh dimusnahkan.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa berkas rangkap/duplikat yang tidak memiliki nilai guna tambahan sebaiknya tidak memenuhi lemari arsip utama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk mengurangi jumlah pegawai"
+        },
+        {
+          "id": "B",
+          "text": "Agar kantor terlihat kosong"
+        },
+        {
+          "id": "C",
+          "text": "Karena fotokopi dilarang"
+        },
+        {
+          "id": "D",
+          "text": "Menghemat ruang penyimpanan dan mempercepat pencarian dokumen asli/utama"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Simpan naskah utama/asli secara tertib. Kunci D pada soal ini adalah Menghemat ruang penyimpanan dan mempercepat pencarian dokumen asli/utama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bedakan arsip asli dengan salinan berlebih."
+      ],
+      "solutionSteps": [
+        "Duplikasi berlebih memperlambat temu kembali.",
+        "Simpan naskah utama/asli secara tertib. Kunci D pada soal ini adalah Menghemat ruang penyimpanan dan mempercepat pencarian dokumen asli/utama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hindari penumpukan duplikat di lemari utama.",
+      "commonTrap": "Menyimpan 10 salinan identik di map yang sama.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika terjadi bencana (kebakaran/banjir) di ruang arsip, langkah mitigasi yang paling melindungi memori organisasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memiliki cadangan arsip digital (backup) di lokasi/server terpisah dan pengamanan arsip vital"
+        },
+        {
+          "id": "B",
+          "text": "Menaruh semua arsip di lantai bawah dekat saluran air"
+        },
+        {
+          "id": "C",
+          "text": "Tidak membuat salinan apa pun"
+        },
+        {
+          "id": "D",
+          "text": "Mengunci ruangan tanpa alat pemadam"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Arsip vital memerlukan perlindungan khusus. Kunci A pada soal ini adalah Memiliki cadangan arsip digital (backup) di lokasi/server terpisah dan pengamanan arsip vital; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan perlindungan arsip vital."
+      ],
+      "solutionSteps": [
+        "Backup digital terpisah menjaga data tetap selamat jika fisik rusak.",
+        "Arsip vital memerlukan perlindungan khusus. Kunci A pada soal ini adalah Memiliki cadangan arsip digital (backup) di lokasi/server terpisah dan pengamanan arsip vital; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Lindungi arsip vital + backup terpisah.",
+      "commonTrap": "Menyimpan satu-satunya salinan di tempat berisiko.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Perbedaan utama antara 'penataan arsip' dan 'penyusutan arsip' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keduanya berarti membakar kertas"
+        },
+        {
+          "id": "B",
+          "text": "Penataan mengatur penyimpanan agar mudah dicari; penyusutan mengurangi jumlah arsip sesuai JRA (pindah/musnah/serah)"
+        },
+        {
+          "id": "C",
+          "text": "Penataan hanya untuk file Word"
+        },
+        {
+          "id": "D",
+          "text": "Penyusutan berarti menambah lemari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Penyusutan mengendalikan volume arsip secara legal. Kunci B pada soal ini adalah Penataan mengatur penyimpanan agar mudah dicari; penyusutan mengurangi jumlah arsip sesuai JRA (pindah/musnah/serah); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pahami dua tahap siklus hidup arsip."
+      ],
+      "solutionSteps": [
+        "Penataan menjaga keteraturan arsip aktif/inaktif.",
+        "Penyusutan mengendalikan volume arsip secara legal. Kunci B pada soal ini adalah Penataan mengatur penyimpanan agar mudah dicari; penyusutan mengurangi jumlah arsip sesuai JRA (pindah/musnah/serah); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Penataan = atur simpan; Penyusutan = kurangi sesuai JRA.",
+      "commonTrap": "Mengira penyusutan berarti membuang sembarangan.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menerima permintaan arsip dari unit lain, petugas arsip sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak semua peminjaman internal"
+        },
+        {
+          "id": "B",
+          "text": "Memberikan berkas tanpa catatan apa pun"
+        },
+        {
+          "id": "C",
+          "text": "Mencatat peminjaman arsip (siapa, tanggal, berkas apa) agar arsip tidak hilang"
+        },
+        {
+          "id": "D",
+          "text": "Memberikan dokumen asli tanpa batas waktu"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tetapkan batas waktu pengembalian. Kunci C pada soal ini adalah Mencatat peminjaman arsip (siapa, tanggal, berkas apa) agar arsip tidak hilang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana melacak berkas yang sedang dipinjam?"
+      ],
+      "solutionSteps": [
+        "Kartu/log peminjaman mencegah arsip hilang di meja orang lain.",
+        "Tetapkan batas waktu pengembalian. Kunci C pada soal ini adalah Mencatat peminjaman arsip (siapa, tanggal, berkas apa) agar arsip tidak hilang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Catat setiap peminjaman arsip.",
+      "commonTrap": "Meminjamkan berkas asli tanpa bukti serah terima.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa tanda bahwa sistem temu kembali arsip di suatu unit kerja sudah efektif?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua berkas disimpan di kardus tanpa label"
+        },
+        {
+          "id": "B",
+          "text": "Lemari terlihat penuh dan tinggi"
+        },
+        {
+          "id": "C",
+          "text": "Hanya satu pegawai senior yang tahu letak berkas"
+        },
+        {
+          "id": "D",
+          "text": "Berkas yang diminta dapat ditemukan dalam hitungan menit dengan indeks yang jelas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ini menjaga keberlangsungan kerja saat ada mutasi. Kunci D pada soal ini adalah Berkas yang diminta dapat ditemukan dalam hitungan menit dengan indeks yang jelas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Sistem yang baik tidak bergantung pada ingatan satu orang."
+      ],
+      "solutionSteps": [
+        "Indeks tertulis membuat siapa pun yang berwenang bisa menemukan berkas cepat.",
+        "Ini menjaga keberlangsungan kerja saat ada mutasi. Kunci D pada soal ini adalah Berkas yang diminta dapat ditemukan dalam hitungan menit dengan indeks yang jelas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Efektif = cepat ditemukan siapa saja yang berwenang lewat indeks.",
+      "commonTrap": "Bergantung pada ingatan satu pegawai saja.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam konteks tugas Penelaah Teknis Kebijakan, arsip kebijakan tahun-tahun sebelumnya berguna untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjadi bahan rujukan historis agar rekomendasi baru tidak mengulang kesalahan lama"
+        },
+        {
+          "id": "B",
+          "text": "Memenuhi meja kerja"
+        },
+        {
+          "id": "C",
+          "text": "Menunda penyusunan telaahan"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti aturan terbaru"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Arsip memberi konteks perkembangan aturan. Kunci A pada soal ini adalah Menjadi bahan rujukan historis agar rekomendasi baru tidak mengulang kesalahan lama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan arsip dengan kualitas telaahan kebijakan."
+      ],
+      "solutionSteps": [
+        "Mempelajari riwayat kebijakan mencegah duplikasi atau kontradiksi.",
+        "Arsip memberi konteks perkembangan aturan. Kunci A pada soal ini adalah Menjadi bahan rujukan historis agar rekomendasi baru tidak mengulang kesalahan lama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Arsip = rujukan historis untuk telaahan lebih tajam.",
+      "commonTrap": "Menyusun kebijakan baru tanpa melihat riwayat sebelumnya.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pegawai baru kesulitan mencari berkas karena seluruh sistem penyimpanan hanya dihafal oleh satu staf senior yang sedang cuti. Kelemahan sistem ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Staf senior terlalu pintar"
+        },
+        {
+          "id": "B",
+          "text": "Tidak adanya sistem klasifikasi dan indeks tertulis sehingga bergantung pada individu"
+        },
+        {
+          "id": "C",
+          "text": "Pegawai baru kurang rajin"
+        },
+        {
+          "id": "D",
+          "text": "Ruangan terlalu kecil"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Buat indeks dan daftar berkas tertulis. Kunci B pada soal ini adalah Tidak adanya sistem klasifikasi dan indeks tertulis sehingga bergantung pada individu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Sistem yang baik harus terdokumentasi, bukan di kepala satu orang."
+      ],
+      "solutionSteps": [
+        "Ketergantungan pada satu orang berisiko melumpuhkan layanan.",
+        "Buat indeks dan daftar berkas tertulis. Kunci B pada soal ini adalah Tidak adanya sistem klasifikasi dan indeks tertulis sehingga bergantung pada individu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dokumentasikan indeks agar tidak bergantung pada individu.",
+      "commonTrap": "Mengandalkan ingatan personal untuk arsip kantor.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Lemari penuh, lalu staf membuang kuitansi kegiatan tahun lalu tanpa mengecek JRA. Risiko utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghemat biaya kertas"
+        },
+        {
+          "id": "B",
+          "text": "Lemari menjadi terlalu rapi"
+        },
+        {
+          "id": "C",
+          "text": "Kehilangan bukti pertanggungjawaban keuangan jika sewaktu-waktu diaudit"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada risiko"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Membuang sebelum masa retensi melanggar aturan dan berisiko saat audit. Kunci C pada soal ini adalah Kehilangan bukti pertanggungjawaban keuangan jika sewaktu-waktu diaudit; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Dokumen keuangan memiliki masa retensi khusus."
+      ],
+      "solutionSteps": [
+        "Kuitansi adalah bukti sah belanja negara.",
+        "Membuang sebelum masa retensi melanggar aturan dan berisiko saat audit. Kunci C pada soal ini adalah Kehilangan bukti pertanggungjawaban keuangan jika sewaktu-waktu diaudit; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jangan buang dokumen keuangan/kegiatan sebelum cek JRA.",
+      "commonTrap": "Mengosongkan lemari tanpa prosedur penyusutan.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Folder digital unit berisi 500 file bernama 'Laporan_Final.docx', 'Laporan_Final2.docx', 'Laporan_Fix_Banget.docx'. Solusi terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memindahkan ke flashdisk pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus semua file"
+        },
+        {
+          "id": "C",
+          "text": "Menambah kata 'Banget' lagi"
+        },
+        {
+          "id": "D",
+          "text": "Menerapkan standar penamaan dengan tanggal, kode unit, dan versi yang jelas (misal v1, v2)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Simpan versi lama di folder arsip versi. Kunci D pada soal ini adalah Menerapkan standar penamaan dengan tanggal, kode unit, dan versi yang jelas (misal v1, v2); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Buat aturan penamaan yang anti-bingung."
+      ],
+      "solutionSteps": [
+        "Tanggal YYYY-MM-DD dan nomor versi menghilangkan kebingungan mana yang terbaru.",
+        "Simpan versi lama di folder arsip versi. Kunci D pada soal ini adalah Menerapkan standar penamaan dengan tanggal, kode unit, dan versi yang jelas (misal v1, v2); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan tanggal + versi terstruktur, bukan kata 'Fix/Final'.",
+      "commonTrap": "Memakai label 'Final' berulang kali.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Sebuah berkas penting dipinjam unit lain 3 bulan lalu dan kini tidak diketahui keberadaannya karena tidak dicatat. Perbaikan prosedur yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mewajibkan buku/log peminjaman arsip dan batas waktu pengembalian"
+        },
+        {
+          "id": "B",
+          "text": "Melarang unit lain melihat arsip"
+        },
+        {
+          "id": "C",
+          "text": "Membeli map baru"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti kunci pintu"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Jika perlu, berikan salinan dan tahan asli di ruang arsip. Kunci A pada soal ini adalah Mewajibkan buku/log peminjaman arsip dan batas waktu pengembalian; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Kontrol keluar-masuk berkas adalah kunci."
+      ],
+      "solutionSteps": [
+        "Pencatatan peminjaman memastikan jejak keberadaan berkas.",
+        "Jika perlu, berikan salinan dan tahan asli di ruang arsip. Kunci A pada soal ini adalah Mewajibkan buku/log peminjaman arsip dan batas waktu pengembalian; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Wajibkan log peminjaman & batas waktu.",
+      "commonTrap": "Menyerahkan berkas tanpa tanda terima.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Setelah memindahkan 20 kardus arsip inaktif ke gudang, tidak ada daftar isi di tiap kardus. Akibatnya saat butuh 1 berkas, semua kardus harus dibongkar. Hal yang terlewat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membeli kardus lebih besar"
+        },
+        {
+          "id": "B",
+          "text": "Pembuatan daftar pertelaan arsip dan pelabelan kode pada setiap kardus"
+        },
+        {
+          "id": "C",
+          "text": "Menumpuk kardus lebih tinggi"
+        },
+        {
+          "id": "D",
+          "text": "Mengunci gudang"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Petugas langsung tahu kardus mana yang harus dibuka. Kunci B pada soal ini adalah Pembuatan daftar pertelaan arsip dan pelabelan kode pada setiap kardus; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa yang menghubungkan kardus dengan isinya?"
+      ],
+      "solutionSteps": [
+        "Label nomor boks + daftar pertelaan menunjukkan isi tiap kardus.",
+        "Petugas langsung tahu kardus mana yang harus dibuka. Kunci B pada soal ini adalah Pembuatan daftar pertelaan arsip dan pelabelan kode pada setiap kardus; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Boks wajib berlabel + punya daftar pertelaan.",
+      "commonTrap": "Memindahkan arsip ke gudang tanpa daftar isi.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Arsip surat masuk dan surat keluar digabung acak dalam satu ordner tanpa pemisah tanggal atau subjek. Dampaknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pencarian lebih cepat"
+        },
+        {
+          "id": "B",
+          "text": "Ordner terlihat lebih tebal dan bagus"
+        },
+        {
+          "id": "C",
+          "text": "Waktu temu kembali menjadi sangat lama dan berisiko salah ambil dokumen"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada dampak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pisahkan minimal berdasarkan subjek/klasifikasi dan kronologi. Kunci C pada soal ini adalah Waktu temu kembali menjadi sangat lama dan berisiko salah ambil dokumen; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan dengan penataan berklasifikasi."
+      ],
+      "solutionSteps": [
+        "Penggabungan acak mengacaukan alur pelacakan.",
+        "Pisahkan minimal berdasarkan subjek/klasifikasi dan kronologi. Kunci C pada soal ini adalah Waktu temu kembali menjadi sangat lama dan berisiko salah ambil dokumen; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pisahkan berkas berdasarkan klasifikasi & kronologi.",
+      "commonTrap": "Mencampur semua jenis surat dalam satu map acak.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Unit kerja berencana memusnahkan 100 boks arsip yang sudah melewati masa retensi JRA. Langkah wajib sebelum pemusnahan fisik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuangnya malam hari"
+        },
+        {
+          "id": "B",
+          "text": "Langsung membakarnya di halaman belakang"
+        },
+        {
+          "id": "C",
+          "text": "Menjualnya ke pengepul tanpa izin"
+        },
+        {
+          "id": "D",
+          "text": "Verifikasi daftar arsip, persetujuan pejabat berwenang/tim penilai, dan pembuatan Berita Acara"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Berita acara menjadi bukti sah penyusutan. Kunci D pada soal ini adalah Verifikasi daftar arsip, persetujuan pejabat berwenang/tim penilai, dan pembuatan Berita Acara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pemusnahan arsip negara diatur ketat."
+      ],
+      "solutionSteps": [
+        "Harus ada penilaian dan persetujuan resmi.",
+        "Berita acara menjadi bukti sah penyusutan. Kunci D pada soal ini adalah Verifikasi daftar arsip, persetujuan pejabat berwenang/tim penilai, dan pembuatan Berita Acara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Ikuti prosedur penilaian, persetujuan, dan Berita Acara.",
+      "commonTrap": "Memusnahkan arsip tanpa otorisasi resmi.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Kebijakan baru menuntut akses cepat data 3 tahun terakhir dari mana saja oleh tim penelaah. Strategi kearsipan yang paling mendukung adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Digitalisasi arsip aktif/inaktif 3 tahun terakhir dengan indeks kata kunci yang rapi"
+        },
+        {
+          "id": "B",
+          "text": "Menyewa truk untuk membawa lemari fisik"
+        },
+        {
+          "id": "C",
+          "text": "Mengetik ulang semua surat secara manual"
+        },
+        {
+          "id": "D",
+          "text": "Menolak permintaan akses"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tetap jaga keamanan akses sesuai klasifikasi. Kunci A pada soal ini adalah Digitalisasi arsip aktif/inaktif 3 tahun terakhir dengan indeks kata kunci yang rapi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Manfaatkan teknologi alih media."
+      ],
+      "solutionSteps": [
+        "Arsip digital berindeks memungkinkan pencarian cepat lintas lokasi.",
+        "Tetap jaga keamanan akses sesuai klasifikasi. Kunci A pada soal ini adalah Digitalisasi arsip aktif/inaktif 3 tahun terakhir dengan indeks kata kunci yang rapi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Digitalisasi + indeks = akses cepat lintas lokasi.",
+      "commonTrap": "Hanya mengandalkan berkas kertas untuk kerja kolaboratif.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dokumen rahasia kepegawaian diletakkan di rak terbuka yang bisa diakses semua tamu. Pelanggaran prinsip kearsipan yang terjadi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelebihan cahaya"
+        },
+        {
+          "id": "B",
+          "text": "Keamanan dan pembatasan akses arsip berdasarkan klasifikasi kerahasiaan"
+        },
+        {
+          "id": "C",
+          "text": "Kurangnya label warna"
+        },
+        {
+          "id": "D",
+          "text": "Terlalu rapi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Klasifikasi keamanan melindungi privasi dan negara. Kunci B pada soal ini adalah Keamanan dan pembatasan akses arsip berdasarkan klasifikasi kerahasiaan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tidak semua arsip bersifat terbuka untuk umum."
+      ],
+      "solutionSteps": [
+        "Arsip rahasia/terbatas wajib disimpan di tempat terkunci dengan akses terbatas.",
+        "Klasifikasi keamanan melindungi privasi dan negara. Kunci B pada soal ini adalah Keamanan dan pembatasan akses arsip berdasarkan klasifikasi kerahasiaan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Arsip rahasia wajib diamankan & dibatasi aksesnya.",
+      "commonTrap": "Menyamakan penyimpanan arsip terbuka dengan arsip rahasia.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Ketika sebuah unit kerja dibubarkan atau digabung dengan unit lain, nasib arsipnya yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dibawa pulang kepala unit"
+        },
+        {
+          "id": "B",
+          "text": "Ditinggalkan di gedung lama tanpa pengurus"
+        },
+        {
+          "id": "C",
+          "text": "Diserahterimakan secara resmi beserta daftar arsipnya kepada unit penerus atau pusat arsip"
+        },
+        {
+          "id": "D",
+          "text": "Dimusnahkan semua"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Serah terima resmi menjaga keutuhan memori institusi. Kunci C pada soal ini adalah Diserahterimakan secara resmi beserta daftar arsipnya kepada unit penerus atau pusat arsip; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Arsip adalah aset negara yang berkelanjutan."
+      ],
+      "solutionSteps": [
+        "Perubahan organisasi tidak menghapus tanggung jawab atas arsip.",
+        "Serah terima resmi menjaga keutuhan memori institusi. Kunci C pada soal ini adalah Diserahterimakan secara resmi beserta daftar arsipnya kepada unit penerus atau pusat arsip; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Serah terima resmi arsip saat reorganisasi.",
+      "commonTrap": "Menelantarkan arsip saat terjadi perubahan struktur.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dalam audit kearsipan, ditemukan banyak arsip basah dan berjamur karena diletakkan menempel di dinding lembap. Perbaikan fisik yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya"
+        },
+        {
+          "id": "B",
+          "text": "Mengecat berkasnya"
+        },
+        {
+          "id": "C",
+          "text": "Menutup ventilasi rapat-rapat"
+        },
+        {
+          "id": "D",
+          "text": "Memindahkan rak berjarak dari dinding, mengatur ventilasi/kelembapan, dan menyelamatkan berkas terdampak"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sirkulasi udara dan jarak rak dari dinding mencegah jamur. Kunci D pada soal ini adalah Memindahkan rak berjarak dari dinding, mengatur ventilasi/kelembapan, dan menyelamatkan berkas terdampak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan faktor lingkungan penyimpanan arsip."
+      ],
+      "solutionSteps": [
+        "Kelembapan merusak kertas secara permanen.",
+        "Sirkulasi udara dan jarak rak dari dinding mencegah jamur. Kunci D pada soal ini adalah Memindahkan rak berjarak dari dinding, mengatur ventilasi/kelembapan, dan menyelamatkan berkas terdampak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jaga suhu, kelembapan, dan jarak rak dari dinding.",
+      "commonTrap": "Menumpuk kertas langsung di lantai atau dinding lembap.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Anda menemukan dua versi dokumen kebijakan di folder yang sama tanpa keterangan mana yang disahkan. Cara paling aman memastikannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa nomor registrasi resmi, tanda tangan/pengesahan pimpinan, atau arsip pertinggal resmi"
+        },
+        {
+          "id": "B",
+          "text": "Memilih file yang ukurannya lebih besar"
+        },
+        {
+          "id": "C",
+          "text": "Memilih secara acak"
+        },
+        {
+          "id": "D",
+          "text": "Menggabungkan keduanya tanpa cek"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Arsip pertinggal resmi adalah rujukan paling kuat. Kunci A pada soal ini adalah Memeriksa nomor registrasi resmi, tanda tangan/pengesahan pimpinan, atau arsip pertinggal resmi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana membedakan draf dengan dokumen sah?"
+      ],
+      "solutionSteps": [
+        "Dokumen sah memiliki nomor registrasi dan otorisasi tanda tangan.",
+        "Arsip pertinggal resmi adalah rujukan paling kuat. Kunci A pada soal ini adalah Memeriksa nomor registrasi resmi, tanda tangan/pengesahan pimpinan, atau arsip pertinggal resmi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cek nomor registrasi & pengesahan resmi.",
+      "commonTrap": "Menggunakan draf yang belum disahkan sebagai rujukan.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Unit Anda ingin membuat indeks arsip digital sederhana. Kolom minimal yang paling membantu pencarian adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Warna map, berat kertas, dan nama toko"
+        },
+        {
+          "id": "B",
+          "text": "Nomor/Kode Klasifikasi, Tanggal, Jenis Naskah, Perihal/Subjek, dan Lokasi Simpan/Tautan File"
+        },
+        {
+          "id": "C",
+          "text": "Jam makan siang petugas"
+        },
+        {
+          "id": "D",
+          "text": "Harga printer"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Lokasi simpan/tautan langsung mengarahkan ke berkasnya. Kunci B pada soal ini adalah Nomor/Kode Klasifikasi, Tanggal, Jenis Naskah, Perihal/Subjek, dan Lokasi Simpan/Tautan File; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih metadata yang sering dicari orang."
+      ],
+      "solutionSteps": [
+        "Orang mencari arsip berdasarkan tanggal, perihal, nomor, atau jenis.",
+        "Lokasi simpan/tautan langsung mengarahkan ke berkasnya. Kunci B pada soal ini adalah Nomor/Kode Klasifikasi, Tanggal, Jenis Naskah, Perihal/Subjek, dan Lokasi Simpan/Tautan File; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Metadata inti: Kode, Tanggal, Jenis, Perihal, Lokasi.",
+      "commonTrap": "Mencatat detail fisik yang tidak relevan dengan pencarian.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Staf selalu menunda pengarsipan hingga akhir tahun sehingga ribuan kertas menumpuk dan tercampur. Kebiasaan kerja yang lebih baik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyewa gudang lebih besar tiap tahun"
+        },
+        {
+          "id": "B",
+          "text": "Menunggu 5 tahun sekali"
+        },
+        {
+          "id": "C",
+          "text": "Melakukan pemberkasan (filing) secara rutin harian atau mingguan begitu urusan selesai"
+        },
+        {
+          "id": "D",
+          "text": "Berhenti menerima surat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Mengurangi risiko berkas hilang. Kunci C pada soal ini adalah Melakukan pemberkasan (filing) secara rutin harian atau mingguan begitu urusan selesai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Mencegah penumpukan lebih mudah daripada membereskan ribuan kertas."
+      ],
+      "solutionSteps": [
+        "Pemberkasan rutin memakan waktu 10 menit/hari tetapi menjaga arsip selalu siap.",
+        "Mengurangi risiko berkas hilang. Kunci C pada soal ini adalah Melakukan pemberkasan (filing) secara rutin harian atau mingguan begitu urusan selesai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Filing rutin harian/mingguan cegah penumpukan.",
+      "commonTrap": "Menumpuk berkas hingga akhir tahun.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D069-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kearsipan",
+      "topic": "Arsip dan temu kembali",
+      "competencyId": "skb-arsip",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Hubungan antara Tata Naskah Dinas (Hari 68) dan Kearsipan (Hari 69) adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tata naskah hanya untuk surat masuk"
+        },
+        {
+          "id": "B",
+          "text": "Keduanya tidak berhubungan sama sekali"
+        },
+        {
+          "id": "C",
+          "text": "Kearsipan menggantikan tata naskah"
+        },
+        {
+          "id": "D",
+          "text": "Tata naskah menghasilkan dokumen yang tertib identitasnya, sehingga kearsipan mudah mengklasifikasi dan menemukannya kembali"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tertib penciptaan memudahkan tertib penyimpanan. Kunci D pada soal ini adalah Tata naskah menghasilkan dokumen yang tertib identitasnya, sehingga kearsipan mudah mengklasifikasi dan menemukannya kembali; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat kesinambungan dari penciptaan hingga penyimpanan dokumen."
+      ],
+      "solutionSteps": [
+        "Nomor, tanggal, dan perihal yang jelas pada naskah dinas menjadi bahan utama indeks arsip.",
+        "Tertib penciptaan memudahkan tertib penyimpanan. Kunci D pada soal ini adalah Tata naskah menghasilkan dokumen yang tertib identitasnya, sehingga kearsipan mudah mengklasifikasi dan menemukannya kembali; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tertib naskah dinas = fondasi tertib arsip.",
+      "commonTrap": "Memisahkan penciptaan surat dari kebutuhan temu kembali arsip.",
+      "source": "curriculum/day-069/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-069/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-033",
+  "day": 33,
+  "version": 2,
+  "title": "Soal cerita numerik kompleks",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-016",
+    "day-027",
+    "day-031"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-aljabar",
+    "tiu-rasio"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Pilih informasi relevan untuk model bertahap",
+    "Ringkas narasi ke tabel lalu cek hasil terhadap kondisi soal",
+    "Selesaikan soal multilangkah dengan model dan satuan jelas"
+  ],
+  "sources": [
+    {
+      "id": "local-day-033",
+      "title": "Materi latihan asli Hari 33",
+      "locator": "curriculum/day-033/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa tiga kolom ringkasan narasi soal cerita?",
+      "answer": "Diketahui, ditanya, dan hubungan yang disebut dalam narasi."
+    },
+    {
+      "prompt": "Bagaimana menyusun model bertahap pada soal multilangkah?",
+      "answer": "Satu tahap menghasilkan satu angka yang ditulis lengkap dengan satuannya, lalu menjadi bahan tahap berikutnya."
+    },
+    {
+      "prompt": "Bagaimana menangani angka yang tidak dipakai menghitung?",
+      "answer": "Tandai sebagai cadangan; jangan dihapus karena bisa diminta pada tahap akhir."
+    },
+    {
+      "prompt": "Bagaimana memecah rasio 2 : 3 dengan total 50?",
+      "answer": "A = (2/5) × 50 = 20 dan B = (3/5) × 50 = 30."
+    },
+    {
+      "prompt": "Mengapa dasar persen harus ditentukan di awal?",
+      "answer": "Karena persen keuntungan, diskon, dan persen perubahan memakai dasar yang berbeda; menentukannya di akhir memicu salah hitung."
+    },
+    {
+      "prompt": "Apa pemeriksaan wajib setelah angka akhir diperoleh?",
+      "answer": "Bandingkan hasil dengan kondisi narasi, misalnya hasil jumlah terjual tidak boleh melebihi jumlah tersedia."
+    },
+    {
+      "prompt": "Apa gunanya menulis satuan pada tiap hasil tahap?",
+      "answer": "Mencegah angka dari tahap berbeda tercampur dan memudahkan pemeriksaan hasil."
+    },
+    {
+      "prompt": "Apa yang dilakukan bila narasi memuat angka yang tidak masuk hubungan mana pun?",
+      "answer": "Biarkan sebagai cadangan dan pakai hanya bila tahap berikutnya memintanya."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-001",
+  "day": 1,
+  "version": 1,
+  "title": "Diagnostik awal SKD dan pengantar analisis kebijakan",
+  "status": "VALIDATED",
+  "prerequisites": [],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-pancasila",
+    "twk-uud",
+    "tiu-hitung",
+    "tiu-persen",
+    "tiu-verbal",
+    "tiu-logika",
+    "tkp-layanan",
+    "tkp-integritas",
+    "tkp-jejaring",
+    "tkp-inklusi",
+    "skb-analisis-dasar"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 30
+  },
+  "objectives": [
+    "Ukur titik awal TWK, TIU, dan TKP dengan 30 soal baru.",
+    "Jelaskan satu cara pengerjaan untuk tiap kategori SKD.",
+    "Pisahkan fakta, dugaan, dan opsi dalam satu kasus kebijakan sederhana."
+  ],
+  "sources": [
+    {
+      "id": "uud-1945-mpr",
+      "title": "UUD NRI Tahun 1945 dalam satu naskah, Sekretariat Jenderal MPR RI",
+      "locator": "Pembukaan alinea IV dan Pasal 1, 2, 22E, 27, 31, 35–36B",
+      "status": "VERIFIED",
+      "url": "https://www.mpr.go.id/uploads/sekertariat_jendral/BUKU_UNDANG-UNDANG_DASAR_NRI_TAHUN_1945_RM-01-20_BUKU_UNDANG-UNDANG_DASAR_NRI_TAHUN_1945_T-001-172__2IN1.pdf#page=57",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "id": "seleksi-cpns-target",
+      "title": "Pengumuman dan aturan seleksi CPNS untuk formasi target",
+      "locator": "Jadwal, scoring, dan kisi-kisi SKB masih menunggu dokumen resmi",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi PNS dan Nilai Ambang Batas SKD",
+      "locator": "Lampiran I bagian F, halaman 18–19; Lampiran II halaman 23–24",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=18",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Di bagian mana rumusan Pancasila tercantum?",
+      "answer": "Alinea keempat Pembukaan UUD NRI Tahun 1945."
+    },
+    {
+      "prompt": "Bagaimana mencari 10% dari suatu jumlah?",
+      "answer": "Bagi jumlah awal dengan 10."
+    },
+    {
+      "prompt": "Jika semua A termasuk B, apakah semua B termasuk A?",
+      "answer": "Belum tentu. B bisa berisi anggota di luar A."
+    },
+    {
+      "prompt": "Apa tiga hal pertama yang dicari dalam kasus TKP?",
+      "answer": "Tujuan layanan, pihak yang terdampak, dan batas kewenangan."
+    },
+    {
+      "prompt": "Kapan dugaan penyebab boleh dicatat sebagai temuan?",
+      "answer": "Setelah diperiksa terhadap bukti yang relevan. Selama bukti belum cukup, catat sebagai dugaan."
+    },
+    {
+      "prompt": "Bagaimana mencatat hasil TKP diagnostik?",
+      "answer": "Bandingkan poin yang diperoleh dengan jumlah bobot maksimum semua soal TKP. Soal kosong memberi nol poin."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

@@ -1,0 +1,1849 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-005",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi",
+      "competencyId": "tiu-persen",
+      "difficulty": 1,
+      "question": "Label sensor menunjukkan angka desimal 0,045 dari kapasitas penuh. Berapa persen kapasitas penuh itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,45%"
+        },
+        {
+          "id": "B",
+          "text": "4,5%"
+        },
+        {
+          "id": "C",
+          "text": "45%"
+        },
+        {
+          "id": "D",
+          "text": "0,045%"
+        }
+      ],
+      "explanation": "0,045 × 100 = 4,5, jadi hasilnya 4,5%.",
+      "solutionSteps": [
+        "Kalikan 0,045 dengan 100 untuk mendapatkan angka per seratus.",
+        "0,045 × 100 = 4,5, jadi hasilnya 4,5%."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Kalikan desimal dengan 100."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari bagian",
+      "competencyId": "tiu-persen",
+      "difficulty": 1,
+      "question": "Koperasi menyisihkan 15% dari 260 paket untuk cadangan. Berapa paket cadangan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "26 paket"
+        },
+        {
+          "id": "B",
+          "text": "30 paket"
+        },
+        {
+          "id": "C",
+          "text": "39 paket"
+        },
+        {
+          "id": "D",
+          "text": "45 paket"
+        }
+      ],
+      "explanation": "Jumlahkan 26 + 13 = 39 paket.",
+      "solutionSteps": [
+        "Dasarnya 260 paket, jadi 10% = 26 paket.",
+        "Sebanyak 5% adalah setengah dari 26, yaitu 13 paket.",
+        "Jumlahkan 26 + 13 = 39 paket."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Pecah 15% menjadi 10% dan 5%."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 1,
+      "question": "Ada 33 peserta yang datang dengan sepeda dari 220 peserta. Berapa persen yang bersepeda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6,7%"
+        },
+        {
+          "id": "B",
+          "text": "12%"
+        },
+        {
+          "id": "C",
+          "text": "33%"
+        },
+        {
+          "id": "D",
+          "text": "15%"
+        }
+      ],
+      "explanation": "Bentuk persennya 15%.",
+      "solutionSteps": [
+        "Gunakan 220 sebagai dasar, lalu hitung 33 ÷ 220 = 0,15.",
+        "Bentuk persennya 15%."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D",
+      "hints": [
+        "Siapa yang termasuk jumlah 100%?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perubahan relatif",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Waktu rata-rata antre turun dari 36 menit menjadi 27 menit. Berapa persen penurunannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "33⅓%"
+        },
+        {
+          "id": "C",
+          "text": "9%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "explanation": "Dasar hitung 36 menit. Penurunan relatif 9 ÷ 36 = 25%.",
+      "solutionSteps": [
+        "Selisih lama antre 36 − 27 = 9 menit.",
+        "Dasar hitung 36 menit. Penurunan relatif 9 ÷ 36 = 25%."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A",
+      "hints": [
+        "Gunakan waktu sebelum turun sebagai penyebut."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari nilai awal",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Setelah bertambah 25%, jumlah anggota klub menjadi 225 orang. Berapa anggota semula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "169 orang"
+        },
+        {
+          "id": "B",
+          "text": "175 orang"
+        },
+        {
+          "id": "C",
+          "text": "180 orang"
+        },
+        {
+          "id": "D",
+          "text": "200 orang"
+        }
+      ],
+      "explanation": "Jumlah semula 225 ÷ 1,25 = 180 orang.",
+      "solutionSteps": [
+        "Sesudah bertambah, jumlah baru mewakili 125% dari semula.",
+        "Jumlah semula 225 ÷ 1,25 = 180 orang."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "hints": [
+        "Ubah 125% menjadi faktor pengali."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perubahan bertahap",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Tarif dasar Rp250.000 dipotong 10%, lalu harga setelah potongan itu dipotong lagi 20%. Berapa tarif akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp175.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp180.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp182.500"
+        },
+        {
+          "id": "D",
+          "text": "Rp200.000"
+        }
+      ],
+      "explanation": "Potongan kedua 20% dari Rp225.000. Sisanya Rp225.000 × 0,80 = Rp180.000.",
+      "solutionSteps": [
+        "Tarif setelah potongan pertama Rp250.000 × 0,90 = Rp225.000.",
+        "Potongan kedua 20% dari Rp225.000. Sisanya Rp225.000 × 0,80 = Rp180.000."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B",
+      "hints": [
+        "Gunakan hasil tahap pertama sebagai dasar tahap kedua."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akses komunikasi",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Seorang pemohon kesulitan mendengar panggilan antrean. Loket memiliki papan nomor dan alat tulis. Ia meminta cara untuk tahu kapan gilirannya. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tulis nomor antrean pemohon dan tunjukkan tempat dari mana papan terlihat."
+        },
+        {
+          "id": "B",
+          "text": "Pindahkan nomor pemohon ke urutan terakhir agar tidak perlu dipanggil lagi."
+        },
+        {
+          "id": "C",
+          "text": "Tawarkan papan atau pengingat tertulis di loket lalu sepakati cara yang bisa ia ikuti saat dipanggil."
+        },
+        {
+          "id": "D",
+          "text": "Tunjukkan papan nomor tanpa mengecek apakah tempat duduknya dapat melihat papan."
+        },
+        {
+          "id": "E",
+          "text": "Minta pemohon memperhatikan panggilan lebih saksama."
+        }
+      ],
+      "explanation": "Respons terbaik menawarkan isyarat tertulis atau visual, lalu menyepakati cara yang dapat digunakan pemohon.",
+      "solutionSteps": [
+        "Pilih cara memberi tanda yang dapat dilihat saat gilirannya tiba.",
+        "Respons terbaik menawarkan isyarat tertulis atau visual, lalu menyepakati cara yang dapat digunakan pemohon."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "C",
+      "hints": [
+        "Pilih sarana yang tidak bergantung pada suara."
+      ],
+      "optionScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "optionExplanations": {
+        "A": "Memberi cara praktis untuk mengikuti antrean melalui papan.",
+        "B": "Pemohon dirugikan karena hambatan pendengaran.",
+        "C": "Mengatasi hambatan sambil menyesuaikan dengan kemampuan dan pilihan pemohon.",
+        "D": "Memberi alternatif, tetapi akses pada alternatif itu belum jelas.",
+        "E": "Tetap mengandalkan saluran yang sulit diakses."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pemulihan layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Portal penerimaan berkas gagal memuat menjelang tenggat. Unit menyediakan loket penerimaan cadangan resmi dan menerbitkan tanda terima. Apa responsmu sebagai petugas informasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suruh pemohon mencoba portal lagi setelah tenggat."
+        },
+        {
+          "id": "B",
+          "text": "Jelaskan gangguan, arahkan ke loket cadangan, dan ingatkan untuk memeriksa tanda terima."
+        },
+        {
+          "id": "C",
+          "text": "Informasikan lokasi loket cadangan tanpa menjelaskan cara menyerahkan berkas."
+        },
+        {
+          "id": "D",
+          "text": "Minta pemohon mengirim dokumen ke alamat pribadi milikmu."
+        },
+        {
+          "id": "E",
+          "text": "Jelaskan lokasi loket dan langkah penyerahan berkas."
+        }
+      ],
+      "explanation": "Respons terbaik menjelaskan kegagalan, mengarahkan ke loket resmi, dan memberi tahu cara memastikan berkas diterima.",
+      "solutionSteps": [
+        "Kebutuhan mendesak adalah menyerahkan berkas sebelum tenggat dan memiliki bukti.",
+        "Respons terbaik menjelaskan kegagalan, mengarahkan ke loket resmi, dan memberi tahu cara memastikan berkas diterima."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "hints": [
+        "Jalur apa yang resmi dan bisa dipakai sebelum tenggat?"
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "optionExplanations": {
+        "A": "Berisiko membuat pemohon kehilangan kesempatan menyerahkan berkas tepat waktu.",
+        "B": "Memungkinkan penyerahan tepat waktu dengan bukti yang dapat digunakan.",
+        "C": "Memberi arah awal, tetapi pemohon harus mencari langkah sendiri.",
+        "D": "Jalur pribadi tidak memberi bukti resmi dan menambah risiko paparan dokumen.",
+        "E": "Membantu pemohon menyelesaikan penyerahan, tetapi belum menjelaskan cara memastikan penerimaan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Kejelasan syarat",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Pemohon membawa dokumen yang belum lengkap. Daftar syarat resmi tersedia di meja dan kamu boleh menunjukkan cara memperoleh dokumen yang kurang. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunjukkan daftar syarat agar pemohon mencocokkan sendiri."
+        },
+        {
+          "id": "B",
+          "text": "Tandai berkas lengkap agar pemohon tidak perlu datang lagi."
+        },
+        {
+          "id": "C",
+          "text": "Tunjukkan dokumen yang kurang dan jelaskan dari mana mendapatkannya."
+        },
+        {
+          "id": "D",
+          "text": "Sebutkan syarat yang kurang dari daftar resmi, jelaskan cara memperolehnya, dan arahkan langkah pengajuan kembali."
+        },
+        {
+          "id": "E",
+          "text": "Katakan bahwa berkas kurang dan minta pemohon mencari tahu sendiri."
+        }
+      ],
+      "explanation": "Respons terbaik menunjuk syarat yang kurang, sumbernya, dan cara kembali melanjutkan proses.",
+      "solutionSteps": [
+        "Pisahkan dokumen yang sudah lengkap dan yang masih kurang.",
+        "Respons terbaik menunjuk syarat yang kurang, sumbernya, dan cara kembali melanjutkan proses."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "D",
+      "hints": [
+        "Informasi apa yang mengurangi risiko pemohon bolak-balik?"
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "optionExplanations": {
+        "A": "Memberi acuan, tetapi pemohon masih bisa keliru mengidentifikasi kekurangan.",
+        "B": "Status tidak sesuai dengan kelengkapan dan bisa mengganggu tahap berikutnya.",
+        "C": "Memberi jalan perbaikan yang jelas, tetapi langkah melanjutkan proses belum diketahui.",
+        "D": "Pemohon dapat memperbaiki kekurangan dan tahu cara melanjutkan.",
+        "E": "Pemohon menerima hasil pemeriksaan tanpa arah perbaikan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-GUIDED-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Keadilan antrean",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Seorang kenalan meminta disisipkan ke antrean reguler. Ia tidak memenuhi kriteria prioritas. Kamu boleh menunjukkan jadwal sepi yang tersedia untuk kunjungan lain. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jelaskan aturan yang sama, tawarkan antrean reguler sekarang atau informasi jadwal sepi yang terbuka bagi semua."
+        },
+        {
+          "id": "B",
+          "text": "Pindahkan kenalan ke ujung antrean sebagai teguran."
+        },
+        {
+          "id": "C",
+          "text": "Jelaskan kriteria prioritas dan persilakan menggunakan antrean reguler."
+        },
+        {
+          "id": "D",
+          "text": "Sisipkan kenalan agar urusannya cepat selesai."
+        },
+        {
+          "id": "E",
+          "text": "Arahkan kenalan mengambil nomor reguler."
+        }
+      ],
+      "explanation": "Respons terbaik menjaga urutan sekaligus memberi pilihan yang tersedia bagi semua pemohon.",
+      "solutionSteps": [
+        "Tentukan aturan yang berlaku pada kenalan dan pemohon lain.",
+        "Respons terbaik menjaga urutan sekaligus memberi pilihan yang tersedia bagi semua pemohon."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "A",
+      "hints": [
+        "Cari alternatif yang bisa ditawarkan juga kepada orang lain."
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "optionExplanations": {
+        "A": "Menjaga kesetaraan sambil memberi pilihan yang sah.",
+        "B": "Menambah perlakuan berbeda di luar aturan antrean.",
+        "C": "Adil dan jelas, tetapi belum menolong bila ia perlu memilih waktu lain.",
+        "D": "Memberi perlakuan istimewa di luar kriteria dan merugikan antrean.",
+        "E": "Menjaga urutan, tetapi belum memberi penjelasan atau alternatif yang tersedia."
+      }
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 1,
+      "question": "Sebanyak 84 dari 350 lampu sudah diganti. Berapa persen lampu yang sudah diganti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18%"
+        },
+        {
+          "id": "B",
+          "text": "21%"
+        },
+        {
+          "id": "C",
+          "text": "24%"
+        },
+        {
+          "id": "D",
+          "text": "28%"
+        }
+      ],
+      "explanation": "84 ÷ 350 = 0,24, jadi 24% sudah diganti.",
+      "solutionSteps": [
+        "Gunakan seluruh 350 lampu sebagai dasar.",
+        "84 ÷ 350 = 0,24, jadi 24% sudah diganti."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pencapaian target",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Target pengumpulan adalah 160 buku. Terkumpul 200 buku. Berapa persen target yang tercapai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "80%"
+        },
+        {
+          "id": "C",
+          "text": "100%"
+        },
+        {
+          "id": "D",
+          "text": "125%"
+        }
+      ],
+      "explanation": "200 ÷ 160 = 1,25 atau 125% dari target.",
+      "solutionSteps": [
+        "Yang dibandingkan dengan target adalah seluruh 200 buku, termasuk kelebihannya.",
+        "200 ÷ 160 = 1,25 atau 125% dari target."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Kenaikan jumlah",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Kapasitas ruang bertambah 12% dari 350 kursi. Berapa kapasitas setelah bertambah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "392 kursi"
+        },
+        {
+          "id": "B",
+          "text": "362 kursi"
+        },
+        {
+          "id": "C",
+          "text": "388 kursi"
+        },
+        {
+          "id": "D",
+          "text": "308 kursi"
+        }
+      ],
+      "explanation": "Jumlah baru 350 + 42 = 392 kursi.",
+      "solutionSteps": [
+        "Tambahan 0,12 × 350 = 42 kursi.",
+        "Jumlah baru 350 + 42 = 392 kursi."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perubahan persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Proporsi permohonan selesai tepat waktu berubah dari 75% menjadi 81%. Berapa kenaikan relatif terhadap proporsi awal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6%"
+        },
+        {
+          "id": "B",
+          "text": "8%"
+        },
+        {
+          "id": "C",
+          "text": "7,4%"
+        },
+        {
+          "id": "D",
+          "text": "81%"
+        }
+      ],
+      "explanation": "Gunakan dasar 75%. Kenaikan relatif 6 ÷ 75 = 8%.",
+      "solutionSteps": [
+        "Selisihnya 6 poin persentase.",
+        "Gunakan dasar 75%. Kenaikan relatif 6 ÷ 75 = 8%."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari nilai awal",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Biaya perjalanan setelah naik 16% adalah Rp406.000. Berapa biaya awal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp341.040"
+        },
+        {
+          "id": "B",
+          "text": "Rp356.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp350.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp389.760"
+        }
+      ],
+      "explanation": "Rp406.000 ÷ 1,16 = Rp350.000.",
+      "solutionSteps": [
+        "Faktor kenaikan 1,16.",
+        "Rp406.000 ÷ 1,16 = Rp350.000."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Perubahan gabungan",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Nilai persediaan naik 40%, kemudian turun 25% dari nilai sesudah kenaikan. Berapa perubahan bersih dari semula?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Turun 5%"
+        },
+        {
+          "id": "B",
+          "text": "Naik 15%"
+        },
+        {
+          "id": "C",
+          "text": "Turun 15%"
+        },
+        {
+          "id": "D",
+          "text": "Naik 5%"
+        }
+      ],
+      "explanation": "Hasilnya 105% dari awal, berarti naik 5%.",
+      "solutionSteps": [
+        "Faktor gabungan 1,40 × 0,75 = 1,05.",
+        "Hasilnya 105% dari awal, berarti naik 5%."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Perbaikan informasi",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Papan informasi di luar loket mencantumkan nomor ruang yang salah. Kamu boleh memasang koreksi sementara dan meminta admin memperbarui papan permanen. Apa yang kamu lakukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasang koreksi sementara dengan nomor ruang yang benar."
+        },
+        {
+          "id": "B",
+          "text": "Beri tahu pengunjung yang bertanya tentang ruang yang benar."
+        },
+        {
+          "id": "C",
+          "text": "Cabut papan tanpa memasang petunjuk pengganti."
+        },
+        {
+          "id": "D",
+          "text": "Pasang koreksi, arahkan pemohon yang salah ruang, dan laporkan ke admin untuk pembaruan papan."
+        },
+        {
+          "id": "E",
+          "text": "Biarkan papan karena pemohon bisa menanyakan sendiri."
+        }
+      ],
+      "explanation": "Koreksi sementara, bantu pemohon yang terdampak, dan minta pembaruan permanen melalui admin.",
+      "solutionSteps": [
+        "Atasi salah arah yang sedang terjadi dan cegah kejadian berulang.",
+        "Koreksi sementara, bantu pemohon yang terdampak, dan minta pembaruan permanen melalui admin."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "D",
+      "optionScores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "optionExplanations": {
+        "A": "Mengurangi salah arah segera, tetapi sumber permanen belum ditangani.",
+        "B": "Membantu sebagian pemohon, tetapi papan masih menyesatkan.",
+        "C": "Informasi keliru hilang, tetapi pengunjung kehilangan arah.",
+        "D": "Mengatasi dampak sekarang serta mengurangi pengulangan.",
+        "E": "Pengunjung baru terus berisiko salah arah."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut keluhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Pemohon melaporkan bukti pembayaran ganda. Kamu boleh mencatat keluhan dan memberi nomor pelacakan, tetapi hanya unit keuangan yang bisa memeriksa dan memutus pengembalian dana. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Janjikan uang pasti dikembalikan hari ini."
+        },
+        {
+          "id": "B",
+          "text": "Catat keluhan untuk arsip loket."
+        },
+        {
+          "id": "C",
+          "text": "Catat bukti, teruskan ke unit keuangan, dan berikan nomor pelacakan serta cara cek status."
+        },
+        {
+          "id": "D",
+          "text": "Suruh pemohon menunggu perubahan pada rekening."
+        },
+        {
+          "id": "E",
+          "text": "Catat bukti dan teruskan ke unit keuangan."
+        }
+      ],
+      "explanation": "Nomor pelacakan dan penjelasan proses memberi kepastian mengenai langkah berikutnya.",
+      "solutionSteps": [
+        "Lindungi kepentingan pemohon dengan mencatat bukti dan meneruskan melalui jalur yang berwenang.",
+        "Nomor pelacakan dan penjelasan proses memberi kepastian mengenai langkah berikutnya."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "C",
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "optionExplanations": {
+        "A": "Membuat janji di luar kewenangan dan sebelum pengecekan.",
+        "B": "Ada jejak, tetapi unit yang bisa mengoreksi belum mendapat laporan.",
+        "C": "Mengawali pemeriksaan dengan jalur yang tepat dan membuat tindak lanjut dapat dipantau.",
+        "D": "Masalah belum diteruskan dan statusnya tidak diketahui.",
+        "E": "Memulai pemeriksaan, tetapi pemohon belum mendapat cara melacaknya."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Perlindungan dokumen",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Pengunjung menemukan amplop bernama milik pemohon lain di ruang tunggu. Kamu bisa mencatat temuan dan menyimpannya di lemari terkunci sesuai prosedur. Apa langkahmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taruh di meja antrean agar pemilik dapat melihatnya."
+        },
+        {
+          "id": "B",
+          "text": "Simpan di lemari dan catat waktu serta lokasi temuan."
+        },
+        {
+          "id": "C",
+          "text": "Pegang amplop di loket tanpa mencatat hingga pemilik datang."
+        },
+        {
+          "id": "D",
+          "text": "Tempel foto amplop yang memuat nama pemohon di grup umum warga."
+        },
+        {
+          "id": "E",
+          "text": "Catat, simpan terkunci, dan mulai pengembalian melalui prosedur resmi dengan verifikasi pemilik."
+        }
+      ],
+      "explanation": "Amankan amplop dan gunakan prosedur pencatatan serta pengembalian resmi.",
+      "solutionSteps": [
+        "Pisahkan upaya pengembalian dari risiko membuka isi dokumen kepada pihak yang tidak berhak.",
+        "Amankan amplop dan gunakan prosedur pencatatan serta pengembalian resmi."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "E",
+      "optionScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "optionExplanations": {
+        "A": "Amplop masih mudah diambil pihak lain.",
+        "B": "Mengamankan dokumen dan membuat jejak, tetapi langkah pengembalian belum dimulai.",
+        "C": "Mengurangi risiko langsung, tetapi temuan sulit dilacak saat pergantian petugas.",
+        "D": "Menyebarkan identitas tanpa kebutuhan yang jelas.",
+        "E": "Menjaga dokumen sekaligus mendukung pengembalian kepada pihak yang berhak."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-INDEPENDENT-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Kendala akses fisik",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "question": "Lift menuju ruang konsultasi rusak. Pemohon dengan tongkat mengatakan tangga sulit dilalui. Kamu boleh meminta petugas konsultasi menemui pemohon di ruang bawah yang tersedia saat ini. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atur petugas bertemu di ruang bawah dan beri tahu pemohon lokasinya."
+        },
+        {
+          "id": "B",
+          "text": "Tawarkan ruang bawah, pastikan pemohon dapat menuju ke sana, dan konfirmasi pertemuan dengan petugas."
+        },
+        {
+          "id": "C",
+          "text": "Minta pemohon memaksakan diri memakai tangga agar jadwal tidak berubah."
+        },
+        {
+          "id": "D",
+          "text": "Beritahu ada ruang di bawah dan minta pemohon menunggu di sana."
+        },
+        {
+          "id": "E",
+          "text": "Suruh pemohon datang lagi setelah lift pulih tanpa informasi tambahan."
+        }
+      ],
+      "explanation": "Sepakati pilihan dengan pemohon dan konfirmasi petugas bisa menemuinya sebelum mengarahkan.",
+      "solutionSteps": [
+        "Ada pilihan layanan yang dapat dijangkau sekarang.",
+        "Sepakati pilihan dengan pemohon dan konfirmasi petugas bisa menemuinya sebelum mengarahkan."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "optionScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "optionExplanations": {
+        "A": "Memberi bantuan langsung, tetapi kesesuaian ruang belum dikonfirmasi dengan pemohon.",
+        "B": "Memastikan akses sesuai kebutuhan dan konsultasi benar-benar dapat berlangsung.",
+        "C": "Mengabaikan hambatan fisik dan bisa membahayakan pemohon.",
+        "D": "Memberi lokasi yang terjangkau, tetapi belum ada petugas yang ditugaskan.",
+        "E": "Menunda layanan meski ruang bawah tersedia."
+      }
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Konversi pecahan",
+      "competencyId": "tiu-persen",
+      "difficulty": 1,
+      "question": "Baterai cadangan terisi 7/20 dari kapasitasnya. Berapa persen kapasitas yang terisi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "28%"
+        },
+        {
+          "id": "B",
+          "text": "35%"
+        },
+        {
+          "id": "C",
+          "text": "40%"
+        },
+        {
+          "id": "D",
+          "text": "70%"
+        }
+      ],
+      "explanation": "7/20 = 35/100 = 35%.",
+      "solutionSteps": [
+        "Kalikan pembilang dan penyebut dengan 5 untuk membuat penyebut 100.",
+        "7/20 = 35/100 = 35%."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari bagian dengan desimal",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Dari 1.500 meter kain, 2,4% perlu dipotong karena cacat. Berapa panjang potongan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 meter"
+        },
+        {
+          "id": "B",
+          "text": "30 meter"
+        },
+        {
+          "id": "C",
+          "text": "60 meter"
+        },
+        {
+          "id": "D",
+          "text": "36 meter"
+        }
+      ],
+      "explanation": "Kalikan 0,024 × 1.500 = 36 meter.",
+      "solutionSteps": [
+        "Ubah 2,4% menjadi 0,024.",
+        "Kalikan 0,024 × 1.500 = 36 meter."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Mencari penyebut",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Ada 42 tiket undangan, tepat 17,5% dari seluruh tiket. Berapa jumlah seluruh tiket?",
+      "options": [
+        {
+          "id": "A",
+          "text": "240 tiket"
+        },
+        {
+          "id": "B",
+          "text": "210 tiket"
+        },
+        {
+          "id": "C",
+          "text": "245 tiket"
+        },
+        {
+          "id": "D",
+          "text": "252 tiket"
+        }
+      ],
+      "explanation": "Jumlah seluruh tiket 42 ÷ 0,175 = 240 tiket.",
+      "solutionSteps": [
+        "Gunakan seluruh tiket sebagai 100% dan undangan sebagai bagian 0,175.",
+        "Jumlah seluruh tiket 42 ÷ 0,175 = 240 tiket."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Penurunan relatif",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Penggunaan air turun dari 640 liter menjadi 560 liter. Berapa persen turunnya dibandingkan penggunaan awal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14,29%"
+        },
+        {
+          "id": "B",
+          "text": "8%"
+        },
+        {
+          "id": "C",
+          "text": "12,5%"
+        },
+        {
+          "id": "D",
+          "text": "87,5%"
+        }
+      ],
+      "explanation": "Dasar 640 liter. Sebesar 80 ÷ 640 = 0,125, jadi turun 12,5%.",
+      "solutionSteps": [
+        "Pengurangan 640 − 560 = 80 liter.",
+        "Dasar 640 liter. Sebesar 80 ÷ 640 = 0,125, jadi turun 12,5%."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Poin persentase",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Persentase kelas yang memenuhi target berubah dari 62% menjadi 71%. Berapa kenaikan dalam poin persentase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12,68 poin persentase"
+        },
+        {
+          "id": "B",
+          "text": "9 poin persentase"
+        },
+        {
+          "id": "C",
+          "text": "14,52 poin persentase"
+        },
+        {
+          "id": "D",
+          "text": "133 poin persentase"
+        }
+      ],
+      "explanation": "71% − 62% = 9 poin persentase.",
+      "solutionSteps": [
+        "Untuk poin persentase, kurangi dua persentase secara langsung.",
+        "71% − 62% = 9 poin persentase."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pembalikan penurunan",
+      "competencyId": "tiu-persen",
+      "difficulty": 2,
+      "question": "Volume air tersisa 204 liter setelah berkurang 15% dari volume awal. Berapa volume awalnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "234,6 liter"
+        },
+        {
+          "id": "B",
+          "text": "219 liter"
+        },
+        {
+          "id": "C",
+          "text": "173,4 liter"
+        },
+        {
+          "id": "D",
+          "text": "240 liter"
+        }
+      ],
+      "explanation": "204 ÷ 0,85 = 240 liter.",
+      "solutionSteps": [
+        "Volume akhir mewakili 85% dari awal.",
+        "204 ÷ 0,85 = 240 liter."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Pemulihan ke nilai awal",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Nilai koleksi turun dari Rp800.000 ke Rp600.000. Berapa persen kenaikan dari nilai sekarang agar kembali ke Rp800.000?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "30%"
+        },
+        {
+          "id": "C",
+          "text": "33⅓%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "explanation": "Rp200.000 ÷ Rp600.000 = 1/3, yaitu 33⅓%.",
+      "solutionSteps": [
+        "Kenaikan yang dibutuhkan Rp200.000 dengan dasar sekarang Rp600.000.",
+        "Rp200.000 ÷ Rp600.000 = 1/3, yaitu 33⅓%."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Acuan populasi bertingkat",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Dalam kelompok 400 peserta, 30% mengikuti sesi pagi. Sebanyak 25% dari peserta sesi pagi memilih kelas menulis. Berapa persen dari semua peserta mengikuti kelas menulis pada sesi pagi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7,5%"
+        },
+        {
+          "id": "B",
+          "text": "12%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "55%"
+        }
+      ],
+      "explanation": "Terhadap semua peserta, 30 ÷ 400 = 7,5%.",
+      "solutionSteps": [
+        "Sesi pagi berisi 0,30 × 400 = 120 peserta. Dari jumlah itu, 0,25 × 120 = 30 memilih menulis.",
+        "Terhadap semua peserta, 30 ÷ 400 = 7,5%."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Menggabungkan dua kelompok",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Pada pagi hari, 60% dari 50 pemohon selesai dilayani. Pada siang hari, 80% dari 150 pemohon lain selesai dilayani. Berapa persen dari gabungan pemohon yang selesai dilayani?",
+      "options": [
+        {
+          "id": "A",
+          "text": "70%"
+        },
+        {
+          "id": "B",
+          "text": "72%"
+        },
+        {
+          "id": "C",
+          "text": "80%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "explanation": "Gabungkan jumlah selesai dan total: (30 + 120) ÷ (50 + 150) = 75%.",
+      "solutionSteps": [
+        "Pagi selesai 0,60 × 50 = 30. Siang selesai 0,80 × 150 = 120.",
+        "Gabungkan jumlah selesai dan total: (30 + 120) ÷ (50 + 150) = 75%."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Membandingkan dua acuan",
+      "competencyId": "tiu-persen",
+      "difficulty": 3,
+      "question": "Unit Utara menaikkan produksi dari 120 ke 150 kotak. Unit Selatan menaikkan produksi dari 160 ke 192 kotak. Unit mana yang naik lebih besar secara relatif, dan berapa selisih laju kenaikannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selatan, 2 poin persentase"
+        },
+        {
+          "id": "B",
+          "text": "Utara, 5 poin persentase"
+        },
+        {
+          "id": "C",
+          "text": "Selatan, 5 poin persentase"
+        },
+        {
+          "id": "D",
+          "text": "Utara, 10 poin persentase"
+        }
+      ],
+      "explanation": "Utara memiliki laju lebih tinggi, dengan selisih 25% − 20% = 5 poin persentase.",
+      "solutionSteps": [
+        "Utara naik 30 ÷ 120 = 25%. Selatan naik 32 ÷ 160 = 20%.",
+        "Utara memiliki laju lebih tinggi, dengan selisih 25% − 20% = 5 poin persentase."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akurasi informasi",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Dua pengumuman internal memberi tanggal layanan berbeda. Warga sedang menunggu informasi. Kamu dapat menghubungi penanggung jawab jadwal yang siap menjawab dan boleh memberi kabar melalui kanal resmi. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sampaikan bahwa jadwal belum dapat dipastikan dan minta warga mengecek lagi nanti."
+        },
+        {
+          "id": "B",
+          "text": "Beri tahu warga bahwa jadwal sedang dicek, konfirmasi ke penanggung jawab, lalu sampaikan hasil melalui kanal resmi."
+        },
+        {
+          "id": "C",
+          "text": "Konfirmasi tanggal ke penanggung jawab lalu pasang pembaruan di kanal resmi."
+        },
+        {
+          "id": "D",
+          "text": "Teruskan kedua tanggal dan biarkan warga memilih."
+        },
+        {
+          "id": "E",
+          "text": "Tebak tanggal yang lebih awal dan nyatakan sudah pasti."
+        }
+      ],
+      "explanation": "Sampaikan bahwa ada pengecekan, konfirmasi penanggung jawab, lalu beri kabar resmi kepada warga.",
+      "solutionSteps": [
+        "Identifikasi jadwal sebagai fakta yang perlu dikonfirmasi sebelum diumumkan.",
+        "Sampaikan bahwa ada pengecekan, konfirmasi penanggung jawab, lalu beri kabar resmi kepada warga."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "optionScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "optionExplanations": {
+        "A": "Menghindari informasi keliru, tetapi tidak memakai akses konfirmasi yang tersedia.",
+        "B": "Menjaga akurasi dan memberi kejelasan selama proses konfirmasi.",
+        "C": "Memberikan tanggal yang akurat setelah verifikasi, tetapi belum memberi kabar sementara kepada warga yang sedang menunggu.",
+        "D": "Memindahkan ketidakpastian kepada warga tanpa bantuan.",
+        "E": "Warga mungkin menyusun rencana berdasarkan informasi yang keliru."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Perbaikan layanan saat ramai",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Antrean menumpuk karena pemohon sering tiba tanpa formulir yang benar. Sebagai koordinator giliran, kamu boleh menugaskan petugas informasi di pintu tanpa menutup loket. Apa langkahmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tugaskan petugas informasi di pintu untuk memeriksa jenis formulir."
+        },
+        {
+          "id": "B",
+          "text": "Biarkan antrean berjalan seperti biasa dan berharap mereda."
+        },
+        {
+          "id": "C",
+          "text": "Tutup loket sampai seluruh pemohon mendapat formulir."
+        },
+        {
+          "id": "D",
+          "text": "Tugaskan petugas informasi di pintu dan pantau apakah pemohon masih perlu kembali dari loket."
+        },
+        {
+          "id": "E",
+          "text": "Tempel contoh formulir di pintu."
+        }
+      ],
+      "explanation": "Tempatkan bantuan di awal alur dan cek apakah hambatan benar-benar berkurang.",
+      "solutionSteps": [
+        "Cari penyebab yang diketahui dan pertahankan akses layanan utama.",
+        "Tempatkan bantuan di awal alur dan cek apakah hambatan benar-benar berkurang."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "D",
+      "optionScores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "optionExplanations": {
+        "A": "Mengatasi kendala sebelum pemohon masuk antrean.",
+        "B": "Penyebab penumpukan tetap ada.",
+        "C": "Menghentikan pelayanan bagi pemohon yang sudah siap.",
+        "D": "Menangani penyebab sambil mengecek efektivitas langkah dengan indikator yang relevan.",
+        "E": "Membantu yang melihat, tetapi pemohon yang bingung belum mendapat bantuan langsung."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Koreksi kesalahan petugas",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Kamu salah mencatat waktu janji temu. Pemohon memperlihatkan konfirmasi yang benar. Kamu boleh membetulkan catatan dan melihat slot pengganti yang tersedia, tetapi slot asli sudah terlewat. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akui kesalahan, minta maaf, koreksi catatan, lalu bantu pemohon memilih slot yang tersedia."
+        },
+        {
+          "id": "B",
+          "text": "Minta maaf dan koreksi catatan waktu."
+        },
+        {
+          "id": "C",
+          "text": "Koreksi catatan dan berikan daftar slot yang tersedia."
+        },
+        {
+          "id": "D",
+          "text": "Ubah arsip agar tampak pemohon yang keliru membaca jadwal."
+        },
+        {
+          "id": "E",
+          "text": "Bilang jadwal tidak bisa diurus karena slot telah lewat."
+        }
+      ],
+      "explanation": "Koreksi catatan, minta maaf, dan sepakati pilihan waktu yang dapat dipenuhi.",
+      "solutionSteps": [
+        "Akui fakta kesalahan dan pulihkan layanan sesuai slot yang benar-benar tersedia.",
+        "Koreksi catatan, minta maaf, dan sepakati pilihan waktu yang dapat dipenuhi."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "optionExplanations": {
+        "A": "Memulihkan layanan dengan data yang benar dan pilihan yang dapat dipenuhi.",
+        "B": "Memperbaiki data tetapi pemohon belum memperoleh jadwal pengganti.",
+        "C": "Memberi solusi praktis, tetapi belum mengakui dampak kesalahan kepada pemohon.",
+        "D": "Menutupi kesalahan dan merusak keandalan catatan.",
+        "E": "Pemohon menanggung dampak kesalahan tanpa bantuan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Kerahasiaan saat meminta bantuan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Kamu perlu bantuan rekan untuk memeriksa kode kesalahan di sistem. Contoh layar menampilkan alamat rumah pemohon. Kanal tim resmi tersedia dan kode kesalahan dapat dibagikan tanpa alamat. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kirim tangkapan layar utuh ke kanal resmi tim."
+        },
+        {
+          "id": "B",
+          "text": "Unggah tangkapan layar utuh ke forum publik agar cepat dijawab."
+        },
+        {
+          "id": "C",
+          "text": "Kirim kode dan uraian singkat langkah yang memicu kesalahan melalui kanal resmi tanpa menyertakan alamat."
+        },
+        {
+          "id": "D",
+          "text": "Tanya apakah rekan pernah melihat kesalahan serupa tanpa menyebut kode atau alamat."
+        },
+        {
+          "id": "E",
+          "text": "Kirim kode kesalahan saja melalui kanal resmi."
+        }
+      ],
+      "explanation": "Gunakan kanal resmi dan bagikan kode serta konteks teknis yang relevan tanpa mengekspos alamat.",
+      "solutionSteps": [
+        "Tanyakan informasi minimum yang dibutuhkan rekan untuk mulai memeriksa.",
+        "Gunakan kanal resmi dan bagikan kode serta konteks teknis yang relevan tanpa mengekspos alamat."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "C",
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "optionExplanations": {
+        "A": "Tujuan resmi, tetapi informasi yang tidak diperlukan ikut tersebar.",
+        "B": "Memaparkan alamat pemohon kepada pihak yang tidak berwenang.",
+        "C": "Memberi konteks cukup untuk pemeriksaan awal dan menghindari paparan alamat.",
+        "D": "Melindungi informasi pemohon, tetapi konteksnya terlalu sedikit untuk diagnosis awal.",
+        "E": "Memberi petunjuk awal dengan paparan minimum, tetapi rekan masih perlu menanyakan langkah pemicu."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Serah terima layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Giliran kerjamu akan berakhir. Tiga permintaan sudah tercatat dan satu perlu ditindaklanjuti pada jam pertama giliran berikutnya. Petugas pengganti sudah hadir dan sistem resmi mencatat penanggung jawab. Apa yang kamu lakukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tandai semua sudah selesai agar daftar giliran bersih."
+        },
+        {
+          "id": "B",
+          "text": "Pindahkan tanggung jawab di sistem dan catat tenggatnya."
+        },
+        {
+          "id": "C",
+          "text": "Tinggalkan tiga permintaan tercatat tanpa memberi penanda prioritas."
+        },
+        {
+          "id": "D",
+          "text": "Beri tahu secara lisan bahwa ada satu permintaan mendesak."
+        },
+        {
+          "id": "E",
+          "text": "Pindahkan tanggung jawab, tandai tenggat, lalu konfirmasi langsung bahwa pengganti mengetahui permintaan prioritas."
+        }
+      ],
+      "explanation": "Gunakan catatan resmi dan konfirmasi pemahaman petugas pengganti sebelum pergi.",
+      "solutionSteps": [
+        "Buat prioritas segera terlihat dan pastikan permintaan berpindah ke penanggung jawab berikutnya.",
+        "Gunakan catatan resmi dan konfirmasi pemahaman petugas pengganti sebelum pergi."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "E",
+      "optionScores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "optionExplanations": {
+        "A": "Menghilangkan jejak pekerjaan yang belum selesai.",
+        "B": "Memberi jejak jelas, tetapi belum memastikan pengganti melihatnya tepat waktu.",
+        "C": "Ada jejak, tetapi permintaan mendesak bisa terlambat.",
+        "D": "Membangun kesadaran, tetapi tidak mencatat kepemilikan dan tenggat dalam sistem.",
+        "E": "Membuat status dapat ditelusuri dan mengurangi risiko permintaan terlewat."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pertanyaan di luar kewenangan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Seorang warga meminta kepastian tentang penerimaan bantuan. Kamu bertugas memberi informasi. Berkasnya sudah diterima, tetapi unit verifikasi belum memutuskan. Jadwal pembaruan status dan kontak resmi tersedia. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sampaikan bahwa berkas sudah diterima dan keputusan belum ada."
+        },
+        {
+          "id": "B",
+          "text": "Sebutkan status berkas dan jadwal pembaruan status."
+        },
+        {
+          "id": "C",
+          "text": "Bilang kamu tidak berwenang lalu akhiri percakapan."
+        },
+        {
+          "id": "D",
+          "text": "Jelaskan status dan batas keputusanmu, sampaikan jadwal pembaruan, serta beri kontak resmi untuk cek status."
+        },
+        {
+          "id": "E",
+          "text": "Nyatakan warga pasti diterima karena berkas sudah masuk."
+        }
+      ],
+      "explanation": "Beri status faktual dan cara mengecek perkembangan tanpa membuat janji kelulusan.",
+      "solutionSteps": [
+        "Bedakan penerimaan berkas dengan keputusan akhir.",
+        "Beri status faktual dan cara mengecek perkembangan tanpa membuat janji kelulusan."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "D",
+      "optionScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "optionExplanations": {
+        "A": "Faktual, tetapi warga masih belum tahu kapan harus mengecek status.",
+        "B": "Memberi kepastian proses, tetapi belum memberi jalur jika warga perlu mengecek.",
+        "C": "Menghindari janji, tetapi informasi yang tersedia tidak diberikan.",
+        "D": "Menjelaskan keadaan dan tindak lanjut yang bisa dilakukan warga.",
+        "E": "Menyamakan penerimaan berkas dengan hasil verifikasi dan memberi kepastian palsu."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-17",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akses bahasa",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Pemohon memahami sedikit bahasa Indonesia dan kebingungan membaca petunjuk. Ringkasan bergambar sudah tersedia dan penerjemah resmi bisa dipanggil saat ini dengan persetujuan pemohon. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gunakan ringkasan bergambar, tawarkan penerjemah dengan persetujuan, dan pastikan pemohon memahami langkah selanjutnya."
+        },
+        {
+          "id": "B",
+          "text": "Serahkan ringkasan bergambar agar dibaca sendiri."
+        },
+        {
+          "id": "C",
+          "text": "Anggap pemohon setuju lalu pilihkan layanan atas namanya."
+        },
+        {
+          "id": "D",
+          "text": "Gunakan ringkasan bergambar dan periksa apakah pemohon memahami langkah berikutnya."
+        },
+        {
+          "id": "E",
+          "text": "Ulangi petunjuk dengan nada lebih keras."
+        }
+      ],
+      "explanation": "Beri pilihan bantuan, minta persetujuan sebelum memanggil penerjemah, dan pastikan langkah berikut dipahami.",
+      "solutionSteps": [
+        "Gunakan alat bantu yang tersedia dan cek pemahaman dengan cara yang menghormati pemohon.",
+        "Beri pilihan bantuan, minta persetujuan sebelum memanggil penerjemah, dan pastikan langkah berikut dipahami."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "optionExplanations": {
+        "A": "Menyesuaikan bantuan dengan kebutuhan tanpa mengambil alih keputusan.",
+        "B": "Ada bantuan visual, tetapi pemahaman pemohon belum diketahui.",
+        "C": "Pemohon kehilangan kesempatan menyatakan kebutuhan atau persetujuan.",
+        "D": "Bantuan langsung tersedia, tetapi opsi penerjemah belum ditawarkan jika kesulitan berlanjut.",
+        "E": "Tidak mengatasi kendala bahasa dan bisa membuat pemohon tidak nyaman."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D005-DIAGNOSTIC-18",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Layanan untuk pemohon yang terdampak",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Unitmu salah mengirim pemberitahuan perubahan jam kepada sebagian pemohon. Daftar pemohon terdampak tersedia dalam sistem resmi dan kamu boleh memakai kanal resmi untuk mengirim koreksi. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunggu sampai pemohon mengeluh di loket."
+        },
+        {
+          "id": "B",
+          "text": "Perbaiki pengumuman dan kirim koreksi melalui kanal resmi kepada pemohon yang terdampak."
+        },
+        {
+          "id": "C",
+          "text": "Perbaiki pengumuman pada kanal resmi."
+        },
+        {
+          "id": "D",
+          "text": "Hapus pemberitahuan lama lalu nyatakan tidak pernah terjadi kesalahan."
+        },
+        {
+          "id": "E",
+          "text": "Perbarui jadwal di papan loket."
+        }
+      ],
+      "explanation": "Perbaiki pengumuman sekaligus kirim koreksi langsung kepada pemohon terdampak melalui sistem resmi.",
+      "solutionSteps": [
+        "Kenali kelompok yang sudah mendapat informasi salah dan koreksi ke saluran yang dapat menjangkau mereka.",
+        "Perbaiki pengumuman sekaligus kirim koreksi langsung kepada pemohon terdampak melalui sistem resmi."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-005/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "optionExplanations": {
+        "A": "Pemohon berisiko datang pada jam yang keliru.",
+        "B": "Memperbarui informasi umum sekaligus menjangkau orang yang berisiko mengikuti jadwal keliru.",
+        "C": "Menyediakan informasi benar, tetapi pemohon yang menerima pesan keliru belum tentu melihat pembaruan.",
+        "D": "Pemohon tetap memakai informasi lama dan unit kehilangan jejak kejadian.",
+        "E": "Membantu orang yang sudah tiba, tetapi terlambat untuk mencegah salah waktu kedatangan."
+      }
+    }
+  ]
+}

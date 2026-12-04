@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-003",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D003-EXAMPLES-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 1,
+      "question": "Dalam kemah siswa, panitia menyediakan waktu bagi peserta yang hendak beribadah sesuai agamanya. Sila mana yang paling langsung tercermin dari penyediaan waktu tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sila II"
+        },
+        {
+          "id": "B",
+          "text": "Sila I"
+        },
+        {
+          "id": "C",
+          "text": "Sila III"
+        },
+        {
+          "id": "D",
+          "text": "Sila IV"
+        },
+        {
+          "id": "E",
+          "text": "Sila V"
+        }
+      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "explanation": "Sila I paling langsung karena penyesuaian waktu memungkinkan peserta menjalankan ibadah. Sila II dapat terkait dengan sikap hormat secara umum.",
+      "solutionSteps": [
+        "Tandai apa yang dimungkinkan oleh waktu tambahan itu.",
+        "Hubungkan kesempatan menjalankan ibadah dengan penghormatan beragama.",
+        "Sila I paling langsung karena penyesuaian waktu memungkinkan peserta menjalankan ibadah. Sila II dapat terkait dengan sikap hormat secara umum."
+      ],
+      "estimatedTimeSeconds": 40,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-pembukaan-alinea-iv",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tandai apa yang dimungkinkan oleh waktu tambahan itu.",
+        "Hubungkan kesempatan menjalankan ibadah dengan penghormatan beragama."
+      ],
+      "quickMethod": "Hubungkan kesempatan menjalankan ibadah dengan penghormatan beragama.",
+      "commonTrap": "Mengaitkan jadwal dengan sila IV padahal petunjuk utama adalah kesempatan beribadah.",
+      "similarQuestionId": "D003-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D003-EXAMPLES-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Seorang pasien salah menyebut namanya saat gugup. Petugas menghentikan candaan tentang pasien itu dan menanyakan ulang namanya dengan sopan. Sila mana yang paling langsung tercermin dari cara petugas memperlakukan pasien?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sila I"
+        },
+        {
+          "id": "B",
+          "text": "Sila IV"
+        },
+        {
+          "id": "C",
+          "text": "Sila V"
+        },
+        {
+          "id": "D",
+          "text": "Sila II"
+        },
+        {
+          "id": "E",
+          "text": "Sila III"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5,
+        "E": 0
+      },
+      "explanation": "Sila II paling langsung karena petugas mencegah pasien dipermalukan dan memperlakukannya secara beradab. Kasus ini tidak membahas jatah layanan.",
+      "solutionSteps": [
+        "Perhatikan tindakan petugas terhadap orang yang sedang gugup.",
+        "Bedakan cara memperlakukan pasien dari pembagian sumber daya layanan.",
+        "Sila II paling langsung karena petugas mencegah pasien dipermalukan dan memperlakukannya secara beradab. Kasus ini tidak membahas jatah layanan."
+      ],
+      "estimatedTimeSeconds": 55,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-pembukaan-alinea-iv",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Perhatikan tindakan petugas terhadap orang yang sedang gugup.",
+        "Bedakan cara memperlakukan pasien dari pembagian sumber daya layanan."
+      ],
+      "quickMethod": "Bedakan cara memperlakukan pasien dari pembagian sumber daya layanan.",
+      "commonTrap": "Terpaku pada lokasi layanan lalu mengira soal membahas pembagian fasilitas.",
+      "similarQuestionId": "D003-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D003-EXAMPLES-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Siswa peserta pertukaran antarpulau membuat pameran bersama tentang sumbangan berbagai daerah bagi Indonesia. Mereka tetap memakai nama dan ciri khas daerah masing-masing. Sila mana yang paling langsung tercermin dari tujuan pameran itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sila I"
+        },
+        {
+          "id": "B",
+          "text": "Sila IV"
+        },
+        {
+          "id": "C",
+          "text": "Sila III"
+        },
+        {
+          "id": "D",
+          "text": "Sila V"
+        },
+        {
+          "id": "E",
+          "text": "Sila II"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0,
+        "E": 0
+      },
+      "explanation": "Sila III paling langsung karena pameran menunjukkan peran berbagai daerah sebagai bagian dari satu bangsa. Cara peserta mengambil keputusan tidak diuraikan.",
+      "solutionSteps": [
+        "Perhatikan hubungan identitas daerah dengan tujuan bersama.",
+        "Cocokkan kerja lintas daerah dan penghargaan identitas dengan persatuan.",
+        "Sila III paling langsung karena pameran menunjukkan peran berbagai daerah sebagai bagian dari satu bangsa. Cara peserta mengambil keputusan tidak diuraikan."
+      ],
+      "estimatedTimeSeconds": 55,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-pembukaan-alinea-iv",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Perhatikan hubungan identitas daerah dengan tujuan bersama.",
+        "Cocokkan kerja lintas daerah dan penghargaan identitas dengan persatuan."
+      ],
+      "quickMethod": "Cocokkan kerja lintas daerah dan penghargaan identitas dengan persatuan.",
+      "commonTrap": "Mengira ragam budaya harus dilebur agar peserta bisa bersatu.",
+      "similarQuestionId": "D003-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D003-EXAMPLES-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Untuk memilih lokasi halte, wakil warga membahas jarak dan keselamatan di setiap usulan. Setelah mendengar keberatan, mereka menyepakati lokasi. Sila mana yang paling langsung tercermin dari cara memilih lokasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sila III"
+        },
+        {
+          "id": "B",
+          "text": "Sila II"
+        },
+        {
+          "id": "C",
+          "text": "Sila IV"
+        },
+        {
+          "id": "D",
+          "text": "Sila V"
+        },
+        {
+          "id": "E",
+          "text": "Sila I"
+        }
+      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0,
+        "E": 0
+      },
+      "explanation": "Sila IV paling langsung karena wakil warga membandingkan alasan, mendengar keberatan, dan mencari kesepakatan. Sila V lebih relevan bila pertanyaan menyoroti pemerataan akses halte.",
+      "solutionSteps": [
+        "Pisahkan lokasi yang dipilih dari langkah yang ditempuh untuk memilihnya.",
+        "Cari tindakan menimbang alasan dan peran wakil sebelum keputusan.",
+        "Sila IV paling langsung karena wakil warga membandingkan alasan, mendengar keberatan, dan mencari kesepakatan. Sila V lebih relevan bila pertanyaan menyoroti pemerataan akses halte."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-pembukaan-alinea-iv",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Pisahkan lokasi yang dipilih dari langkah yang ditempuh untuk memilihnya.",
+        "Cari tindakan menimbang alasan dan peran wakil sebelum keputusan."
+      ],
+      "quickMethod": "Cari tindakan menimbang alasan dan peran wakil sebelum keputusan.",
+      "commonTrap": "Menilai siapa yang diuntungkan oleh lokasi halte ketika pertanyaan menyoroti proses memilih.",
+      "similarQuestionId": "D003-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D003-EXAMPLES-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Semua dusun dapat memakai layanan internet desa. Pengelola menambah jam layanan di dua dusun yang belum punya akses lain. Sila mana yang paling langsung tercermin dari dasar alokasi jam tambahan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sila IV"
+        },
+        {
+          "id": "B",
+          "text": "Sila II"
+        },
+        {
+          "id": "C",
+          "text": "Sila III"
+        },
+        {
+          "id": "D",
+          "text": "Sila V"
+        },
+        {
+          "id": "E",
+          "text": "Sila I"
+        }
+      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5,
+        "E": 0
+      },
+      "explanation": "Sila V paling langsung karena jam tambahan dibagikan berdasarkan hambatan akses. Perlakuan sopan terhadap pengguna, yang dekat dengan sila II, merupakan aspek berbeda.",
+      "solutionSteps": [
+        "Tentukan apa yang dialokasikan dan alasan dua dusun menerima tambahan.",
+        "Bandingkan akses awal kedua dusun dengan dusun lain dan lihat fungsi jam tambahan.",
+        "Sila V paling langsung karena jam tambahan dibagikan berdasarkan hambatan akses. Perlakuan sopan terhadap pengguna, yang dekat dengan sila II, merupakan aspek berbeda."
+      ],
+      "estimatedTimeSeconds": 70,
+      "sourceType": "original-practice",
+      "sourceReference": "uud-pembukaan-alinea-iv",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan apa yang dialokasikan dan alasan dua dusun menerima tambahan.",
+        "Bandingkan akses awal kedua dusun dengan dusun lain dan lihat fungsi jam tambahan."
+      ],
+      "quickMethod": "Bandingkan akses awal kedua dusun dengan dusun lain dan lihat fungsi jam tambahan.",
+      "commonTrap": "Mengira semua dusun harus mendapat jam tambahan yang sama meski akses awalnya berbeda.",
+      "similarQuestionId": "D003-GUIDED-05"
+    }
+  ]
+}

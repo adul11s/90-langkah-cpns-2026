@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-089",
+  "day": 89,
+  "version": 1,
+  "title": "Tryout SKB akhir roadmap",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-086",
+    "day-087",
+    "day-088"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-tryout",
+    "skb-review"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Uji kembali performa pada kasus baru dan interval waktu yang konsisten"
+  ],
+  "sources": [
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026",
+      "locator": "Lampiran I huruf G (SKB CAT BKN: 90 menit, 80/100 soal, benar=5/salah=0)",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "local-day-089",
+      "title": "Materi latihan asli Hari 89 — Tryout SKB akhir roadmap",
+      "locator": "curriculum/day-089/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa tujuan utama Hari 89: Tryout SKB akhir roadmap?",
+      "answer": "Simulasi akhir fase SKB mengacu ketentuan KepmenpanRB No. 674/2026 (90 menit, benar=5, salah/kosong=0)."
+    },
+    {
+      "prompt": "Apa langkah pertama dalam menelaah kasus kebijakan?",
+      "answer": "Memisahkan fakta terverifikasi dari dugaan/asumsi."
+    },
+    {
+      "prompt": "Apa kriteria utama membandingkan opsi kebijakan?",
+      "answer": "Efektivitas, efisiensi anggaran, risiko, dan kepatuhan regulasi."
+    },
+    {
+      "prompt": "Apa tiga unsur wajib dalam rekomendasi kebijakan?",
+      "answer": "Langkah tindak lanjut, penanggung jawab (PIC), dan indikator ukur."
+    },
+    {
+      "prompt": "Berapa durasi SKB CAT BKN menurut KepmenpanRB No. 674/2026?",
+      "answer": "90 menit (120 menit untuk disabilitas sensorik netra)."
+    },
+    {
+      "prompt": "Berapa bobot nilai soal SKB menurut KepmenpanRB No. 674/2026?",
+      "answer": "Benar = 5, salah atau tidak menjawab = 0."
+    },
+    {
+      "prompt": "Mengapa data kosong (missing data) harus dicatat?",
+      "answer": "Untuk menjaga transparansi dan objektivitas analisis."
+    },
+    {
+      "prompt": "Apa target akurasi latihan SKB pada fase akhir?",
+      "answer": "90% pada soal baru yang relevan."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

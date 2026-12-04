@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-048",
+  "day": 48,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 1: Antonim kata 'STABIL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap"
+        },
+        {
+          "id": "B",
+          "text": "Labil"
+        },
+        {
+          "id": "C",
+          "text": "Kuat"
+        },
+        {
+          "id": "D",
+          "text": "Rapi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Labil adalah lawan kata stabil. Kunci B pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Labil adalah lawan kata stabil. Kunci B pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Labil adalah lawan kata stabil.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 2: AIR : HAUS = MAKANAN : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenyang"
+        },
+        {
+          "id": "B",
+          "text": "Piring"
+        },
+        {
+          "id": "C",
+          "text": "Lapar"
+        },
+        {
+          "id": "D",
+          "text": "Masak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Kunci C pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Air menghilangkan haus; makanan menghilangkan lapar. Kunci C pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Air menghilangkan haus; makanan menghilangkan lapar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 3: Semua burung bertelur. Elang adalah burung. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak diketahui"
+        },
+        {
+          "id": "B",
+          "text": "Elang tidak bertelur"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian elang bertelur"
+        },
+        {
+          "id": "D",
+          "text": "Elang bertelur"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci D pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci D pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Silogisme langsung: Elang adalah burung → Elang bertelur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 4: Jika rajin, maka lulus. Budi tidak lulus. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budi tidak rajin"
+        },
+        {
+          "id": "B",
+          "text": "Budi rajin"
+        },
+        {
+          "id": "C",
+          "text": "Budi pintar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat disimpulkan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Modus tollens: ~q → ~p. Kunci A pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Modus tollens: ~q → ~p. Kunci A pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Modus tollens: ~q → ~p.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 5: Sinonim 'VALID' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Palsu"
+        },
+        {
+          "id": "B",
+          "text": "Sahih"
+        },
+        {
+          "id": "C",
+          "text": "Ragu"
+        },
+        {
+          "id": "D",
+          "text": "Salah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Valid berarti sahih/benar. Kunci B pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Valid berarti sahih/benar. Kunci B pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Valid berarti sahih/benar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 6: Antonim kata 'STABIL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap"
+        },
+        {
+          "id": "B",
+          "text": "Kuat"
+        },
+        {
+          "id": "C",
+          "text": "Labil"
+        },
+        {
+          "id": "D",
+          "text": "Rapi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Labil adalah lawan kata stabil. Kunci C pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Labil adalah lawan kata stabil. Kunci C pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Labil adalah lawan kata stabil.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 7: AIR : HAUS = MAKANAN : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenyang"
+        },
+        {
+          "id": "B",
+          "text": "Masak"
+        },
+        {
+          "id": "C",
+          "text": "Piring"
+        },
+        {
+          "id": "D",
+          "text": "Lapar"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Kunci D pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Air menghilangkan haus; makanan menghilangkan lapar. Kunci D pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Air menghilangkan haus; makanan menghilangkan lapar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 8: Semua burung bertelur. Elang adalah burung. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elang bertelur"
+        },
+        {
+          "id": "B",
+          "text": "Elang tidak bertelur"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian elang bertelur"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci A pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci A pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Silogisme langsung: Elang adalah burung → Elang bertelur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 9: Jika rajin, maka lulus. Budi tidak lulus. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budi rajin"
+        },
+        {
+          "id": "B",
+          "text": "Budi tidak rajin"
+        },
+        {
+          "id": "C",
+          "text": "Budi pintar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat disimpulkan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Modus tollens: ~q → ~p. Kunci B pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Modus tollens: ~q → ~p. Kunci B pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Modus tollens: ~q → ~p.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan terbimbing 10: Sinonim 'VALID' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ragu"
+        },
+        {
+          "id": "B",
+          "text": "Palsu"
+        },
+        {
+          "id": "C",
+          "text": "Sahih"
+        },
+        {
+          "id": "D",
+          "text": "Salah"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Valid berarti sahih/benar. Kunci C pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Valid berarti sahih/benar. Kunci C pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Valid berarti sahih/benar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 1: Antonim kata 'STABIL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap"
+        },
+        {
+          "id": "B",
+          "text": "Rapi"
+        },
+        {
+          "id": "C",
+          "text": "Kuat"
+        },
+        {
+          "id": "D",
+          "text": "Labil"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Labil adalah lawan kata stabil. Kunci D pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Labil adalah lawan kata stabil. Kunci D pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Labil adalah lawan kata stabil.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 2: AIR : HAUS = MAKANAN : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lapar"
+        },
+        {
+          "id": "B",
+          "text": "Kenyang"
+        },
+        {
+          "id": "C",
+          "text": "Piring"
+        },
+        {
+          "id": "D",
+          "text": "Masak"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Kunci A pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Air menghilangkan haus; makanan menghilangkan lapar. Kunci A pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Air menghilangkan haus; makanan menghilangkan lapar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 3: Semua burung bertelur. Elang adalah burung. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elang tidak bertelur"
+        },
+        {
+          "id": "B",
+          "text": "Elang bertelur"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian elang bertelur"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci B pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci B pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Silogisme langsung: Elang adalah burung → Elang bertelur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 4: Jika rajin, maka lulus. Budi tidak lulus. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budi rajin"
+        },
+        {
+          "id": "B",
+          "text": "Budi pintar"
+        },
+        {
+          "id": "C",
+          "text": "Budi tidak rajin"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat disimpulkan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Modus tollens: ~q → ~p. Kunci C pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Modus tollens: ~q → ~p. Kunci C pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Modus tollens: ~q → ~p.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 5: Sinonim 'VALID' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salah"
+        },
+        {
+          "id": "B",
+          "text": "Palsu"
+        },
+        {
+          "id": "C",
+          "text": "Ragu"
+        },
+        {
+          "id": "D",
+          "text": "Sahih"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Valid berarti sahih/benar. Kunci D pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Valid berarti sahih/benar. Kunci D pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Valid berarti sahih/benar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 6: Antonim kata 'STABIL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Labil"
+        },
+        {
+          "id": "B",
+          "text": "Tetap"
+        },
+        {
+          "id": "C",
+          "text": "Kuat"
+        },
+        {
+          "id": "D",
+          "text": "Rapi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Labil adalah lawan kata stabil. Kunci A pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Labil adalah lawan kata stabil. Kunci A pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-06."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Labil adalah lawan kata stabil.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 7: AIR : HAUS = MAKANAN : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenyang"
+        },
+        {
+          "id": "B",
+          "text": "Lapar"
+        },
+        {
+          "id": "C",
+          "text": "Piring"
+        },
+        {
+          "id": "D",
+          "text": "Masak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Kunci B pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Air menghilangkan haus; makanan menghilangkan lapar. Kunci B pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-07."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Air menghilangkan haus; makanan menghilangkan lapar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 8: Semua burung bertelur. Elang adalah burung. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebagian elang bertelur"
+        },
+        {
+          "id": "B",
+          "text": "Elang tidak bertelur"
+        },
+        {
+          "id": "C",
+          "text": "Elang bertelur"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci C pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci C pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-08."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Silogisme langsung: Elang adalah burung → Elang bertelur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 9: Jika rajin, maka lulus. Budi tidak lulus. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budi rajin"
+        },
+        {
+          "id": "B",
+          "text": "Tidak dapat disimpulkan"
+        },
+        {
+          "id": "C",
+          "text": "Budi pintar"
+        },
+        {
+          "id": "D",
+          "text": "Budi tidak rajin"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Modus tollens: ~q → ~p. Kunci D pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Modus tollens: ~q → ~p. Kunci D pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-09."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Modus tollens: ~q → ~p.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Latihan mandiri 10: Sinonim 'VALID' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sahih"
+        },
+        {
+          "id": "B",
+          "text": "Palsu"
+        },
+        {
+          "id": "C",
+          "text": "Ragu"
+        },
+        {
+          "id": "D",
+          "text": "Salah"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Valid berarti sahih/benar. Kunci A pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Valid berarti sahih/benar. Kunci A pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-IN-10."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Valid berarti sahih/benar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 1: Antonim kata 'STABIL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap"
+        },
+        {
+          "id": "B",
+          "text": "Labil"
+        },
+        {
+          "id": "C",
+          "text": "Kuat"
+        },
+        {
+          "id": "D",
+          "text": "Rapi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Labil adalah lawan kata stabil. Kunci B pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-01.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Labil adalah lawan kata stabil. Kunci B pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-01."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Labil adalah lawan kata stabil.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 2: AIR : HAUS = MAKANAN : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenyang"
+        },
+        {
+          "id": "B",
+          "text": "Piring"
+        },
+        {
+          "id": "C",
+          "text": "Lapar"
+        },
+        {
+          "id": "D",
+          "text": "Masak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Kunci C pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-02.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Air menghilangkan haus; makanan menghilangkan lapar. Kunci C pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-02."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Air menghilangkan haus; makanan menghilangkan lapar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 3: Semua burung bertelur. Elang adalah burung. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak diketahui"
+        },
+        {
+          "id": "B",
+          "text": "Elang tidak bertelur"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian elang bertelur"
+        },
+        {
+          "id": "D",
+          "text": "Elang bertelur"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci D pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-03.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci D pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-03."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Silogisme langsung: Elang adalah burung → Elang bertelur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 4: Jika rajin, maka lulus. Budi tidak lulus. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budi tidak rajin"
+        },
+        {
+          "id": "B",
+          "text": "Budi rajin"
+        },
+        {
+          "id": "C",
+          "text": "Budi pintar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat disimpulkan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Modus tollens: ~q → ~p. Kunci A pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-04.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Modus tollens: ~q → ~p. Kunci A pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-04."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Modus tollens: ~q → ~p.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 5: Sinonim 'VALID' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Palsu"
+        },
+        {
+          "id": "B",
+          "text": "Sahih"
+        },
+        {
+          "id": "C",
+          "text": "Ragu"
+        },
+        {
+          "id": "D",
+          "text": "Salah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Valid berarti sahih/benar. Kunci B pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-05.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Valid berarti sahih/benar. Kunci B pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-05."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Valid berarti sahih/benar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 6: Antonim kata 'STABIL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap"
+        },
+        {
+          "id": "B",
+          "text": "Kuat"
+        },
+        {
+          "id": "C",
+          "text": "Labil"
+        },
+        {
+          "id": "D",
+          "text": "Rapi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Labil adalah lawan kata stabil. Kunci C pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-06.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Labil adalah lawan kata stabil. Kunci C pada soal ini adalah Labil; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-06."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Labil adalah lawan kata stabil.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 7: AIR : HAUS = MAKANAN : ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenyang"
+        },
+        {
+          "id": "B",
+          "text": "Masak"
+        },
+        {
+          "id": "C",
+          "text": "Piring"
+        },
+        {
+          "id": "D",
+          "text": "Lapar"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Kunci D pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-07.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Air menghilangkan haus; makanan menghilangkan lapar. Kunci D pada soal ini adalah Lapar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-07."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Air menghilangkan haus; makanan menghilangkan lapar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 8: Semua burung bertelur. Elang adalah burung. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elang bertelur"
+        },
+        {
+          "id": "B",
+          "text": "Elang tidak bertelur"
+        },
+        {
+          "id": "C",
+          "text": "Sebagian elang bertelur"
+        },
+        {
+          "id": "D",
+          "text": "Tidak diketahui"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci A pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-08.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Silogisme langsung: Elang adalah burung → Elang bertelur. Kunci A pada soal ini adalah Elang bertelur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-08."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Silogisme langsung: Elang adalah burung → Elang bertelur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 9: Jika rajin, maka lulus. Budi tidak lulus. Kesimpulan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Budi rajin"
+        },
+        {
+          "id": "B",
+          "text": "Budi tidak rajin"
+        },
+        {
+          "id": "C",
+          "text": "Budi pintar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat disimpulkan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Modus tollens: ~q → ~p. Kunci B pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-09.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Modus tollens: ~q → ~p. Kunci B pada soal ini adalah Budi tidak rajin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-09."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Modus tollens: ~q → ~p.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D048-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Remedial verbal dan logika",
+      "competencyId": "tiu-verbal",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Diagnostik 10: Sinonim 'VALID' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ragu"
+        },
+        {
+          "id": "B",
+          "text": "Palsu"
+        },
+        {
+          "id": "C",
+          "text": "Sahih"
+        },
+        {
+          "id": "D",
+          "text": "Salah"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Valid berarti sahih/benar. Kunci C pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-10.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Valid berarti sahih/benar. Kunci C pada soal ini adalah Sahih; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D048-DG-10."
+      ],
+      "source": "curriculum/day-048/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-048/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Valid berarti sahih/benar.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D048-GD-01"
+    }
+  ]
+}

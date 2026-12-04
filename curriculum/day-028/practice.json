@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-028",
+  "day": 28,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jarak 150 km ditempuh dalam 3 jam. Kecepatannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "40 km/jam"
+        },
+        {
+          "id": "B",
+          "text": "50 km/jam"
+        },
+        {
+          "id": "C",
+          "text": "60 km/jam"
+        },
+        {
+          "id": "D",
+          "text": "153 km/jam"
+        }
+      ],
+      "explanation": "Kecepatan = jarak ÷ waktu = 150 ÷ 3 = 50 km/jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kecepatan = jarak ÷ waktu = 150 ÷ 3 = 50 km/jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jarak 240 km ditempuh dalam 4 jam. Kecepatannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/jam"
+        },
+        {
+          "id": "B",
+          "text": "70 km/jam"
+        },
+        {
+          "id": "C",
+          "text": "60 km/jam"
+        },
+        {
+          "id": "D",
+          "text": "244 km/jam"
+        }
+      ],
+      "explanation": "Kecepatan = jarak ÷ waktu = 240 ÷ 4 = 60 km/jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kecepatan = jarak ÷ waktu = 240 ÷ 4 = 60 km/jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jarak 90 km ditempuh dalam 2 jam. Kecepatannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 km/jam"
+        },
+        {
+          "id": "B",
+          "text": "55 km/jam"
+        },
+        {
+          "id": "C",
+          "text": "92 km/jam"
+        },
+        {
+          "id": "D",
+          "text": "45 km/jam"
+        }
+      ],
+      "explanation": "Kecepatan = jarak ÷ waktu = 90 ÷ 2 = 45 km/jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kecepatan = jarak ÷ waktu = 90 ÷ 2 = 45 km/jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jarak 360 km ditempuh dalam 6 jam. Kecepatannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 km/jam"
+        },
+        {
+          "id": "B",
+          "text": "50 km/jam"
+        },
+        {
+          "id": "C",
+          "text": "70 km/jam"
+        },
+        {
+          "id": "D",
+          "text": "366 km/jam"
+        }
+      ],
+      "explanation": "Kecepatan = jarak ÷ waktu = 360 ÷ 6 = 60 km/jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kecepatan = jarak ÷ waktu = 360 ÷ 6 = 60 km/jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jarak 420 km ditempuh dalam 7 jam. Kecepatannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/jam"
+        },
+        {
+          "id": "B",
+          "text": "60 km/jam"
+        },
+        {
+          "id": "C",
+          "text": "70 km/jam"
+        },
+        {
+          "id": "D",
+          "text": "427 km/jam"
+        }
+      ],
+      "explanation": "Kecepatan = jarak ÷ waktu = 420 ÷ 7 = 60 km/jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kecepatan = jarak ÷ waktu = 420 ÷ 7 = 60 km/jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan sejauh 180 km dengan kecepatan 60 km/jam memerlukan waktu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 jam"
+        },
+        {
+          "id": "B",
+          "text": "4 jam"
+        },
+        {
+          "id": "C",
+          "text": "3 jam"
+        },
+        {
+          "id": "D",
+          "text": "120 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 180 ÷ 60 = 3 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 180 ÷ 60 = 3 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan sejauh 210 km dengan kecepatan 70 km/jam memerlukan waktu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 jam"
+        },
+        {
+          "id": "B",
+          "text": "4 jam"
+        },
+        {
+          "id": "C",
+          "text": "140 jam"
+        },
+        {
+          "id": "D",
+          "text": "3 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 210 ÷ 70 = 3 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 210 ÷ 70 = 3 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan sejauh 320 km dengan kecepatan 80 km/jam memerlukan waktu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 jam"
+        },
+        {
+          "id": "B",
+          "text": "3 jam"
+        },
+        {
+          "id": "C",
+          "text": "5 jam"
+        },
+        {
+          "id": "D",
+          "text": "240 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 320 ÷ 80 = 4 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 320 ÷ 80 = 4 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan sejauh 225 km dengan kecepatan 75 km/jam memerlukan waktu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 jam"
+        },
+        {
+          "id": "B",
+          "text": "3 jam"
+        },
+        {
+          "id": "C",
+          "text": "4 jam"
+        },
+        {
+          "id": "D",
+          "text": "150 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 225 ÷ 75 = 3 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 225 ÷ 75 = 3 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan sejauh 500 km dengan kecepatan 100 km/jam memerlukan waktu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 jam"
+        },
+        {
+          "id": "B",
+          "text": "6 jam"
+        },
+        {
+          "id": "C",
+          "text": "5 jam"
+        },
+        {
+          "id": "D",
+          "text": "400 jam"
+        }
+      ],
+      "explanation": "Waktu = jarak ÷ kecepatan = 500 ÷ 100 = 5 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Waktu = jarak ÷ kecepatan = 500 ÷ 100 = 5 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "30 menit dinyatakan dalam jam adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1.5 jam"
+        },
+        {
+          "id": "B",
+          "text": "0.25 jam"
+        },
+        {
+          "id": "C",
+          "text": "30 jam"
+        },
+        {
+          "id": "D",
+          "text": "0.5 jam"
+        }
+      ],
+      "explanation": "Konversi menit ke jam dilakukan dengan membagi 60: 30 ÷ 60 = 0.5 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konversi menit ke jam dilakukan dengan membagi 60: 30 ÷ 60 = 0.5 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "45 menit dinyatakan dalam jam adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.75 jam"
+        },
+        {
+          "id": "B",
+          "text": "1.75 jam"
+        },
+        {
+          "id": "C",
+          "text": "0.5 jam"
+        },
+        {
+          "id": "D",
+          "text": "45 jam"
+        }
+      ],
+      "explanation": "Konversi menit ke jam dilakukan dengan membagi 60: 45 ÷ 60 = 0.75 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konversi menit ke jam dilakukan dengan membagi 60: 45 ÷ 60 = 0.75 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "90 menit dinyatakan dalam jam adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2.5 jam"
+        },
+        {
+          "id": "B",
+          "text": "1.5 jam"
+        },
+        {
+          "id": "C",
+          "text": "1.25 jam"
+        },
+        {
+          "id": "D",
+          "text": "90 jam"
+        }
+      ],
+      "explanation": "Konversi menit ke jam dilakukan dengan membagi 60: 90 ÷ 60 = 1.5 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konversi menit ke jam dilakukan dengan membagi 60: 90 ÷ 60 = 1.5 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "120 menit dinyatakan dalam jam adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3.0 jam"
+        },
+        {
+          "id": "B",
+          "text": "1.75 jam"
+        },
+        {
+          "id": "C",
+          "text": "2 jam"
+        },
+        {
+          "id": "D",
+          "text": "120 jam"
+        }
+      ],
+      "explanation": "Konversi menit ke jam dilakukan dengan membagi 60: 120 ÷ 60 = 2 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konversi menit ke jam dilakukan dengan membagi 60: 120 ÷ 60 = 2 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "150 menit dinyatakan dalam jam adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3.5 jam"
+        },
+        {
+          "id": "B",
+          "text": "2.25 jam"
+        },
+        {
+          "id": "C",
+          "text": "150 jam"
+        },
+        {
+          "id": "D",
+          "text": "2.5 jam"
+        }
+      ],
+      "explanation": "Konversi menit ke jam dilakukan dengan membagi 60: 150 ÷ 60 = 2.5 jam.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Konversi menit ke jam dilakukan dengan membagi 60: 150 ÷ 60 = 2.5 jam."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan terdiri dari dua tahap sejauh 60 km dan 40 km. Total jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "100 km"
+        },
+        {
+          "id": "B",
+          "text": "60 km"
+        },
+        {
+          "id": "C",
+          "text": "40 km"
+        },
+        {
+          "id": "D",
+          "text": "110 km"
+        }
+      ],
+      "explanation": "Jarak total adalah penjumlahan tahap: 60 + 40 = 100 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak total adalah penjumlahan tahap: 60 + 40 = 100 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan terdiri dari dua tahap sejauh 80 km dan 50 km. Total jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "80 km"
+        },
+        {
+          "id": "B",
+          "text": "130 km"
+        },
+        {
+          "id": "C",
+          "text": "50 km"
+        },
+        {
+          "id": "D",
+          "text": "140 km"
+        }
+      ],
+      "explanation": "Jarak total adalah penjumlahan tahap: 80 + 50 = 130 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak total adalah penjumlahan tahap: 80 + 50 = 130 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan terdiri dari dua tahap sejauh 45 km dan 55 km. Total jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 km"
+        },
+        {
+          "id": "B",
+          "text": "55 km"
+        },
+        {
+          "id": "C",
+          "text": "100 km"
+        },
+        {
+          "id": "D",
+          "text": "110 km"
+        }
+      ],
+      "explanation": "Jarak total adalah penjumlahan tahap: 45 + 55 = 100 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak total adalah penjumlahan tahap: 45 + 55 = 100 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan terdiri dari dua tahap sejauh 70 km dan 30 km. Total jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "70 km"
+        },
+        {
+          "id": "B",
+          "text": "30 km"
+        },
+        {
+          "id": "C",
+          "text": "110 km"
+        },
+        {
+          "id": "D",
+          "text": "100 km"
+        }
+      ],
+      "explanation": "Jarak total adalah penjumlahan tahap: 70 + 30 = 100 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak total adalah penjumlahan tahap: 70 + 30 = 100 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Perjalanan terdiri dari dua tahap sejauh 90 km dan 60 km. Total jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "150 km"
+        },
+        {
+          "id": "B",
+          "text": "90 km"
+        },
+        {
+          "id": "C",
+          "text": "60 km"
+        },
+        {
+          "id": "D",
+          "text": "160 km"
+        }
+      ],
+      "explanation": "Jarak total adalah penjumlahan tahap: 90 + 60 = 150 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Jarak total adalah penjumlahan tahap: 90 + 60 = 150 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 30 km/jam selama 30 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 km"
+        },
+        {
+          "id": "B",
+          "text": "900 km"
+        },
+        {
+          "id": "C",
+          "text": "20 km"
+        },
+        {
+          "id": "D",
+          "text": "10 km"
+        }
+      ],
+      "explanation": "Ubah 30 menit menjadi 0.5 jam; jarak = 30 × 0.5 = 15 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 30 menit menjadi 0.5 jam; jarak = 30 × 0.5 = 15 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 40 km/jam selama 45 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1800 km"
+        },
+        {
+          "id": "B",
+          "text": "30 km"
+        },
+        {
+          "id": "C",
+          "text": "35 km"
+        },
+        {
+          "id": "D",
+          "text": "25 km"
+        }
+      ],
+      "explanation": "Ubah 45 menit menjadi 0.75 jam; jarak = 40 × 0.75 = 30 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 45 menit menjadi 0.75 jam; jarak = 40 × 0.75 = 30 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 50 km/jam selama 60 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3000 km"
+        },
+        {
+          "id": "B",
+          "text": "55 km"
+        },
+        {
+          "id": "C",
+          "text": "50 km"
+        },
+        {
+          "id": "D",
+          "text": "45 km"
+        }
+      ],
+      "explanation": "Ubah 60 menit menjadi 1 jam; jarak = 50 × 1 = 50 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 60 menit menjadi 1 jam; jarak = 50 × 1 = 50 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 60 km/jam selama 75 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4500 km"
+        },
+        {
+          "id": "B",
+          "text": "80 km"
+        },
+        {
+          "id": "C",
+          "text": "70 km"
+        },
+        {
+          "id": "D",
+          "text": "75 km"
+        }
+      ],
+      "explanation": "Ubah 75 menit menjadi 1.25 jam; jarak = 60 × 1.25 = 75 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 75 menit menjadi 1.25 jam; jarak = 60 × 1.25 = 75 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 70 km/jam selama 30 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 km"
+        },
+        {
+          "id": "B",
+          "text": "2100 km"
+        },
+        {
+          "id": "C",
+          "text": "40 km"
+        },
+        {
+          "id": "D",
+          "text": "30 km"
+        }
+      ],
+      "explanation": "Ubah 30 menit menjadi 0.5 jam; jarak = 70 × 0.5 = 35 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 30 menit menjadi 0.5 jam; jarak = 70 × 0.5 = 35 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 30 km/jam selama 45 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1350 km"
+        },
+        {
+          "id": "B",
+          "text": "22.5 km"
+        },
+        {
+          "id": "C",
+          "text": "27.5 km"
+        },
+        {
+          "id": "D",
+          "text": "17.5 km"
+        }
+      ],
+      "explanation": "Ubah 45 menit menjadi 0.75 jam; jarak = 30 × 0.75 = 22.5 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 45 menit menjadi 0.75 jam; jarak = 30 × 0.75 = 22.5 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 40 km/jam selama 60 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2400 km"
+        },
+        {
+          "id": "B",
+          "text": "45 km"
+        },
+        {
+          "id": "C",
+          "text": "40 km"
+        },
+        {
+          "id": "D",
+          "text": "35 km"
+        }
+      ],
+      "explanation": "Ubah 60 menit menjadi 1 jam; jarak = 40 × 1 = 40 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 60 menit menjadi 1 jam; jarak = 40 × 1 = 40 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 50 km/jam selama 75 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3750 km"
+        },
+        {
+          "id": "B",
+          "text": "67.5 km"
+        },
+        {
+          "id": "C",
+          "text": "57.5 km"
+        },
+        {
+          "id": "D",
+          "text": "62.5 km"
+        }
+      ],
+      "explanation": "Ubah 75 menit menjadi 1.25 jam; jarak = 50 × 1.25 = 62.5 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 75 menit menjadi 1.25 jam; jarak = 50 × 1.25 = 62.5 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 60 km/jam selama 30 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 km"
+        },
+        {
+          "id": "B",
+          "text": "1800 km"
+        },
+        {
+          "id": "C",
+          "text": "35 km"
+        },
+        {
+          "id": "D",
+          "text": "25 km"
+        }
+      ],
+      "explanation": "Ubah 30 menit menjadi 0.5 jam; jarak = 60 × 0.5 = 30 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 30 menit menjadi 0.5 jam; jarak = 60 × 0.5 = 30 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D028-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Jarak, waktu, dan kecepatan",
+      "competencyId": "tiu-jarak-waktu",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sepeda melaju 70 km/jam selama 45 menit. Jaraknya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3150 km"
+        },
+        {
+          "id": "B",
+          "text": "52.5 km"
+        },
+        {
+          "id": "C",
+          "text": "57.5 km"
+        },
+        {
+          "id": "D",
+          "text": "47.5 km"
+        }
+      ],
+      "explanation": "Ubah 45 menit menjadi 0.75 jam; jarak = 70 × 0.75 = 52.5 km.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Ubah 45 menit menjadi 0.75 jam; jarak = 70 × 0.75 = 52.5 km."
+      ],
+      "source": "curriculum/day-028/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-028/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    }
+  ]
+}

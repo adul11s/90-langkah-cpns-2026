@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-021",
+  "day": 21,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Panah berputar 90° berlawanan arah jarum jam dari kanan menunjuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bawah"
+        },
+        {
+          "id": "B",
+          "text": "Atas"
+        },
+        {
+          "id": "C",
+          "text": "Kiri"
+        },
+        {
+          "id": "D",
+          "text": "Kanan"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Atas.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Atas."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jumlah sisi 3, 5, 7, 9, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya 11.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya 11."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola warna merah, biru, hijau berulang; posisi ke-8 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biru"
+        },
+        {
+          "id": "B",
+          "text": "Hijau"
+        },
+        {
+          "id": "C",
+          "text": "Kuning"
+        },
+        {
+          "id": "D",
+          "text": "Merah"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Merah.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Merah."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Cermin vertikal membalik huruf b menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "d"
+        },
+        {
+          "id": "B",
+          "text": "p"
+        },
+        {
+          "id": "C",
+          "text": "q"
+        },
+        {
+          "id": "D",
+          "text": "b"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya d.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya d."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Cermin vertikal membalik angka 2 sehingga arah lengkung berubah; transformasi ini disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rotasi"
+        },
+        {
+          "id": "B",
+          "text": "Refleksi"
+        },
+        {
+          "id": "C",
+          "text": "Translasi"
+        },
+        {
+          "id": "D",
+          "text": "Dilatasi"
+        }
+      ],
+      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Refleksi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Refleksi."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah segitiga didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segitiga tetap memiliki 3 sisi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dilatasi mengubah ukuran, bukan jumlah sisi; segitiga tetap memiliki 3 sisi."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah segiempat didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segiempat tetap memiliki 4 sisi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dilatasi mengubah ukuran, bukan jumlah sisi; segiempat tetap memiliki 4 sisi."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah segilima didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segilima tetap memiliki 5 sisi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dilatasi mengubah ukuran, bukan jumlah sisi; segilima tetap memiliki 5 sisi."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah segi-enam didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-enam tetap memiliki 6 sisi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-enam tetap memiliki 6 sisi."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah segi-tujuh didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-tujuh tetap memiliki 7 sisi.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-tujuh tetap memiliki 7 sisi."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jumlah titik pada pola bertambah 2: 1, 3, 5, ... Nilai ke-5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "explanation": "Tambahkan 2 empat kali dari titik awal; suku kelima bernilai 9.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tambahkan 2 empat kali dari titik awal; suku kelima bernilai 9."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jumlah titik pada pola bertambah 3: 2, 5, 8, ... Nilai ke-5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "explanation": "Tambahkan 3 empat kali dari titik awal; suku kelima bernilai 14.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tambahkan 3 empat kali dari titik awal; suku kelima bernilai 14."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jumlah titik pada pola bertambah 4: 3, 7, 11, ... Nilai ke-5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "explanation": "Tambahkan 4 empat kali dari titik awal; suku kelima bernilai 19.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tambahkan 4 empat kali dari titik awal; suku kelima bernilai 19."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jumlah titik pada pola bertambah 5: 4, 9, 14, ... Nilai ke-5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "explanation": "Tambahkan 5 empat kali dari titik awal; suku kelima bernilai 24.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tambahkan 5 empat kali dari titik awal; suku kelima bernilai 24."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jumlah titik pada pola bertambah 6: 5, 11, 17, ... Nilai ke-5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "30"
+        },
+        {
+          "id": "C",
+          "text": "29"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "explanation": "Tambahkan 6 empat kali dari titik awal; suku kelima bernilai 29.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tambahkan 6 empat kali dari titik awal; suku kelima bernilai 29."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 21, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 180°. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "rotasi 180°"
+        },
+        {
+          "id": "B",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 21 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 21 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 22, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 90°. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "rotasi 90°"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 22 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 22 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 23, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara translasi ke kanan. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "translasi ke kanan"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 23 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 23 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 24, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi horizontal. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "D",
+          "text": "refleksi horizontal"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 24 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 24 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 25, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi vertikal. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "refleksi vertikal"
+        },
+        {
+          "id": "B",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 25 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 25 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 26, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 180°. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "rotasi 180°"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 26 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 26 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 27, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 90°. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "rotasi 90°"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 27 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 27 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 28, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara translasi ke kanan. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "D",
+          "text": "translasi ke kanan"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 28 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 28 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 29, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi horizontal. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "refleksi horizontal"
+        },
+        {
+          "id": "B",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 29 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 29 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 30, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi vertikal. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "refleksi vertikal"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 30 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 30 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 31, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 180°. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "rotasi 180°"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 31 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 31 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 32, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 90°. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "D",
+          "text": "rotasi 90°"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 32 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 32 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 33, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara translasi ke kanan. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "translasi ke kanan"
+        },
+        {
+          "id": "B",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 33 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 33 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 34, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi horizontal. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "refleksi horizontal"
+        },
+        {
+          "id": "C",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 34 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 34 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D021-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Figural",
+      "topic": "Figural dasar",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada item 35, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi vertikal. Transformasi yang sesuai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilatasi"
+        },
+        {
+          "id": "B",
+          "text": "Proyeksi"
+        },
+        {
+          "id": "C",
+          "text": "refleksi vertikal"
+        },
+        {
+          "id": "D",
+          "text": "Pengukuran"
+        },
+        {
+          "id": "E",
+          "text": "Penghapusan"
+        }
+      ],
+      "explanation": "Item 35 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Item 35 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+      ],
+      "source": "curriculum/day-021/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-021/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ]
+}

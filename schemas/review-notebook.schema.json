@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/review-notebook.schema.json",
+  "title": "CPNS Error Notebook Entry",
+  "type": "object",
+  "required": ["schemaVersion", "attemptId", "questionId", "errorType", "status", "note", "repetitions"],
+  "properties": {
+    "schemaVersion": {"const": "1.0"},
+    "attemptId": {"$ref": "#/$defs/id"},
+    "questionId": {"$ref": "#/$defs/id"},
+    "errorType": {"enum": ["konsep", "hitung", "salah baca", "waktu", "pengetahuan", "logika", "ceroboh", "confidence", null]},
+    "status": {"enum": ["PENDING", "IN_PROGRESS", "DONE"]},
+    "note": {"type": "string", "maxLength": 2000},
+    "repetitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["eventId", "at"],
+        "properties": {
+          "eventId": {"$ref": "#/$defs/id"},
+          "at": {"type": "string", "format": "date-time"}
+        }
+      }
+    }
+  },
+  "$defs": {"id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}$"}}
+}

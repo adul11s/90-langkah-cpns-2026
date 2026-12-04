@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-017",
+  "day": 17,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan geometri 3, 6, 12, 24 dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "47"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "49"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "explanation": "Setiap suku dikali rasio 2; 24 × 2 = 48.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setiap suku dikali rasio 2; 24 × 2 = 48."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan geometri 5, 15, 45, 135 dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "404"
+        },
+        {
+          "id": "B",
+          "text": "406"
+        },
+        {
+          "id": "C",
+          "text": "405"
+        },
+        {
+          "id": "D",
+          "text": "138"
+        }
+      ],
+      "explanation": "Setiap suku dikali rasio 3; 135 × 3 = 405.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setiap suku dikali rasio 3; 135 × 3 = 405."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan geometri 2, 8, 32, 128 dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "511"
+        },
+        {
+          "id": "B",
+          "text": "513"
+        },
+        {
+          "id": "C",
+          "text": "132"
+        },
+        {
+          "id": "D",
+          "text": "512"
+        }
+      ],
+      "explanation": "Setiap suku dikali rasio 4; 128 × 4 = 512.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setiap suku dikali rasio 4; 128 × 4 = 512."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan geometri 81, 27, 9, 2 dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "-1"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2.3333333333333335"
+        }
+      ],
+      "explanation": "Setiap suku dikali rasio 0.3333333333333333; 2 × 0.3333333333333333 = 0.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setiap suku dikali rasio 0.3333333333333333; 2 × 0.3333333333333333 = 0."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan geometri 4, 20, 100, 500 dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2499"
+        },
+        {
+          "id": "B",
+          "text": "2500"
+        },
+        {
+          "id": "C",
+          "text": "2501"
+        },
+        {
+          "id": "D",
+          "text": "505"
+        }
+      ],
+      "explanation": "Setiap suku dikali rasio 5; 500 × 5 = 2500.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setiap suku dikali rasio 5; 500 × 5 = 2500."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola kuadrat 1, 4, 9, 16, ...; suku ke-5 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "37"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "explanation": "Pola memakai kuadrat indeks; suku ke-5 = 5² = 36.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pola memakai kuadrat indeks; suku ke-5 = 5² = 36."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola kuadrat 1, 4, 9, 16, ...; suku ke-6 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "explanation": "Pola memakai kuadrat indeks; suku ke-6 = 6² = 49.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pola memakai kuadrat indeks; suku ke-6 = 6² = 49."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola kuadrat 1, 4, 9, 16, ...; suku ke-7 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "63"
+        },
+        {
+          "id": "C",
+          "text": "65"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "explanation": "Pola memakai kuadrat indeks; suku ke-7 = 7² = 64.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pola memakai kuadrat indeks; suku ke-7 = 7² = 64."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola kuadrat 1, 4, 9, 16, ...; suku ke-8 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "80"
+        },
+        {
+          "id": "B",
+          "text": "81"
+        },
+        {
+          "id": "C",
+          "text": "82"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "explanation": "Pola memakai kuadrat indeks; suku ke-8 = 8² = 81.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pola memakai kuadrat indeks; suku ke-8 = 8² = 81."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola kuadrat 1, 4, 9, 16, ...; suku ke-9 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "99"
+        },
+        {
+          "id": "B",
+          "text": "101"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "explanation": "Pola memakai kuadrat indeks; suku ke-9 = 9² = 100.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pola memakai kuadrat indeks; suku ke-9 = 9² = 100."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Bilangan segitiga 1, 3, 6, 10, 15, ...; suku ke-6 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "23"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "explanation": "Gunakan n(n+1) ÷ 2; untuk n=6, hasilnya 6×7÷2 = 21.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan n(n+1) ÷ 2; untuk n=6, hasilnya 6×7÷2 = 21."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Bilangan segitiga 1, 3, 6, 10, 15, ...; suku ke-7 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "explanation": "Gunakan n(n+1) ÷ 2; untuk n=7, hasilnya 7×8÷2 = 28.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan n(n+1) ÷ 2; untuk n=7, hasilnya 7×8÷2 = 28."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Bilangan segitiga 1, 3, 6, 10, 15, ...; suku ke-8 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "34"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "38"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "explanation": "Gunakan n(n+1) ÷ 2; untuk n=8, hasilnya 8×9÷2 = 36.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan n(n+1) ÷ 2; untuk n=8, hasilnya 8×9÷2 = 36."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Bilangan segitiga 1, 3, 6, 10, 15, ...; suku ke-9 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "43"
+        },
+        {
+          "id": "B",
+          "text": "47"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "27"
+        }
+      ],
+      "explanation": "Gunakan n(n+1) ÷ 2; untuk n=9, hasilnya 9×10÷2 = 45.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan n(n+1) ÷ 2; untuk n=9, hasilnya 9×10÷2 = 45."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Bilangan segitiga 1, 3, 6, 10, 15, ...; suku ke-10 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "53"
+        },
+        {
+          "id": "B",
+          "text": "57"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "55"
+        }
+      ],
+      "explanation": "Gunakan n(n+1) ÷ 2; untuk n=10, hasilnya 10×11÷2 = 55.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan n(n+1) ÷ 2; untuk n=10, hasilnya 10×11÷2 = 55."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola berselang-seling 2, 5, 3, 6, 4, ... mengikuti aturan tambah 3 lalu kurang 2. Suku berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "explanation": "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 7.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 7."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola berselang-seling 10, 8, 11, 9, 12, ... mengikuti aturan kurang 2 lalu tambah 3. Suku berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "explanation": "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 10.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 10."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola berselang-seling 1, 4, 2, 8, 4, ... mengikuti aturan kali 4 lalu bagi 2. Suku berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "explanation": "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 16.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 16."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola berselang-seling 20, 15, 18, 13, 16, ... mengikuti aturan kurang 5 lalu tambah 3. Suku berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "explanation": "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 11.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 11."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pola berselang-seling 3, 6, 5, 10, 9, ... mengikuti aturan kali 2 lalu kurang 1. Suku berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "explanation": "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 18.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pisahkan posisi ganjil dan genap; menerapkan langkah berikutnya pada suku terakhir menghasilkan 18."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 26, 30, 34, 38, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "40"
+        },
+        {
+          "id": "B",
+          "text": "44"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "52"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 38 + 4 = 42.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 38 + 4 = 42."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 27, 31, 35, 39, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "41"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "43"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 39 + 4 = 43.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 39 + 4 = 43."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 28, 32, 36, 40, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "44"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "46"
+        },
+        {
+          "id": "D",
+          "text": "56"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 40 + 4 = 44.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 40 + 4 = 44."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 29, 33, 37, 41, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "43"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "47"
+        },
+        {
+          "id": "D",
+          "text": "58"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 41 + 4 = 45.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 41 + 4 = 45."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 30, 34, 38, 42, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "44"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "46"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 42 + 4 = 46.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 42 + 4 = 46."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 31, 35, 39, 43, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "45"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "62"
+        },
+        {
+          "id": "D",
+          "text": "47"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 43 + 4 = 47.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 43 + 4 = 47."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 32, 36, 40, 44, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "46"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 44 + 4 = 48.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 44 + 4 = 48."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 33, 37, 41, 45, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "47"
+        },
+        {
+          "id": "B",
+          "text": "49"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "66"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 45 + 4 = 49.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 45 + 4 = 49."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 34, 38, 42, 46, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "48"
+        },
+        {
+          "id": "B",
+          "text": "52"
+        },
+        {
+          "id": "C",
+          "text": "50"
+        },
+        {
+          "id": "D",
+          "text": "68"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 46 + 4 = 50.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 46 + 4 = 50."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Barisan 35, 39, 43, 47, ... dilanjutkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "49"
+        },
+        {
+          "id": "B",
+          "text": "53"
+        },
+        {
+          "id": "C",
+          "text": "70"
+        },
+        {
+          "id": "D",
+          "text": "51"
+        }
+      ],
+      "explanation": "Beda tetap +4; suku berikutnya 47 + 4 = 51.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Beda tetap +4; suku berikutnya 47 + 4 = 51."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    }
+  ]
+}

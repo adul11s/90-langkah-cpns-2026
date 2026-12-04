@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-067",
+  "day": 67,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika sebuah tim memeriksa apakah verifikasi berkas bantuan selesai dalam 3 hari sesuai SOP, mereka sedang melakukan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluasi dampak jangka panjang"
+        },
+        {
+          "id": "B",
+          "text": "Evaluasi proses"
+        },
+        {
+          "id": "C",
+          "text": "Survei kepuasan"
+        },
+        {
+          "id": "D",
+          "text": "Perencanaan anggaran"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menilai kepatuhan alur kerja disebut evaluasi proses. Kunci B pada soal ini adalah Evaluasi proses; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek apakah yang dinilai adalah kepatuhan alur kerja."
+      ],
+      "solutionSteps": [
+        "Batas 3 hari sesuai SOP adalah standar pelaksanaan.",
+        "Menilai kepatuhan alur kerja disebut evaluasi proses. Kunci B pada soal ini adalah Evaluasi proses; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cek kepatuhan SOP = evaluasi proses.",
+      "commonTrap": "Mengira semua pengukuran angka adalah outcome.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam program sosialisasi, '200 peserta hadir dan menerima buku panduan' merupakan ukuran...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dampak jangka panjang"
+        },
+        {
+          "id": "B",
+          "text": "Outcome"
+        },
+        {
+          "id": "C",
+          "text": "Output"
+        },
+        {
+          "id": "D",
+          "text": "Input"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Keluaran langsung disebut output. Kunci C pada soal ini adalah Output; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apakah itu keluaran langsung atau perubahan perilaku?"
+      ],
+      "solutionSteps": [
+        "Jumlah peserta dan buku adalah keluaran langsung kegiatan.",
+        "Keluaran langsung disebut output. Kunci C pada soal ini adalah Output; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jumlah peserta/dokumen = output.",
+      "commonTrap": "Menyebut jumlah peserta sebagai outcome.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa serapan anggaran 100% tidak otomatis berarti kebijakan berhasil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena evaluasi tidak butuh data"
+        },
+        {
+          "id": "B",
+          "text": "Karena anggaran harus sisa 50%"
+        },
+        {
+          "id": "C",
+          "text": "Karena serapan anggaran dilarang"
+        },
+        {
+          "id": "D",
+          "text": "Karena habisnya dana belum tentu menghasilkan manfaat (outcome) bagi sasaran"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keberhasilan diukur dari manfaat nyata, bukan sekadar uang habis. Kunci D pada soal ini adalah Karena habisnya dana belum tentu menghasilkan manfaat (outcome) bagi sasaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan belanja dana dengan hasil nyata."
+      ],
+      "solutionSteps": [
+        "Anggaran adalah input untuk menjalankan kegiatan.",
+        "Keberhasilan diukur dari manfaat nyata, bukan sekadar uang habis. Kunci D pada soal ini adalah Karena habisnya dana belum tentu menghasilkan manfaat (outcome) bagi sasaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Serapan 100% = input terserap, belum tentu outcome tercapai.",
+      "commonTrap": "Mengukur kinerja hanya dari serapan dana.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Agar indikator 'pelayanan lebih cepat' menjadi indikator evaluasi yang baik, perlu diubah menjadi...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persentase berkas selesai maksimal 2 hari kerja meningkat dari 60% menjadi 90%"
+        },
+        {
+          "id": "B",
+          "text": "Pelayanan terasa cepat"
+        },
+        {
+          "id": "C",
+          "text": "Petugas tidak boleh istirahat"
+        },
+        {
+          "id": "D",
+          "text": "Semua warga tersenyum"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Persentase dan batas 2 hari kerja membuat penilaian objektif. Kunci A pada soal ini adalah Persentase berkas selesai maksimal 2 hari kerja meningkat dari 60% menjadi 90%; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tambahkan target angka dan batas waktu."
+      ],
+      "solutionSteps": [
+        "Indikator harus terukur agar tidak multitafsir.",
+        "Persentase dan batas 2 hari kerja membuat penilaian objektif. Kunci A pada soal ini adalah Persentase berkas selesai maksimal 2 hari kerja meningkat dari 60% menjadi 90%; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Ubah kata sifat menjadi angka & target waktu.",
+      "commonTrap": "Mempertahankan kata 'cepat' tanpa definisi waktu.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika hasil evaluasi menunjukkan suatu program tidak efektif setelah 2 tahun berjalan, tindakan pimpinan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap mengulang program yang sama tanpa perubahan"
+        },
+        {
+          "id": "B",
+          "text": "Mengkaji ulang desain program untuk diperbaiki atau dihentikan"
+        },
+        {
+          "id": "C",
+          "text": "Menyembunyikan laporan evaluasi"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus indikatornya"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Program tidak efektif harus diperbaiki atau dihentikan. Kunci B pada soal ini adalah Mengkaji ulang desain program untuk diperbaiki atau dihentikan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gunakan hasil evaluasi untuk keputusan berbasis bukti."
+      ],
+      "solutionSteps": [
+        "Evaluasi bertujuan mencegah pemborosan berkelanjutan.",
+        "Program tidak efektif harus diperbaiki atau dihentikan. Kunci B pada soal ini adalah Mengkaji ulang desain program untuk diperbaiki atau dihentikan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tidak efektif = perbaiki atau hentikan.",
+      "commonTrap": "Melanjutkan program gagal karena kebiasaan.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Data kondisi awal sebelum kebijakan diterapkan (misalnya rata-rata waktu tunggu 45 menit) disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lampiran"
+        },
+        {
+          "id": "B",
+          "text": "Output akhir"
+        },
+        {
+          "id": "C",
+          "text": "Data dasar (baseline)"
+        },
+        {
+          "id": "D",
+          "text": "Disposisi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Data awal sebelum program disebut baseline. Kunci C pada soal ini adalah Data dasar (baseline); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa nama data pembanding sebelum program berjalan?"
+      ],
+      "solutionSteps": [
+        "Tanpa baseline, kita tidak tahu apakah ada perubahan.",
+        "Data awal sebelum program disebut baseline. Kunci C pada soal ini adalah Data dasar (baseline); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Data awal pembanding = baseline.",
+      "commonTrap": "Mengukur keberhasilan tanpa data pembanding awal.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Perbedaan utama antara input, output, dan outcome secara berurutan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Output → input → proses"
+        },
+        {
+          "id": "B",
+          "text": "Manfaat → anggaran → rapat"
+        },
+        {
+          "id": "C",
+          "text": "SOP → arsip → surat"
+        },
+        {
+          "id": "D",
+          "text": "Sumber daya yang dipakai → keluaran langsung → manfaat/perubahan nyata"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Output yang dimanfaatkan menghasilkan outcome. Kunci D pada soal ini adalah Sumber daya yang dipakai → keluaran langsung → manfaat/perubahan nyata; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ikuti alur logika program dari awal hingga akhir."
+      ],
+      "solutionSteps": [
+        "Input (dana/SDM) diproses menghasilkan output.",
+        "Output yang dimanfaatkan menghasilkan outcome. Kunci D pada soal ini adalah Sumber daya yang dipakai → keluaran langsung → manfaat/perubahan nyata; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Alur: Input → Proses → Output → Outcome.",
+      "commonTrap": "Membalik urutan output dan outcome.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Evaluasi yang dilakukan saat program masih berlangsung agar perbaikan bisa segera dilakukan disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluasi berjalan / formatif"
+        },
+        {
+          "id": "B",
+          "text": "Evaluasi pasca-bubar"
+        },
+        {
+          "id": "C",
+          "text": "Arsip statis"
+        },
+        {
+          "id": "D",
+          "text": "Audit akhir"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tujuannya memperbaiki proses sebelum program berakhir. Kunci A pada soal ini adalah Evaluasi berjalan / formatif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci 'saat program masih berlangsung'."
+      ],
+      "solutionSteps": [
+        "Evaluasi formatif memberi umpan balik di tengah jalan.",
+        "Tujuannya memperbaiki proses sebelum program berakhir. Kunci A pada soal ini adalah Evaluasi berjalan / formatif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Saat berlangsung = evaluasi formatif/berjalan.",
+      "commonTrap": "Menunggu program selesai total baru mengevaluasi.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa evaluator harus memisahkan fakta data dari opini pribadi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar laporan lebih pendek"
+        },
+        {
+          "id": "B",
+          "text": "Agar hasil evaluasi objektif, adil, dan dapat dipertanggungjawabkan"
+        },
+        {
+          "id": "C",
+          "text": "Supaya tidak perlu wawancara"
+        },
+        {
+          "id": "D",
+          "text": "Agar semua program dinilai gagal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Fakta terukur menjamin akuntabilitas rekomendasi. Kunci B pada soal ini adalah Agar hasil evaluasi objektif, adil, dan dapat dipertanggungjawabkan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan dengan prinsip objektivitas."
+      ],
+      "solutionSteps": [
+        "Opini tanpa data tidak bisa diuji kebenarannya.",
+        "Fakta terukur menjamin akuntabilitas rekomendasi. Kunci B pada soal ini adalah Agar hasil evaluasi objektif, adil, dan dapat dipertanggungjawabkan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Evaluasi objektif = berbasis fakta terukur.",
+      "commonTrap": "Menulis penilaian berdasarkan kesan pribadi.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika dua indikator menunjukkan hasil bertentangan (output tinggi tetapi kepuasan pengguna rendah), evaluator sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus survei pengguna"
+        },
+        {
+          "id": "B",
+          "text": "Memilih indikator yang bagus saja"
+        },
+        {
+          "id": "C",
+          "text": "Menelusuri penyebab kesenjangan antara jumlah keluaran dan kualitas manfaat"
+        },
+        {
+          "id": "D",
+          "text": "Menghentikan evaluasi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Investigasi lanjutan menemukan akar masalahnya. Kunci C pada soal ini adalah Menelusuri penyebab kesenjangan antara jumlah keluaran dan kualitas manfaat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jangan abaikan data yang bertentangan."
+      ],
+      "solutionSteps": [
+        "Output tinggi tapi kepuasan rendah menandakan masalah kualitas/ketepatan sasaran.",
+        "Investigasi lanjutan menemukan akar masalahnya. Kunci C pada soal ini adalah Menelusuri penyebab kesenjangan antara jumlah keluaran dan kualitas manfaat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Data bertentangan = telusuri akar kesenjangan.",
+      "commonTrap": "Menyembunyikan indikator yang hasilnya buruk.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah unit menerbitkan 50 buku panduan (target 50), tetapi jumlah pertanyaan pemohon di loket tidak turun. Kesimpulan evaluasinya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anggaran harus ditambah tanpa cek"
+        },
+        {
+          "id": "B",
+          "text": "Output gagal total"
+        },
+        {
+          "id": "C",
+          "text": "Program sudah berhasil sempurna"
+        },
+        {
+          "id": "D",
+          "text": "Output tercapai 100%, namun outcome belum tercapai"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pertanyaan tidak turun = buku belum efektif membantu pemohon (outcome). Kunci D pada soal ini adalah Output tercapai 100%, namun outcome belum tercapai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan target buku (output) dengan turunnya kebingungan pemohon (outcome)."
+      ],
+      "solutionSteps": [
+        "50 buku terbit = output tercapai.",
+        "Pertanyaan tidak turun = buku belum efektif membantu pemohon (outcome). Kunci D pada soal ini adalah Output tercapai 100%, namun outcome belum tercapai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Target produk tercapai + masalah tetap ada = gagal outcome.",
+      "commonTrap": "Menyimpulkan program sukses hanya karena 50 buku sudah dicetak.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Untuk mengevaluasi apakah aplikasi baru benar-benar memudahkan warga, data yang paling relevan dikumpulkan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waktu penyelesaian permohonan dan tingkat keberhasilan warga tanpa bantuan petugas"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah warna tombol di aplikasi"
+        },
+        {
+          "id": "C",
+          "text": "Banyaknya rapat peluncuran"
+        },
+        {
+          "id": "D",
+          "text": "Harga beli meja loket"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ini jauh lebih relevan daripada data seremonial. Kunci A pada soal ini adalah Waktu penyelesaian permohonan dan tingkat keberhasilan warga tanpa bantuan petugas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih data yang mencerminkan kemudahan nyata bagi warga."
+      ],
+      "solutionSteps": [
+        "Kecepatan selesai dan kemandirian pengguna mengukur manfaat langsung.",
+        "Ini jauh lebih relevan daripada data seremonial. Kunci A pada soal ini adalah Waktu penyelesaian permohonan dan tingkat keberhasilan warga tanpa bantuan petugas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Ukur kemudahan dari waktu selesai & kemandirian pengguna.",
+      "commonTrap": "Mengukur keberhasilan aplikasi dari jumlah rapat peluncuran.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa evaluator perlu memeriksa keandalan sumber data sebelum menyimpulkan hasil kebijakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar evaluasi memakan waktu lama"
+        },
+        {
+          "id": "B",
+          "text": "Karena data yang bias atau tidak lengkap menghasilkan kesimpulan yang keliru"
+        },
+        {
+          "id": "C",
+          "text": "Karena semua data pasti salah"
+        },
+        {
+          "id": "D",
+          "text": "Untuk menghindari pelaporan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Verifikasi sumber mencegah salah ambil keputusan. Kunci B pada soal ini adalah Karena data yang bias atau tidak lengkap menghasilkan kesimpulan yang keliru; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Prinsip garbage in, garbage out."
+      ],
+      "solutionSteps": [
+        "Kesimpulan evaluasi hanya sekuat kualitas datanya.",
+        "Verifikasi sumber mencegah salah ambil keputusan. Kunci B pada soal ini adalah Karena data yang bias atau tidak lengkap menghasilkan kesimpulan yang keliru; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cek kualitas data sebelum menarik kesimpulan.",
+      "commonTrap": "Langsung membuat grafik dari data yang belum diverifikasi.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam evaluasi kebijakan bantuan pendidikan, 'persentase siswa sasaran yang tetap bersekolah' termasuk indikator...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Output administratif"
+        },
+        {
+          "id": "B",
+          "text": "Input"
+        },
+        {
+          "id": "C",
+          "text": "Outcome"
+        },
+        {
+          "id": "D",
+          "text": "SOP"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Perubahan nyata pada siswa adalah outcome. Kunci C pada soal ini adalah Outcome; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apakah itu dampak nyata bagi penerima manfaat?"
+      ],
+      "solutionSteps": [
+        "Tujuan bantuan adalah menjaga keberlanjutan sekolah siswa.",
+        "Perubahan nyata pada siswa adalah outcome. Kunci C pada soal ini adalah Outcome; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dampak nyata pada penerima = outcome.",
+      "commonTrap": "Mengira jumlah formulir yang dibagikan sama pentingnya dengan dampak.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika sebuah evaluasi menemukan bahwa 40% penerima bantuan tidak memenuhi kriteria, masalah utamanya terletak pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jam istirahat petugas"
+        },
+        {
+          "id": "B",
+          "text": "Kelebihan jumlah buku"
+        },
+        {
+          "id": "C",
+          "text": "Warna kartu bantuan"
+        },
+        {
+          "id": "D",
+          "text": "Ketepatan sasaran (targeting) dalam proses seleksi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Evaluasi harus merekomendasikan perbaikan verifikasi data. Kunci D pada soal ini adalah Ketepatan sasaran (targeting) dalam proses seleksi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada 'tidak memenuhi kriteria'."
+      ],
+      "solutionSteps": [
+        "Penerima tidak sesuai kriteria berarti verifikasi/seleksi bermasalah.",
+        "Evaluasi harus merekomendasikan perbaikan verifikasi data. Kunci D pada soal ini adalah Ketepatan sasaran (targeting) dalam proses seleksi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Salah penerima = masalah ketepatan sasaran.",
+      "commonTrap": "Menambah anggaran bantuan tanpa memperbaiki seleksi.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kapan evaluasi dampak (outcome) paling tepat dilakukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Setelah program berjalan cukup waktu agar perubahan nyata dapat diamati"
+        },
+        {
+          "id": "B",
+          "text": "Satu jam sebelum acara dimulai"
+        },
+        {
+          "id": "C",
+          "text": "Sebelum anggaran cair"
+        },
+        {
+          "id": "D",
+          "text": "Saat dokumen baru dikonsep"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Beri jeda waktu yang wajar untuk mengukur perubahan. Kunci A pada soal ini adalah Setelah program berjalan cukup waktu agar perubahan nyata dapat diamati; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Dampak membutuhkan waktu untuk muncul."
+      ],
+      "solutionSteps": [
+        "Outcome tidak langsung terlihat saat kegiatan baru selesai.",
+        "Beri jeda waktu yang wajar untuk mengukur perubahan. Kunci A pada soal ini adalah Setelah program berjalan cukup waktu agar perubahan nyata dapat diamati; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Outcome diukur setelah jeda waktu penerapan.",
+      "commonTrap": "Mengukur dampak jangka panjang pada hari pertama peluncuran.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Laporan evaluasi yang konstruktif tidak hanya menyebut kelemahan, tetapi juga...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyalahkan individu secara terbuka"
+        },
+        {
+          "id": "B",
+          "text": "Menyertakan rekomendasi perbaikan yang konkret dan dapat dijalankan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus data negatif"
+        },
+        {
+          "id": "D",
+          "text": "Berisi teori tanpa kasus"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rekomendasi konkret membantu unit pelaksana bertindak. Kunci B pada soal ini adalah Menyertakan rekomendasi perbaikan yang konkret dan dapat dijalankan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat tujuan akhir evaluasi."
+      ],
+      "solutionSteps": [
+        "Evaluasi bertujuan memperbaiki kebijakan.",
+        "Rekomendasi konkret membantu unit pelaksana bertindak. Kunci B pada soal ini adalah Menyertakan rekomendasi perbaikan yang konkret dan dapat dijalankan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Temuan + rekomendasi konkret.",
+      "commonTrap": "Hanya mengkritik tanpa memberi opsi perbaikan.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika biaya pelaksanaan program naik 2 kali lipat sementara hasilnya tetap sama, aspek yang menurun adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerahasiaan"
+        },
+        {
+          "id": "B",
+          "text": "Legalitas"
+        },
+        {
+          "id": "C",
+          "text": "Efisiensi"
+        },
+        {
+          "id": "D",
+          "text": "Popularitas"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Biaya naik untuk hasil sama berarti efisiensi turun. Kunci C pada soal ini adalah Efisiensi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan biaya (input) dengan hasil (output)."
+      ],
+      "solutionSteps": [
+        "Efisiensi mengukur perbandingan antara sumber daya yang dipakai dan hasil.",
+        "Biaya naik untuk hasil sama berarti efisiensi turun. Kunci C pada soal ini adalah Efisiensi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Biaya naik + hasil tetap = efisiensi turun.",
+      "commonTrap": "Menyamakan efisiensi dengan penghentian layanan.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam menyajikan hasil evaluasi kepada pimpinan, format paling efektif adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar hadir rapat"
+        },
+        {
+          "id": "B",
+          "text": "Salinan seluruh kuesioner mentah 500 halaman"
+        },
+        {
+          "id": "C",
+          "text": "Cerita kronologis tanpa angka"
+        },
+        {
+          "id": "D",
+          "text": "Ringkasan capaian indikator, temuan utama berbasis data, dan opsi tindak lanjut"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Opsi tindak lanjut memudahkan pengambilan keputusan. Kunci D pada soal ini adalah Ringkasan capaian indikator, temuan utama berbasis data, dan opsi tindak lanjut; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pimpinan butuh informasi ringkas untuk mengambil keputusan."
+      ],
+      "solutionSteps": [
+        "Ringkasan berbasis indikator mempercepat pemahaman.",
+        "Opsi tindak lanjut memudahkan pengambilan keputusan. Kunci D pada soal ini adalah Ringkasan capaian indikator, temuan utama berbasis data, dan opsi tindak lanjut; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Ringkasan indikator + temuan data + opsi tindak lanjut.",
+      "commonTrap": "Menyerahkan data mentah tanpa analisis.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa risiko jika tim pelaksana mengevaluasi programnya sendiri tanpa kriteria objektif yang jelas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bias penilaian sehingga cenderung melaporkan hasil yang baik-baik saja"
+        },
+        {
+          "id": "B",
+          "text": "Hasil terlalu akurat"
+        },
+        {
+          "id": "C",
+          "text": "Anggaran otomatis bertambah"
+        },
+        {
+          "id": "D",
+          "text": "Semua masalah langsung selesai"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Indikator jelas dan data terverifikasi mencegah bias. Kunci A pada soal ini adalah Bias penilaian sehingga cenderung melaporkan hasil yang baik-baik saja; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan objektivitas penilaian."
+      ],
+      "solutionSteps": [
+        "Tanpa kriteria terukur, evaluator rentan bias subjektif.",
+        "Indikator jelas dan data terverifikasi mencegah bias. Kunci A pada soal ini adalah Bias penilaian sehingga cenderung melaporkan hasil yang baik-baik saja; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tanpa kriteria objektif = rentan bias.",
+      "commonTrap": "Menganggap penilaian internal tanpa indikator sudah cukup.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Program digitalisasi arsip menghabiskan 98% anggaran dan melatih 120 staf, namun pencarian arsip tetap memakan waktu 3 hari seperti sebelumnya. Penilaian paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Program berhasil 98%"
+        },
+        {
+          "id": "B",
+          "text": "Input dan output tercapai, tetapi outcome efisiensi waktu belum tercapai"
+        },
+        {
+          "id": "C",
+          "text": "Anggaran harus ditambah 2 kali lipat"
+        },
+        {
+          "id": "D",
+          "text": "Evaluasi tidak diperlukan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Waktu temu kembali tetap 3 hari menunjukkan outcome belum tercapai. Kunci B pada soal ini adalah Input dan output tercapai, tetapi outcome efisiensi waktu belum tercapai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan serapan/jumlah peserta dengan tujuan awal (kecepatan temu kembali)."
+      ],
+      "solutionSteps": [
+        "Serapan 98% dan 120 staf adalah input/output.",
+        "Waktu temu kembali tetap 3 hari menunjukkan outcome belum tercapai. Kunci B pada soal ini adalah Input dan output tercapai, tetapi outcome efisiensi waktu belum tercapai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Output tercapai ≠ outcome tercapai.",
+      "commonTrap": "Mengukur sukses dari serapan anggaran 98%.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Sebuah dinas melaporkan 'kepuasan masyarakat meningkat' tanpa menyebutkan jumlah responden atau skor sebelumnya. Kelemahan laporan ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak ada foto kegiatan"
+        },
+        {
+          "id": "B",
+          "text": "Kalimatnya terlalu pendek"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada data terukur dan baseline pembanding untuk memverifikasi klaim"
+        },
+        {
+          "id": "D",
+          "text": "Menggunakan bahasa Indonesia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jumlah responden diperlukan untuk menilai keandalan survei. Kunci C pada soal ini adalah Tidak ada data terukur dan baseline pembanding untuk memverifikasi klaim; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek apakah klaim bisa diverifikasi."
+      ],
+      "solutionSteps": [
+        "Klaim peningkatan butuh skor awal (baseline) dan skor akhir.",
+        "Jumlah responden diperlukan untuk menilai keandalan survei. Kunci C pada soal ini adalah Tidak ada data terukur dan baseline pembanding untuk memverifikasi klaim; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Klaim peningkatan wajib ada baseline & data ukur.",
+      "commonTrap": "Menerima klaim kualitatif tanpa bukti.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dari 1.000 pemohon, hanya 50 orang yang mengisi survei kepuasan dan semuanya memberi nilai sempurna. Risiko kesimpulan dari data ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Survei harus dihapus"
+        },
+        {
+          "id": "B",
+          "text": "Data sudah 100% mewakili semua pemohon"
+        },
+        {
+          "id": "C",
+          "text": "Layanan pasti sempurna"
+        },
+        {
+          "id": "D",
+          "text": "Bias sampel karena tingkat respons sangat rendah (5%)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Evaluator harus mencatat keterbatasan cakupan sampel. Kunci D pada soal ini adalah Bias sampel karena tingkat respons sangat rendah (5%); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan rasio 50 dari 1.000 (5%)."
+      ],
+      "solutionSteps": [
+        "Sampel 5% berisiko tidak mewakili suara 95% pemohon lainnya.",
+        "Evaluator harus mencatat keterbatasan cakupan sampel. Kunci D pada soal ini adalah Bias sampel karena tingkat respons sangat rendah (5%); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Respons 5% = risiko bias sampel.",
+      "commonTrap": "Menggeneralisasi 5% responden sebagai suara seluruh pengguna.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Kebijakan antrean daring berhasil menurunkan waktu tunggu di kota besar, tetapi di daerah terpencil antrean justru menumpuk karena warga tidak punya ponsel pintar. Temuan evaluasinya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dampak kebijakan tidak merata akibat perbedaan kesiapan akses antarwilayah"
+        },
+        {
+          "id": "B",
+          "text": "Warga daerah malas mengantre"
+        },
+        {
+          "id": "C",
+          "text": "Aplikasi harus dihapus di seluruh Indonesia"
+        },
+        {
+          "id": "D",
+          "text": "Kota besar tidak perlu antrean"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Daerah tanpa akses butuh opsi layanan luring. Kunci A pada soal ini adalah Dampak kebijakan tidak merata akibat perbedaan kesiapan akses antarwilayah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan hasil di dua konteks wilayah berbeda."
+      ],
+      "solutionSteps": [
+        "Evaluasi harus melihat distribusi dampak, bukan hanya rata-rata.",
+        "Daerah tanpa akses butuh opsi layanan luring. Kunci A pada soal ini adalah Dampak kebijakan tidak merata akibat perbedaan kesiapan akses antarwilayah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cek pemerataan dampak antarwilayah.",
+      "commonTrap": "Hanya melihat angka rata-rata nasional.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Evaluasi proses menemukan bahwa 40% berkas tertahan di tahap verifikasi karena format unggahan sering gagal. Rekomendasi terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghukum pemohon"
+        },
+        {
+          "id": "B",
+          "text": "Memperbaiki sistem unggahan dan menyediakan panduan format yang jelas"
+        },
+        {
+          "id": "C",
+          "text": "Menutup layanan daring"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi jumlah verifikator"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Perbaikan teknis unggahan langsung mempercepat proses. Kunci B pada soal ini adalah Memperbaiki sistem unggahan dan menyediakan panduan format yang jelas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tujukan rekomendasi langsung ke titik sumbatan (format unggahan)."
+      ],
+      "solutionSteps": [
+        "Evaluasi proses menunjukkan lokasi sumbatan alur.",
+        "Perbaikan teknis unggahan langsung mempercepat proses. Kunci B pada soal ini adalah Memperbaiki sistem unggahan dan menyediakan panduan format yang jelas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Temuan sumbatan proses = perbaiki titik sumbatan.",
+      "commonTrap": "Menambah staf verifikator padahal masalahnya di gagal unggah.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dua program memiliki tujuan sama. Program A biaya Rp100 juta berdampak ke 500 orang; Program B biaya Rp100 juta berdampak ke 1.200 orang dengan mutu sama. Program B lebih unggul dalam hal...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketebalan laporan"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah rapat"
+        },
+        {
+          "id": "C",
+          "text": "Efisiensi dan efektivitas biaya"
+        },
+        {
+          "id": "D",
+          "text": "Lama pengerjaan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ini menunjukkan efisiensi biaya lebih tinggi. Kunci C pada soal ini adalah Efisiensi dan efektivitas biaya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan hasil per rupiah yang dikeluarkan."
+      ],
+      "solutionSteps": [
+        "Dengan biaya sama, Program B menjangkau lebih banyak penerima.",
+        "Ini menunjukkan efisiensi biaya lebih tinggi. Kunci C pada soal ini adalah Efisiensi dan efektivitas biaya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hasil lebih besar dengan biaya sama = lebih efisien.",
+      "commonTrap": "Memilih Program A tanpa membandingkan rasio biaya-manfaat.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Setelah kebijakan baru diterapkan, angka keluhan turun 50%, tetapi jumlah pemohon juga turun 60% karena syaratnya terlalu rumit. Analisis yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak ada masalah"
+        },
+        {
+          "id": "B",
+          "text": "Layanan sudah 50% lebih baik"
+        },
+        {
+          "id": "C",
+          "text": "Syarat harus dibuat lebih rumit lagi"
+        },
+        {
+          "id": "D",
+          "text": "Penurunan keluhan bukan karena layanan membaik, melainkan karena warga kesulitan mengakses layanan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Evaluasi harus membaca indikator secara utuh. Kunci D pada soal ini adalah Penurunan keluhan bukan karena layanan membaik, melainkan karena warga kesulitan mengakses layanan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jangan hanya melihat satu angka (keluhan turun); lihat konteksnya (pemohon turun)."
+      ],
+      "solutionSteps": [
+        "Jika pemohon turun drastis, penurunan keluhan bisa menyesatkan.",
+        "Evaluasi harus membaca indikator secara utuh. Kunci D pada soal ini adalah Penurunan keluhan bukan karena layanan membaik, melainkan karena warga kesulitan mengakses layanan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Baca indikator berpasangan agar tidak tertipu angka semu.",
+      "commonTrap": "Mengira keluhan turun selalu berarti kualitas naik.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Evaluator menemukan data capaian tahun lalu hilang karena tidak diarsipkan rapi. Pelajaran untuk desain evaluasi berikutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menetapkan sistem pencatatan dan arsip data berkala sejak awal program berjalan"
+        },
+        {
+          "id": "B",
+          "text": "Menebak angka tahun lalu"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus evaluasi"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti indikator setiap minggu"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Dokumentasi data adalah syarat evaluasi yang kredibel. Kunci A pada soal ini adalah Menetapkan sistem pencatatan dan arsip data berkala sejak awal program berjalan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana mencegah hilangnya data pembanding?"
+      ],
+      "solutionSteps": [
+        "Pencatatan rutin sejak awal menjamin ketersediaan baseline.",
+        "Dokumentasi data adalah syarat evaluasi yang kredibel. Kunci A pada soal ini adalah Menetapkan sistem pencatatan dan arsip data berkala sejak awal program berjalan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Catat data sejak awal agar evaluasi kredibel.",
+      "commonTrap": "Mengisi data hilang dengan perkiraan.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pimpinan meminta evaluasi cepat dalam 3 hari untuk program besar. Langkah paling realistis adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak tugas"
+        },
+        {
+          "id": "B",
+          "text": "Fokus pada 3–5 indikator kunci yang datanya sudah tersedia dan catat keterbatasan ruang lingkupnya"
+        },
+        {
+          "id": "C",
+          "text": "Mengarang data lengkap"
+        },
+        {
+          "id": "D",
+          "text": "Menjanjikan riset 6 bulan selesai dalam 3 hari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Transparansi keterbatasan menjaga integritas laporan. Kunci B pada soal ini adalah Fokus pada 3–5 indikator kunci yang datanya sudah tersedia dan catat keterbatasan ruang lingkupnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Seimbangkan keterbatasan waktu dengan kejujuran metodologi."
+      ],
+      "solutionSteps": [
+        "Dalam waktu singkat, pilih indikator inti yang datanya valid.",
+        "Transparansi keterbatasan menjaga integritas laporan. Kunci B pada soal ini adalah Fokus pada 3–5 indikator kunci yang datanya sudah tersedia dan catat keterbatasan ruang lingkupnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Waktu singkat = fokus indikator kunci + catat keterbatasan.",
+      "commonTrap": "Mengorbankan validitas data demi laporan cepat.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Suatu program memiliki 15 indikator, namun 12 di antaranya hanya mengukur jumlah rapat dan surat keluar. Kelemahan desain evaluasinya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sudah sangat berdampak"
+        },
+        {
+          "id": "B",
+          "text": "Terlalu sedikit indikator"
+        },
+        {
+          "id": "C",
+          "text": "Terlalu fokus pada aktivitas administratif, kurang mengukur manfaat (outcome)"
+        },
+        {
+          "id": "D",
+          "text": "Fokus pada dampak"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Evaluasi harus menambah indikator outcome. Kunci C pada soal ini adalah Terlalu fokus pada aktivitas administratif, kurang mengukur manfaat (outcome); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Periksa apa yang sebenarnya diukur oleh 12 indikator tersebut."
+      ],
+      "solutionSteps": [
+        "Jumlah rapat dan surat adalah aktivitas/output administratif.",
+        "Evaluasi harus menambah indikator outcome. Kunci C pada soal ini adalah Terlalu fokus pada aktivitas administratif, kurang mengukur manfaat (outcome); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jangan penuhi evaluasi dengan ukuran aktivitas semata.",
+      "commonTrap": "Mengira banyak indikator otomatis berarti evaluasi baik.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Hasil evaluasi menunjukkan kebijakan berhasil di unit A karena kepala unitnya aktif mendampingi staf. Faktor ini menunjukkan pentingnya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghentikan evaluasi"
+        },
+        {
+          "id": "B",
+          "text": "Memindahkan kepala unit ke luar negeri"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus unit lain"
+        },
+        {
+          "id": "D",
+          "text": "Mendokumentasikan praktik baik (best practice) agar bisa direplikasi di unit lain"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Replikasi praktik baik mempercepat pemerataan mutu. Kunci D pada soal ini adalah Mendokumentasikan praktik baik (best practice) agar bisa direplikasi di unit lain; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Manfaatkan temuan positif untuk perbaikan luas."
+      ],
+      "solutionSteps": [
+        "Praktik baik di unit berhasil menjadi bahan belajar unit lain.",
+        "Replikasi praktik baik mempercepat pemerataan mutu. Kunci D pada soal ini adalah Mendokumentasikan praktik baik (best practice) agar bisa direplikasi di unit lain; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Temuan sukses = dokumentasikan & replikasi praktik baik.",
+      "commonTrap": "Mengabaikan faktor kunci keberhasilan unit A.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dalam laporan evaluasi, data mentah menunjukkan 25% berkas ditolak, tetapi ringkasan eksekutif menulis 'hampir seluruh berkas diterima'. Masalahnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketidakkonsistenan antara data temuan dan narasi kesimpulan"
+        },
+        {
+          "id": "B",
+          "text": "Angka 25% terlalu kecil"
+        },
+        {
+          "id": "C",
+          "text": "Ringkasan terlalu singkat"
+        },
+        {
+          "id": "D",
+          "text": "Data mentah salah format"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Narasi ringkasan wajib akurat mencerminkan data. Kunci A pada soal ini adalah Ketidakkonsistenan antara data temuan dan narasi kesimpulan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan angka 25% ditolak dengan klaim 'hampir seluruh diterima'."
+      ],
+      "solutionSteps": [
+        "Penolakan 1 dari 4 berkas cukup signifikan.",
+        "Narasi ringkasan wajib akurat mencerminkan data. Kunci A pada soal ini adalah Ketidakkonsistenan antara data temuan dan narasi kesimpulan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Narasi kesimpulan harus konsisten dengan angka data.",
+      "commonTrap": "Memperhalus narasi hingga menutupi masalah nyata.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Program bantuan berjalan baik, namun baru dirasakan manfaatnya 6 bulan setelah dana cair. Jika evaluasi dilakukan 1 minggu setelah cair, risikonya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hasilnya pasti akurat"
+        },
+        {
+          "id": "B",
+          "text": "Menyimpulkan program gagal terlalu dini sebelum dampak sempat muncul"
+        },
+        {
+          "id": "C",
+          "text": "Menghemat anggaran"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada risiko"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sesuaikan waktu pengukuran dengan sifat program. Kunci B pada soal ini adalah Menyimpulkan program gagal terlalu dini sebelum dampak sempat muncul; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan jeda waktu munculnya dampak."
+      ],
+      "solutionSteps": [
+        "Evaluasi terlalu dini hanya melihat output pencairan, bukan outcome.",
+        "Sesuaikan waktu pengukuran dengan sifat program. Kunci B pada soal ini adalah Menyimpulkan program gagal terlalu dini sebelum dampak sempat muncul; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jangan ukur outcome terlalu dini.",
+      "commonTrap": "Menilai dampak jangka menengah dalam 1 minggu.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Rekomendasi evaluasi tahun lalu tidak pernah dijalankan oleh unit pelaksana. Agar evaluasi tahun ini berdampak, perlu ditambahkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Font yang lebih besar"
+        },
+        {
+          "id": "B",
+          "text": "Lebih banyak halaman lampiran"
+        },
+        {
+          "id": "C",
+          "text": "Penanggung jawab tindak lanjut, tenggat waktu, dan pemantauan berkala"
+        },
+        {
+          "id": "D",
+          "text": "Rapat tanpa notula"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Monitoring tindak lanjut menutup siklus evaluasi. Kunci C pada soal ini adalah Penanggung jawab tindak lanjut, tenggat waktu, dan pemantauan berkala; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Mengapa rekomendasi sering berhenti di kertas?"
+      ],
+      "solutionSteps": [
+        "Tanpa PIC dan tenggat, rekomendasi mudah diabaikan.",
+        "Monitoring tindak lanjut menutup siklus evaluasi. Kunci C pada soal ini adalah Penanggung jawab tindak lanjut, tenggat waktu, dan pemantauan berkala; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Rekomendasi butuh PIC + tenggat + monitoring.",
+      "commonTrap": "Menyusun rekomendasi tanpa mekanisme tindak lanjut.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Tujuan akhir dari siklus Perumusan → Implementasi → Evaluasi kebijakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari kritik"
+        },
+        {
+          "id": "B",
+          "text": "Menambah jumlah peraturan"
+        },
+        {
+          "id": "C",
+          "text": "Menghabiskan anggaran tahunan"
+        },
+        {
+          "id": "D",
+          "text": "Pembelajaran berkelanjutan agar kebijakan berikutnya lebih tepat sasaran dan berdampak"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kebijakan publik terus disempurnakan berbasis bukti. Kunci D pada soal ini adalah Pembelajaran berkelanjutan agar kebijakan berikutnya lebih tepat sasaran dan berdampak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat siklus kebijakan sebagai lingkaran perbaikan."
+      ],
+      "solutionSteps": [
+        "Evaluasi menutup satu siklus dan menjadi masukan siklus berikutnya.",
+        "Kebijakan publik terus disempurnakan berbasis bukti. Kunci D pada soal ini adalah Pembelajaran berkelanjutan agar kebijakan berikutnya lebih tepat sasaran dan berdampak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Siklus kebijakan = perbaikan berkelanjutan berbasis bukti.",
+      "commonTrap": "Menganggap evaluasi sebagai akhir yang terpisah dari perencanaan.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

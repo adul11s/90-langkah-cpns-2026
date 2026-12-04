@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-066",
+  "day": 66,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tahap menerjemahkan aturan tertulis menjadi tindakan nyata di lapangan disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Implementasi kebijakan"
+        },
+        {
+          "id": "B",
+          "text": "Perumusan masalah"
+        },
+        {
+          "id": "C",
+          "text": "Evaluasi akhir"
+        },
+        {
+          "id": "D",
+          "text": "Pengarsipan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tahap pelaksanaan di lapangan disebut implementasi kebijakan. Kunci A pada soal ini adalah Implementasi kebijakan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci tindakan nyata di lapangan."
+      ],
+      "solutionSteps": [
+        "Aturan tertulis baru berdampak jika dijalankan.",
+        "Tahap pelaksanaan di lapangan disebut implementasi kebijakan. Kunci A pada soal ini adalah Implementasi kebijakan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Aturan menjadi tindakan nyata = implementasi.",
+      "commonTrap": "Mengira pengesahan aturan sudah cukup.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D066-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah surat edaran diterbitkan tanpa petunjuk teknis sehingga tiap daerah menafsirkannya berbeda. Hambatan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelebihan anggaran"
+        },
+        {
+          "id": "B",
+          "text": "Komunikasi kebijakan"
+        },
+        {
+          "id": "C",
+          "text": "Disposisi positif"
+        },
+        {
+          "id": "D",
+          "text": "Arsip statis"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ini merupakan masalah komunikasi kebijakan. Kunci B pada soal ini adalah Komunikasi kebijakan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan penyebab perbedaan penafsiran."
+      ],
+      "solutionSteps": [
+        "Perbedaan tafsir muncul karena pesan dan juknis tidak jelas.",
+        "Ini merupakan masalah komunikasi kebijakan. Kunci B pada soal ini adalah Komunikasi kebijakan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tafsir berbeda karena kurang juknis = komunikasi.",
+      "commonTrap": "Langsung menyalahkan sikap petugas.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D066-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Layanan daring diluncurkan, tetapi kantor cabang belum memiliki komputer dan jaringan memadai. Faktor yang menghambat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Komunikasi"
+        },
+        {
+          "id": "B",
+          "text": "Disposisi"
+        },
+        {
+          "id": "C",
+          "text": "Sumber daya"
+        },
+        {
+          "id": "D",
+          "text": "Bahasa"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kekurangan sarana termasuk faktor sumber daya. Kunci C pada soal ini adalah Sumber daya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek fasilitas dan sarana pendukung."
+      ],
+      "solutionSteps": [
+        "Komputer dan jaringan termasuk fasilitas/sarana.",
+        "Kekurangan sarana termasuk faktor sumber daya. Kunci C pada soal ini adalah Sumber daya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sarana, SDM, anggaran = sumber daya.",
+      "commonTrap": "Menyamakan kekurangan alat dengan penolakan petugas.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D066-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Petugas lapangan menolak memakai aplikasi baru karena merasa cara manual lebih nyaman. Faktor yang paling tepat menggambarkan kondisi ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelebihan SDM"
+        },
+        {
+          "id": "B",
+          "text": "Kekurangan anggaran"
+        },
+        {
+          "id": "C",
+          "text": "Struktur geografis"
+        },
+        {
+          "id": "D",
+          "text": "Disposisi pelaksana"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sikap dan kemauan pelaksana disebut disposisi. Kunci D pada soal ini adalah Disposisi pelaksana; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada sikap dan kemauan pelaksana."
+      ],
+      "solutionSteps": [
+        "Penolakan karena kenyamanan lama menunjukkan kurangnya komitmen.",
+        "Sikap dan kemauan pelaksana disebut disposisi. Kunci D pada soal ini adalah Disposisi pelaksana; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sikap/komitmen pelaksana = disposisi.",
+      "commonTrap": "Mengira semua penolakan disebabkan kurangnya pelatihan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D066-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D066-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Implementasi kebijakan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dua unit kerja saling lempar tugas karena pembagian kewenangan dalam SOP tidak tegas. Hambatan ini termasuk faktor...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Struktur birokrasi"
+        },
+        {
+          "id": "B",
+          "text": "Komunikasi eksternal"
+        },
+        {
+          "id": "C",
+          "text": "Kekurangan formulir"
+        },
+        {
+          "id": "D",
+          "text": "Keterbatasan waktu"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Perbaikan dilakukan dengan memperjelas SOP. Kunci A pada soal ini adalah Struktur birokrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan kata kunci SOP dan pembagian kewenangan."
+      ],
+      "solutionSteps": [
+        "SOP dan kejelasan kewenangan antar-unit adalah bagian dari struktur birokrasi.",
+        "Perbaikan dilakukan dengan memperjelas SOP. Kunci A pada soal ini adalah Struktur birokrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "SOP & pembagian tugas = struktur birokrasi.",
+      "commonTrap": "Mengira masalah koordinasi cukup diselesaikan dengan teguran lisan.",
+      "source": "curriculum/day-066/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-066/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D066-GD-05"
+    }
+  ]
+}

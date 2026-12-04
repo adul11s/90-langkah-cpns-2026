@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-006",
+  "day": 6,
+  "version": 1,
+  "title": "UUD dan hubungan verbal",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-003"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-uud",
+    "tiu-verbal"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 16
+  },
+  "objectives": [
+    "Telusuri dasar minimal 4 dari 5 fakta pada naskah UUD NRI Tahun 1945.",
+    "Jelaskan arah relasi dan jawab minimal 4 dari 5 analogi.",
+    "Bedakan subjek, tindakan, dan cakupan dalam ayat UUD."
+  ],
+  "sources": [
+    {
+      "id": "uud-1945-jdih-dpr-day-006",
+      "title": "UUD NRI Tahun 1945 — naskah perbantuan dan kompilasi, JDIH Setjen DPR RI",
+      "locator": "Pembukaan alinea I–IV; BAB I Pasal 1 ayat (1)–(3); BAB II Pasal 3 ayat (1); BAB VII Pasal 20 ayat (1)–(2), (4)–(5); BAB VIIB Pasal 22E ayat (3)–(5); BAB IX Pasal 24C ayat (1), (4); BAB X Pasal 27 ayat (1)–(2); BAB XA Pasal 28D ayat (1)–(4); BAB XIII Pasal 31 ayat (1), (2), (4); Aturan Peralihan Pasal II; Aturan Tambahan Pasal I–II.",
+      "status": "VERIFIED",
+      "url": "https://jdih.dpr.go.id/index/uu1945",
+      "verifiedOn": "2026-12-03"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa beda lokasi rumusan Pancasila dan ketentuan negara hukum?",
+      "answer": "Rumusan lima sila ada di Pembukaan alinea IV. Ketentuan negara hukum ada di Pasal 1 ayat (3)."
+    },
+    {
+      "prompt": "Siapa yang membahas RUU untuk memperoleh persetujuan bersama?",
+      "answer": "DPR dan Presiden, menurut Pasal 20 ayat (2)."
+    },
+    {
+      "prompt": "Siapa peserta pemilihan anggota DPR/DPRD dan siapa peserta pemilihan anggota DPD?",
+      "answer": "Partai politik untuk DPR/DPRD dan perseorangan untuk DPD, menurut Pasal 22E ayat (3)–(4)."
+    },
+    {
+      "prompt": "Bagaimana membedakan subjek Pasal 28D ayat (1) dan ayat (3)?",
+      "answer": "Ayat (1) menyebut setiap orang. Ayat (3) menyebut setiap warga negara."
+    },
+    {
+      "prompt": "Siapa yang mengikuti dan siapa yang membiayai pendidikan dasar menurut Pasal 31 ayat (2)?",
+      "answer": "Warga negara wajib mengikuti. Pemerintah wajib membiayai."
+    },
+    {
+      "prompt": "Apa uji arah untuk relasi bagian ke keseluruhan?",
+      "answer": "Baca X merupakan bagian dari Y. Misalnya layar bagian dari ponsel."
+    },
+    {
+      "prompt": "Bagaimana menguji arah kategori ke jenis?",
+      "answer": "Baca Y adalah jenis X. Misalnya bebek adalah jenis burung untuk pasangan BURUNG : BEBEK."
+    },
+    {
+      "prompt": "Apa yang kamu tulis sebelum melihat opsi analogi?",
+      "answer": "Satu kalimat penghubung dengan posisi kiri dan kanan tetap, misalnya X dipakai untuk melakukan Y."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

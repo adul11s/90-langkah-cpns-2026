@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-070",
+  "day": 70,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Setelah pimpinan menuliskan disposisi pada surat masuk, tugas staf tata usaha selanjutnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyimpannya di laci pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Mencatat isi disposisi dan segera meneruskannya kepada unit/pejabat yang ditunjuk"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus tulisan disposisi"
+        },
+        {
+          "id": "D",
+          "text": "Menunggu 1 bulan sebelum dikirim"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pencatatan memudahkan pemantauan tindak lanjut. Kunci B pada soal ini adalah Mencatat isi disposisi dan segera meneruskannya kepada unit/pejabat yang ditunjuk; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Agar arahan pimpinan segera dieksekusi."
+      ],
+      "solutionSteps": [
+        "Disposisi harus segera sampai ke unit pelaksana.",
+        "Pencatatan memudahkan pemantauan tindak lanjut. Kunci B pada soal ini adalah Mencatat isi disposisi dan segera meneruskannya kepada unit/pejabat yang ditunjuk; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Catat disposisi → teruskan segera ke unit tujuan.",
+      "commonTrap": "Menahan surat berdisposisi di meja tata usaha.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika pimpinan harus menghadiri rapat penting besok pagi dengan bahan laporan 80 halaman, staf sebaiknya menyiapkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya sampul depan laporan"
+        },
+        {
+          "id": "B",
+          "text": "Fotokopi 80 halaman tanpa penanda apa pun"
+        },
+        {
+          "id": "C",
+          "text": "Ringkasan eksekutif 1–2 halaman berisi poin kunci dan opsi keputusan"
+        },
+        {
+          "id": "D",
+          "text": "Slide kosong"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Laporan lengkap tetap dibawa sebagai cadangan rujukan. Kunci C pada soal ini adalah Ringkasan eksekutif 1–2 halaman berisi poin kunci dan opsi keputusan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bantu pimpinan memahami inti bahan dengan cepat."
+      ],
+      "solutionSteps": [
+        "Ringkasan eksekutif menyoroti poin penting dan opsi keputusan.",
+        "Laporan lengkap tetap dibawa sebagai cadangan rujukan. Kunci C pada soal ini adalah Ringkasan eksekutif 1–2 halaman berisi poin kunci dan opsi keputusan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Bahan tebal = siapkan ringkasan eksekutif.",
+      "commonTrap": "Menyerahkan 80 halaman mentah 5 menit sebelum rapat.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa staf administrasi pimpinan perlu memeriksa kelengkapan bahan rapat pada H-1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena aturan melarang persiapan di hari-H"
+        },
+        {
+          "id": "B",
+          "text": "Agar staf bisa pulang lebih cepat"
+        },
+        {
+          "id": "C",
+          "text": "Supaya rapat dibatalkan"
+        },
+        {
+          "id": "D",
+          "text": "Agar masih ada waktu melengkapi data yang kurang sebelum rapat dimulai"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pimpinan tampil lebih siap dalam rapat. Kunci D pada soal ini adalah Agar masih ada waktu melengkapi data yang kurang sebelum rapat dimulai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan mitigasi risiko kekurangan bahan."
+      ],
+      "solutionSteps": [
+        "Pengecekan H-1 memberi ruang koreksi jika ada data atau konfirmasi yang kurang.",
+        "Pimpinan tampil lebih siap dalam rapat. Kunci D pada soal ini adalah Agar masih ada waktu melengkapi data yang kurang sebelum rapat dimulai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cek bahan H-1 = cegah kekacauan di hari-H.",
+      "commonTrap": "Baru mencari bahan 10 menit sebelum rapat dimulai.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa kolom 'Batas Waktu (Deadline)' sangat penting dalam notula tindak lanjut rapat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjadi acuan jelas kapan hasil keputusan harus dilaporkan selesai"
+        },
+        {
+          "id": "B",
+          "text": "Untuk menghias tabel notula"
+        },
+        {
+          "id": "C",
+          "text": "Agar rapat berlangsung lebih lama"
+        },
+        {
+          "id": "D",
+          "text": "Menggantikan tanda tangan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Memudahkan staf melakukan pengingat (follow-up). Kunci A pada soal ini adalah Menjadi acuan jelas kapan hasil keputusan harus dilaporkan selesai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tanpa tenggat waktu, tindak lanjut mudah tertunda."
+      ],
+      "solutionSteps": [
+        "Deadline memberi kepastian jadwal penyelesaian kepada PIC.",
+        "Memudahkan staf melakukan pengingat (follow-up). Kunci A pada soal ini adalah Menjadi acuan jelas kapan hasil keputusan harus dilaporkan selesai; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "PIC + Deadline = tindak lanjut terukur.",
+      "commonTrap": "Menulis tugas di notula tanpa batas waktu.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika ada surat masuk bertanda 'Sangat Segera', perlakuan staf agenda adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyamakannya dengan surat biasa"
+        },
+        {
+          "id": "B",
+          "text": "Memprioritaskan pencatatan dan penyampaiannya kepada pimpinan sesegera mungkin"
+        },
+        {
+          "id": "C",
+          "text": "Menunggu tumpukan surat penuh dulu"
+        },
+        {
+          "id": "D",
+          "text": "Menyimpannya untuk minggu depan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Penundaan dapat menghambat keputusan penting. Kunci B pada soal ini adalah Memprioritaskan pencatatan dan penyampaiannya kepada pimpinan sesegera mungkin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Sesuaikan kecepatan penanganan dengan sifat surat."
+      ],
+      "solutionSteps": [
+        "Sifat 'Sangat Segera' menandakan urgensi tinggi.",
+        "Penundaan dapat menghambat keputusan penting. Kunci B pada soal ini adalah Memprioritaskan pencatatan dan penyampaiannya kepada pimpinan sesegera mungkin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sangat Segera = prioritaskan penyampaiannya.",
+      "commonTrap": "Menahan surat mendesak karena menunggu jadwal rutin.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam mendukung Staf Ahli atau pimpinan, fungsi pemantauan (monitoring) tindak lanjut disposisi bertujuan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah jumlah rapat"
+        },
+        {
+          "id": "B",
+          "text": "Mencari kesalahan pribadi staf lain"
+        },
+        {
+          "id": "C",
+          "text": "Memastikan arahan pimpinan benar-benar dikerjakan dan selesai tepat waktu"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus arsip lama"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jika ada kendala di unit pelaksana, pimpinan bisa segera diberi info. Kunci C pada soal ini adalah Memastikan arahan pimpinan benar-benar dikerjakan dan selesai tepat waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Disposisi bukan akhir proses, melainkan awal pelaksanaan."
+      ],
+      "solutionSteps": [
+        "Monitoring memastikan tidak ada arahan yang terbengkalai.",
+        "Jika ada kendala di unit pelaksana, pimpinan bisa segera diberi info. Kunci C pada soal ini adalah Memastikan arahan pimpinan benar-benar dikerjakan dan selesai tepat waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Monitor disposisi = pastikan arahan tuntas.",
+      "commonTrap": "Menganggap tugas selesai begitu surat diteruskan.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kalimat ringkasan eksekutif yang paling baik untuk pimpinan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua berjalan seperti biasa"
+        },
+        {
+          "id": "B",
+          "text": "Permohonan izin X agak lambat akhir-akhir ini dan perlu dipikirkan bersama"
+        },
+        {
+          "id": "C",
+          "text": "Banyak sekali berkas yang masuk bulan ini sehingga staf kewalahan"
+        },
+        {
+          "id": "D",
+          "text": "Permohonan izin X tertunda 7 hari karena verifikasi ganda; opsi terbaik adalah memangkas 1 tahap persetujuan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kalimat kabur tidak membantu pengambilan keputusan. Kunci D pada soal ini adalah Permohonan izin X tertunda 7 hari karena verifikasi ganda; opsi terbaik adalah memangkas 1 tahap persetujuan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih kalimat yang memuat fakta terukur + akar masalah + rekomendasi."
+      ],
+      "solutionSteps": [
+        "Pimpinan butuh angka jelas (tertunda 7 hari), penyebab (verifikasi ganda), dan solusi.",
+        "Kalimat kabur tidak membantu pengambilan keputusan. Kunci D pada soal ini adalah Permohonan izin X tertunda 7 hari karena verifikasi ganda; opsi terbaik adalah memangkas 1 tahap persetujuan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Padat: fakta + penyebab + rekomendasi.",
+      "commonTrap": "Menulis ringkasan dengan kalimat umum tanpa data.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat menerima tamu atau penelepon resmi yang ingin bertemu pimpinan tanpa janji, sikap staf administrasi yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyambut sopan, menanyakan keperluan, mengecek jadwal pimpinan, dan mengonfirmasi ketersediaan"
+        },
+        {
+          "id": "B",
+          "text": "Langsung mengusir dengan nada tinggi"
+        },
+        {
+          "id": "C",
+          "text": "Membiarkannya masuk ruang pimpinan tanpa izin"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikannya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Konfirmasi jadwal melindungi fokus kerja pimpinan. Kunci A pada soal ini adalah Menyambut sopan, menanyakan keperluan, mengecek jadwal pimpinan, dan mengonfirmasi ketersediaan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga etika layanan sekaligus ketertiban agenda pimpinan."
+      ],
+      "solutionSteps": [
+        "Staf menjadi penjaga gerbang yang ramah namun tertib.",
+        "Konfirmasi jadwal melindungi fokus kerja pimpinan. Kunci A pada soal ini adalah Menyambut sopan, menanyakan keperluan, mengecek jadwal pimpinan, dan mengonfirmasi ketersediaan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Ramah + cek keperluan + konfirmasi jadwal pimpinan.",
+      "commonTrap": "Membiarkan tamu masuk mendadak atau menolak dengan kasar.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Daftar hadir rapat pimpinan perlu diarsipkan bersama notula karena...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk menghitung berat kertas"
+        },
+        {
+          "id": "B",
+          "text": "Menjadi bukti autentik siapa saja yang hadir dan menyepakati keputusan rapat"
+        },
+        {
+          "id": "C",
+          "text": "Sebagai pengganti surat tugas"
+        },
+        {
+          "id": "D",
+          "text": "Agar map terlihat tebal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menjadi bagian dari arsip kegiatan rapat. Kunci B pada soal ini adalah Menjadi bukti autentik siapa saja yang hadir dan menyepakati keputusan rapat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan daftar hadir dengan keabsahan rapat."
+      ],
+      "solutionSteps": [
+        "Daftar hadir membuktikan keterwakilan unit dalam pengambilan keputusan.",
+        "Menjadi bagian dari arsip kegiatan rapat. Kunci B pada soal ini adalah Menjadi bukti autentik siapa saja yang hadir dan menyepakati keputusan rapat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Notula + daftar hadir = bukti sah rapat.",
+      "commonTrap": "Membuang daftar hadir setelah rapat selesai.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika pimpinan meminta bahan rapat lintas biro dalam 2 jam, langkah paling efisien adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengarang angka sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Menunggu semua biro mengirim surat resmi minggu depan"
+        },
+        {
+          "id": "C",
+          "text": "Menghubungi narahubung resmi tiap biro, meminta poin inti terverifikasi, lalu menyusunnya dalam satu ringkasan"
+        },
+        {
+          "id": "D",
+          "text": "Menolak tugas"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Satu ringkasan terpadu memudahkan pimpinan membaca. Kunci C pada soal ini adalah Menghubungi narahubung resmi tiap biro, meminta poin inti terverifikasi, lalu menyusunnya dalam satu ringkasan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gunakan koordinasi cepat dan terarah."
+      ],
+      "solutionSteps": [
+        "Narahubung resmi mempercepat pengumpulan data valid.",
+        "Satu ringkasan terpadu memudahkan pimpinan membaca. Kunci C pada soal ini adalah Menghubungi narahubung resmi tiap biro, meminta poin inti terverifikasi, lalu menyusunnya dalam satu ringkasan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hubungi PIC biro → himpun poin valid → satu ringkasan.",
+      "commonTrap": "Menunggu pasif atau mengarang data.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pimpinan menerima 15 surat masuk dalam sehari. Cara terbaik staf tata usaha menyajikannya agar pimpinan tidak kewalahan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membacakan semuanya satu per satu selama 3 jam"
+        },
+        {
+          "id": "B",
+          "text": "Menumpuk semuanya acak tanpa urutan"
+        },
+        {
+          "id": "C",
+          "text": "Menahan 10 surat di laci"
+        },
+        {
+          "id": "D",
+          "text": "Mengelompokkan berdasarkan tingkat urgensi (Sangat Segera, Segera, Biasa) disertai ringkasan singkat tiap surat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ringkasan singkat mempercepat pemberian disposisi. Kunci D pada soal ini adalah Mengelompokkan berdasarkan tingkat urgensi (Sangat Segera, Segera, Biasa) disertai ringkasan singkat tiap surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bantu pimpinan memprioritaskan waktu."
+      ],
+      "solutionSteps": [
+        "Pengelompokan urgensi memudahkan pimpinan menangani hal paling mendesak dulu.",
+        "Ringkasan singkat mempercepat pemberian disposisi. Kunci D pada soal ini adalah Mengelompokkan berdasarkan tingkat urgensi (Sangat Segera, Segera, Biasa) disertai ringkasan singkat tiap surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Kelompokkan berdasar urgensi + ringkasan singkat.",
+      "commonTrap": "Menyajikan tumpukan surat acak tanpa sortir.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam notula rapat tertulis: 'Unit A akan menindaklanjuti masalah data.' Kelemahan kalimat ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak menyebutkan tindakan spesifik apa yang dilakukan dan kapan batas waktunya"
+        },
+        {
+          "id": "B",
+          "text": "Terlalu panjang"
+        },
+        {
+          "id": "C",
+          "text": "Terlalu banyak angka"
+        },
+        {
+          "id": "D",
+          "text": "Sudah sempurna"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tambahkan aksi konkret dan tenggat waktu jelas. Kunci A pada soal ini adalah Tidak menyebutkan tindakan spesifik apa yang dilakukan dan kapan batas waktunya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek tiga unsur wajib notula tindak lanjut."
+      ],
+      "solutionSteps": [
+        "Kalimat 'menindaklanjuti' terlalu umum.",
+        "Tambahkan aksi konkret dan tenggat waktu jelas. Kunci A pada soal ini adalah Tidak menyebutkan tindakan spesifik apa yang dilakukan dan kapan batas waktunya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sebutkan aksi konkret + PIC + tanggal target.",
+      "commonTrap": "Menulis tindak lanjut dengan kalimat kabur.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa staf administrasi pimpinan harus menjaga kerahasiaan informasi agenda atau draf kebijakan tertentu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar pimpinan terlihat misterius"
+        },
+        {
+          "id": "B",
+          "text": "Karena kebocoran informasi sebelum waktunya dapat mengganggu proses pengambilan keputusan dan etika jabatan"
+        },
+        {
+          "id": "C",
+          "text": "Supaya staf lain tidak bekerja"
+        },
+        {
+          "id": "D",
+          "text": "Karena semua surat harus dibakar"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menjaga kerahasiaan adalah bagian dari integritas profesional. Kunci B pada soal ini adalah Karena kebocoran informasi sebelum waktunya dapat mengganggu proses pengambilan keputusan dan etika jabatan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat nilai Loyal dan Integritas ASN."
+      ],
+      "solutionSteps": [
+        "Draf kebijakan dan agenda tertentu bersifat terbatas/rahasia.",
+        "Menjaga kerahasiaan adalah bagian dari integritas profesional. Kunci B pada soal ini adalah Karena kebocoran informasi sebelum waktunya dapat mengganggu proses pengambilan keputusan dan etika jabatan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jaga kerahasiaan draf & agenda terbatas.",
+      "commonTrap": "Membocorkan draf kebijakan ke grup percakapan umum.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika rapat pimpinan menghasilkan 5 keputusan, kapan sebaiknya notula ringkas dikirimkan kepada para peserta rapat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tahun depan"
+        },
+        {
+          "id": "B",
+          "text": "Satu bulan kemudian"
+        },
+        {
+          "id": "C",
+          "text": "Segera setelah rapat selesai (maksimal H+1) selagi ingatan dan konteks masih segar"
+        },
+        {
+          "id": "D",
+          "text": "Tidak perlu dikirim"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Juga memudahkan koreksi jika ada poin yang kurang tepat. Kunci C pada soal ini adalah Segera setelah rapat selesai (maksimal H+1) selagi ingatan dan konteks masih segar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Kecepatan distribusi notula memengaruhi kecepatan tindak lanjut."
+      ],
+      "solutionSteps": [
+        "Pengiriman cepat memastikan semua PIC langsung bekerja.",
+        "Juga memudahkan koreksi jika ada poin yang kurang tepat. Kunci C pada soal ini adalah Segera setelah rapat selesai (maksimal H+1) selagi ingatan dan konteks masih segar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Kirim notula segera (maksimal H+1).",
+      "commonTrap": "Menunda pengiriman notula hingga mendekati rapat berikutnya.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang pimpinan meminta pembaruan status atas 3 disposisi minggu lalu. Staf dapat menjawab dalam 1 menit jika...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menebak statusnya"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal semuanya di kepala"
+        },
+        {
+          "id": "C",
+          "text": "Baru menelepon semua unit saat ditanya"
+        },
+        {
+          "id": "D",
+          "text": "Memiliki tabel/log pelacakan disposisi yang diperbarui berkala"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ini membuat staf selalu siap memberi laporan akurat. Kunci D pada soal ini adalah Memiliki tabel/log pelacakan disposisi yang diperbarui berkala; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gunakan alat bantu pencatatan sederhana."
+      ],
+      "solutionSteps": [
+        "Log pelacakan disposisi mencatat tanggal, PIC, tenggat, dan status terkini.",
+        "Ini membuat staf selalu siap memberi laporan akurat. Kunci D pada soal ini adalah Memiliki tabel/log pelacakan disposisi yang diperbarui berkala; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pelihara log pelacakan disposisi.",
+      "commonTrap": "Mengandalkan ingatan atau baru mengecek saat ditanya.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika menyusun jadwal harian pimpinan, mengapa perlu menyisakan jeda waktu (buffer) antar-rapat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengantisipasi rapat yang molor, perpindahan lokasi, dan waktu membaca bahan rapat berikutnya"
+        },
+        {
+          "id": "B",
+          "text": "Agar pimpinan tidak bekerja"
+        },
+        {
+          "id": "C",
+          "text": "Untuk membuang waktu"
+        },
+        {
+          "id": "D",
+          "text": "Karena jam kantor pendek"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pimpinan punya waktu bernapas dan menyiapkan fokus. Kunci A pada soal ini adalah Mengantisipasi rapat yang molor, perpindahan lokasi, dan waktu membaca bahan rapat berikutnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jadwal yang terlalu rapat rentan efek domino keterlambatan."
+      ],
+      "solutionSteps": [
+        "Buffer 15–30 menit menjaga jadwal tetap realistis.",
+        "Pimpinan punya waktu bernapas dan menyiapkan fokus. Kunci A pada soal ini adalah Mengantisipasi rapat yang molor, perpindahan lokasi, dan waktu membaca bahan rapat berikutnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sediakan buffer waktu antar-rapat.",
+      "commonTrap": "Menyusun rapat beruntun tanpa jeda sama sekali.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa perbedaan utama antara 'agenda pimpinan' dan 'notula rapat'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keduanya sama persis"
+        },
+        {
+          "id": "B",
+          "text": "Agenda mengatur rencana jadwal sebelum/saat kegiatan; notula merekam hasil dan keputusan setelah rapat"
+        },
+        {
+          "id": "C",
+          "text": "Agenda dibuat setelah rapat"
+        },
+        {
+          "id": "D",
+          "text": "Notula berisi daftar undangan saja"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Notula = rekaman resmi hasil & tindak lanjut. Kunci B pada soal ini adalah Agenda mengatur rencana jadwal sebelum/saat kegiatan; notula merekam hasil dan keputusan setelah rapat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bedakan fungsi sebelum vs sesudah rapat."
+      ],
+      "solutionSteps": [
+        "Agenda = perencanaan waktu & topik.",
+        "Notula = rekaman resmi hasil & tindak lanjut. Kunci B pada soal ini adalah Agenda mengatur rencana jadwal sebelum/saat kegiatan; notula merekam hasil dan keputusan setelah rapat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Agenda = rencana jadwal; Notula = rekaman hasil.",
+      "commonTrap": "Mencampuradukkan fungsi agenda dan notula.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika pimpinan berhalangan hadir pada rapat eksternal penting dan menunjuk perwakilan, tugas staf administrasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus rapat dari kalender tanpa kabar"
+        },
+        {
+          "id": "B",
+          "text": "Diam saja"
+        },
+        {
+          "id": "C",
+          "text": "Menyiapkan surat tugas/mandat perwakilan, mengirim bahan rapat ke wakil, dan mengonfirmasi ke panitia"
+        },
+        {
+          "id": "D",
+          "text": "Menyuruh wakil datang tanpa bahan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Panitia perlu mendapat konfirmasi perubahan kehadiran. Kunci C pada soal ini adalah Menyiapkan surat tugas/mandat perwakilan, mengirim bahan rapat ke wakil, dan mengonfirmasi ke panitia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pastikan perwakilan siap secara administrasi dan substansi."
+      ],
+      "solutionSteps": [
+        "Wakil butuh mandat resmi dan bahan ringkas agar bisa berbicara tepat.",
+        "Panitia perlu mendapat konfirmasi perubahan kehadiran. Kunci C pada soal ini adalah Menyiapkan surat tugas/mandat perwakilan, mengirim bahan rapat ke wakil, dan mengonfirmasi ke panitia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Siapkan mandat + bahan + konfirmasi panitia.",
+      "commonTrap": "Mengirim perwakilan tanpa bahan atau konfirmasi.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam ringkasan eksekutif, mengapa opsi kebijakan sebaiknya disajikan lebih dari satu alternatif beserta risikonya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supaya staf tidak bertanggung jawab"
+        },
+        {
+          "id": "B",
+          "text": "Agar pimpinan bingung"
+        },
+        {
+          "id": "C",
+          "text": "Untuk memperpanjang halaman"
+        },
+        {
+          "id": "D",
+          "text": "Memberi pimpinan ruang membandingkan manfaat dan risiko sebelum memilih keputusan terbaik"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rekomendasi tetap diberikan sebagai pilihan terkuat. Kunci D pada soal ini adalah Memberi pimpinan ruang membandingkan manfaat dan risiko sebelum memilih keputusan terbaik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pimpinan adalah pengambil keputusan; staf adalah penyaji telaahan."
+      ],
+      "solutionSteps": [
+        "Menyajikan opsi beserta pro-kontra menunjukkan analisis yang objektif.",
+        "Rekomendasi tetap diberikan sebagai pilihan terkuat. Kunci D pada soal ini adalah Memberi pimpinan ruang membandingkan manfaat dan risiko sebelum memilih keputusan terbaik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sajikan opsi + risiko + rekomendasi.",
+      "commonTrap": "Hanya menyodorkan satu pilihan tanpa analisis alternatif.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Indikator utama bahwa administrasi pimpinan di sebuah unit berjalan baik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arus surat, jadwal, bahan rapat, dan tindak lanjut disposisi berjalan tertib tanpa hambatan mendadak"
+        },
+        {
+          "id": "B",
+          "text": "Meja staf penuh kertas"
+        },
+        {
+          "id": "C",
+          "text": "Pimpinan sering lembur mencari berkas"
+        },
+        {
+          "id": "D",
+          "text": "Semua rapat selalu terlambat"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tidak ada surat hilang atau jadwal bentrok. Kunci A pada soal ini adalah Arus surat, jadwal, bahan rapat, dan tindak lanjut disposisi berjalan tertib tanpa hambatan mendadak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat dampak nyatanya pada kelancaran kerja pimpinan."
+      ],
+      "solutionSteps": [
+        "Administrasi yang baik membuat pimpinan fokus pada keputusan strategis.",
+        "Tidak ada surat hilang atau jadwal bentrok. Kunci A pada soal ini adalah Arus surat, jadwal, bahan rapat, dan tindak lanjut disposisi berjalan tertib tanpa hambatan mendadak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tertib surat, jadwal, bahan, dan tindak lanjut.",
+      "commonTrap": "Mengukur kinerja dari banyaknya kertas di meja.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pimpinan marah karena baru mengetahui ada undangan rapat penting 10 menit sebelum acara dimulai, padahal surat masuk sudah diterima 3 hari lalu. Akar masalahnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Undangan terlalu penting"
+        },
+        {
+          "id": "B",
+          "text": "Kelalaian registrasi dan penyampaian surat masuk yang bersifat segera"
+        },
+        {
+          "id": "C",
+          "text": "Pimpinan terlalu sibuk"
+        },
+        {
+          "id": "D",
+          "text": "Ruang rapat terlalu jauh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sistem agenda harian gagal memberi peringatan. Kunci B pada soal ini adalah Kelalaian registrasi dan penyampaian surat masuk yang bersifat segera; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Mengapa surat 3 hari lalu baru sampai 10 menit sebelum acara?"
+      ],
+      "solutionSteps": [
+        "Surat masuk tidak segera dipilah urgensinya dan disampaikan.",
+        "Sistem agenda harian gagal memberi peringatan. Kunci B pada soal ini adalah Kelalaian registrasi dan penyampaian surat masuk yang bersifat segera; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pilah urgensi surat masuk sejak hari penerimaan.",
+      "commonTrap": "Menumpuk surat masuk tanpa melihat tanggal acara.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dua staf menjadwalkan dua rapat berbeda untuk pimpinan pada jam yang sama karena memakai catatan kalender terpisah. Solusi sistemik terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memakai kertas tempel di meja masing-masing"
+        },
+        {
+          "id": "B",
+          "text": "Melarang pimpinan ikut rapat"
+        },
+        {
+          "id": "C",
+          "text": "Menggunakan satu kalender jadwal pimpinan terpusat yang diperbarui real-time oleh admin"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus salah satu staf"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Semua perubahan jadwal masuk ke satu sistem. Kunci C pada soal ini adalah Menggunakan satu kalender jadwal pimpinan terpusat yang diperbarui real-time oleh admin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Atasi masalah pencatatan ganda yang terpisah."
+      ],
+      "solutionSteps": [
+        "Satu sumber kebenaran (single source of truth) kalender mencegah bentrok.",
+        "Semua perubahan jadwal masuk ke satu sistem. Kunci C pada soal ini adalah Menggunakan satu kalender jadwal pimpinan terpusat yang diperbarui real-time oleh admin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Satu kalender terpusat cegah jadwal ganda.",
+      "commonTrap": "Memakai kalender terpisah antar-staf.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dalam 3 bulan terakhir, 50% arahan disposisi pimpinan tidak jelas status selesainya. Perbaikan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengurangi jumlah surat masuk"
+        },
+        {
+          "id": "B",
+          "text": "Berhenti mencatat disposisi"
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan semua unit"
+        },
+        {
+          "id": "D",
+          "text": "Membuat log pemantauan disposisi dengan PIC, tenggat, dan jadwal follow-up mingguan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemantauan mingguan memastikan akuntabilitas. Kunci D pada soal ini adalah Membuat log pemantauan disposisi dengan PIC, tenggat, dan jadwal follow-up mingguan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bangun mekanisme pelacakan yang sederhana."
+      ],
+      "solutionSteps": [
+        "Tanpa log dan follow-up, disposisi mudah terlupakan.",
+        "Pemantauan mingguan memastikan akuntabilitas. Kunci D pada soal ini adalah Membuat log pemantauan disposisi dengan PIC, tenggat, dan jadwal follow-up mingguan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Log disposisi + follow-up berkala.",
+      "commonTrap": "Menganggap disposisi selesai begitu dikirim.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Staf menyerahkan laporan 120 halaman kepada pimpinan tanpa ringkasan 15 menit sebelum rapat. Akibatnya pimpinan kesulitan menjawab pertanyaan teknis di rapat. Kesalahan staf adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak menyiapkan executive summary dan menyerahkan bahan terlalu mepet waktu"
+        },
+        {
+          "id": "B",
+          "text": "Laporannya kurang tebal"
+        },
+        {
+          "id": "C",
+          "text": "Pimpinan kurang cepat membaca"
+        },
+        {
+          "id": "D",
+          "text": "Rapatnya terlalu pagi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Persiapan bahan adalah tugas utama dukungan pimpinan. Kunci A pada soal ini adalah Tidak menyiapkan executive summary dan menyerahkan bahan terlalu mepet waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat dua kesalahan: tidak ada ringkasan dan waktu penyerahan."
+      ],
+      "solutionSteps": [
+        "Pimpinan butuh ringkasan 1 halaman dan waktu baca minimal H-1.",
+        "Persiapan bahan adalah tugas utama dukungan pimpinan. Kunci A pada soal ini adalah Tidak menyiapkan executive summary dan menyerahkan bahan terlalu mepet waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Siapkan executive summary maksimal H-1.",
+      "commonTrap": "Menyerahkan dokumen tebal mendadak.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Notula rapat minggu lalu hanya berisi daftar hadir dan kalimat 'rapat membahas anggaran'. Saat ditagih hasilnya, peserta saling berbeda ingatan. Kelemahan notula tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terlalu banyak tanda tangan"
+        },
+        {
+          "id": "B",
+          "text": "Tidak mencatat poin keputusan, alasan, PIC, dan tenggat tindak lanjut"
+        },
+        {
+          "id": "C",
+          "text": "Kertasnya kurang bagus"
+        },
+        {
+          "id": "D",
+          "text": "Dibuat terlalu cepat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "PIC dan tenggat wajib tertulis jelas. Kunci B pada soal ini adalah Tidak mencatat poin keputusan, alasan, PIC, dan tenggat tindak lanjut; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa fungsi utama notula sebagai dokumen resmi?"
+      ],
+      "solutionSteps": [
+        "Notula harus merekam keputusan konkret agar tidak bergantung pada ingatan.",
+        "PIC dan tenggat wajib tertulis jelas. Kunci B pada soal ini adalah Tidak mencatat poin keputusan, alasan, PIC, dan tenggat tindak lanjut; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Notula wajib catat keputusan + PIC + tenggat.",
+      "commonTrap": "Menulis notula hanya berupa topik umum tanpa keputusan.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Seorang tamu penting datang sesuai jadwal di kalender, namun ruang rapat masih dipakai unit lain karena tidak ada konfirmasi pemesanan ruang. Pencegahan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membatalkan pertemuan"
+        },
+        {
+          "id": "B",
+          "text": "Menyuruh tamu menunggu di parkiran"
+        },
+        {
+          "id": "C",
+          "text": "Memastikan pemesanan ruang rapat dan kesiapan teknis (proyektor/audio) dikonfirmasi H-1"
+        },
+        {
+          "id": "D",
+          "text": "Menggunakan ruang gudang"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ini bagian dari manajemen agenda yang profesional. Kunci C pada soal ini adalah Memastikan pemesanan ruang rapat dan kesiapan teknis (proyektor/audio) dikonfirmasi H-1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek kesiapan logistik rapat sebelum hari-H."
+      ],
+      "solutionSteps": [
+        "Konfirmasi ruang dan perlengkapan H-1 mencegah kekacauan saat tamu tiba.",
+        "Ini bagian dari manajemen agenda yang profesional. Kunci C pada soal ini adalah Memastikan pemesanan ruang rapat dan kesiapan teknis (proyektor/audio) dikonfirmasi H-1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Konfirmasi ruang & teknis rapat pada H-1.",
+      "commonTrap": "Mengasumsikan ruang rapat selalu kosong.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Surat masuk berisi keluhan mendesak dari masyarakat, tetapi staf menaruhnya di tumpukan paling bawah karena fokus pada surat dari pejabat. Sikap ini keliru karena...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua surat harus dibuang"
+        },
+        {
+          "id": "B",
+          "text": "Surat masyarakat tidak perlu dibaca"
+        },
+        {
+          "id": "C",
+          "text": "Pejabat tidak pernah mengirim surat penting"
+        },
+        {
+          "id": "D",
+          "text": "Urgensi surat dinilai dari isi dan dampaknya, bukan hanya dari siapa pengirimnya"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Staf harus menilai urgensi berdasarkan substansi. Kunci D pada soal ini adalah Urgensi surat dinilai dari isi dan dampaknya, bukan hanya dari siapa pengirimnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Terapkan prinsip pelayanan publik dan objektivitas urgensi."
+      ],
+      "solutionSteps": [
+        "Keluhan mendesak berdampak langsung pada layanan publik.",
+        "Staf harus menilai urgensi berdasarkan substansi. Kunci D pada soal ini adalah Urgensi surat dinilai dari isi dan dampaknya, bukan hanya dari siapa pengirimnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Nilai urgensi dari isi & dampak, bukan status pengirim semata.",
+      "commonTrap": "Mengabaikan surat pengaduan masyarakat.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pimpinan meminta Anda merangkum 3 masukan unit yang saling berbeda pendapat untuk bahan rapat. Cara penyajian paling objektif adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyajikan posisi masing-masing unit secara berimbang beserta data pendukung dan opsi titik temunya"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus pendapat unit yang tidak Anda sukai"
+        },
+        {
+          "id": "C",
+          "text": "Hanya menyalin pendapat satu unit"
+        },
+        {
+          "id": "D",
+          "text": "Mengatakan semua unit salah"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Opsi titik temu membantu pimpinan memfasilitasi keputusan. Kunci A pada soal ini adalah Menyajikan posisi masing-masing unit secara berimbang beserta data pendukung dan opsi titik temunya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga netralitas dan objektivitas telaahan."
+      ],
+      "solutionSteps": [
+        "Pimpinan perlu melihat gambaran utuh perbedaan pendapat.",
+        "Opsi titik temu membantu pimpinan memfasilitasi keputusan. Kunci A pada soal ini adalah Menyajikan posisi masing-masing unit secara berimbang beserta data pendukung dan opsi titik temunya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sajikan berimbang + data + opsi titik temu.",
+      "commonTrap": "Memihak satu unit dan menyembunyikan masukan lain.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Saat pimpinan sedang dinas luar kota, masuk surat mendesak yang memerlukan keputusan segera. Langkah staf tata usaha adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menunggu pimpinan pulang 5 hari lagi tanpa kabar"
+        },
+        {
+          "id": "B",
+          "text": "Segera menghubungi pimpinan melalui saluran resmi untuk melaporkan inti surat dan meminta arahan/pelimpahan"
+        },
+        {
+          "id": "C",
+          "text": "Menandatangani sendiri atas nama pimpinan tanpa izin"
+        },
+        {
+          "id": "D",
+          "text": "Membuang surat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jika ada pejabat pelaksana harian (Plh.), arahkan sesuai ketentuan. Kunci B pada soal ini adalah Segera menghubungi pimpinan melalui saluran resmi untuk melaporkan inti surat dan meminta arahan/pelimpahan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Dinas luar bukan berarti komunikasi terputus."
+      ],
+      "solutionSteps": [
+        "Teknologi memungkinkan konfirmasi cepat untuk hal mendesak.",
+        "Jika ada pejabat pelaksana harian (Plh.), arahkan sesuai ketentuan. Kunci B pada soal ini adalah Segera menghubungi pimpinan melalui saluran resmi untuk melaporkan inti surat dan meminta arahan/pelimpahan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Konfirmasi cepat ke pimpinan atau Plh. sesuai aturan.",
+      "commonTrap": "Menunda urusan mendesak hingga pimpinan kembali.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: File bahan rapat pimpinan disimpan dengan nama 'Bahan_Rapat_Besok.pptx' tanpa tanggal dan topik. Sebulan kemudian file tersebut sulit dicari. Perbaikannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menamai 'Rapat_Terbaru.pptx'"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus file setelah rapat"
+        },
+        {
+          "id": "C",
+          "text": "Menamai file dengan tanggal, topik rapat, dan versi (misal 2026-12-04_Rapat_Evaluasi_v1.pptx)"
+        },
+        {
+          "id": "D",
+          "text": "Menyimpan di folder Sampah"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tanggal YYYY-MM-DD menjaga urutan kronologis. Kunci C pada soal ini adalah Menamai file dengan tanggal, topik rapat, dan versi (misal 2026-12-04_Rapat_Evaluasi_v1.pptx); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan dengan materi kearsipan digital Hari 69."
+      ],
+      "solutionSteps": [
+        "Penamaan standar memudahkan temu kembali saat pimpinan menanyakan bahan lama.",
+        "Tanggal YYYY-MM-DD menjaga urutan kronologis. Kunci C pada soal ini adalah Menamai file dengan tanggal, topik rapat, dan versi (misal 2026-12-04_Rapat_Evaluasi_v1.pptx); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan format Tanggal_Topik_Versi.",
+      "commonTrap": "Memakai kata 'Besok' atau 'Terbaru' pada nama file.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Rapat koordinasi molor 45 menit karena pembicaraan melebar keluar topik. Peran staf/notulis untuk membantu pimpinan menjaga efektivitas adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keluar ruangan"
+        },
+        {
+          "id": "B",
+          "text": "Ikut berdebat panjang"
+        },
+        {
+          "id": "C",
+          "text": "Mematikan lampu ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Menyiapkan agenda rapat dengan alokasi waktu per topik dan mengingatkan waktu secara santun jika diperlukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pengingat waktu yang santun membantu pimpinan mengendalikan rapat. Kunci D pada soal ini adalah Menyiapkan agenda rapat dengan alokasi waktu per topik dan mengingatkan waktu secara santun jika diperlukan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Agenda yang terstruktur menjaga fokus rapat."
+      ],
+      "solutionSteps": [
+        "Pembagian waktu per topik membatasi pembahasan melebar.",
+        "Pengingat waktu yang santun membantu pimpinan mengendalikan rapat. Kunci D pada soal ini adalah Menyiapkan agenda rapat dengan alokasi waktu per topik dan mengingatkan waktu secara santun jika diperlukan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Agenda bertarget waktu menjaga rapat tetap fokus.",
+      "commonTrap": "Membuat rapat tanpa agenda topik dan batas waktu.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Setelah rapat selesai, seorang kepala unit menanyakan kembali apa tugas unitnya karena tidak menyimak saat rapat. Solusi paling tertib adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirimkan notula resmi yang memuat daftar keputusan, PIC, dan tenggat waktu kepada seluruh peserta"
+        },
+        {
+          "id": "B",
+          "text": "Menyuruhnya menebak sendiri"
+        },
+        {
+          "id": "C",
+          "text": "Memarahinya di grup"
+        },
+        {
+          "id": "D",
+          "text": "Mengadakan rapat ulang 2 jam"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Semua unit memiliki pegangan tertulis yang sama. Kunci A pada soal ini adalah Mengirimkan notula resmi yang memuat daftar keputusan, PIC, dan tenggat waktu kepada seluruh peserta; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Notula tertulis adalah rujukan resmi bersama."
+      ],
+      "solutionSteps": [
+        "Notula menghilangkan perbedaan persepsi pasca-rapat.",
+        "Semua unit memiliki pegangan tertulis yang sama. Kunci A pada soal ini adalah Mengirimkan notula resmi yang memuat daftar keputusan, PIC, dan tenggat waktu kepada seluruh peserta; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Notula tertulis = rujukan resmi seluruh PIC.",
+      "commonTrap": "Mengandalkan ingatan lisan peserta rapat.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Staf menggunakan akun email pribadi untuk mengirim bahan rapat rahasia pimpinan karena email dinas sedang lambat. Risiko tindakan ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Email terkirim terlalu cepat"
+        },
+        {
+          "id": "B",
+          "text": "Pelanggaran keamanan informasi dan kerahasiaan data kedinasan"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada risiko"
+        },
+        {
+          "id": "D",
+          "text": "Menghemat kuota kantor"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Gunakan saluran resmi instansi. Kunci B pada soal ini adalah Pelanggaran keamanan informasi dan kerahasiaan data kedinasan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat aturan keamanan informasi dinas."
+      ],
+      "solutionSteps": [
+        "Dokumen rahasia dinas tidak boleh dikirim melalui akun pribadi yang tidak terjamin keamanannya.",
+        "Gunakan saluran resmi instansi. Kunci B pada soal ini adalah Pelanggaran keamanan informasi dan kerahasiaan data kedinasan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan saluran resmi untuk dokumen kedinasan.",
+      "commonTrap": "Memakai akun pribadi untuk dokumen rahasia kantor.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pimpinan sering terganggu oleh pertanyaan teknis kecil dari staf yang sebenarnya sudah ada di SOP. Peran Subbagian TU/staf administrasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menutup pintu bagi semua staf"
+        },
+        {
+          "id": "B",
+          "text": "Meneruskan semua pertanyaan kecil ke pimpinan"
+        },
+        {
+          "id": "C",
+          "text": "Menyaring dan menjawab pertanyaan teknis rutin berdasarkan SOP agar pimpinan fokus pada keputusan strategis"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus SOP"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pimpinan hanya menangani hal yang memang membutuhkan keputusannya. Kunci C pada soal ini adalah Menyaring dan menjawab pertanyaan teknis rutin berdasarkan SOP agar pimpinan fokus pada keputusan strategis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lindungi waktu strategis pimpinan."
+      ],
+      "solutionSteps": [
+        "Pertanyaan prosedural rutin dapat diselesaikan di level TU/staf.",
+        "Pimpinan hanya menangani hal yang memang membutuhkan keputusannya. Kunci C pada soal ini adalah Menyaring dan menjawab pertanyaan teknis rutin berdasarkan SOP agar pimpinan fokus pada keputusan strategis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Saring urusan rutin sesuai SOP agar pimpinan fokus strategis.",
+      "commonTrap": "Membebani pimpinan dengan semua detail teknis rutin.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D070-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pimpinan",
+      "competencyId": "skb-administrasi-pimpinan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Keterkaitan antara Arsip (Hari 69) dan Administrasi Pimpinan (Hari 70) terlihat paling jelas pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsip hanya untuk dokumen keuangan"
+        },
+        {
+          "id": "B",
+          "text": "Keduanya tidak berhubungan"
+        },
+        {
+          "id": "C",
+          "text": "Administrasi pimpinan tidak butuh arsip"
+        },
+        {
+          "id": "D",
+          "text": "Setiap surat masuk, disposisi, bahan rapat, dan notula pimpinan harus terdokumentasi rapi agar mudah ditelusuri kembali"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pengarsipan yang baik memudahkan penelaah merujuk keputusan sebelumnya. Kunci D pada soal ini adalah Setiap surat masuk, disposisi, bahan rapat, dan notula pimpinan harus terdokumentasi rapi agar mudah ditelusuri kembali; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat bagaimana keputusan pimpinan menjadi arsip penting."
+      ],
+      "solutionSteps": [
+        "Rekaman disposisi dan notula adalah bukti keputusan pimpinan.",
+        "Pengarsipan yang baik memudahkan penelaah merujuk keputusan sebelumnya. Kunci D pada soal ini adalah Setiap surat masuk, disposisi, bahan rapat, dan notula pimpinan harus terdokumentasi rapi agar mudah ditelusuri kembali; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Administrasi pimpinan yang tertib menghasilkan arsip keputusan yang andal.",
+      "commonTrap": "Menganggap notula dan disposisi tidak perlu diarsipkan.",
+      "source": "curriculum/day-070/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-070/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

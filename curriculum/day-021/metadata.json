@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-021",
+  "day": 21,
+  "version": 2,
+  "title": "Figural dasar",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-017"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-figural"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Bedakan rotasi, pencerminan, dan perpindahan bentuk"
+  ],
+  "sources": [
+    {
+      "id": "local-day-021",
+      "title": "Materi latihan asli Hari 21",
+      "locator": "curriculum/day-021/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "kepmenpanrb-674-2026-day-021",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi PNS dan Nilai Ambang Batas SKD",
+      "locator": "Lampiran I bagian E angka 1 huruf b angka 3, halaman 17; kemampuan figural",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=16",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "R — prinsip inti",
+      "answer": "Putar bentuk mengubah orientasi terhadap pusat; refleksi membaliknya terhadap sumbu; perpindahan menggeser semua titik dengan arah dan jarak sama."
+    },
+    {
+      "prompt": "R — langkah pertama",
+      "answer": "Tandai titik acuan, arah, sudut, sumbu, dan jarak sebelum membandingkan gambar."
+    },
+    {
+      "prompt": "R — jebakan umum",
+      "answer": "Periksa aturan, satuan, arah, atau dampak yang relevan."
+    },
+    {
+      "prompt": "R — cara cek",
+      "answer": "Uji hasil dengan metode kedua atau checklist."
+    },
+    {
+      "prompt": "l — contoh",
+      "answer": "Lacak satu titik acuan pada bentuk asimetris."
+    },
+    {
+      "prompt": "l — remedial",
+      "answer": "Klasifikasikan kesalahan dan ulangi soal baru."
+    },
+    {
+      "prompt": "Apa bukti jawaban?",
+      "answer": "Jawaban beserta langkah dan alasan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa target evaluasi?",
+      "answer": "Kenali transformasi pada 4 dari 5 pola."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

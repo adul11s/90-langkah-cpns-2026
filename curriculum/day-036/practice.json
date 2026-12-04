@@ -1,0 +1,2356 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-036",
+  "day": 36,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Lansia kesulitan mengisi formulir digital sendiri. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membantu menjelaskan langkah dan memastikan data tetap berasal dari pemohon.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Mengisi semua data tanpa bertanya.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menyuruhnya kembali dengan keluarga.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menolak karena layanan sudah digital.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta pemohon memberikan kata sandi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Pendampingan membantu akses tanpa mengambil alih keputusan atau meminta kredensial.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengisi semua data tanpa bertanya.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruhnya kembali dengan keluarga.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak karena layanan sudah digital.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon memberikan kata sandi."
+      },
+      "explanation": "Pendampingan membantu akses tanpa mengambil alih keputusan atau meminta kredensial.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pendampingan membantu akses tanpa mengambil alih keputusan atau meminta kredensial."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon tidak lancar berbahasa Indonesia dan salah memahami instruksi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Berbicara lebih keras.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menggunakan bahasa yang lebih sederhana atau bantuan penerjemah resmi bila tersedia.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Mengakhiri layanan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Meminta pemohon menandatangani apa pun.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menertawakan kesalahannya.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Berbicara lebih keras.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Komunikasi aksesibel menjaga pemohon memahami proses sebelum mengambil keputusan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengakhiri layanan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menandatangani apa pun.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menertawakan kesalahannya."
+      },
+      "explanation": "Komunikasi aksesibel menjaga pemohon memahami proses sebelum mengambil keputusan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Komunikasi aksesibel menjaga pemohon memahami proses sebelum mengambil keputusan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon hamil meminta duduk karena ruang tunggu penuh. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengabaikan karena semua antrean sama.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta pemohon pulang.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mencari tempat duduk atau prioritas yang memang diatur, lalu menjelaskan secara wajar.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Memberi kursi hanya jika memberi imbalan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memindahkan semua antrean tanpa alasan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan karena semua antrean sama.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon pulang.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kebutuhan akses dan kesehatan dipertimbangkan melalui mekanisme yang sah, bukan perlakuan sewenang-wenang.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi kursi hanya jika memberi imbalan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memindahkan semua antrean tanpa alasan."
+      },
+      "explanation": "Kebutuhan akses dan kesehatan dipertimbangkan melalui mekanisme yang sah, bukan perlakuan sewenang-wenang.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kebutuhan akses dan kesehatan dipertimbangkan melalui mekanisme yang sah, bukan perlakuan sewenang-wenang."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Keluhan warga belum dapat diselesaikan di meja Anda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyatakan bukan urusan Anda.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menutup tiket agar antrean berkurang.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Meminta warga mencari pejabat sendiri.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Meneruskan ke unit berwenang dengan nomor tiket dan batas tindak lanjut.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menjanjikan pasti selesai hari ini.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyatakan bukan urusan Anda.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup tiket agar antrean berkurang.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta warga mencari pejabat sendiri.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Eskalasi dengan jejak dan batas waktu lebih akuntabel daripada menolak atau berjanji berlebihan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjanjikan pasti selesai hari ini."
+      },
+      "explanation": "Eskalasi dengan jejak dan batas waktu lebih akuntabel daripada menolak atau berjanji berlebihan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Eskalasi dengan jejak dan batas waktu lebih akuntabel daripada menolak atau berjanji berlebihan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dua papan informasi kantor mencantumkan persyaratan yang berbeda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih papan yang paling mudah.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta pemohon menebak.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menghapus salah satu papan tanpa koordinasi.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan petugas sebelumnya.",
+          "weight": 1
+        },
+        {
+          "id": "E",
+          "text": "Memeriksa sumber aturan, memberi penjelasan sementara, dan meminta pembaruan resmi.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memilih papan yang paling mudah.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menebak.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus salah satu papan tanpa koordinasi.",
+        "D": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan petugas sebelumnya.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Konsistensi informasi harus dikembalikan ke sumber resmi dan dikomunikasikan dengan jelas."
+      },
+      "explanation": "Konsistensi informasi harus dikembalikan ke sumber resmi dan dikomunikasikan dengan jelas.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Konsistensi informasi harus dikembalikan ke sumber resmi dan dikomunikasikan dengan jelas."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon menyampaikan keadaan darurat yang mungkin memerlukan prioritas. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memverifikasi fakta minimum dan memanggil petugas berwenang sesuai aturan prioritas.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikannya agar tidak salah.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Langsung melompati semua antrean.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Meminta bukti yang tidak relevan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh pemohon berdebat dengan antrean.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Prioritas harus berbasis verifikasi dan kewenangan, bukan volume suara pemohon.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikannya agar tidak salah.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Langsung melompati semua antrean.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta bukti yang tidak relevan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon berdebat dengan antrean."
+      },
+      "explanation": "Prioritas harus berbasis verifikasi dan kewenangan, bukan volume suara pemohon.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Prioritas harus berbasis verifikasi dan kewenangan, bukan volume suara pemohon."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon mengambil nomor antrean yang salah. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memarahinya di depan antrean.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menjelaskan loket yang tepat dan membantu mengalihkan sesuai sistem.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Membiarkannya menunggu sampai tutup.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memberi nomor baru tanpa mencatat.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta uang untuk memperbaiki nomor.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memarahinya di depan antrean.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Koreksi yang jelas dan tercatat menyelesaikan masalah tanpa mempermalukan pemohon.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkannya menunggu sampai tutup.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi nomor baru tanpa mencatat.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta uang untuk memperbaiki nomor."
+      },
+      "explanation": "Koreksi yang jelas dan tercatat menyelesaikan masalah tanpa mempermalukan pemohon.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Koreksi yang jelas dan tercatat menyelesaikan masalah tanpa mempermalukan pemohon."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pengajuan daring gagal karena gangguan sistem dan batas waktu dekat. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyuruh pemohon mencoba terus tanpa informasi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membuat akun pribadi untuk membantu.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mencatat gangguan, mengarahkan kanal resmi alternatif, dan memberi bukti tindak lanjut.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengubah waktu sistem sendiri.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menutup pengaduan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon mencoba terus tanpa informasi.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat akun pribadi untuk membantu.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Solusi alternatif harus resmi dan meninggalkan bukti bahwa kendala bukan diabaikan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah waktu sistem sendiri.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup pengaduan."
+      },
+      "explanation": "Solusi alternatif harus resmi dan meninggalkan bukti bahwa kendala bukan diabaikan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Solusi alternatif harus resmi dan meninggalkan bukti bahwa kendala bukan diabaikan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon meminta nomor pribadi Anda agar dapat menanyakan perkembangan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberikan nomor pribadi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikan permintaan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Meminta pemohon menghubungi media sosial pribadi.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Mengarahkan ke kanal resmi atau nomor tiket yang dapat dilacak.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menjanjikan akan menjawab kapan saja.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberikan nomor pribadi.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan permintaan.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menghubungi media sosial pribadi.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Kanal resmi melindungi privasi dan membuat tindak lanjut dapat dipantau.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjanjikan akan menjawab kapan saja."
+      },
+      "explanation": "Kanal resmi melindungi privasi dan membuat tindak lanjut dapat dipantau.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kanal resmi melindungi privasi dan membuat tindak lanjut dapat dipantau."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Petugas pada loket lain tidak hadir sehingga antrean berpindah ke Anda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menutup layanan Anda.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menerima semua berkas tanpa pemeriksaan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Memilih pemohon yang paling dikenal.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan petugas yang tidak hadir.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menangani sesuai kapasitas, menginformasikan antrean, dan melaporkan kebutuhan petugas.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup layanan Anda.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menerima semua berkas tanpa pemeriksaan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memilih pemohon yang paling dikenal.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan petugas yang tidak hadir.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Kapasitas dan mutu tetap dijaga sambil mencari dukungan organisasi."
+      },
+      "explanation": "Kapasitas dan mutu tetap dijaga sambil mencari dukungan organisasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kapasitas dan mutu tetap dijaga sambil mencari dukungan organisasi."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Warga meminta alasan mengapa berkasnya belum diproses. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi status faktual, kekurangan, dan langkah berikutnya sesuai hak informasi.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menjawab bahwa itu rahasia tanpa memeriksa.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh warga menunggu saja.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan unit lain tanpa bukti.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghapus riwayat permohonan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Informasi faktual dan langkah berikutnya memberi kepastian tanpa membuka data yang dikecualikan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjawab bahwa itu rahasia tanpa memeriksa.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh warga menunggu saja.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan unit lain tanpa bukti.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus riwayat permohonan."
+      },
+      "explanation": "Informasi faktual dan langkah berikutnya memberi kepastian tanpa membuka data yang dikecualikan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Informasi faktual dan langkah berikutnya memberi kepastian tanpa membuka data yang dikecualikan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon tunarungu membutuhkan penjelasan layanan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Berbicara lebih cepat.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menggunakan tulisan atau media komunikasi yang aksesibel dan memastikan pemahaman.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Meminta pemohon datang lain hari.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membahas kondisinya dengan antrean.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan karena antrean panjang.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Berbicara lebih cepat.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Media komunikasi disesuaikan agar hak layanan terpenuhi dan privasi tetap terjaga.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon datang lain hari.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membahas kondisinya dengan antrean.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan karena antrean panjang."
+      },
+      "explanation": "Media komunikasi disesuaikan agar hak layanan terpenuhi dan privasi tetap terjaga.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Media komunikasi disesuaikan agar hak layanan terpenuhi dan privasi tetap terjaga."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Ruang tunggu terlalu padat dan sebagian pemohon berdiri. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan sampai ada keributan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menutup pendaftaran tanpa informasi.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mengatur informasi antrean, mencari ruang atau kursi tambahan yang tersedia, dan melaporkan risiko keselamatan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mendahulukan teman.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh semua orang pulang.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan sampai ada keributan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup pendaftaran tanpa informasi.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Pengaturan kapasitas dan keselamatan dilakukan tanpa mengubah urutan secara tidak sah.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukan teman.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh semua orang pulang."
+      },
+      "explanation": "Pengaturan kapasitas dan keselamatan dilakukan tanpa mengubah urutan secara tidak sah.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pengaturan kapasitas dan keselamatan dilakukan tanpa mengubah urutan secara tidak sah."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kesalahan input petugas membuat pemohon harus mengulang proses. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta pemohon menerima saja.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan pemohon.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menyembunyikan kesalahan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengakui masalah, memperbaiki melalui prosedur, dan menjelaskan langkah pemulihan.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menghapus data lama.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menerima saja.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan pemohon.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyembunyikan kesalahan.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Akuntabilitas memerlukan pengakuan, koreksi tercatat, dan pemulihan yang adil.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus data lama."
+      },
+      "explanation": "Akuntabilitas memerlukan pengakuan, koreksi tercatat, dan pemulihan yang adil.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akuntabilitas memerlukan pengakuan, koreksi tercatat, dan pemulihan yang adil."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Survei kepuasan menunjukkan waktu tunggu tinggi. Tindakan awal Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus hasil survei.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyatakan warga tidak sabar.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mengabaikan karena loket sudah buka.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Mengubah skor survei.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menganalisis pola waktu tunggu dan mengusulkan perbaikan berbasis data.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus hasil survei.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyatakan warga tidak sabar.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan karena loket sudah buka.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah skor survei.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Data keluhan digunakan untuk menemukan akar masalah, bukan untuk ditutupi."
+      },
+      "explanation": "Data keluhan digunakan untuk menemukan akar masalah, bukan untuk ditutupi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Data keluhan digunakan untuk menemukan akar masalah, bukan untuk ditutupi."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Hari ini volume pemohon meningkat jauh di atas perkiraan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengatur prioritas sesuai aturan, meminta dukungan, dan memberi estimasi realistis.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menolak semua pemohon.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Melayani secara acak.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menutup informasi antrean.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh pemohon mencari bantuan sendiri.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Pengelolaan kapasitas dan komunikasi mengurangi ketidakpastian tanpa mengorbankan keadilan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak semua pemohon.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melayani secara acak.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup informasi antrean.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon mencari bantuan sendiri."
+      },
+      "explanation": "Pengelolaan kapasitas dan komunikasi mengurangi ketidakpastian tanpa mengorbankan keadilan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pengelolaan kapasitas dan komunikasi mengurangi ketidakpastian tanpa mengorbankan keadilan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon meminta kondisi pribadinya dibahas di ruang terbuka. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti agar cepat.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta izin lalu membahas seperlunya di area yang lebih privat.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Mengumumkan agar antrean memahami.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menolak seluruh layanan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Merekam percakapan untuk grup.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti agar cepat.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Privasi perlu dijaga sambil tetap memastikan kebutuhan layanan terpenuhi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengumumkan agar antrean memahami.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak seluruh layanan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Merekam percakapan untuk grup."
+      },
+      "explanation": "Privasi perlu dijaga sambil tetap memastikan kebutuhan layanan terpenuhi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Privasi perlu dijaga sambil tetap memastikan kebutuhan layanan terpenuhi."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang kenalan meminta didahulukan tanpa dasar prioritas. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendahulukannya diam-diam.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta imbalan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menjelaskan bahwa urutan mengikuti aturan yang sama dan menawarkan kanal resmi.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menghapus nomor antreannya.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruhnya menghubungi pimpinan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukannya diam-diam.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta imbalan.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Keadilan layanan menolak kedekatan pribadi sebagai dasar perlakuan khusus.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus nomor antreannya.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruhnya menghubungi pimpinan."
+      },
+      "explanation": "Keadilan layanan menolak kedekatan pribadi sebagai dasar perlakuan khusus.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Keadilan layanan menolak kedekatan pribadi sebagai dasar perlakuan khusus."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon kehilangan tiket antrean, tetapi memiliki bukti pendaftaran. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyuruhnya mengulang tanpa memeriksa.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mendahulukannya otomatis.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Membuat nomor manual tanpa catatan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memeriksa data pada sistem dan mengikuti prosedur pemulihan nomor.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menutup layanan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruhnya mengulang tanpa memeriksa.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukannya otomatis.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat nomor manual tanpa catatan.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Bukti sistem membantu memulihkan layanan tanpa merusak urutan antrean.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup layanan."
+      },
+      "explanation": "Bukti sistem membantu memulihkan layanan tanpa merusak urutan antrean.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Bukti sistem membantu memulihkan layanan tanpa merusak urutan antrean."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Unit lain terlambat memberi jawaban atas permohonan lintas layanan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjanjikan hasil final sendiri.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus permohonan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Meminta pemohon menelepon pejabat.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan unit lain kepada pemohon.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memberi status yang jujur, melakukan follow-up resmi, dan mencatat eskalasi.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjanjikan hasil final sendiri.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus permohonan.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menelepon pejabat.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan unit lain kepada pemohon.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Petugas tetap membantu tanpa mengklaim kewenangan unit lain."
+      },
+      "explanation": "Petugas tetap membantu tanpa mengklaim kewenangan unit lain.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Petugas tetap membantu tanpa mengklaim kewenangan unit lain."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon meminta layanan di luar kewenangan loket Anda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi informasi unit dan persyaratan yang benar lalu meneruskan bila tersedia.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menolak tanpa arahan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Memproses seadanya.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengarang prosedur.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh pemohon bertanya ke semua loket.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Rujukan yang jelas lebih solutif daripada penolakan kosong atau tindakan di luar kewenangan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak tanpa arahan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memproses seadanya.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengarang prosedur.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon bertanya ke semua loket."
+      },
+      "explanation": "Rujukan yang jelas lebih solutif daripada penolakan kosong atau tindakan di luar kewenangan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Rujukan yang jelas lebih solutif daripada penolakan kosong atau tindakan di luar kewenangan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon menolak mengikuti prosedur karena menganggapnya merepotkan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memarahi pemohon.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menjelaskan alasan dan pilihan perbaikan yang tersedia tanpa mengubah aturan secara sepihak.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Mengabaikan syarat.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Meminta imbalan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memanggil keamanan tanpa ancaman.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memarahi pemohon.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Penjelasan dan alternatif sah menjaga hubungan layanan sekaligus kepatuhan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan syarat.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta imbalan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memanggil keamanan tanpa ancaman."
+      },
+      "explanation": "Penjelasan dan alternatif sah menjaga hubungan layanan sekaligus kepatuhan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Penjelasan dan alternatif sah menjaga hubungan layanan sekaligus kepatuhan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Informasi biaya layanan di papan tidak mencantumkan dasar atau rinciannya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebut angka berdasarkan ingatan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta pemohon membayar dahulu.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memeriksa tarif resmi, menjelaskan rinciannya, dan mengusulkan pembaruan informasi.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menghapus papan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengatakan semua biaya rahasia.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebut angka berdasarkan ingatan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon membayar dahulu.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Biaya harus dijelaskan dari sumber resmi dan informasi publik diperbaiki.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus papan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengatakan semua biaya rahasia."
+      },
+      "explanation": "Biaya harus dijelaskan dari sumber resmi dan informasi publik diperbaiki.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Biaya harus dijelaskan dari sumber resmi dan informasi publik diperbaiki."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jalur akses menuju loket terhalang barang. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan karena bukan tugas Anda.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta pemohon memindahkan sendiri.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menutup seluruh layanan.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Mengamankan jalur atau melapor ke unit terkait dan menyediakan alternatif sementara.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan pemohon.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena bukan tugas Anda.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon memindahkan sendiri.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup seluruh layanan.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Aksesibilitas dan keselamatan perlu dipulihkan melalui tindakan langsung atau eskalasi.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan pemohon."
+      },
+      "explanation": "Aksesibilitas dan keselamatan perlu dipulihkan melalui tindakan langsung atau eskalasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Aksesibilitas dan keselamatan perlu dipulihkan melalui tindakan langsung atau eskalasi."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dua petugas memberi informasi persyaratan yang berbeda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih jawaban yang paling mudah.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikan perbedaan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh pemohon membawa semua dokumen.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan petugas lain.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memeriksa sumber resmi dan menyamakan informasi sebelum mengarahkan pemohon.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memilih jawaban yang paling mudah.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan perbedaan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon membawa semua dokumen.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan petugas lain.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Konsistensi jawaban harus dikembalikan pada sumber dan koordinasi resmi."
+      },
+      "explanation": "Konsistensi jawaban harus dikembalikan pada sumber dan koordinasi resmi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Konsistensi jawaban harus dikembalikan pada sumber dan koordinasi resmi."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Keluhan layanan muncul di media sosial kantor. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencatat keluhan, mengarahkan ke kanal resmi, dan menyampaikan tindak lanjut faktual.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menghapus komentar tanpa memeriksa.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Membalas secara emosional.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Membagikan data pemohon.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan semua keluhan daring.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Respons resmi menjaga reputasi sekaligus memastikan keluhan masuk proses yang dapat ditelusuri.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus komentar tanpa memeriksa.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas secara emosional.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan data pemohon.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan semua keluhan daring."
+      },
+      "explanation": "Respons resmi menjaga reputasi sekaligus memastikan keluhan masuk proses yang dapat ditelusuri.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Respons resmi menjaga reputasi sekaligus memastikan keluhan masuk proses yang dapat ditelusuri."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemindai dokumen tidak berfungsi saat antrean panjang. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksa alat sampai rusak.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mencatat gangguan, memakai prosedur alternatif resmi, dan melaporkan perbaikan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh semua pemohon pulang.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memotret dokumen dengan perangkat pribadi tanpa izin.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menghapus antrean.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa alat sampai rusak.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Alternatif resmi menjaga layanan dan keamanan data saat perangkat bermasalah.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh semua pemohon pulang.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memotret dokumen dengan perangkat pribadi tanpa izin.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus antrean."
+      },
+      "explanation": "Alternatif resmi menjaga layanan dan keamanan data saat perangkat bermasalah.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Alternatif resmi menjaga layanan dan keamanan data saat perangkat bermasalah."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Nama pemohon berbeda antara formulir dan basis data. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah data diam-diam.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membuat akun baru tanpa verifikasi.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mencocokkan dokumen sumber dan mengikuti prosedur koreksi.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menolak selamanya.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membagikan data ke grup.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah data diam-diam.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat akun baru tanpa verifikasi.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Koreksi berbasis bukti menjaga keutuhan data dan memberi kesempatan penyelesaian.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak selamanya.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan data ke grup."
+      },
+      "explanation": "Koreksi berbasis bukti menjaga keutuhan data dan memberi kesempatan penyelesaian.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Koreksi berbasis bukti menjaga keutuhan data dan memberi kesempatan penyelesaian."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon meminta dipercepat karena mengenal pejabat. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendahulukannya.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menolak dengan marah.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Meminta surat dari kenalan.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Memeriksa apakah ada dasar prioritas resmi dan menerapkan standar yang sama.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menyembunyikan permintaan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukannya.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak dengan marah.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta surat dari kenalan.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Prioritas hanya boleh berdasarkan kondisi dan aturan yang dapat diterapkan secara adil.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyembunyikan permintaan."
+      },
+      "explanation": "Prioritas hanya boleh berdasarkan kondisi dan aturan yang dapat diterapkan secara adil.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Prioritas hanya boleh berdasarkan kondisi dan aturan yang dapat diterapkan secara adil."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan menertawakan pengguna layanan yang melakukan kesalahan administrasi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikut tertawa.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memarahi rekan di depan pengguna.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Merekam untuk dibagikan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan agar tidak konflik.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengingatkan etika, menjaga privasi, dan membantu memperbaiki proses.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Ikut tertawa.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memarahi rekan di depan pengguna.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Merekam untuk dibagikan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan agar tidak konflik.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Etika dan pemulihan layanan lebih baik daripada mempermalukan pihak mana pun."
+      },
+      "explanation": "Etika dan pemulihan layanan lebih baik daripada mempermalukan pihak mana pun.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Etika dan pemulihan layanan lebih baik daripada mempermalukan pihak mana pun."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-11",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Janji temu layanan ternyata melebihi kapasitas hari itu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjelaskan kapasitas, menawarkan slot atau kanal resmi, dan mencatat penjadwalan ulang.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membatalkan sepihak.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menerima semua tanpa estimasi.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Mendahulukan yang dikenal.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta pemohon menunggu sampai tutup.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Penjadwalan transparan memberi kepastian dan menjaga urutan yang adil.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membatalkan sepihak.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menerima semua tanpa estimasi.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukan yang dikenal.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon menunggu sampai tutup."
+      },
+      "explanation": "Penjadwalan transparan memberi kepastian dan menjaga urutan yang adil.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Penjadwalan transparan memberi kepastian dan menjaga urutan yang adil."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-12",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon mengancam akan melaporkan petugas karena kecewa, tetapi tidak melakukan kekerasan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengancam balik.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mendengarkan, menjelaskan mekanisme pengaduan, dan mencatat masalah secara profesional.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Memanggil keamanan tanpa menilai risiko.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus rekam layanan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menolak memberi informasi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengancam balik.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Hak mengadu dihormati; petugas tetap menjaga komunikasi dan dokumentasi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memanggil keamanan tanpa menilai risiko.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus rekam layanan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak memberi informasi."
+      },
+      "explanation": "Hak mengadu dihormati; petugas tetap menjaga komunikasi dan dokumentasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Hak mengadu dihormati; petugas tetap menjaga komunikasi dan dokumentasi."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-13",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Layanan harus ditutup sementara karena gangguan listrik. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meninggalkan loket tanpa informasi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan pemohon.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memberi pengumuman, mengamankan berkas, dan mengarahkan kanal atau jadwal pemulihan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menerima uang agar tetap dilayani.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membuka sistem tanpa pemeriksaan keamanan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meninggalkan loket tanpa informasi.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan pemohon.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Informasi, keamanan berkas, dan alternatif layanan menjaga kepentingan pemohon.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menerima uang agar tetap dilayani.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuka sistem tanpa pemeriksaan keamanan."
+      },
+      "explanation": "Informasi, keamanan berkas, dan alternatif layanan menjaga kepentingan pemohon.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Informasi, keamanan berkas, dan alternatif layanan menjaga kepentingan pemohon."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon hanya membutuhkan salinan dokumen yang menjadi haknya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta proses baru yang tidak perlu.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membuka seluruh berkas lain.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Mengirim ke akun pribadi.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memeriksa identitas dan kewenangan, lalu memberi salinan melalui prosedur resmi.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menolak karena dokumen lama.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta proses baru yang tidak perlu.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuka seluruh berkas lain.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim ke akun pribadi.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Verifikasi hak akses dan prosedur salinan melindungi informasi sekaligus memenuhi kebutuhan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak karena dokumen lama."
+      },
+      "explanation": "Verifikasi hak akses dan prosedur salinan melindungi informasi sekaligus memenuhi kebutuhan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Verifikasi hak akses dan prosedur salinan melindungi informasi sekaligus memenuhi kebutuhan."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D036-DG-15",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda berjanji memberi kabar setelah koordinasi dengan unit lain. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak perlu mencatat.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengalihkan semua tanggung jawab.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menjanjikan hasil pasti.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menunggu pemohon mengingatkan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memberi batas waktu realistis, mencatat janji, dan memberi pembaruan jika berubah.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Tidak perlu mencatat.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengalihkan semua tanggung jawab.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjanjikan hasil pasti.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menunggu pemohon mengingatkan.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Janji tindak lanjut harus spesifik, realistis, dan dapat dipantau."
+      },
+      "explanation": "Janji tindak lanjut harus spesifik, realistis, dan dapat dipantau.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Janji tindak lanjut harus spesifik, realistis, dan dapat dipantau."
+      ],
+      "source": "curriculum/day-036/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

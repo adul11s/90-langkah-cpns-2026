@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-002",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-EXAMPLES-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Saldo awal 4 unit, lalu 7 unit keluar. Berapa saldo akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "-3"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "-11"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pada garis bilangan bergerak 7 langkah ke kiri dari 4 dan tiba di −3.",
+      "solutionSteps": [
+        "Diketahui saldo awal 4 dan perubahan keluar 7.",
+        "Modelkan 4 − 7.",
+        "Pada garis bilangan bergerak 7 langkah ke kiri dari 4 dan tiba di −3."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ],
+      "quickMethod": "Diketahui saldo awal 4 dan perubahan keluar 7.",
+      "commonTrap": "Mengabaikan tanda atau urutan operasi.",
+      "similarQuestionId": "D002-GUIDED-05"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-EXAMPLES-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Ada 4 map yang masing-masing berisi 6 lembar. Berapa seluruh lembar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hasilnya 24 lembar.",
+      "solutionSteps": [
+        "Diketahui 4 kelompok sama besar, masing-masing 6.",
+        "Gunakan 4 × 6.",
+        "Hasilnya 24 lembar."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ],
+      "quickMethod": "Diketahui 4 kelompok sama besar, masing-masing 6.",
+      "commonTrap": "Mengabaikan tanda atau urutan operasi.",
+      "similarQuestionId": "D002-GUIDED-06"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-EXAMPLES-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 18 − 6 ÷ 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "18 − 2 = 16.",
+      "solutionSteps": [
+        "Selesaikan pembagian sebelum pengurangan.",
+        "6 ÷ 3 = 2.",
+        "18 − 2 = 16."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ],
+      "quickMethod": "Selesaikan pembagian sebelum pengurangan.",
+      "commonTrap": "Mengabaikan tanda atau urutan operasi.",
+      "similarQuestionId": "D002-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-EXAMPLES-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 24 ÷ 3 × 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kemudian 8 × 2 = 16.",
+      "solutionSteps": [
+        "Bagi dan kali setara tingkat.",
+        "Kerjakan dari kiri: 24 ÷ 3 = 8.",
+        "Kemudian 8 × 2 = 16."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ],
+      "quickMethod": "Bagi dan kali setara tingkat.",
+      "commonTrap": "Mengabaikan tanda atau urutan operasi.",
+      "similarQuestionId": "D002-GUIDED-07"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-EXAMPLES-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Tiga kotak masing-masing berisi 8 pensil. Lima pensil dibagikan. Berapa sisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "29"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "24 − 5 = 19 pensil.",
+      "solutionSteps": [
+        "Jumlah awal 3 × 8 = 24 pensil.",
+        "Lima pensil keluar, jadi gunakan pengurangan.",
+        "24 − 5 = 19 pensil."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ],
+      "quickMethod": "Jumlah awal 3 × 8 = 24 pensil.",
+      "commonTrap": "Mengabaikan tanda atau urutan operasi.",
+      "similarQuestionId": "D002-GUIDED-06"
+    }
+  ]
+}

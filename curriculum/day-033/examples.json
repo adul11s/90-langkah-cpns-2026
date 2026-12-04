@@ -1,0 +1,264 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-033",
+  "day": 33,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah toko membeli 40 buku dengan harga per buku Rp15.000, lalu menjualnya dengan keuntungan 20% per buku. Jika 30 buku terjual, keuntungan dari buku yang terjual adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp90.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp100.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp120.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp180.000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Keuntungan per buku adalah 20% × Rp15.000 = Rp3.000, sehingga dari 30 buku totalnya Rp3.000 × 30 = Rp90.000.",
+      "hints": [
+        "Hitung keuntungan satu buku lebih dahulu, baru kalikan dengan jumlah yang terjual."
+      ],
+      "solutionSteps": [
+        "Tahap 1: hitung keuntungan per buku, 20% × Rp15.000 = Rp3.000 per buku.",
+        "Tahap 2: kalikan dengan buku terjual, Rp3.000 × 30 = Rp90.000.",
+        "Periksa kondisi: 30 terjual tidak melebihi 40 tersedia, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Keuntungan per buku × jumlah terjual; angka 40 adalah cadangan karena ditanya yang terjual.",
+      "commonTrap": "Mengalikan keuntungan dengan seluruh 40 buku sehingga memilih Rp120.000.",
+      "similarQuestionId": "D033-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Rasio",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-rasio",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah kelas memiliki rasio laki-laki : perempuan = 2 : 3 dengan total 40 siswa. Setelah 1 siswa laki-laki pindah, rasio laki-laki : perempuan yang baru adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 : 8"
+        },
+        {
+          "id": "B",
+          "text": "2 : 3"
+        },
+        {
+          "id": "C",
+          "text": "1 : 2"
+        },
+        {
+          "id": "D",
+          "text": "15 : 24"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Laki-laki awal (2/5) × 40 = 16 dan perempuan (3/5) × 40 = 24. Setelah 1 laki-laki pindah, jumlahnya 15, sehingga rasio baru 15 : 24 = 5 : 8.",
+      "hints": [
+        "Pecahkan rasio menjadi jumlah tiap kelompok lebih dahulu."
+      ],
+      "solutionSteps": [
+        "Tahap 1: laki-laki (2/5) × 40 = 16 dan perempuan (3/5) × 40 = 24.",
+        "Tahap 2: laki-laki berkurang menjadi 16 − 1 = 15, perempuan tetap 24.",
+        "Sederhanakan 15 : 24 dengan membagi 3, diperoleh 5 : 8, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Pecah rasio ke jumlah awal tiap kelompok, terapkan perubahan, lalu sederhanakan rasio barunya.",
+      "commonTrap": "Menjawab 2 : 3 tanpa mengurangkan laki-laki yang pindah, atau menuliskan 15 : 24 tanpa menyederhanakannya.",
+      "similarQuestionId": "D033-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Persentase",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Sebuah barang dijual dengan harga Rp200.000 setelah diskon 20% dari harga awal. Harga awal barang tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp240.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp250.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp260.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp400.000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Harga jual adalah 80% dari harga awal, sehingga 0,8 × harga awal = Rp200.000 dan harga awal = Rp200.000 ÷ 0,8 = Rp250.000.",
+      "hints": [
+        "Harga setelah diskon 20% adalah 80% dari harga awal, bukan 80% ditambah Rp200.000."
+      ],
+      "solutionSteps": [
+        "Tulis hubungannya: harga jual = harga awal − 20% harga awal = 80% harga awal.",
+        "Bagi: Rp200.000 ÷ 0,8 = Rp250.000.",
+        "Periksa: 20% × Rp250.000 = Rp50.000, dan Rp250.000 − Rp50.000 = Rp200.000, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Bagi harga akhir dengan (1 − persen diskon); dasar persennya harga awal yang dicari.",
+      "commonTrap": "Menambah 20% ke Rp200.000 sehingga memilih Rp240.000.",
+      "similarQuestionId": "D033-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Aljabar cerita",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 90,
+      "question": "Usaha katering menerima pesanan 45 kotak. Pada tahap pertama terkirim 2/3 dari pesanan, lalu seluruh sisanya dikirim pada tahap kedua dengan rasio lama : cepat = 1 : 2. Berapa kotak dikirim cepat pada tahap kedua?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 kotak"
+        },
+        {
+          "id": "B",
+          "text": "10 kotak"
+        },
+        {
+          "id": "C",
+          "text": "15 kotak"
+        },
+        {
+          "id": "D",
+          "text": "30 kotak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tahap pertama mengirim (2/3) × 45 = 30 kotak, sehingga tahap kedua mengirim 45 − 30 = 15 kotak. Dengan rasio 1 : 2, bagian cepat adalah (2/3) × 15 = 10 kotak.",
+      "hints": [
+        "Hitung sisa pesanan setelah tahap pertama lebih dahulu, baru pecah dengan rasio."
+      ],
+      "solutionSteps": [
+        "Tahap 1: terkirim (2/3) × 45 = 30 kotak, sehingga sisa 45 − 30 = 15 kotak.",
+        "Tahap 2: pecah 15 kotak dengan rasio 1 : 2, lama = (1/3) × 15 = 5 dan cepat = (2/3) × 15 = 10.",
+        "Yang ditanya bagian cepat, sehingga jawabannya 10 kotak, yaitu opsi B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Sisa = total − tahap pertama; pecah sisa dengan rasio tahap kedua untuk mendapat bagian cepat.",
+      "commonTrap": "Memecah seluruh pesanan dengan rasio tahap kedua, atau memakai 30 kotak tahap pertama sebagai bagian cepat.",
+      "similarQuestionId": "D033-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D033-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemilihan informasi",
+      "topic": "Soal cerita multilangkah",
+      "competencyId": "tiu-aljabar",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Narasi soal memuat lima angka, tetapi hanya dua yang masuk hubungan yang ditanya. Tindakan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memakai semua lima angka agar tidak ada yang terlewat"
+        },
+        {
+          "id": "B",
+          "text": "Memakai dua angka yang relevan dan menandai tiga sisanya sebagai cadangan tanpa menghapusnya"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus tiga angka yang tidak dipakai dari catatan"
+        },
+        {
+          "id": "D",
+          "text": "Menebak hubungan dari angka yang paling besar"
+        },
+        {
+          "id": "E",
+          "text": "Menjawab tanpa memakai angka karena narasinya panjang"
+        }
+      ],
+      "explanation": "B memakai informasi relevan sekaligus menjaga angka cadangan untuk tahap berikutnya, sehingga paling tepat.",
+      "solutionSteps": [
+        "Uji relevansi tiap angka terhadap hubungan yang ditanya; dua angka masuk, tiga tidak.",
+        "Pakai dua angka itu dan tandai tiga lainnya sebagai cadangan, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-033/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-033/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Memakai semua angka memasukkan informasi pengalih ke dalam model.",
+        "B": "Memakai yang relevan dan menyimpan sisanya sebagai cadangan menjaga ketepatan dan kelengkapan.",
+        "C": "Menghapus angka berisiko menghapus informasi yang diminta pada tahap akhir.",
+        "D": "Ukuran besar angka tidak menentukan relevansinya.",
+        "E": "Menjawab tanpa model membuat tahap-tahapnya tidak terkontrol."
+      },
+      "hints": [
+        "Angka yang tidak relevan bukan berarti harus dihapus."
+      ],
+      "quickMethod": "Tandai relevan atau cadangan untuk setiap angka sebelum menghitung.",
+      "commonTrap": "Menghapus angka cadangan sehingga tahap akhir kehilangan bahan.",
+      "similarQuestionId": "D033-GD-05"
+    }
+  ]
+}

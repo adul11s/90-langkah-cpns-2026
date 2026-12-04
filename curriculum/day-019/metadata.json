@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-019",
+  "day": 19,
+  "version": 2,
+  "title": "Analogi dan padanan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-006",
+    "day-010"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-verbal"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Jelaskan hubungan kata sebelum melihat opsi"
+  ],
+  "sources": [
+    {
+      "id": "local-day-019",
+      "title": "Materi latihan asli Hari 19",
+      "locator": "curriculum/day-019/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "kepmenpanrb-674-2026-day-019",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi PNS dan Nilai Ambang Batas SKD",
+      "locator": "Lampiran I bagian E angka 1 huruf b, halaman 16–17; pembedaan kemampuan verbal dan figural",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=16",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa langkah pertama analogi?",
+      "answer": "Tuliskan hubungan pasangan pertama dalam kalimat."
+    },
+    {
+      "prompt": "Apa arti alat–fungsi?",
+      "answer": "Alat digunakan untuk melakukan suatu fungsi."
+    },
+    {
+      "prompt": "Mengapa arah relasi penting?",
+      "answer": "A ke B tidak sama dengan B ke A."
+    },
+    {
+      "prompt": "Apa yang diuji sinonim kontekstual?",
+      "answer": "Makna yang tetap cocok dalam kalimat."
+    },
+    {
+      "prompt": "Apa jebakan kata yang sering bersama?",
+      "answer": "Kemunculan bersama belum tentu menunjukkan relasi."
+    },
+    {
+      "prompt": "Apa contoh relasi profesi–tempat?",
+      "answer": "Dokter bekerja di rumah sakit."
+    },
+    {
+      "prompt": "Bagaimana menguji opsi?",
+      "answer": "Masukkan opsi ke kalimat relasi yang sama."
+    },
+    {
+      "prompt": "Apa yang dicatat setelah salah?",
+      "answer": "Relasi, arah, dan alasan opsi lain gagal."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-039",
+  "day": 39,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Asas AUPB yang menuntut keputusan berdasar ketentuan peraturan perundang-undangan dan keadilan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepastian hukum"
+        },
+        {
+          "id": "B",
+          "text": "Keterbukaan"
+        },
+        {
+          "id": "C",
+          "text": "Kemanfaatan"
+        },
+        {
+          "id": "D",
+          "text": "Pelayanan yang baik"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kepastian hukum mengharuskan tindakan pemerintah memiliki dasar hukum dan pertimbangan yang patut.",
+      "hints": [
+        "Kepastian hukum mengharuskan tindakan pemerintah memiliki dasar hukum dan pertimbangan yang patut."
+      ],
+      "solutionSteps": [
+        "Kepastian hukum mengharuskan tindakan pemerintah memiliki dasar hukum dan pertimbangan yang patut."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D039-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Asas yang menuntut pejabat tidak membedakan pihak berdasarkan kepentingan pribadi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kecermatan"
+        },
+        {
+          "id": "B",
+          "text": "Ketidakberpihakan"
+        },
+        {
+          "id": "C",
+          "text": "Keterbukaan"
+        },
+        {
+          "id": "D",
+          "text": "Kepentingan umum"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ketidakberpihakan mencegah preferensi pribadi atau diskriminasi dalam keputusan.",
+      "hints": [
+        "Ketidakberpihakan mencegah preferensi pribadi atau diskriminasi dalam keputusan."
+      ],
+      "solutionSteps": [
+        "Ketidakberpihakan mencegah preferensi pribadi atau diskriminasi dalam keputusan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D039-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Memeriksa kelengkapan fakta sebelum menetapkan keputusan terutama menerapkan asas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keterbukaan"
+        },
+        {
+          "id": "B",
+          "text": "Kepastian hukum"
+        },
+        {
+          "id": "C",
+          "text": "Kecermatan"
+        },
+        {
+          "id": "D",
+          "text": "Kemanfaatan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Asas kecermatan menuntut keputusan dibuat setelah fakta dan dokumen diperiksa.",
+      "hints": [
+        "Asas kecermatan menuntut keputusan dibuat setelah fakta dan dokumen diperiksa."
+      ],
+      "solutionSteps": [
+        "Asas kecermatan menuntut keputusan dibuat setelah fakta dan dokumen diperiksa."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D039-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Memberikan informasi yang relevan kepada pihak yang berhak mengetahui mencerminkan asas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerahasiaan mutlak"
+        },
+        {
+          "id": "B",
+          "text": "Ketidakberpihakan"
+        },
+        {
+          "id": "C",
+          "text": "Diskresi bebas"
+        },
+        {
+          "id": "D",
+          "text": "Keterbukaan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keterbukaan mendukung akses informasi yang relevan dengan tetap memperhatikan batas hukum.",
+      "hints": [
+        "Keterbukaan mendukung akses informasi yang relevan dengan tetap memperhatikan batas hukum."
+      ],
+      "solutionSteps": [
+        "Keterbukaan mendukung akses informasi yang relevan dengan tetap memperhatikan batas hukum."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D039-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Menimbang manfaat keputusan bagi masyarakat tanpa mengabaikan hukum mencerminkan asas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kemanfaatan"
+        },
+        {
+          "id": "B",
+          "text": "Kepastian waktu"
+        },
+        {
+          "id": "C",
+          "text": "Kerahasiaan"
+        },
+        {
+          "id": "D",
+          "text": "Hierarki jabatan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kemanfaatan mengarahkan keputusan pada manfaat yang seimbang bagi masyarakat.",
+      "hints": [
+        "Kemanfaatan mengarahkan keputusan pada manfaat yang seimbang bagi masyarakat."
+      ],
+      "solutionSteps": [
+        "Kemanfaatan mengarahkan keputusan pada manfaat yang seimbang bagi masyarakat."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Fokus pada kata kunci dan alasan pembahasan.",
+      "commonTrap": "Memilih jawaban yang terdengar baik tetapi tidak menjawab konteks soal.",
+      "similarQuestionId": "D039-GD-05"
+    }
+  ]
+}

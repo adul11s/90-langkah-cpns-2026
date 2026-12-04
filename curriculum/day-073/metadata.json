@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-073",
+  "day": 73,
+  "version": 1,
+  "title": "Analisis data dan laporan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-033",
+    "day-067"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-data",
+    "skb-laporan"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Hitung indikator sederhana dan tulis keterbatasannya"
+  ],
+  "sources": [
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026",
+      "locator": "Lampiran I huruf F (SKD) & huruf G (SKB CAT BKN: 90 menit, 80/100 soal, benar=5/salah=0), Lampiran II (Ambang Batas)",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "local-day-073",
+      "title": "Materi latihan asli Hari 73 — Analisis data dan laporan",
+      "locator": "curriculum/day-073/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apakah korelasi selalu berarti sebab-akibat (kausalitas)?",
+      "answer": "Tidak; korelasi hanya menunjukkan keterkaitan arah gerak, belum membuktikan sebab-akibat."
+    },
+    {
+      "prompt": "Grafik apa yang paling tepat untuk membandingkan capaian antarwilayah?",
+      "answer": "Grafik batang (bar chart)."
+    },
+    {
+      "prompt": "Grafik apa yang paling tepat untuk melihat tren perubahan dari tahun ke tahun?",
+      "answer": "Grafik garis (line chart)."
+    },
+    {
+      "prompt": "Apa yang harus dilakukan jika 20% data responden kosong?",
+      "answer": "Catat keterbatasan data tersebut secara transparan dalam laporan."
+    },
+    {
+      "prompt": "Apa yang wajib dicek sebelum menarik kesimpulan dari data survei?",
+      "answer": "Sumber data, periode waktu, dan kelengkapan sampel."
+    },
+    {
+      "prompt": "Mengapa laporan analitis harus memisahkan fakta data dan rekomendasi?",
+      "answer": "Agar pembaca dapat menilai objektivitas temuan sebelum melihat usulan."
+    },
+    {
+      "prompt": "Apa risiko mengisi data kosong dengan angka tebakan?",
+      "answer": "Merusak validitas analisis dan menyesatkan keputusan pimpinan."
+    },
+    {
+      "prompt": "Apa arti bias sampel dalam survei?",
+      "answer": "Sampel tidak mewakili populasi sehingga kesimpulan menjadi melenceng."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

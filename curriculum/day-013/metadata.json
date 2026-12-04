@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-013",
+  "day": 13,
+  "version": 2,
+  "title": "Bhinneka dan akses layanan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-003",
+    "day-012"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-bhinneka",
+    "tkp-inklusi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Bedakan hambatan akses yang didukung petunjuk kasus dari asumsi tentang kelompok pengguna.",
+    "Petakan langkah yang terhambat dan kebutuhan pengguna sebelum menyesuaikan satu materi layanan untuk dua kelompok.",
+    "Catat dua hambatan berbeda dan pasangkan setiap hambatan dengan tanggapan langsung yang menjaga ketentuan layanan."
+  ],
+  "sources": [
+    {
+      "id": "local-day-013",
+      "title": "Materi dan skenario latihan asli Hari 13",
+      "locator": "curriculum/day-013/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Bagaimana Bhinneka Tunggal Ika tampak dalam layanan?",
+      "answer": "Warga dengan kebutuhan berbeda sama-sama bisa menuntaskan proses dengan tujuan dan dasar layanan yang setara."
+    },
+    {
+      "prompt": "Apa rumus singkat untuk menemukan hambatan akses?",
+      "answer": "Sebut langkah proses, petunjuk yang terlihat, dan tindakan yang tidak bisa dituntaskan."
+    },
+    {
+      "prompt": "Kapan sebuah kebutuhan masih berupa dugaan?",
+      "answer": "Saat kebutuhan disimpulkan dari identitas atau penampilan tanpa petunjuk dalam proses maupun keterangan pengguna."
+    },
+    {
+      "prompt": "Bagaimana menawarkan bantuan saat kebutuhan belum jelas?",
+      "answer": "Tanyakan bagian yang sulit, tawarkan opsi yang tersedia, lalu ikuti pilihan pengguna."
+    },
+    {
+      "prompt": "Apa yang harus tetap konsisten saat format informasi diubah?",
+      "answer": "Isi inti, perubahan terbaru, syarat, dan dasar keputusan yang berlaku pada layanan."
+    },
+    {
+      "prompt": "Bagaimana membantu pengguna yang datang dengan pendamping?",
+      "answer": "Sampaikan pilihan kepada pengguna, lalu libatkan pendamping sesuai kehendak pengguna dan kebutuhan proses."
+    },
+    {
+      "prompt": "Bagaimana mengecek apakah respons berhasil?",
+      "answer": "Coba jalur yang diberikan atau cek apakah pengguna bisa menunjukkan langkah berikutnya dengan caranya."
+    },
+    {
+      "prompt": "Apa isi dua baris catatan evaluasi?",
+      "answer": "Setiap baris memuat satu hambatan, bukti dan dampaknya, tanggapan langsung, serta cara mengecek hasil."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "topics": [
+    "Bhinneka Tunggal Ika",
+    "Inklusi"
+  ],
+  "activities": [
+    "Ubah satu materi layanan agar bisa dipakai dua kelompok pengguna"
+  ],
+  "evaluation": "Pemeriksaan akses pada satu kasus menggunakan rubrik dua baris",
+  "target": "Catat dua hambatan dan tanggapan yang terkait langsung"
+}

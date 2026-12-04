@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-018",
+  "day": 18,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua auditor teliti. Rina seorang auditor. Kesimpulan yang sah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rina teliti"
+        },
+        {
+          "id": "B",
+          "text": "Rina bukan auditor"
+        },
+        {
+          "id": "C",
+          "text": "Semua yang teliti auditor"
+        },
+        {
+          "id": "D",
+          "text": "Rina pasti senior"
+        }
+      ],
+      "explanation": "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah rina teliti.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah rina teliti."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D018-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika server aktif, lampu indikator menyala. Lampu indikator tidak menyala. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Server aktif"
+        },
+        {
+          "id": "B",
+          "text": "Server tidak aktif"
+        },
+        {
+          "id": "C",
+          "text": "Lampu rusak pasti"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada kesimpulan"
+        }
+      ],
+      "explanation": "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah server tidak aktif.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah server tidak aktif."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D018-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua peserta membawa kartu. Dodi peserta. Maka...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dodi tidak ikut"
+        },
+        {
+          "id": "B",
+          "text": "Semua pembawa kartu peserta"
+        },
+        {
+          "id": "C",
+          "text": "Dodi membawa kartu"
+        },
+        {
+          "id": "D",
+          "text": "Dodi membawa dua kartu"
+        }
+      ],
+      "explanation": "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah dodi membawa kartu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah dodi membawa kartu."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D018-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika laporan lengkap, berkas dapat diproses. Berkas belum dapat diproses. Maka...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Laporan lengkap"
+        },
+        {
+          "id": "B",
+          "text": "Berkas hilang"
+        },
+        {
+          "id": "C",
+          "text": "Petugas menolak"
+        },
+        {
+          "id": "D",
+          "text": "Laporan belum lengkap"
+        }
+      ],
+      "explanation": "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah laporan belum lengkap.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah laporan belum lengkap."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D018-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D018-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Logika",
+      "topic": "Silogisme dasar",
+      "competencyId": "tiu-logika",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Semua dokter memiliki izin praktik. Sinta dokter. Kesimpulan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinta memiliki izin praktik"
+        },
+        {
+          "id": "B",
+          "text": "Sinta bukan dokter"
+        },
+        {
+          "id": "C",
+          "text": "Semua pemilik izin dokter"
+        },
+        {
+          "id": "D",
+          "text": "Sinta pasti kepala klinik"
+        }
+      ],
+      "explanation": "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah sinta memiliki izin praktik.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aturan pada premis diterapkan pada kasus yang disebut; kesimpulannya adalah sinta memiliki izin praktik."
+      ],
+      "source": "curriculum/day-018/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-018/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D018-GD-05"
+    }
+  ]
+}

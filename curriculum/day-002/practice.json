@@ -1,0 +1,1450 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-002",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Mulai di −2 pada garis bilangan dan maju 6 langkah. Di angka berapa berhenti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-8"
+        },
+        {
+          "id": "B",
+          "text": "-4"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "−2 + 6 = 4.",
+      "solutionSteps": [
+        "Mulai −2, tambah 6.",
+        "−2 + 6 = 4."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Ada 35 kartu dibagi rata kepada 5 peserta. Berapa kartu per peserta?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hasilnya 7 kartu.",
+      "solutionSteps": [
+        "Modelkan 35 ÷ 5.",
+        "Hasilnya 7 kartu."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 20 − 4 × 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "20 − 12 = 8.",
+      "solutionSteps": [
+        "Kerjakan 4 × 3 = 12.",
+        "20 − 12 = 8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung (20 − 4) × 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "60"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "16 × 3 = 48.",
+      "solutionSteps": [
+        "Kurung dahulu: 20 − 4 = 16.",
+        "16 × 3 = 48."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Saldo −5 bertambah 8 unit. Berapa sekarang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-13"
+        },
+        {
+          "id": "B",
+          "text": "-3"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hasilnya 3.",
+      "solutionSteps": [
+        "Mulai −5, maju 8.",
+        "Hasilnya 3."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Empat rak memuat 7 buku per rak, lalu 9 buku dipinjam. Berapa buku tersisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "37"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kurangi 9 menjadi 19.",
+      "solutionSteps": [
+        "Jumlah awal 4 × 7 = 28.",
+        "Kurangi 9 menjadi 19."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 36 ÷ 6 + 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "6 + 4 = 10.",
+      "solutionSteps": [
+        "36 ÷ 6 = 6.",
+        "6 + 4 = 10."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 15 − 9 + 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "15 − 9 + 2 = 6 + 2 = 8.",
+      "solutionSteps": [
+        "Kurang dan tambah setingkat dari kiri.",
+        "15 − 9 + 2 = 6 + 2 = 8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 4 − (−2).",
+      "options": [
+        {
+          "id": "A",
+          "text": "-6"
+        },
+        {
+          "id": "B",
+          "text": "-2"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "4 + 2 = 6.",
+      "solutionSteps": [
+        "Mengurangi negatif berarti bergerak ke kanan.",
+        "4 + 2 = 6."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-GUIDED-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Sebanyak 17 berkas hendak dimasukkan ke map berkapasitas 5. Berapa map minimal agar semua tertampung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dua berkas sisa membutuhkan map keempat.",
+      "solutionSteps": [
+        "Tiga map memuat 15 berkas.",
+        "Dua berkas sisa membutuhkan map keempat."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tentukan hal yang ditanya dan satuannya.",
+        "Gunakan urutan operasi atau garis bilangan sebelum memilih opsi."
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung −7 + 12.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-19"
+        },
+        {
+          "id": "B",
+          "text": "-5"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "19"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hasilnya 5.",
+      "solutionSteps": [
+        "Mulai −7 dan maju 12 langkah.",
+        "Hasilnya 5."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 9 × 8 − 11.",
+      "options": [
+        {
+          "id": "A",
+          "text": "53"
+        },
+        {
+          "id": "B",
+          "text": "61"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "83"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "72 − 11 = 61.",
+      "solutionSteps": [
+        "9 × 8 = 72.",
+        "72 − 11 = 61."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 45 ÷ 5 × 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "27"
+        },
+        {
+          "id": "D",
+          "text": "75"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "9 × 3 = 27.",
+      "solutionSteps": [
+        "45 ÷ 5 = 9.",
+        "9 × 3 = 27."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 30 − (8 + 7).",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "51"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "30 − 15 = 15.",
+      "solutionSteps": [
+        "8 + 7 = 15.",
+        "30 − 15 = 15."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Dua petugas menyiapkan masing-masing 14 map. Enam map dikirim. Berapa map tersisa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "22"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "34"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "28 − 6 = 22 map.",
+      "solutionSteps": [
+        "2 × 14 = 28.",
+        "28 − 6 = 22 map."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 6 × (5 − 2) + 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "34"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "6 × 3 + 4 = 22.",
+      "solutionSteps": [
+        "5 − 2 = 3.",
+        "6 × 3 + 4 = 22."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 48 ÷ (4 + 2).",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "48 ÷ 6 = 8.",
+      "solutionSteps": [
+        "4 + 2 = 6.",
+        "48 ÷ 6 = 8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Suhu −4 naik 9 derajat lalu turun 3 derajat. Berapa suhu akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-16"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "5 − 3 = 2 derajat.",
+      "solutionSteps": [
+        "−4 + 9 = 5.",
+        "5 − 3 = 2 derajat."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 100 − 18 ÷ 3 × 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "54"
+        },
+        {
+          "id": "B",
+          "text": "88"
+        },
+        {
+          "id": "C",
+          "text": "94"
+        },
+        {
+          "id": "D",
+          "text": "164"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "100 − 12 = 88.",
+      "solutionSteps": [
+        "18 ÷ 3 × 2 = 12.",
+        "100 − 12 = 88."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-INDEPENDENT-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Ada 23 kursi. Setiap meja memerlukan 4 kursi. Berapa meja lengkap yang dapat disiapkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Hanya 5 meja yang lengkap.",
+      "solutionSteps": [
+        "23 ÷ 4 = 5 sisa 3.",
+        "Hanya 5 meja yang lengkap."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 7 + 3 × 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "7 + 12 = 19.",
+      "solutionSteps": [
+        "3 × 4 = 12.",
+        "7 + 12 = 19."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung (7 + 3) × 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "28"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "43"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "10 × 4 = 40.",
+      "solutionSteps": [
+        "7 + 3 = 10.",
+        "10 × 4 = 40."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung −9 + 14.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-23"
+        },
+        {
+          "id": "B",
+          "text": "-5"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hasilnya 5. Fokus variasi ini adalah memeriksa hitung −9 + 14 sebelum menetapkan jawaban.",
+      "solutionSteps": [
+        "Mulai −9 dan bergerak 14 langkah ke kanan.",
+        "Hasilnya 5. Fokus variasi ini adalah memeriksa hitung −9 + 14 sebelum menetapkan jawaban."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 5 − (−6).",
+      "options": [
+        {
+          "id": "A",
+          "text": "-11"
+        },
+        {
+          "id": "B",
+          "text": "-1"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "5 + 6 = 11.",
+      "solutionSteps": [
+        "Mengurangi negatif sama dengan menambah.",
+        "5 + 6 = 11."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 1,
+      "question": "Hitung 63 ÷ 7 + 9.",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "18"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "9 + 9 = 18.",
+      "solutionSteps": [
+        "63 ÷ 7 = 9.",
+        "9 + 9 = 18."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 32 ÷ 4 × 5.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "40"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "8 × 5 = 40.",
+      "solutionSteps": [
+        "32 ÷ 4 = 8.",
+        "8 × 5 = 40."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 50 − 6 × 7.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "308"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "50 − 42 = 8.",
+      "solutionSteps": [
+        "6 × 7 = 42.",
+        "50 − 42 = 8."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung (50 − 6) ÷ 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "44"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "44 ÷ 4 = 11.",
+      "solutionSteps": [
+        "50 − 6 = 44.",
+        "44 ÷ 4 = 11."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Ada lima kotak berisi 9 pensil per kotak. Tiga pensil rusak. Berapa pensil baik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "45 − 3 = 42 pensil.",
+      "solutionSteps": [
+        "5 × 9 = 45.",
+        "45 − 3 = 42 pensil."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Sebanyak 29 kartu dibagi ke kelompok berisi 6. Berapa kelompok lengkap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Empat kelompok lengkap.",
+      "solutionSteps": [
+        "29 ÷ 6 = 4 sisa 5.",
+        "Empat kelompok lengkap."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Sebanyak 29 kartu harus masuk wadah berkapasitas 6. Berapa wadah minimal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Lima kartu sisanya memerlukan wadah kelima.",
+      "solutionSteps": [
+        "Empat wadah memuat 24 kartu.",
+        "Lima kartu sisanya memerlukan wadah kelima."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 81 ÷ 9 − 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "9 − 4 = 5.",
+      "solutionSteps": [
+        "81 ÷ 9 = 9.",
+        "9 − 4 = 5."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hitung 12 − 5 + 9.",
+      "options": [
+        {
+          "id": "A",
+          "text": "-2"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "26"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "7 + 9 = 16.",
+      "solutionSteps": [
+        "12 − 5 = 7.",
+        "7 + 9 = 16."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Saldo awal −8, masuk 11, lalu keluar 6. Berapa saldo akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "-25"
+        },
+        {
+          "id": "B",
+          "text": "-3"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "3 − 6 = −3.",
+      "solutionSteps": [
+        "−8 + 11 = 3.",
+        "3 − 6 = −3."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D002-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Operasi hitung dasar",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Ada 72 berkas dibagi rata ke 8 map, lalu tiap map ditambah 2. Berapa isi satu map sekarang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "9 + 2 = 11 berkas per map.",
+      "solutionSteps": [
+        "72 ÷ 8 = 9.",
+        "9 + 2 = 11 berkas per map."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-002/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ]
+}

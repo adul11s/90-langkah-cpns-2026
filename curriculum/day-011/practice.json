@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-011",
+  "day": 11,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang peserta menulis “memiliki provinsi, berarti berbentuk serikat”. Apa koreksi yang didukung dasar tertulis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provinsi adalah pembagian daerah dalam NKRI"
+        },
+        {
+          "id": "B",
+          "text": "Provinsi membentuk negara-negara berdaulat"
+        },
+        {
+          "id": "C",
+          "text": "Pembagian provinsi menghapus bentuk republik"
+        },
+        {
+          "id": "D",
+          "text": "Provinsi mengganti kedudukan Pemerintah Pusat"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pernyataan peserta menyimpulkan bentuk negara dari keberadaan provinsi. Ayat ini justru meletakkan provinsi sebagai pembagian daerah dalam NKRI. Dasar tertulisnya UUD 1945 Pasal 18 ayat (1).",
+      "hints": [
+        "Baca hubungan NKRI dengan provinsi dalam kalimat pembuka ayat."
+      ],
+      "solutionSteps": [
+        "Pernyataan peserta menyimpulkan bentuk negara dari keberadaan provinsi.",
+        "Periksa UUD 1945 Pasal 18 ayat (1). Ayat ini justru meletakkan provinsi sebagai pembagian daerah dalam NKRI."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 18 ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada bagan pembentukan aturan, langkahnya masih berupa pengajuan RUU oleh pemegang kekuasaan pemerintahan. Ke lembaga mana RUU diajukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR"
+        },
+        {
+          "id": "B",
+          "text": "KY"
+        },
+        {
+          "id": "C",
+          "text": "BPK"
+        },
+        {
+          "id": "D",
+          "text": "DPR"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemegang kekuasaan pemerintahan dalam skenario ialah Presiden. Hak pengajuan RUU oleh Presiden pada ayat ini diarahkan kepada DPR. Dasar tertulisnya UUD 1945 Pasal 5 ayat (1).",
+      "hints": [
+        "Temukan pasal mengenai hak pengajuan oleh Presiden."
+      ],
+      "solutionSteps": [
+        "Pemegang kekuasaan pemerintahan dalam skenario ialah Presiden.",
+        "Periksa UUD 1945 Pasal 5 ayat (1). Hak pengajuan RUU oleh Presiden pada ayat ini diarahkan kepada DPR."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 5 ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam dua permohonan, yang dibahas di sini hanya klaim bahwa isi sebuah UU melanggar UUD. Siapa pengujinya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MA"
+        },
+        {
+          "id": "B",
+          "text": "DPR"
+        },
+        {
+          "id": "C",
+          "text": "MK"
+        },
+        {
+          "id": "D",
+          "text": "KY"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Objek pengujian adalah UU dan pembandingnya ialah UUD. Ayat ini menempatkan pengujian tersebut pada MK. Dasar tertulisnya UUD 1945 Pasal 24C ayat (1).",
+      "hints": [
+        "Gunakan UUD sebagai petunjuk batu uji."
+      ],
+      "solutionSteps": [
+        "Objek pengujian adalah UU dan pembandingnya ialah UUD.",
+        "Periksa UUD 1945 Pasal 24C ayat (1). Ayat ini menempatkan pengujian tersebut pada MK."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24C ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Hasil pemeriksaan keuangan sudah disusun BPK. Siapa yang dapat menerimanya sesuai kewenangan masing-masing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR, MA, dan MK"
+        },
+        {
+          "id": "B",
+          "text": "DPR, DPD, dan DPRD"
+        },
+        {
+          "id": "C",
+          "text": "Presiden, KY, dan MA"
+        },
+        {
+          "id": "D",
+          "text": "DPR, MPR, dan MK"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pertanyaan meminta penerima laporan setelah pemeriksaan selesai. Ayat ini menyebut DPR, DPD, dan DPRD sesuai kewenangannya. Dasar tertulisnya UUD 1945 Pasal 23E ayat (2).",
+      "hints": [
+        "Cari ayat tentang penyerahan hasil."
+      ],
+      "solutionSteps": [
+        "Pertanyaan meminta penerima laporan setelah pemeriksaan selesai.",
+        "Periksa UUD 1945 Pasal 23E ayat (2). Ayat ini menyebut DPR, DPD, dan DPRD sesuai kewenangannya."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 23E ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada pembahasan RUU pendidikan, DPD menyampaikan pertimbangan. Kepada siapa pertimbangan itu diberikan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR"
+        },
+        {
+          "id": "B",
+          "text": "BPK"
+        },
+        {
+          "id": "C",
+          "text": "Presiden"
+        },
+        {
+          "id": "D",
+          "text": "MPR"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pendidikan termasuk bidang RUU yang dapat diberi pertimbangan. Ayat ini menunjuk DPR sebagai penerima pertimbangan DPD. Dasar tertulisnya UUD 1945 Pasal 22D ayat (2).",
+      "hints": [
+        "Perhatikan bahwa tahapnya masih rancangan."
+      ],
+      "solutionSteps": [
+        "Pendidikan termasuk bidang RUU yang dapat diberi pertimbangan.",
+        "Periksa UUD 1945 Pasal 22D ayat (2). Ayat ini menunjuk DPR sebagai penerima pertimbangan DPD."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 22D ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-06",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Selepas pemilihan langsung pasangan Presiden dan Wakil Presiden, lembaga mana yang menjalankan pelantikan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR"
+        },
+        {
+          "id": "B",
+          "text": "DPD"
+        },
+        {
+          "id": "C",
+          "text": "MK"
+        },
+        {
+          "id": "D",
+          "text": "MPR"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemilihan sudah selesai sehingga tindakan yang ditanyakan adalah pelantikan. Ayat ini memberikan peran pelantikan kepada MPR. Dasar tertulisnya UUD 1945 Pasal 3 ayat (2).",
+      "hints": [
+        "Pisahkan tahap pemungutan suara dari pelantikan."
+      ],
+      "solutionSteps": [
+        "Pemilihan sudah selesai sehingga tindakan yang ditanyakan adalah pelantikan.",
+        "Periksa UUD 1945 Pasal 3 ayat (2). Ayat ini memberikan peran pelantikan kepada MPR."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 3 ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-07",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tiga kartu bertuliskan legislasi, anggaran, dan pengawasan akan ditempel pada satu kotak lembaga. Kotak mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPD"
+        },
+        {
+          "id": "B",
+          "text": "BPK"
+        },
+        {
+          "id": "C",
+          "text": "DPR"
+        },
+        {
+          "id": "D",
+          "text": "Presiden"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sebagian lembaga terlibat pada bidang yang serupa, tetapi soal meminta paket fungsi yang disebut bersama. Ayat ini mencantumkan ketiganya sebagai fungsi DPR. Dasar tertulisnya UUD 1945 Pasal 20A ayat (1).",
+      "hints": [
+        "Baca ketiga nama fungsi sebagai satu paket."
+      ],
+      "solutionSteps": [
+        "Sebagian lembaga terlibat pada bidang yang serupa, tetapi soal meminta paket fungsi yang disebut bersama.",
+        "Periksa UUD 1945 Pasal 20A ayat (1). Ayat ini mencantumkan ketiganya sebagai fungsi DPR."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 20A ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-08",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Untuk mencatat siapa yang mengusulkan pengangkatan hakim agung, peserta harus memilih kotak mana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MK"
+        },
+        {
+          "id": "B",
+          "text": "KY"
+        },
+        {
+          "id": "C",
+          "text": "BPK"
+        },
+        {
+          "id": "D",
+          "text": "MPR"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tahap yang dicari ialah usulan mengenai hakim agung. Ayat ini memberi kewenangan pengusulan tersebut kepada KY. Dasar tertulisnya UUD 1945 Pasal 24B ayat (1).",
+      "hints": [
+        "Fokus pada tahap usulan pengangkatan."
+      ],
+      "solutionSteps": [
+        "Tahap yang dicari ialah usulan mengenai hakim agung.",
+        "Periksa UUD 1945 Pasal 24B ayat (1). Ayat ini memberi kewenangan pengusulan tersebut kepada KY."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24B ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-09",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kalimat “kedaulatan berada di tangan rakyat” hendak dilengkapi. Bagaimana kedaulatan itu dilaksanakan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menurut UUD"
+        },
+        {
+          "id": "B",
+          "text": "Menurut keputusan BPK"
+        },
+        {
+          "id": "C",
+          "text": "Menurut kebijakan setiap provinsi"
+        },
+        {
+          "id": "D",
+          "text": "Menurut putusan MA saja"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pemegang kedaulatan sudah disebut dalam soal. Bagian lanjutan ayat ini mengaitkan pelaksanaannya dengan UUD. Dasar tertulisnya UUD 1945 Pasal 1 ayat (2).",
+      "hints": [
+        "Baca lanjutan rumusan setelah pemegang kedaulatan."
+      ],
+      "solutionSteps": [
+        "Pemegang kedaulatan sudah disebut dalam soal.",
+        "Periksa UUD 1945 Pasal 1 ayat (2). Bagian lanjutan ayat ini mengaitkan pelaksanaannya dengan UUD."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 1 ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-GD-10",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Teks singkat tentang otonomi hendak menjelaskan untuk apa pemerintahan daerah menetapkan peraturan daerah. Tujuan mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah susunan NKRI"
+        },
+        {
+          "id": "B",
+          "text": "Menyetujui RUU bersama Presiden"
+        },
+        {
+          "id": "C",
+          "text": "Mengatur tahapan kasasi"
+        },
+        {
+          "id": "D",
+          "text": "Melaksanakan otonomi dan tugas pembantuan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Objeknya adalah peraturan daerah, sehingga dasar yang dicari ada pada pengaturan pemerintah daerah. Ayat ini memberi hak menetapkan aturan daerah untuk pelaksanaan otonomi dan tugas pembantuan. Dasar tertulisnya UUD 1945 Pasal 18 ayat (6).",
+      "hints": [
+        "Cari tujuan dari kewenangan mengatur di tingkat daerah."
+      ],
+      "solutionSteps": [
+        "Objeknya adalah peraturan daerah, sehingga dasar yang dicari ada pada pengaturan pemerintah daerah.",
+        "Periksa UUD 1945 Pasal 18 ayat (6). Ayat ini memberi hak menetapkan aturan daerah untuk pelaksanaan otonomi dan tugas pembantuan."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 18 ayat (6)",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam bagan yang memisahkan bab “Prinsip negara” dari “Kewenangan lembaga”, di mana rumusan Indonesia adalah negara hukum seharusnya dicatat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kewenangan lembaga, Pasal 4 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Prinsip negara, Pasal 1 ayat (3)"
+        },
+        {
+          "id": "C",
+          "text": "Prinsip negara, Pasal 1 ayat (2)"
+        },
+        {
+          "id": "D",
+          "text": "Kewenangan lembaga, Pasal 24 ayat (2)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Negara hukum merupakan rumusan tentang negara sehingga masuk cabang prinsip. Ayat (3) menyatakannya, sedangkan ayat (2) mengatur kedaulatan rakyat. Dasar tertulisnya UUD 1945 Pasal 1 ayat (3).",
+      "hints": [
+        "Tentukan dahulu apakah ada pelaku tindakan yang disebut."
+      ],
+      "solutionSteps": [
+        "Negara hukum merupakan rumusan tentang negara sehingga masuk cabang prinsip.",
+        "Periksa UUD 1945 Pasal 1 ayat (3). Ayat (3) menyatakannya, sedangkan ayat (2) mengatur kedaulatan rakyat."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 1 ayat (3)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Suatu usulan perubahan UUD hendak mengganti bentuk NKRI. Catatan apa yang harus diberikan sebelum membahas dukungan suara?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bentuk NKRI dikecualikan dari perubahan"
+        },
+        {
+          "id": "B",
+          "text": "Perubahan dapat dilakukan melalui peraturan pemerintah"
+        },
+        {
+          "id": "C",
+          "text": "Bentuk NKRI ditentukan oleh semua provinsi"
+        },
+        {
+          "id": "D",
+          "text": "Persetujuan DPR saja cukup"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Wewenang perubahan UUD perlu dibaca bersama batas atas objek yang diusulkan. Ayat ini mengecualikan bentuk NKRI dari perubahan. Dasar tertulisnya UUD 1945 Pasal 37 ayat (5).",
+      "hints": [
+        "Cari batas yang berlaku khusus untuk objek usulan."
+      ],
+      "solutionSteps": [
+        "Wewenang perubahan UUD perlu dibaca bersama batas atas objek yang diusulkan.",
+        "Periksa UUD 1945 Pasal 37 ayat (5). Ayat ini mengecualikan bentuk NKRI dari perubahan."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 37 ayat (5)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah naskah RUU sedang dibahas untuk memperoleh persetujuan bersama. Siapa dua pihak yang disebut pada ketentuan tersebut?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPD dan Presiden"
+        },
+        {
+          "id": "B",
+          "text": "DPR dan BPK"
+        },
+        {
+          "id": "C",
+          "text": "MPR dan DPR"
+        },
+        {
+          "id": "D",
+          "text": "DPR dan Presiden"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pertanyaan menyorot pembahasan RUU untuk mencapai persetujuan. Ayat ini memasangkan DPR dengan Presiden pada tahap tersebut. Dasar tertulisnya UUD 1945 Pasal 20 ayat (2).",
+      "hints": [
+        "Cari pasangan pihak pada tahap persetujuan bersama."
+      ],
+      "solutionSteps": [
+        "Pertanyaan menyorot pembahasan RUU untuk mencapai persetujuan.",
+        "Periksa UUD 1945 Pasal 20 ayat (2). Ayat ini memasangkan DPR dengan Presiden pada tahap tersebut."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 20 ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "DPD telah mengawasi pelaksanaan sebuah UU pendidikan. Langkah yang sesuai atas hasil pengawasannya apa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menetapkan peraturan pemerintah baru"
+        },
+        {
+          "id": "B",
+          "text": "Menerbitkan putusan pengujian norma"
+        },
+        {
+          "id": "C",
+          "text": "Menyampaikan hasil kepada DPR sebagai bahan tindak lanjut"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah undang-undang melalui putusan sendiri"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pengawasan pelaksanaan UU pendidikan berada dalam lingkup ayat ini. Hasil pengawasan disampaikan kepada DPR sebagai bahan pertimbangan untuk ditindaklanjuti. Dasar tertulisnya UUD 1945 Pasal 22D ayat (3).",
+      "hints": [
+        "Perhatikan bahwa objeknya pelaksanaan UU yang sudah berlaku."
+      ],
+      "solutionSteps": [
+        "Pengawasan pelaksanaan UU pendidikan berada dalam lingkup ayat ini.",
+        "Periksa UUD 1945 Pasal 22D ayat (3). Hasil pengawasan disampaikan kepada DPR sebagai bahan pertimbangan untuk ditindaklanjuti."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 22D ayat (3)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Siapa yang mengajukan RUU APBN sebelum proses pembahasan bersama DPR?",
+      "options": [
+        {
+          "id": "A",
+          "text": "BPK"
+        },
+        {
+          "id": "B",
+          "text": "Presiden"
+        },
+        {
+          "id": "C",
+          "text": "DPD"
+        },
+        {
+          "id": "D",
+          "text": "MPR"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Soal ada pada tahap pengajuan rancangan anggaran. Ayat ini menempatkan Presiden sebagai pengusul dan DPD sebagai pemberi pertimbangan yang diperhatikan. Dasar tertulisnya UUD 1945 Pasal 23 ayat (2).",
+      "hints": [
+        "Bedakan pengusul rancangan dari pemberi pertimbangan."
+      ],
+      "solutionSteps": [
+        "Soal ada pada tahap pengajuan rancangan anggaran.",
+        "Periksa UUD 1945 Pasal 23 ayat (2). Ayat ini menempatkan Presiden sebagai pengusul dan DPD sebagai pemberi pertimbangan yang diperhatikan."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 23 ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-06",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada peta peradilan, peserta menulis “MA dan MK pelaksana kekuasaan kehakiman”. Tambahan mana yang melengkapi struktur yang disebut UUD?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Badan peradilan di bawah MA juga tercakup"
+        },
+        {
+          "id": "B",
+          "text": "BPK berada di bawah MK"
+        },
+        {
+          "id": "C",
+          "text": "KY melaksanakan kasasi bersama MA"
+        },
+        {
+          "id": "D",
+          "text": "DPD mengadili hasil pemilu bersama MK"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ayat ini menyebut dua mahkamah dalam uraian pelaksanaan kekuasaan kehakiman. Badan peradilan di bawah MA juga tercakup dalam susunan yang disebut. Dasar tertulisnya UUD 1945 Pasal 24 ayat (2).",
+      "hints": [
+        "Cari bagian yang menerangkan badan peradilan di bawah salah satu mahkamah."
+      ],
+      "solutionSteps": [
+        "Ayat ini menyebut dua mahkamah dalam uraian pelaksanaan kekuasaan kehakiman.",
+        "Periksa UUD 1945 Pasal 24 ayat (2). Badan peradilan di bawah MA juga tercakup dalam susunan yang disebut."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24 ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-07",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Permohonan menyangkut perselisihan mengenai hasil pemilihan umum. Lembaga mana diberi kewenangan untuk memutusnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR"
+        },
+        {
+          "id": "B",
+          "text": "DPD"
+        },
+        {
+          "id": "C",
+          "text": "KY"
+        },
+        {
+          "id": "D",
+          "text": "MK"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Objek sengketa merupakan hasil pemilihan umum. Ayat ini menempatkan putusannya dalam lingkup kewenangan MK. Dasar tertulisnya UUD 1945 Pasal 24C ayat (1).",
+      "hints": [
+        "Perhatikan bahwa yang disengketakan adalah hasil pemilu."
+      ],
+      "solutionSteps": [
+        "Objek sengketa merupakan hasil pemilihan umum.",
+        "Periksa UUD 1945 Pasal 24C ayat (1). Ayat ini menempatkan putusannya dalam lingkup kewenangan MK."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24C ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-08",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada bagan calon hakim agung, panah pertama berangkat dari KY. Lembaga mana berada di ujung panah untuk memberi persetujuan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR"
+        },
+        {
+          "id": "B",
+          "text": "MA"
+        },
+        {
+          "id": "C",
+          "text": "DPR"
+        },
+        {
+          "id": "D",
+          "text": "DPD"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "KY mengawali jalur dengan usul calon hakim agung. Usul itu disampaikan kepada DPR untuk persetujuan sebelum tahap penetapan oleh Presiden. Dasar tertulisnya UUD 1945 Pasal 24A ayat (3).",
+      "hints": [
+        "Urutkan pengusulan, persetujuan, lalu penetapan."
+      ],
+      "solutionSteps": [
+        "KY mengawali jalur dengan usul calon hakim agung.",
+        "Periksa UUD 1945 Pasal 24A ayat (3). Usul itu disampaikan kepada DPR untuk persetujuan sebelum tahap penetapan oleh Presiden."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24A ayat (3)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-09",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah peta menyebut otonomi dijalankan seluas-luasnya. Frasa apa yang tepat untuk melengkapi batasnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kecuali semua urusan yang memerlukan peraturan daerah"
+        },
+        {
+          "id": "B",
+          "text": "Kecuali urusan yang ditentukan UU sebagai urusan Pemerintah Pusat"
+        },
+        {
+          "id": "C",
+          "text": "Kecuali semua layanan bagi warga kota"
+        },
+        {
+          "id": "D",
+          "text": "Kecuali urusan yang diputus BPK"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kata seluas-luasnya perlu dibaca bersama pengecualian pada ayat yang sama. Pengecualian mencakup urusan yang ditentukan undang-undang sebagai urusan Pemerintah Pusat. Dasar tertulisnya UUD 1945 Pasal 18 ayat (5).",
+      "hints": [
+        "Cari siapa yang menentukan pengecualian dan melalui instrumen apa."
+      ],
+      "solutionSteps": [
+        "Kata seluas-luasnya perlu dibaca bersama pengecualian pada ayat yang sama.",
+        "Periksa UUD 1945 Pasal 18 ayat (5). Pengecualian mencakup urusan yang ditentukan undang-undang sebagai urusan Pemerintah Pusat."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 18 ayat (5)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-IN-10",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Untuk menjelaskan susunan MPR, kelompok diminta menulis siapa anggotanya. Isian mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anggota DPR dan anggota DPD"
+        },
+        {
+          "id": "B",
+          "text": "Anggota DPR dan anggota DPRD"
+        },
+        {
+          "id": "C",
+          "text": "Anggota DPD dan hakim agung"
+        },
+        {
+          "id": "D",
+          "text": "Anggota DPRD dan anggota BPK"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pertanyaan menyorot susunan keanggotaan MPR. Ayat ini memasukkan anggota DPR dan anggota DPD yang dipilih melalui pemilu. Dasar tertulisnya UUD 1945 Pasal 2 ayat (1).",
+      "hints": [
+        "Bedakan perwakilan daerah di tingkat nasional dari DPRD."
+      ],
+      "solutionSteps": [
+        "Pertanyaan menyorot susunan keanggotaan MPR.",
+        "Periksa UUD 1945 Pasal 2 ayat (1). Ayat ini memasukkan anggota DPR dan anggota DPD yang dipilih melalui pemilu."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 2 ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-01",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan A berbunyi “kesatuan berbentuk republik” dan catatan B “mengadili pada tingkat kasasi”. Bagaimana kedua catatan harus dibaca?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A kewenangan lembaga, B bentuk negara"
+        },
+        {
+          "id": "B",
+          "text": "Keduanya bentuk negara"
+        },
+        {
+          "id": "C",
+          "text": "A bentuk negara, B kewenangan lembaga"
+        },
+        {
+          "id": "D",
+          "text": "Keduanya susunan keanggotaan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A menggambarkan bentuk Indonesia sebagaimana dirumuskan Pasal 1. B menyebut tindakan yang diberikan kepada MA sehingga termasuk kewenangan lembaga. Dasar tertulisnya UUD 1945 Pasal 1 ayat (1) dan 24A ayat (1).",
+      "hints": [
+        "Cari catatan yang memuat kata kerja mengadili."
+      ],
+      "solutionSteps": [
+        "A menggambarkan bentuk Indonesia sebagaimana dirumuskan Pasal 1.",
+        "Periksa UUD 1945 Pasal 1 ayat (1) dan 24A ayat (1). B menyebut tindakan yang diberikan kepada MA sehingga termasuk kewenangan lembaga."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 1 ayat (1) dan 24A ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-02",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah video mendeskripsikan pemilihan Presiden dan Wakil Presiden dalam keadaan normal. Pernyataan mana cocok dengan dasar pemilihan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR memilih keduanya pada pemilu langsung"
+        },
+        {
+          "id": "B",
+          "text": "Rakyat memilih keduanya secara langsung dalam satu pasangan"
+        },
+        {
+          "id": "C",
+          "text": "Rakyat memilih Presiden, lalu DPR memilih Wakil Presiden"
+        },
+        {
+          "id": "D",
+          "text": "DPD memilih keduanya dari usulan provinsi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pertanyaan menyangkut pemilihan Presiden dan Wakil Presiden dalam ketentuan umum. Ayat ini menyebut pemilihan langsung oleh rakyat dengan calon dalam satu pasangan. Dasar tertulisnya UUD 1945 Pasal 6A ayat (1).",
+      "hints": [
+        "Pisahkan siapa pemilih dan bagaimana calon dipasangkan."
+      ],
+      "solutionSteps": [
+        "Pertanyaan menyangkut pemilihan Presiden dan Wakil Presiden dalam ketentuan umum.",
+        "Periksa UUD 1945 Pasal 6A ayat (1). Ayat ini menyebut pemilihan langsung oleh rakyat dengan calon dalam satu pasangan."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 6A ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-03",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Laporan singkat membutuhkan pasal yang langsung mendukung bahwa Presiden memegang kekuasaan pemerintahan. Mana rujukannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pasal 4 ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "Pasal 20A ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "Pasal 18 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Pasal 3 ayat (2)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kata kerja yang diminta adalah memegang kekuasaan pemerintahan. Ayat ini menyebut Presiden dalam kedudukan tersebut menurut UUD. Dasar tertulisnya UUD 1945 Pasal 4 ayat (1).",
+      "hints": [
+        "Cari bagian tentang kekuasaan pemerintahan."
+      ],
+      "solutionSteps": [
+        "Kata kerja yang diminta adalah memegang kekuasaan pemerintahan.",
+        "Periksa UUD 1945 Pasal 4 ayat (1). Ayat ini menyebut Presiden dalam kedudukan tersebut menurut UUD."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 4 ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-04",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam kuis pencocokan, fungsi “ikut membahas RUU perimbangan keuangan pusat dan daerah” harus diberi pasangan mana?",
+      "options": [
+        {
+          "id": "A",
+          "text": "BPK — Pasal 23E ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "MPR — Pasal 3 ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "KY — Pasal 24B ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "DPD — Pasal 22D ayat (2)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Soal menyebut keikutsertaan dalam pembahasan RUU pada bidang tertentu. Perimbangan keuangan pusat dan daerah termasuk bidang yang disebut untuk DPD. Dasar tertulisnya UUD 1945 Pasal 22D ayat (2).",
+      "hints": [
+        "Periksa objek RUU dan tahap pembahasannya."
+      ],
+      "solutionSteps": [
+        "Soal menyebut keikutsertaan dalam pembahasan RUU pada bidang tertentu.",
+        "Periksa UUD 1945 Pasal 22D ayat (2). Perimbangan keuangan pusat dan daerah termasuk bidang yang disebut untuk DPD."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 22D ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-05",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang calon peserta menulis “BPK berada di bawah arahan DPR saat memeriksa karena hasilnya diserahkan ke DPR”. Bagaimana catatan itu diperbaiki?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DPR menjadi pelaksana pemeriksaan"
+        },
+        {
+          "id": "B",
+          "text": "DPD menentukan seluruh hasil BPK"
+        },
+        {
+          "id": "C",
+          "text": "BPK bebas dan mandiri dalam pemeriksaan"
+        },
+        {
+          "id": "D",
+          "text": "Presiden menyetujui setiap hasil sebelum pemeriksaan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penyerahan hasil kepada lembaga perwakilan diatur tersendiri. Ayat (1) menyatakan sifat BPK bebas dan mandiri sehingga kesimpulan tentang arahan DPR keliru. Dasar tertulisnya UUD 1945 Pasal 23E ayat (1)–(2).",
+      "hints": [
+        "Bedakan kedudukan pemeriksa dan penerima hasil."
+      ],
+      "solutionSteps": [
+        "Penyerahan hasil kepada lembaga perwakilan diatur tersendiri.",
+        "Periksa UUD 1945 Pasal 23E ayat (1)–(2). Ayat (1) menyatakan sifat BPK bebas dan mandiri sehingga kesimpulan tentang arahan DPR keliru."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 23E ayat (1)–(2)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-06",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Satu perkara diminta diperiksa pada tingkat kasasi, tanpa permintaan menguji sebuah aturan. Pasangan mana yang cocok?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MK — Pasal 24C ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "MA — Pasal 24A ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "KY — Pasal 24B ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "DPR — Pasal 20 ayat (1)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Skenario menyebut kasasi, salah satu bentuk kewenangan mengadili. Ayat ini menempatkan kewenangan kasasi pada MA. Dasar tertulisnya UUD 1945 Pasal 24A ayat (1).",
+      "hints": [
+        "Tentukan tingkat pemeriksaan yang disebut."
+      ],
+      "solutionSteps": [
+        "Skenario menyebut kasasi, salah satu bentuk kewenangan mengadili.",
+        "Periksa UUD 1945 Pasal 24A ayat (1). Ayat ini menempatkan kewenangan kasasi pada MA."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24A ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-07",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika yang diminta adalah putusan pembubaran partai politik, pasangan lembaga dan dasar mana yang cocok?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MK — Pasal 24C ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "MPR — Pasal 3 ayat (1)"
+        },
+        {
+          "id": "C",
+          "text": "MA — Pasal 24A ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Presiden — Pasal 4 ayat (1)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tindakan yang dicari adalah putusan pembubaran partai. Ayat ini mencantumkannya sebagai kewenangan MK. Dasar tertulisnya UUD 1945 Pasal 24C ayat (1).",
+      "hints": [
+        "Fokus pada tindakan memutus dan objek partai politik."
+      ],
+      "solutionSteps": [
+        "Tindakan yang dicari adalah putusan pembubaran partai.",
+        "Periksa UUD 1945 Pasal 24C ayat (1). Ayat ini mencantumkannya sebagai kewenangan MK."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24C ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-08",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah kotak peta diberi label “menjaga kehormatan, martabat, dan perilaku hakim”. Pasangan yang tepat untuk kotak itu apa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "BPK — Pasal 23E ayat (1)"
+        },
+        {
+          "id": "B",
+          "text": "DPD — Pasal 22D ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "MPR — Pasal 2 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "KY — Pasal 24B ayat (1)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Objeknya perilaku serta kehormatan hakim. Ayat ini mengaitkan bidang tersebut dengan kewenangan KY. Dasar tertulisnya UUD 1945 Pasal 24B ayat (1).",
+      "hints": [
+        "Cari lembaga dengan mandat konstitusional terkait perilaku hakim."
+      ],
+      "solutionSteps": [
+        "Objeknya perilaku serta kehormatan hakim.",
+        "Periksa UUD 1945 Pasal 24B ayat (1). Ayat ini mengaitkan bidang tersebut dengan kewenangan KY."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24B ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-09",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang siswa menyamakan “membentuk UU” dan “mengubah UUD”. Pernyataan perbaikan mana yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MPR memegang kedua kewenangan"
+        },
+        {
+          "id": "B",
+          "text": "DPR memegang kedua kewenangan"
+        },
+        {
+          "id": "C",
+          "text": "DPR memegang kekuasaan membentuk UU dan MPR berwenang mengubah UUD"
+        },
+        {
+          "id": "D",
+          "text": "DPD membentuk UU dan Presiden mengubah UUD"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pembentukan undang-undang terkait kekuasaan DPR pada Pasal 20. Perubahan Undang-Undang Dasar terkait wewenang MPR pada Pasal 3. Dasar tertulisnya UUD 1945 Pasal 20 ayat (1) dan 3 ayat (1).",
+      "hints": [
+        "Tandai objek yang memakai singkatan berbeda."
+      ],
+      "solutionSteps": [
+        "Pembentukan undang-undang terkait kekuasaan DPR pada Pasal 20.",
+        "Periksa UUD 1945 Pasal 20 ayat (1) dan 3 ayat (1). Perubahan Undang-Undang Dasar terkait wewenang MPR pada Pasal 3."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 20 ayat (1) dan 3 ayat (1)",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D011-DG-10",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Untuk menjelaskan mengapa pemerintahan kabupaten bisa mengurus urusan pemerintahan sendiri dalam NKRI, pasangan prinsip dan rujukan mana yang pas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kedaulatan daerah — Pasal 1 ayat (2)"
+        },
+        {
+          "id": "B",
+          "text": "Otonomi dan tugas pembantuan — Pasal 18 ayat (2)"
+        },
+        {
+          "id": "C",
+          "text": "Kekuasaan pemerintahan Presiden — Pasal 4 ayat (1)"
+        },
+        {
+          "id": "D",
+          "text": "Fungsi pengawasan DPR — Pasal 20A ayat (1)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kabupaten termasuk pemerintahan daerah yang dicakup oleh ketentuan ini. Ayat ini menyebut asas otonomi dan tugas pembantuan untuk mengatur dan mengurus urusan pemerintahan. Dasar tertulisnya UUD 1945 Pasal 18 ayat (2).",
+      "hints": [
+        "Cari dasar mengenai cara pemerintah daerah mengurus urusannya."
+      ],
+      "solutionSteps": [
+        "Kabupaten termasuk pemerintahan daerah yang dicakup oleh ketentuan ini.",
+        "Periksa UUD 1945 Pasal 18 ayat (2). Ayat ini menyebut asas otonomi dan tugas pembantuan untuk mengatur dan mengurus urusan pemerintahan."
+      ],
+      "source": "curriculum/day-011/lesson.md",
+      "sourceType": "original-practice",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 18 ayat (2)",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

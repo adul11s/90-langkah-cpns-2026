@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-039",
+  "day": 39,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penyelenggara yang memberi layanan jelas, responsif, dan sesuai standar menerapkan asas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keterbukaan anggaran"
+        },
+        {
+          "id": "B",
+          "text": "Pelayanan yang baik"
+        },
+        {
+          "id": "C",
+          "text": "Kepentingan pribadi"
+        },
+        {
+          "id": "D",
+          "text": "Diskresi mutlak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pelayanan yang baik menuntut layanan yang berkualitas dan dapat dipertanggungjawabkan.",
+      "hints": [
+        "Pelayanan yang baik menuntut layanan yang berkualitas dan dapat dipertanggungjawabkan."
+      ],
+      "solutionSteps": [
+        "Pelayanan yang baik menuntut layanan yang berkualitas dan dapat dipertanggungjawabkan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Menggunakan kewenangan untuk tujuan selain tujuan pemberiannya merupakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Koordinasi"
+        },
+        {
+          "id": "B",
+          "text": "Delegasi"
+        },
+        {
+          "id": "C",
+          "text": "Penyalahgunaan wewenang"
+        },
+        {
+          "id": "D",
+          "text": "Konsultasi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kewenangan harus digunakan sesuai tujuan yang diberikan; penyimpangan dapat menjadi penyalahgunaan wewenang.",
+      "hints": [
+        "Kewenangan harus digunakan sesuai tujuan yang diberikan; penyimpangan dapat menjadi penyalahgunaan wewenang."
+      ],
+      "solutionSteps": [
+        "Kewenangan harus digunakan sesuai tujuan yang diberikan; penyimpangan dapat menjadi penyalahgunaan wewenang."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Petugas yang menangani permohonan milik kerabat dekat sebaiknya pertama-tama...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyembunyikan hubungan tersebut"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus berkas"
+        },
+        {
+          "id": "C",
+          "text": "Mempercepat permohonan"
+        },
+        {
+          "id": "D",
+          "text": "Mengungkapkan potensi konflik dan mengikuti mekanisme penggantian"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pengungkapan dan penanganan konflik menjaga ketidakberpihakan serta kepercayaan publik.",
+      "hints": [
+        "Pengungkapan dan penanganan konflik menjaga ketidakberpihakan serta kepercayaan publik."
+      ],
+      "solutionSteps": [
+        "Pengungkapan dan penanganan konflik menjaga ketidakberpihakan serta kepercayaan publik."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kewenangan yang diberikan langsung oleh UUD atau undang-undang disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atribusi"
+        },
+        {
+          "id": "B",
+          "text": "Delegasi"
+        },
+        {
+          "id": "C",
+          "text": "Mandat"
+        },
+        {
+          "id": "D",
+          "text": "Koordinasi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Atribusi adalah pemberian kewenangan oleh UUD atau undang-undang.",
+      "hints": [
+        "Atribusi adalah pemberian kewenangan oleh UUD atau undang-undang."
+      ],
+      "solutionSteps": [
+        "Atribusi adalah pemberian kewenangan oleh UUD atau undang-undang."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pelimpahan kewenangan dari pejabat atau badan kepada pejabat atau badan lain disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atribusi"
+        },
+        {
+          "id": "B",
+          "text": "Delegasi"
+        },
+        {
+          "id": "C",
+          "text": "Mandat"
+        },
+        {
+          "id": "D",
+          "text": "Supervisi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Delegasi adalah pelimpahan kewenangan kepada pihak lain sesuai ketentuan.",
+      "hints": [
+        "Delegasi adalah pelimpahan kewenangan kepada pihak lain sesuai ketentuan."
+      ],
+      "solutionSteps": [
+        "Delegasi adalah pelimpahan kewenangan kepada pihak lain sesuai ketentuan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pelaksanaan tugas atas nama pemberi kewenangan, sementara tanggung jawab tetap melekat pada pemberi, paling dekat dengan konsep...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atribusi"
+        },
+        {
+          "id": "B",
+          "text": "Delegasi"
+        },
+        {
+          "id": "C",
+          "text": "Mandat"
+        },
+        {
+          "id": "D",
+          "text": "Privatisasi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Mandat adalah pelaksanaan tugas atas nama pemberi mandat.",
+      "hints": [
+        "Mandat adalah pelaksanaan tugas atas nama pemberi mandat."
+      ],
+      "solutionSteps": [
+        "Mandat adalah pelaksanaan tugas atas nama pemberi mandat."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebelum menggunakan kewenangan, hal yang paling tepat diverifikasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selera pejabat"
+        },
+        {
+          "id": "B",
+          "text": "Pendapat pihak yang paling keras"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah pengikut media sosial"
+        },
+        {
+          "id": "D",
+          "text": "Sumber dan ruang lingkup kewenangan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sumber, ruang lingkup, waktu, dan urusan kewenangan menentukan batas tindakan yang sah.",
+      "hints": [
+        "Sumber, ruang lingkup, waktu, dan urusan kewenangan menentukan batas tindakan yang sah."
+      ],
+      "solutionSteps": [
+        "Sumber, ruang lingkup, waktu, dan urusan kewenangan menentukan batas tindakan yang sah."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kewenangan yang hanya berlaku sampai tanggal tertentu harus dianalisis terutama dari batas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waktu"
+        },
+        {
+          "id": "B",
+          "text": "Warna dokumen"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah penerima"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Batas waktu menentukan apakah kewenangan masih berlaku saat tindakan dilakukan.",
+      "hints": [
+        "Batas waktu menentukan apakah kewenangan masih berlaku saat tindakan dilakukan."
+      ],
+      "solutionSteps": [
+        "Batas waktu menentukan apakah kewenangan masih berlaku saat tindakan dilakukan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika kewenangan hanya berlaku untuk wilayah tertentu, pejabat harus memeriksa batas...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bahasa"
+        },
+        {
+          "id": "B",
+          "text": "Teritorial"
+        },
+        {
+          "id": "C",
+          "text": "Seragam"
+        },
+        {
+          "id": "D",
+          "text": "Jam istirahat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Batas teritorial menentukan wilayah tempat kewenangan dapat digunakan.",
+      "hints": [
+        "Batas teritorial menentukan wilayah tempat kewenangan dapat digunakan."
+      ],
+      "solutionSteps": [
+        "Batas teritorial menentukan wilayah tempat kewenangan dapat digunakan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dokumen yang paling membantu menjelaskan alasan sebuah keputusan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Komentar pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Pesan berantai tanpa sumber"
+        },
+        {
+          "id": "C",
+          "text": "Rekaman verifikasi fakta dan analisis dasar hukum"
+        },
+        {
+          "id": "D",
+          "text": "Foto kegiatan seremonial"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Verifikasi fakta dan analisis dasar hukum membentuk jejak alasan keputusan.",
+      "hints": [
+        "Verifikasi fakta dan analisis dasar hukum membentuk jejak alasan keputusan."
+      ],
+      "solutionSteps": [
+        "Verifikasi fakta dan analisis dasar hukum membentuk jejak alasan keputusan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Fungsi utama dokumentasi keputusan administrasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari pemeriksaan"
+        },
+        {
+          "id": "B",
+          "text": "Memperbanyak arsip tanpa tujuan"
+        },
+        {
+          "id": "C",
+          "text": "Menunda semua layanan"
+        },
+        {
+          "id": "D",
+          "text": "Menyediakan akuntabilitas dan jejak audit"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Dokumentasi memungkinkan keputusan ditelusuri, dijelaskan, dan dievaluasi.",
+      "hints": [
+        "Dokumentasi memungkinkan keputusan ditelusuri, dijelaskan, dan dievaluasi."
+      ],
+      "solutionSteps": [
+        "Dokumentasi memungkinkan keputusan ditelusuri, dijelaskan, dan dievaluasi."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "SOP terutama berfungsi untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyeragamkan alur dan standar minimum pekerjaan"
+        },
+        {
+          "id": "B",
+          "text": "Menggantikan undang-undang"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus kebutuhan penilaian"
+        },
+        {
+          "id": "D",
+          "text": "Memberi kewenangan tanpa batas"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "SOP membantu konsistensi alur kerja, tetapi tidak menggantikan dasar hukum atau penilaian.",
+      "hints": [
+        "SOP membantu konsistensi alur kerja, tetapi tidak menggantikan dasar hukum atau penilaian."
+      ],
+      "solutionSteps": [
+        "SOP membantu konsistensi alur kerja, tetapi tidak menggantikan dasar hukum atau penilaian."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Keputusan administrasi yang ditetapkan tanpa memeriksa data utama paling jelas bermasalah pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keterbukaan media"
+        },
+        {
+          "id": "B",
+          "text": "Kecermatan"
+        },
+        {
+          "id": "C",
+          "text": "Seragam dinas"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah rapat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tidak memeriksa data utama menunjukkan kurangnya kecermatan dalam pengambilan keputusan.",
+      "hints": [
+        "Tidak memeriksa data utama menunjukkan kurangnya kecermatan dalam pengambilan keputusan."
+      ],
+      "solutionSteps": [
+        "Tidak memeriksa data utama menunjukkan kurangnya kecermatan dalam pengambilan keputusan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tanda tangan pejabat yang benar belum cukup untuk membuktikan keputusan karena masih harus diuji...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panjang dokumen"
+        },
+        {
+          "id": "B",
+          "text": "Popularitas pejabat"
+        },
+        {
+          "id": "C",
+          "text": "Dasar kewenangan, prosedur, dan substansinya"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah tembusan saja"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Keabsahan tidak hanya ditentukan tanda tangan, tetapi juga kewenangan, prosedur, dan substansi.",
+      "hints": [
+        "Keabsahan tidak hanya ditentukan tanda tangan, tetapi juga kewenangan, prosedur, dan substansi."
+      ],
+      "solutionSteps": [
+        "Keabsahan tidak hanya ditentukan tanda tangan, tetapi juga kewenangan, prosedur, dan substansi."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika staf diminta menandatangani keputusan di luar kewenangannya, tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meniru tanda tangan pejabat"
+        },
+        {
+          "id": "B",
+          "text": "Mengirim tanpa tanda tangan"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah tanggal"
+        },
+        {
+          "id": "D",
+          "text": "Meminta dasar pelimpahan atau mengembalikan kepada pejabat berwenang"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Staf harus memeriksa dasar kewenangan dan tidak mengambil alih kewenangan secara informal.",
+      "hints": [
+        "Staf harus memeriksa dasar kewenangan dan tidak mengambil alih kewenangan secara informal."
+      ],
+      "solutionSteps": [
+        "Staf harus memeriksa dasar kewenangan dan tidak mengambil alih kewenangan secara informal."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Keputusan yang menggunakan fakta lama padahal kondisi sudah berubah perlu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diverifikasi ulang sebelum ditetapkan"
+        },
+        {
+          "id": "B",
+          "text": "Langsung dikirim"
+        },
+        {
+          "id": "C",
+          "text": "Disembunyikan"
+        },
+        {
+          "id": "D",
+          "text": "Dibuat tanpa tanggal"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Fakta yang berubah harus diperbarui agar keputusan tetap cermat dan relevan.",
+      "hints": [
+        "Fakta yang berubah harus diperbarui agar keputusan tetap cermat dan relevan."
+      ],
+      "solutionSteps": [
+        "Fakta yang berubah harus diperbarui agar keputusan tetap cermat dan relevan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika permohonan belum lengkap, respons administrasi yang paling akuntabel adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak tanpa alasan"
+        },
+        {
+          "id": "B",
+          "text": "Menjelaskan kekurangan dan dasar perbaikannya"
+        },
+        {
+          "id": "C",
+          "text": "Meminta pemohon menebak"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus permohonan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Penjelasan kekurangan memberi kepastian dan memungkinkan perbaikan yang sah.",
+      "hints": [
+        "Penjelasan kekurangan memberi kepastian dan memungkinkan perbaikan yang sah."
+      ],
+      "solutionSteps": [
+        "Penjelasan kekurangan memberi kepastian dan memungkinkan perbaikan yang sah."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Perlakuan berbeda kepada dua pemohon hanya dapat dibenarkan jika...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salah satu lebih keras"
+        },
+        {
+          "id": "B",
+          "text": "Salah satu dikenal pejabat"
+        },
+        {
+          "id": "C",
+          "text": "Ada perbedaan kondisi atau dasar hukum yang relevan"
+        },
+        {
+          "id": "D",
+          "text": "Petugas sedang terburu-buru"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Perbedaan perlakuan harus didasarkan pada fakta dan aturan yang relevan, bukan kedekatan.",
+      "hints": [
+        "Perbedaan perlakuan harus didasarkan pada fakta dan aturan yang relevan, bukan kedekatan."
+      ],
+      "solutionSteps": [
+        "Perbedaan perlakuan harus didasarkan pada fakta dan aturan yang relevan, bukan kedekatan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Keterbukaan administrasi harus tetap memperhatikan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kecepatan unggah"
+        },
+        {
+          "id": "B",
+          "text": "Kebebasan menyebarkan semua berkas"
+        },
+        {
+          "id": "C",
+          "text": "Permintaan pihak paling senior"
+        },
+        {
+          "id": "D",
+          "text": "Perlindungan informasi yang dikecualikan dan data pribadi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keterbukaan berjalan bersama kewajiban melindungi informasi yang memang dibatasi hukum.",
+      "hints": [
+        "Keterbukaan berjalan bersama kewajiban melindungi informasi yang memang dibatasi hukum."
+      ],
+      "solutionSteps": [
+        "Keterbukaan berjalan bersama kewajiban melindungi informasi yang memang dibatasi hukum."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Konflik kepentingan paling tepat ditangani dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengungkapan dan mekanisme penggantian atau pengawasan"
+        },
+        {
+          "id": "B",
+          "text": "Menyimpan informasi"
+        },
+        {
+          "id": "C",
+          "text": "Memproses lebih cepat"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus nama pemohon"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pengungkapan dan mekanisme pengendalian menjaga keputusan tetap dapat dipercaya.",
+      "hints": [
+        "Pengungkapan dan mekanisme pengendalian menjaga keputusan tetap dapat dipercaya."
+      ],
+      "solutionSteps": [
+        "Pengungkapan dan mekanisme pengendalian menjaga keputusan tetap dapat dipercaya."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika prosedur wajib belum dilakukan, pejabat sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggap prosedur tidak penting"
+        },
+        {
+          "id": "B",
+          "text": "Memenuhi atau mengeskalasi prosedur sebelum keputusan final"
+        },
+        {
+          "id": "C",
+          "text": "Menyembunyikan kekurangan"
+        },
+        {
+          "id": "D",
+          "text": "Meminta pemohon menanggung risiko"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Prosedur wajib adalah bagian dari akuntabilitas dan tidak boleh dilewati tanpa dasar.",
+      "hints": [
+        "Prosedur wajib adalah bagian dari akuntabilitas dan tidak boleh dilewati tanpa dasar."
+      ],
+      "solutionSteps": [
+        "Prosedur wajib adalah bagian dari akuntabilitas dan tidak boleh dilewati tanpa dasar."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Perubahan pada dokumen keputusan setelah ditandatangani sebaiknya dilakukan melalui...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penghapusan versi lama"
+        },
+        {
+          "id": "B",
+          "text": "Pengeditan diam-diam"
+        },
+        {
+          "id": "C",
+          "text": "Mekanisme ralat atau dokumen pengganti yang tercatat"
+        },
+        {
+          "id": "D",
+          "text": "Penggantian nama file saja"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ralat atau dokumen pengganti menjaga integritas dan riwayat dokumen.",
+      "hints": [
+        "Ralat atau dokumen pengganti menjaga integritas dan riwayat dokumen."
+      ],
+      "solutionSteps": [
+        "Ralat atau dokumen pengganti menjaga integritas dan riwayat dokumen."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam pemetaan bukti keputusan, hubungan yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lampiran menggantikan alasan"
+        },
+        {
+          "id": "B",
+          "text": "Opini ditulis tanpa sumber"
+        },
+        {
+          "id": "C",
+          "text": "Kesimpulan dibuat sebelum fakta"
+        },
+        {
+          "id": "D",
+          "text": "Fakta diverifikasi, dasar hukum dicatat, alasan dan keputusan dihubungkan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemetaan bukti menghubungkan fakta, norma, analisis, dan keputusan secara berurutan.",
+      "hints": [
+        "Pemetaan bukti menghubungkan fakta, norma, analisis, dan keputusan secara berurutan."
+      ],
+      "solutionSteps": [
+        "Pemetaan bukti menghubungkan fakta, norma, analisis, dan keputusan secara berurutan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika tekanan atasan mendorong pelanggaran prosedur, langkah profesional adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjelaskan risiko, menawarkan jalur sah, dan melakukan eskalasi bila perlu"
+        },
+        {
+          "id": "B",
+          "text": "Langsung menghapus bukti"
+        },
+        {
+          "id": "C",
+          "text": "Mengikuti tanpa catatan"
+        },
+        {
+          "id": "D",
+          "text": "Menyebarkan konflik ke media sosial"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Respons profesional menjaga kepatuhan sekaligus mencari solusi yang sah dan terdokumentasi.",
+      "hints": [
+        "Respons profesional menjaga kepatuhan sekaligus mencari solusi yang sah dan terdokumentasi."
+      ],
+      "solutionSteps": [
+        "Respons profesional menjaga kepatuhan sekaligus mencari solusi yang sah dan terdokumentasi."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Keputusan yang hanya mempertimbangkan kepentingan satu pihak tanpa menilai dampak pada pihak lain berisiko melanggar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Format surat"
+        },
+        {
+          "id": "B",
+          "text": "Ketidakberpihakan dan kepentingan umum"
+        },
+        {
+          "id": "C",
+          "text": "Jam kerja"
+        },
+        {
+          "id": "D",
+          "text": "Tata letak meja"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Analisis dampak dan perlakuan adil diperlukan untuk menjaga ketidakberpihakan dan kepentingan umum.",
+      "hints": [
+        "Analisis dampak dan perlakuan adil diperlukan untuk menjaga ketidakberpihakan dan kepentingan umum."
+      ],
+      "solutionSteps": [
+        "Analisis dampak dan perlakuan adil diperlukan untuk menjaga ketidakberpihakan dan kepentingan umum."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Delegasi kewenangan harus dibaca bersama dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah staf"
+        },
+        {
+          "id": "B",
+          "text": "Selera penerima"
+        },
+        {
+          "id": "C",
+          "text": "Dasar, ruang lingkup, dan ketentuan pelimpahannya"
+        },
+        {
+          "id": "D",
+          "text": "Popularitas unit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Delegasi tidak boleh dilepaskan dari dasar dan batas pelimpahan yang sah.",
+      "hints": [
+        "Delegasi tidak boleh dilepaskan dari dasar dan batas pelimpahan yang sah."
+      ],
+      "solutionSteps": [
+        "Delegasi tidak boleh dilepaskan dari dasar dan batas pelimpahan yang sah."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Penerima mandat ketika bertindak atas nama pemberi mandat sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak semua tanggung jawab administratif"
+        },
+        {
+          "id": "B",
+          "text": "Mengaku sebagai pemberi mandat"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah dasar kewenangan"
+        },
+        {
+          "id": "D",
+          "text": "Mencantumkan kapasitas dan mengikuti batas mandat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pencantuman kapasitas dan kepatuhan pada batas mandat menjaga kejelasan tanggung jawab.",
+      "hints": [
+        "Pencantuman kapasitas dan kepatuhan pada batas mandat menjaga kejelasan tanggung jawab."
+      ],
+      "solutionSteps": [
+        "Pencantuman kapasitas dan kepatuhan pada batas mandat menjaga kejelasan tanggung jawab."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Salah satu alasan kewenangan dapat berakhir adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dasar kewenangan dicabut atau masa berlakunya berakhir"
+        },
+        {
+          "id": "B",
+          "text": "Pegawai mengganti meja"
+        },
+        {
+          "id": "C",
+          "text": "Hari sedang hujan"
+        },
+        {
+          "id": "D",
+          "text": "Dokumen memiliki dua halaman"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Berakhirnya dasar atau masa berlaku merupakan kondisi hukum yang relevan terhadap kewenangan.",
+      "hints": [
+        "Berakhirnya dasar atau masa berlaku merupakan kondisi hukum yang relevan terhadap kewenangan."
+      ],
+      "solutionSteps": [
+        "Berakhirnya dasar atau masa berlaku merupakan kondisi hukum yang relevan terhadap kewenangan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Catatan tindak lanjut setelah keputusan berguna untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menggantikan keputusan"
+        },
+        {
+          "id": "B",
+          "text": "Memantau pelaksanaan dan menunjukkan siapa melakukan apa"
+        },
+        {
+          "id": "C",
+          "text": "Menghilangkan kewajiban laporan"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari komunikasi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Catatan tindak lanjut menghubungkan keputusan dengan pelaksanaan dan penanggung jawab.",
+      "hints": [
+        "Catatan tindak lanjut menghubungkan keputusan dengan pelaksanaan dan penanggung jawab."
+      ],
+      "solutionSteps": [
+        "Catatan tindak lanjut menghubungkan keputusan dengan pelaksanaan dan penanggung jawab."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Penyelesaian pengaduan yang baik dimulai dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyalahkan pelapor"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus pesan"
+        },
+        {
+          "id": "C",
+          "text": "Mencatat, memverifikasi, dan mengarahkan pengaduan ke kanal berwenang"
+        },
+        {
+          "id": "D",
+          "text": "Menjanjikan hasil tanpa pemeriksaan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pencatatan dan verifikasi mencegah pengaduan hilang serta mendukung respons yang tepat.",
+      "hints": [
+        "Pencatatan dan verifikasi mencegah pengaduan hilang serta mendukung respons yang tepat."
+      ],
+      "solutionSteps": [
+        "Pencatatan dan verifikasi mencegah pengaduan hilang serta mendukung respons yang tepat."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Preferensi pribadi pejabat tidak boleh menggantikan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panjang notula"
+        },
+        {
+          "id": "B",
+          "text": "Warna kop surat"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah rapat"
+        },
+        {
+          "id": "D",
+          "text": "Dasar hukum dan fakta objektif"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Keputusan administrasi harus bersandar pada hukum, fakta, dan alasan yang dapat diuji.",
+      "hints": [
+        "Keputusan administrasi harus bersandar pada hukum, fakta, dan alasan yang dapat diuji."
+      ],
+      "solutionSteps": [
+        "Keputusan administrasi harus bersandar pada hukum, fakta, dan alasan yang dapat diuji."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam menilai sebuah tindakan administrasi, urutan pemeriksaan paling aman adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kewenangan, fakta/prosedur, substansi, lalu akuntabilitas"
+        },
+        {
+          "id": "B",
+          "text": "Kesimpulan, rumor, lalu tanda tangan"
+        },
+        {
+          "id": "C",
+          "text": "Popularitas, kecepatan, lalu dasar hukum"
+        },
+        {
+          "id": "D",
+          "text": "Format, warna, lalu kewenangan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Urutan tersebut mengurangi risiko keputusan dibuat sebelum dasar dan fakta diperiksa.",
+      "hints": [
+        "Urutan tersebut mengurangi risiko keputusan dibuat sebelum dasar dan fakta diperiksa."
+      ],
+      "solutionSteps": [
+        "Urutan tersebut mengurangi risiko keputusan dibuat sebelum dasar dan fakta diperiksa."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika pejabat menerima pelimpahan kewenangan, hal yang harus dipastikan sebelum bertindak adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua keputusan boleh diambil tanpa batas"
+        },
+        {
+          "id": "B",
+          "text": "Ada dasar pelimpahan, ruang lingkup, dan batas tanggung jawab yang jelas"
+        },
+        {
+          "id": "C",
+          "text": "Tidak perlu mencatat pelimpahan"
+        },
+        {
+          "id": "D",
+          "text": "Kewenangan otomatis berlaku untuk semua wilayah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pelimpahan harus dibaca bersama dasar, ruang lingkup, dan batas tanggung jawabnya.",
+      "hints": [
+        "Pelimpahan harus dibaca bersama dasar, ruang lingkup, dan batas tanggung jawabnya."
+      ],
+      "solutionSteps": [
+        "Pelimpahan harus dibaca bersama dasar, ruang lingkup, dan batas tanggung jawabnya."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam telaah administrasi, bukti yang hanya berupa rumor sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dihapus dari semua catatan"
+        },
+        {
+          "id": "B",
+          "text": "Langsung dijadikan fakta"
+        },
+        {
+          "id": "C",
+          "text": "Diverifikasi sebelum menjadi dasar keputusan"
+        },
+        {
+          "id": "D",
+          "text": "Dibagikan kepada pemohon lain"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rumor belum cukup menjadi fakta; verifikasi diperlukan untuk memenuhi asas kecermatan.",
+      "hints": [
+        "Rumor belum cukup menjadi fakta; verifikasi diperlukan untuk memenuhi asas kecermatan."
+      ],
+      "solutionSteps": [
+        "Rumor belum cukup menjadi fakta; verifikasi diperlukan untuk memenuhi asas kecermatan."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D039-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi",
+      "topic": "Administrasi pemerintahan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Penyimpangan dari SOP dalam keadaan khusus paling aman dilakukan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta pemohon menanggung akibatnya"
+        },
+        {
+          "id": "B",
+          "text": "Menyembunyikan penyimpangan"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus SOP"
+        },
+        {
+          "id": "D",
+          "text": "Mencatat alasan, dasar kewenangan, dan persetujuan atau pelaporan yang diperlukan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Penyimpangan harus dapat dijelaskan, berbasis kewenangan, dan meninggalkan jejak.",
+      "hints": [
+        "Penyimpangan harus dapat dijelaskan, berbasis kewenangan, dan meninggalkan jejak."
+      ],
+      "solutionSteps": [
+        "Penyimpangan harus dapat dijelaskan, berbasis kewenangan, dan meninggalkan jejak."
+      ],
+      "source": "curriculum/day-039/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-039/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

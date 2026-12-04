@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-057",
+  "day": 57,
+  "version": 2,
+  "title": "TIU paket batas waktu",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-047",
+    "day-048",
+    "day-055"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-kecepatan"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Terapkan estimasi dan strategi lewati soal sulit"
+  ],
+  "sources": [
+    {
+      "id": "local-day-057",
+      "title": "Materi latihan asli Hari 57",
+      "locator": "curriculum/day-057/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Numerik — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa numerik pada konteks soal."
+    },
+    {
+      "prompt": "Verbal — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa verbal pada konteks soal."
+    },
+    {
+      "prompt": "Figural — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa figural pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

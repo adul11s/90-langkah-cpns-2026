@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-068",
+  "day": 68,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika Kepala Biro ingin meminta data kepada Kepala Bagian di dalam kementerian yang sama, jenis naskah yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surat Edaran"
+        },
+        {
+          "id": "B",
+          "text": "Nota Dinas"
+        },
+        {
+          "id": "C",
+          "text": "Surat Tugas"
+        },
+        {
+          "id": "D",
+          "text": "Pengumuman Umum"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Nota Dinas adalah format baku komunikasi internal. Kunci B pada soal ini adalah Nota Dinas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek apakah pengirim dan penerima berada di satu instansi."
+      ],
+      "solutionSteps": [
+        "Keduanya berada dalam satu kementerian (internal).",
+        "Nota Dinas adalah format baku komunikasi internal. Kunci B pada soal ini adalah Nota Dinas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Antar-unit satu kementerian = Nota Dinas.",
+      "commonTrap": "Menggunakan Surat Dinas eksternal untuk sesama unit internal.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa konsep surat dinas lintas unit harus memiliki paraf koordinasi sebelum naik ke pimpinan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk menggantikan nomor surat"
+        },
+        {
+          "id": "B",
+          "text": "Agar kertas tidak kosong"
+        },
+        {
+          "id": "C",
+          "text": "Memastikan substansi telah diperiksa dan disepakati oleh unit teknis terkait"
+        },
+        {
+          "id": "D",
+          "text": "Supaya pimpinan tidak perlu membaca"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pimpinan mendapat jaminan konsep sudah matang. Kunci C pada soal ini adalah Memastikan substansi telah diperiksa dan disepakati oleh unit teknis terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat fungsi kontrol kualitas sebelum tanda tangan."
+      ],
+      "solutionSteps": [
+        "Paraf koordinasi mencegah kontradiksi data antar-unit.",
+        "Pimpinan mendapat jaminan konsep sudah matang. Kunci C pada soal ini adalah Memastikan substansi telah diperiksa dan disepakati oleh unit teknis terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Paraf koordinasi = jaminan keselarasan antar-unit.",
+      "commonTrap": "Menunggu pimpinan menemukan kesalahan substansi sendiri.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah surat undangan rapat menyertakan 1 berkas jadwal acara. Pada bagian Lampiran sebaiknya ditulis...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kosongkan saja"
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada"
+        },
+        {
+          "id": "C",
+          "text": "Sepuluh halaman"
+        },
+        {
+          "id": "D",
+          "text": "Satu berkas (atau sesuai jumlah berkas penyerta)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Mencantumkan jumlah berkas memudahkan penerima mengecek kelengkapan. Kunci D pada soal ini adalah Satu berkas (atau sesuai jumlah berkas penyerta); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hitung berkas pendukung yang dilampirkan."
+      ],
+      "solutionSteps": [
+        "Jadwal acara yang terpisah adalah lampiran.",
+        "Mencantumkan jumlah berkas memudahkan penerima mengecek kelengkapan. Kunci D pada soal ini adalah Satu berkas (atau sesuai jumlah berkas penyerta); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hitung berkas penyerta untuk mengisi Lampiran.",
+      "commonTrap": "Mengosongkan Lampiran padahal ada berkas terlampir.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika sebuah surat ditujukan kepada Kepala Dinas, tetapi atasan langsungnya juga perlu mengetahui, maka atasan tersebut dicantumkan pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tembusan"
+        },
+        {
+          "id": "B",
+          "text": "Kop Surat"
+        },
+        {
+          "id": "C",
+          "text": "Hal"
+        },
+        {
+          "id": "D",
+          "text": "Lampiran"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ini menjaga tata krama dan koordinasi organisasi. Kunci A pada soal ini adalah Tembusan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Di mana mencantumkan pihak yang hanya perlu mengetahui?"
+      ],
+      "solutionSteps": [
+        "Penerima utama ada di 'Yth.', pihak yang perlu tahu ada di 'Tembusan'.",
+        "Ini menjaga tata krama dan koordinasi organisasi. Kunci A pada soal ini adalah Tembusan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pihak yang perlu tahu = Tembusan.",
+      "commonTrap": "Memasukkan semua pihak yang hanya perlu tahu ke alamat utama.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa risiko utama jika dua surat dinas berbeda memakai nomor registrasi yang sama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surat menjadi lebih cepat sampai"
+        },
+        {
+          "id": "B",
+          "text": "Kebingungan saat pelacakan arsip dan potensi sengketa administrasi"
+        },
+        {
+          "id": "C",
+          "text": "Kertas lebih hemat"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada risiko"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Nomor ganda mengacaukan registrasi dan temu kembali arsip. Kunci B pada soal ini adalah Kebingungan saat pelacakan arsip dan potensi sengketa administrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bayangkan saat mencari surat di arsip."
+      ],
+      "solutionSteps": [
+        "Nomor surat harus unik untuk identifikasi.",
+        "Nomor ganda mengacaukan registrasi dan temu kembali arsip. Kunci B pada soal ini adalah Kebingungan saat pelacakan arsip dan potensi sengketa administrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Nomor unik = cegah kekacauan arsip.",
+      "commonTrap": "Memberi nomor surat secara manual tanpa buku/sistem agenda.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jenis naskah dinas yang digunakan untuk menugaskan 3 pegawai melakukan verifikasi lapangan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surat Edaran"
+        },
+        {
+          "id": "B",
+          "text": "Nota Dinas"
+        },
+        {
+          "id": "C",
+          "text": "Surat Tugas"
+        },
+        {
+          "id": "D",
+          "text": "Berita Acara"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Surat Tugas menjadi dasar hukum perjalanan/pelaksanaan tugas. Kunci C pada soal ini adalah Surat Tugas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci 'menugaskan pegawai'."
+      ],
+      "solutionSteps": [
+        "Penugasan resmi pegawai dituangkan dalam Surat Tugas.",
+        "Surat Tugas menjadi dasar hukum perjalanan/pelaksanaan tugas. Kunci C pada soal ini adalah Surat Tugas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Penugasan pegawai = Surat Tugas.",
+      "commonTrap": "Menugaskan staf secara lisan tanpa Surat Tugas.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian 'Hal' pada surat dinas berfungsi untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengganti kop surat"
+        },
+        {
+          "id": "B",
+          "text": "Menulis seluruh isi paragraf"
+        },
+        {
+          "id": "C",
+          "text": "Menulis daftar hadir"
+        },
+        {
+          "id": "D",
+          "text": "Meringkas inti/pokok isi surat secara singkat dan jelas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Contoh: 'Undangan Rapat Koordinasi'. Kunci D pada soal ini adalah Meringkas inti/pokok isi surat secara singkat dan jelas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana pembaca tahu topik surat dalam 3 detik?"
+      ],
+      "solutionSteps": [
+        "'Hal' adalah ringkasan topik surat.",
+        "Contoh: 'Undangan Rapat Koordinasi'. Kunci D pada soal ini adalah Meringkas inti/pokok isi surat secara singkat dan jelas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hal = ringkasan inti surat.",
+      "commonTrap": "Menulis kalimat panjang bertele-tele di bagian Hal.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Agar tidak salah tafsir antara tanggal dan bulan, penulisan tanggal pada surat dinas yang baku adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 Desember 2026"
+        },
+        {
+          "id": "B",
+          "text": "04/12/26"
+        },
+        {
+          "id": "C",
+          "text": "Desember 4, 2026"
+        },
+        {
+          "id": "D",
+          "text": "4-XII-2026"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Penulisan tanggal dengan nama bulan berhuruf lengkap mencegah salah baca antara angka tanggal dan bulan. Kunci A pada soal ini adalah 4 Desember 2026; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gunakan format tanggal-bulan lengkap-tahun."
+      ],
+      "solutionSteps": [
+        "Penulisan bulan dengan huruf lengkap mencegah salah tafsir tanggal/bulan.",
+        "Penulisan tanggal dengan nama bulan berhuruf lengkap mencegah salah baca antara angka tanggal dan bulan. Kunci A pada soal ini adalah 4 Desember 2026; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Format baku: 4 Desember 2026.",
+      "commonTrap": "Memakai angka miring seperti 04/12/26 pada surat resmi.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian penutup surat dinas memuat otorisasi pejabat berupa...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar pustaka"
+        },
+        {
+          "id": "B",
+          "text": "Jabatan penanda tangan, tanda tangan, nama lengkap, dan NIP"
+        },
+        {
+          "id": "C",
+          "text": "Nomor telepon pribadi semua staf"
+        },
+        {
+          "id": "D",
+          "text": "Ringkasan anggaran"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tanpa tanda tangan sah, surat tidak berkekuatan resmi. Kunci B pada soal ini adalah Jabatan penanda tangan, tanda tangan, nama lengkap, dan NIP; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa yang mengesahkan sebuah surat dinas?"
+      ],
+      "solutionSteps": [
+        "Otorisasi resmi memuat jabatan, tanda tangan, dan identitas pejabat.",
+        "Tanpa tanda tangan sah, surat tidak berkekuatan resmi. Kunci B pada soal ini adalah Jabatan penanda tangan, tanda tangan, nama lengkap, dan NIP; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Penutup = jabatan + tanda tangan + nama + NIP.",
+      "commonTrap": "Mengirim surat resmi tanpa mencantumkan jabatan penanda tangan.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jenis naskah dinas yang berisi petunjuk pelaksanaan aturan kepada banyak unit kerja sekaligus adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kuitansi"
+        },
+        {
+          "id": "B",
+          "text": "Memo Pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Surat Edaran"
+        },
+        {
+          "id": "D",
+          "text": "Surat Izin Cuti"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Cocok untuk instruksi seragam ke banyak unit. Kunci C pada soal ini adalah Surat Edaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih naskah yang sifatnya menyebarkan petunjuk/pemberitahuan massal."
+      ],
+      "solutionSteps": [
+        "Surat Edaran menyampaikan pemberitahuan atau pedoman pelaksanaan.",
+        "Cocok untuk instruksi seragam ke banyak unit. Kunci C pada soal ini adalah Surat Edaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Petunjuk pelaksanaan massal = Surat Edaran.",
+      "commonTrap": "Mengirim surat individual satu per satu untuk aturan umum.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menemukan konsep Surat Dinas eksternal yang masih menggunakan kalimat sapaan santai seperti 'Halo rekan-rekan'. Perbaikan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menggantinya dengan bahasa daerah"
+        },
+        {
+          "id": "B",
+          "text": "Membiarkannya agar terasa akrab"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus seluruh isi surat"
+        },
+        {
+          "id": "D",
+          "text": "Mengubahnya menjadi bahasa Indonesia baku, resmi, dan lugas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ganti sapaan santai dengan sapaan resmi sesuai jabatan. Kunci D pada soal ini adalah Mengubahnya menjadi bahasa Indonesia baku, resmi, dan lugas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Naskah dinas mewakili institusi negara."
+      ],
+      "solutionSteps": [
+        "Bahasa naskah dinas harus baku, resmi, sopan, dan jelas.",
+        "Ganti sapaan santai dengan sapaan resmi sesuai jabatan. Kunci D pada soal ini adalah Mengubahnya menjadi bahasa Indonesia baku, resmi, dan lugas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Naskah dinas = bahasa baku & lugas.",
+      "commonTrap": "Memakai gaya bahasa percakapan di surat resmi.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebelum mencetak surat dinas final, staf memeriksa kop, nomor, tanggal, alamat tujuan, isi, dan penutup. Tahap ini disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemeriksaan kelengkapan dan ketelitian naskah (proofreading)"
+        },
+        {
+          "id": "B",
+          "text": "Pemusnahan arsip"
+        },
+        {
+          "id": "C",
+          "text": "Pengadaan ATK"
+        },
+        {
+          "id": "D",
+          "text": "Rapat anggaran"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kesalahan kecil di surat resmi menurunkan kredibilitas instansi. Kunci A pada soal ini adalah Pemeriksaan kelengkapan dan ketelitian naskah (proofreading); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa nama proses cek ulang sebelum surat keluar?"
+      ],
+      "solutionSteps": [
+        "Proofreading mencegah kesalahan ketik nama, jabatan, atau tanggal.",
+        "Kesalahan kecil di surat resmi menurunkan kredibilitas instansi. Kunci A pada soal ini adalah Pemeriksaan kelengkapan dan ketelitian naskah (proofreading); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Selalu proofread sebelum ditandatangani.",
+      "commonTrap": "Langsung mencetak tanpa mengecek ejaan nama pejabat.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika surat ditujukan kepada beberapa instansi berbeda sekaligus, cara paling rapi mengelola daftar penerimanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menulis 50 nama di halaman pertama hingga penuh"
+        },
+        {
+          "id": "B",
+          "text": "Menulis 'Daftar Terlampir' pada alamat tujuan dan melampirkan daftar penerima"
+        },
+        {
+          "id": "C",
+          "text": "Mengirim tanpa alamat tujuan"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus semua penerima"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Halaman utama tetap bersih dan mudah dibaca. Kunci B pada soal ini adalah Menulis 'Daftar Terlampir' pada alamat tujuan dan melampirkan daftar penerima; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga kerapian tata letak halaman pertama."
+      ],
+      "solutionSteps": [
+        "Daftar penerima yang banyak diletakkan pada lampiran khusus.",
+        "Halaman utama tetap bersih dan mudah dibaca. Kunci B pada soal ini adalah Menulis 'Daftar Terlampir' pada alamat tujuan dan melampirkan daftar penerima; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Penerima banyak = gunakan Daftar Terlampir.",
+      "commonTrap": "Menjejali halaman pertama dengan puluhan alamat.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa tanggal pada surat dinas tidak boleh mendahului tanggal konsep dibuat tanpa dasar yang sah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena kertas tidak muat"
+        },
+        {
+          "id": "B",
+          "text": "Karena tinta akan luntur"
+        },
+        {
+          "id": "C",
+          "text": "Karena bertentangan dengan tertib administrasi dan prinsip akuntabilitas"
+        },
+        {
+          "id": "D",
+          "text": "Agar surat lebih pendek"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tanggal harus mencerminkan waktu penerbitan sebenarnya. Kunci C pada soal ini adalah Karena bertentangan dengan tertib administrasi dan prinsip akuntabilitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan tanggal dengan integritas administrasi."
+      ],
+      "solutionSteps": [
+        "Tanggal mundur (backdate) tanpa dasar sah melanggar integritas.",
+        "Tanggal harus mencerminkan waktu penerbitan sebenarnya. Kunci C pada soal ini adalah Karena bertentangan dengan tertib administrasi dan prinsip akuntabilitas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tanggal surat harus sesuai waktu penerbitan sah.",
+      "commonTrap": "Melakukan backdate surat demi mengejar tenggat.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam Nota Dinas, jika ada dua unit yang harus menindaklanjuti isi nota tersebut, keduanya sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ditulis di amplop luar saja"
+        },
+        {
+          "id": "B",
+          "text": "Disembunyikan di catatan kaki"
+        },
+        {
+          "id": "C",
+          "text": "Tidak perlu ditulis"
+        },
+        {
+          "id": "D",
+          "text": "Dicantumkan jelas pada bagian tujuan 'Kepada' dengan pembagian peran yang tegas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pembagian peran mencegah saling lempar tugas. Kunci D pada soal ini adalah Dicantumkan jelas pada bagian tujuan 'Kepada' dengan pembagian peran yang tegas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pastikan penerima utama jelas."
+      ],
+      "solutionSteps": [
+        "Unit yang wajib bertindak harus tercantum sebagai penerima utama.",
+        "Pembagian peran mencegah saling lempar tugas. Kunci D pada soal ini adalah Dicantumkan jelas pada bagian tujuan 'Kepada' dengan pembagian peran yang tegas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pelaksana utama wajib masuk bagian 'Kepada'.",
+      "commonTrap": "Menaruh pelaksana utama di bagian Tembusan.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika surat dinas bersifat 'Sangat Segera' atau 'Rahasia', hal tersebut dicantumkan pada bagian...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sifat surat (di bawah/sekitar Nomor dan Lampiran sesuai pedoman)"
+        },
+        {
+          "id": "B",
+          "text": "Tanda tangan"
+        },
+        {
+          "id": "C",
+          "text": "Kop surat"
+        },
+        {
+          "id": "D",
+          "text": "Nomor halaman"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pencantuman sifat membantu petugas agenda memilah surat. Kunci A pada soal ini adalah Sifat surat (di bawah/sekitar Nomor dan Lampiran sesuai pedoman); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana penerima tahu urgensi atau kerahasiaan surat?"
+      ],
+      "solutionSteps": [
+        "Sifat surat (Biasa/Segera/Sangat Segera/Rahasia) memberi sinyal prioritas penanganan.",
+        "Pencantuman sifat membantu petugas agenda memilah surat. Kunci A pada soal ini adalah Sifat surat (di bawah/sekitar Nomor dan Lampiran sesuai pedoman); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Cantumkan Sifat surat untuk kejelasan urgensi/kerahasiaan.",
+      "commonTrap": "Mengirim surat mendesak tanpa keterangan sifat surat.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Setelah surat dinas ditandatangani dan dikirim, salinan atau pertinggalnya wajib...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dibuang ke tempat sampah"
+        },
+        {
+          "id": "B",
+          "text": "Diarsipkan sesuai klasifikasi sebagai bukti autentik dan bahan temu kembali"
+        },
+        {
+          "id": "C",
+          "text": "Dibawa pulang staf"
+        },
+        {
+          "id": "D",
+          "text": "Dihapus dari komputer"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tanpa arsip, instansi kehilangan jejak surat keluar. Kunci B pada soal ini adalah Diarsipkan sesuai klasifikasi sebagai bukti autentik dan bahan temu kembali; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat fungsi arsip pertinggal."
+      ],
+      "solutionSteps": [
+        "Arsip pertinggal menjadi bukti sah jika di kemudian hari ada klarifikasi.",
+        "Tanpa arsip, instansi kehilangan jejak surat keluar. Kunci B pada soal ini adalah Diarsipkan sesuai klasifikasi sebagai bukti autentik dan bahan temu kembali; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Surat keluar wajib disimpan arsip pertinggalnya.",
+      "commonTrap": "Mengirim surat asli tanpa menyimpan salinannya.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kalimat pembuka surat dinas yang paling efektif dan lugas adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bersama surat ini kami beritahukan bahwasanya sebenarnya..."
+        },
+        {
+          "id": "B",
+          "text": "Halo, apa kabar, semoga sehat selalu ya..."
+        },
+        {
+          "id": "C",
+          "text": "Dengan hormat, bersama ini kami sampaikan..."
+        },
+        {
+          "id": "D",
+          "text": "Untuk diketahui saja bahwa..."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hindari basa-basi berlebihan. Kunci C pada soal ini adalah Dengan hormat, bersama ini kami sampaikan...; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih kalimat formal yang ringkas."
+      ],
+      "solutionSteps": [
+        "Kalimat resmi langsung masuk ke maksud surat.",
+        "Hindari basa-basi berlebihan. Kunci C pada soal ini adalah Dengan hormat, bersama ini kami sampaikan...; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pembuka surat dinas: formal, ringkas, langsung ke inti.",
+      "commonTrap": "Memakai kalimat bertele-tele.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika terjadi kesalahan ketik pada surat yang SUDAH ditandatangani dan diberi nomor, tindakan yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengganti angka dengan pulpen"
+        },
+        {
+          "id": "B",
+          "text": "Mencoret dengan tipe-x lalu mengirimkannya"
+        },
+        {
+          "id": "C",
+          "text": "Membiarkan saja"
+        },
+        {
+          "id": "D",
+          "text": "Memperbaiki konsep, mencetak ulang untuk ditandatangani, dan mencatat pembatalan/revisi sesuai prosedur arsip"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pencetakan ulang menjaga keabsahan dan wibawa dokumen. Kunci D pada soal ini adalah Memperbaiki konsep, mencetak ulang untuk ditandatangani, dan mencatat pembatalan/revisi sesuai prosedur arsip; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga keaslian dan kerapian dokumen resmi."
+      ],
+      "solutionSteps": [
+        "Dokumen resmi tidak boleh dicoret tipe-x.",
+        "Pencetakan ulang menjaga keabsahan dan wibawa dokumen. Kunci D pada soal ini adalah Memperbaiki konsep, mencetak ulang untuk ditandatangani, dan mencatat pembatalan/revisi sesuai prosedur arsip; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jangan coret/tipe-x surat resmi; cetak ulang sesuai prosedur.",
+      "commonTrap": "Mengirim surat resmi penuh coretan.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa penggunaan istilah yang konsisten (misalnya konsisten menyebut 'Peserta' bukan berganti-ganti 'Kandidat/Calon') penting dalam naskah dinas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencegah salah tafsir hukum dan administratif"
+        },
+        {
+          "id": "B",
+          "text": "Agar lebih sulit dibaca"
+        },
+        {
+          "id": "C",
+          "text": "Untuk memperpanjang kalimat"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada pengaruhnya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Konsistensi adalah ciri naskah dinas yang baik. Kunci A pada soal ini adalah Mencegah salah tafsir hukum dan administratif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Konsistensi istilah menjaga kepastian makna."
+      ],
+      "solutionSteps": [
+        "Istilah yang berubah-ubah dapat ditafsirkan sebagai objek berbeda.",
+        "Konsistensi adalah ciri naskah dinas yang baik. Kunci A pada soal ini adalah Mencegah salah tafsir hukum dan administratif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Satu istilah untuk satu konsep = cegah salah tafsir.",
+      "commonTrap": "Mengganti-ganti istilah demi variasi gaya bahasa sastra.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Staf menyiapkan Surat Dinas eksternal untuk meminta data ke bagian lain di gedung yang sama dan satu kementerian. Koreksi yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah 3 tembusan ke kementerian lain"
+        },
+        {
+          "id": "B",
+          "text": "Mengubah formatnya menjadi Nota Dinas karena masih bersifat internal satu instansi"
+        },
+        {
+          "id": "C",
+          "text": "Mengirim lewat pos kilat"
+        },
+        {
+          "id": "D",
+          "text": "Membiarkan format Surat Dinas eksternal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ini menyederhanakan alur administrasi internal. Kunci B pada soal ini adalah Mengubah formatnya menjadi Nota Dinas karena masih bersifat internal satu instansi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek hubungan pengirim dan penerima (internal vs eksternal)."
+      ],
+      "solutionSteps": [
+        "Komunikasi antar-unit dalam satu instansi menggunakan Nota Dinas.",
+        "Ini menyederhanakan alur administrasi internal. Kunci B pada soal ini adalah Mengubah formatnya menjadi Nota Dinas karena masih bersifat internal satu instansi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Internal satu instansi = ubah ke Nota Dinas.",
+      "commonTrap": "Memakai format eksternal untuk urusan internal.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Konsep surat pengadaan naik ke meja pimpinan tanpa paraf dari biro hukum dan biro keuangan. Tindakan staf tata usaha yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menandatangani sendiri"
+        },
+        {
+          "id": "B",
+          "text": "Langsung meminta tanda tangan pimpinan"
+        },
+        {
+          "id": "C",
+          "text": "Mengembalikan konsep untuk dimintakan paraf koordinasi unit terkait terlebih dahulu"
+        },
+        {
+          "id": "D",
+          "text": "Membuang konsepnya"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Paraf koordinasi melindungi pimpinan dari cacat prosedur. Kunci C pada soal ini adalah Mengembalikan konsep untuk dimintakan paraf koordinasi unit terkait terlebih dahulu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pastikan prosedur paraf koordinasi terpenuhi."
+      ],
+      "solutionSteps": [
+        "Surat bernilai hukum dan anggaran wajib diparaf unit terkait.",
+        "Paraf koordinasi melindungi pimpinan dari cacat prosedur. Kunci C pada soal ini adalah Mengembalikan konsep untuk dimintakan paraf koordinasi unit terkait terlebih dahulu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Wajib lengkap paraf koordinasi sebelum tanda tangan pimpinan.",
+      "commonTrap": "Meloloskan konsep tanpa paraf unit terkait.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pada surat undangan tertulis 'Lampiran: 2 berkas', tetapi saat diperiksa hanya ada 1 berkas jadwal. Tindakan sebelum surat dikirim adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyalahkan penerima"
+        },
+        {
+          "id": "B",
+          "text": "Tetap mengirim agar cepat"
+        },
+        {
+          "id": "C",
+          "text": "Mencoret angka 2 dengan pulpen"
+        },
+        {
+          "id": "D",
+          "text": "Melengkapi berkas kedua atau memperbaiki tulisan Lampiran menjadi 1 berkas"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Cek fisik sebelum pengiriman mencegah klarifikasi berulang. Kunci D pada soal ini adalah Melengkapi berkas kedua atau memperbaiki tulisan Lampiran menjadi 1 berkas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pastikan kesesuaian antara tulisan dan fisik berkas."
+      ],
+      "solutionSteps": [
+        "Ketidaksesuaian lampiran membuat penerima mengira ada dokumen hilang.",
+        "Cek fisik sebelum pengiriman mencegah klarifikasi berulang. Kunci D pada soal ini adalah Melengkapi berkas kedua atau memperbaiki tulisan Lampiran menjadi 1 berkas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tulisan Lampiran harus cocok dengan jumlah berkas fisik.",
+      "commonTrap": "Mengirim surat dengan lampiran tidak lengkap.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Surat tugas diterbitkan untuk 2 staf, namun tanggal keberangkatan di isi surat tertulis 10 Januari sedangkan tanggal penerbitan surat 15 Januari tanpa dasar susulan. Masalahnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketidakwajaran kronologi tanggal yang berisiko pada pertanggungjawaban administrasi"
+        },
+        {
+          "id": "B",
+          "text": "Surat terlalu singkat"
+        },
+        {
+          "id": "C",
+          "text": "Tanda tangan terlalu besar"
+        },
+        {
+          "id": "D",
+          "text": "Kertas terlalu tipis"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ketidaksesuaian tanggal bermasalah saat pemeriksaan/audit. Kunci A pada soal ini adalah Ketidakwajaran kronologi tanggal yang berisiko pada pertanggungjawaban administrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan tanggal terbit dengan tanggal tugas."
+      ],
+      "solutionSteps": [
+        "Surat tugas semestinya terbit sebelum tugas dilaksanakan.",
+        "Ketidaksesuaian tanggal bermasalah saat pemeriksaan/audit. Kunci A pada soal ini adalah Ketidakwajaran kronologi tanggal yang berisiko pada pertanggungjawaban administrasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tanggal terbit harus logis terhadap tanggal pelaksanaan.",
+      "commonTrap": "Menerbitkan surat tugas mundur tanpa dasar sah.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Bagian 'Hal' pada sebuah surat ditulis sepanjang 4 baris kalimat penuh. Perbaikan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambahkannya menjadi 1 paragraf"
+        },
+        {
+          "id": "B",
+          "text": "Meringkasnya menjadi frasa inti maksimal 1–2 baris yang langsung menyebut maksud surat"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus bagian Hal"
+        },
+        {
+          "id": "D",
+          "text": "Memindahkannya ke Tembusan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Frasa singkat memudahkan pengagendaan. Kunci B pada soal ini adalah Meringkasnya menjadi frasa inti maksimal 1–2 baris yang langsung menyebut maksud surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat fungsi 'Hal' sebagai ringkasan cepat."
+      ],
+      "solutionSteps": [
+        "'Hal' bukan paragraf isi, melainkan penanda topik.",
+        "Frasa singkat memudahkan pengagendaan. Kunci B pada soal ini adalah Meringkasnya menjadi frasa inti maksimal 1–2 baris yang langsung menyebut maksud surat; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hal = frasa singkat dan padat.",
+      "commonTrap": "Menulis isi surat di bagian Hal.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dalam rapat, pimpinan meminta dibuatkan dokumen yang berisi instruksi seragam kepada seluruh UPT daerah tentang jam layanan baru. Jenis naskah yang dipilih adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Surat Keterangan"
+        },
+        {
+          "id": "B",
+          "text": "Berita Acara"
+        },
+        {
+          "id": "C",
+          "text": "Surat Edaran"
+        },
+        {
+          "id": "D",
+          "text": "Nota Dinas pribadi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Isinya jelas, seragam, dan mudah dirujuk. Kunci C pada soal ini adalah Surat Edaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pilih naskah untuk pemberitahuan/petunjuk ke banyak unit."
+      ],
+      "solutionSteps": [
+        "Surat Edaran tepat untuk menyampaikan ketentuan seragam ke banyak unit.",
+        "Isinya jelas, seragam, dan mudah dirujuk. Kunci C pada soal ini adalah Surat Edaran; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Instruksi seragam ke banyak unit = Surat Edaran.",
+      "commonTrap": "Memakai Nota Dinas untuk unit di luar lingkup langsung.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Sebuah surat dinas mencantumkan nama kota 'Jakarta, 4 Desember 2026' padahal di Kop Surat sudah tercantum alamat Jakarta. Dalam banyak pedoman tata naskah, hal ini dinilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Harus ditulis di tengah halaman"
+        },
+        {
+          "id": "B",
+          "text": "Wajib diulang 3 kali"
+        },
+        {
+          "id": "C",
+          "text": "Dilarang menulis tahun"
+        },
+        {
+          "id": "D",
+          "text": "Redundan (berlebihan); cukup tulis '4 Desember 2026' jika tidak ada ketentuan khusus lain"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tetap sesuaikan dengan pedoman resmi instansi masing-masing. Kunci D pada soal ini adalah Redundan (berlebihan); cukup tulis '4 Desember 2026' jika tidak ada ketentuan khusus lain; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek apakah nama kota sudah ada di kop."
+      ],
+      "solutionSteps": [
+        "Jika kota penerbit sudah jelas di kop, pengulangan sering dihindari.",
+        "Tetap sesuaikan dengan pedoman resmi instansi masing-masing. Kunci D pada soal ini adalah Redundan (berlebihan); cukup tulis '4 Desember 2026' jika tidak ada ketentuan khusus lain; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hindari pengulangan kota jika sudah ada di kop.",
+      "commonTrap": "Menulis data berulang tanpa nilai tambah.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Staf mengarsipkan surat keluar hanya dengan menyimpan file Word di laptop pribadi tanpa nomor registrasi kantor. Risikonya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Instansi kehilangan jejak arsip resmi jika staf mutasi atau laptop rusak"
+        },
+        {
+          "id": "B",
+          "text": "Laptop menjadi lebih cepat"
+        },
+        {
+          "id": "C",
+          "text": "Surat lebih aman"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada risiko"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Wajib diregistrasi dan disimpan di sistem arsip unit. Kunci A pada soal ini adalah Instansi kehilangan jejak arsip resmi jika staf mutasi atau laptop rusak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bedakan arsip pribadi dan arsip institusi."
+      ],
+      "solutionSteps": [
+        "Dokumen dinas adalah aset instansi, bukan milik pribadi.",
+        "Wajib diregistrasi dan disimpan di sistem arsip unit. Kunci A pada soal ini adalah Instansi kehilangan jejak arsip resmi jika staf mutasi atau laptop rusak; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Arsip dinas wajib masuk sistem registrasi kantor.",
+      "commonTrap": "Menyimpan dokumen resmi hanya di perangkat pribadi.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Penerima utama surat adalah Kepala Dinas Pendidikan, namun Sekretaris Daerah juga perlu mengetahui. Penempatan yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yth. Sekretaris Daerah; Tembusan: Kepala Dinas Pendidikan"
+        },
+        {
+          "id": "B",
+          "text": "Yth. Kepala Dinas Pendidikan; Tembusan: Sekretaris Daerah"
+        },
+        {
+          "id": "C",
+          "text": "Keduanya di Tembusan"
+        },
+        {
+          "id": "D",
+          "text": "Keduanya di Lampiran"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sekretaris Daerah dicantumkan pada Tembusan. Kunci B pada soal ini adalah Yth. Kepala Dinas Pendidikan; Tembusan: Sekretaris Daerah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bedakan pihak pelaksana utama dan pihak yang perlu mengetahui."
+      ],
+      "solutionSteps": [
+        "Kepala Dinas Pendidikan adalah tujuan utama.",
+        "Sekretaris Daerah dicantumkan pada Tembusan. Kunci B pada soal ini adalah Yth. Kepala Dinas Pendidikan; Tembusan: Sekretaris Daerah; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tujuan utama di Yth., pihak mengetahui di Tembusan.",
+      "commonTrap": "Menukar penerima utama dengan penerima tembusan.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pada penutup surat, tertulis jabatan 'Kepala Biro Umum', namun di bawahnya tertulis nama staf pelaksana yang menandatangani tanpa keterangan a.n./u.b. Masalahnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kertas kurang putih"
+        },
+        {
+          "id": "B",
+          "text": "Ukuran huruf terlalu kecil"
+        },
+        {
+          "id": "C",
+          "text": "Ketidaksesuaian antara jabatan yang tertera dan pejabat yang menandatangani"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada masalah"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tanpa kejelasan otorisasi, keabsahan surat diragukan. Kunci C pada soal ini adalah Ketidaksesuaian antara jabatan yang tertera dan pejabat yang menandatangani; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek keabsahan otorisasi tanda tangan."
+      ],
+      "solutionSteps": [
+        "Penanda tangan harus sesuai jabatan yang tercantum atau memiliki pelimpahan wewenang sah (a.n./u.b.).",
+        "Tanpa kejelasan otorisasi, keabsahan surat diragukan. Kunci C pada soal ini adalah Ketidaksesuaian antara jabatan yang tertera dan pejabat yang menandatangani; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jabatan dan penanda tangan harus konsisten & sah.",
+      "commonTrap": "Menandatangani atas nama jabatan lain tanpa pelimpahan.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Kalimat dalam surat berbunyi 'Dimohon kehadirannya pada rapat yang akan dilaksanakan nanti pada waktunya'. Kelemahan kalimat ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menggunakan bahasa Indonesia"
+        },
+        {
+          "id": "B",
+          "text": "Terlalu sopan"
+        },
+        {
+          "id": "C",
+          "text": "Terlalu pendek"
+        },
+        {
+          "id": "D",
+          "text": "Tidak mencantumkan hari, tanggal, waktu, dan tempat secara spesifik"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kalimat kabur membuat penerima bingung. Kunci D pada soal ini adalah Tidak mencantumkan hari, tanggal, waktu, dan tempat secara spesifik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Apa yang dibutuhkan penerima undangan agar bisa hadir?"
+      ],
+      "solutionSteps": [
+        "Undangan wajib memuat waktu dan tempat yang pasti.",
+        "Kalimat kabur membuat penerima bingung. Kunci D pada soal ini adalah Tidak mencantumkan hari, tanggal, waktu, dan tempat secara spesifik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Undangan wajib jelas: hari, tanggal, jam, tempat.",
+      "commonTrap": "Mengirim undangan tanpa informasi waktu/tempat lengkap.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dua unit menyusun draf surat dengan topik sama namun saling bertentangan isinya karena tidak berkoordinasi. Solusi pencegahan di masa depan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menerapkan mekanisme paraf koordinasi lintas unit sebelum penomoran dan pengiriman"
+        },
+        {
+          "id": "B",
+          "text": "Melarang unit mengirim surat"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus bagian Umum"
+        },
+        {
+          "id": "D",
+          "text": "Mengirim kedua surat sekaligus"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ini menjaga satu suara resmi instansi. Kunci A pada soal ini adalah Menerapkan mekanisme paraf koordinasi lintas unit sebelum penomoran dan pengiriman; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bagaimana menyelaraskan konsep antar-unit?"
+      ],
+      "solutionSteps": [
+        "Paraf koordinasi memastikan tidak ada duplikasi atau kontradiksi.",
+        "Ini menjaga satu suara resmi instansi. Kunci A pada soal ini adalah Menerapkan mekanisme paraf koordinasi lintas unit sebelum penomoran dan pengiriman; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Paraf koordinasi = cegah surat kontradiktif.",
+      "commonTrap": "Membiarkan tiap unit mengirim surat tanpa sinkronisasi.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Ketika surat masuk diterima oleh bagian Tata Usaha, langkah pertama sebelum disampaikan ke pimpinan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung membuang amplop beserta lampirannya"
+        },
+        {
+          "id": "B",
+          "text": "Mencatat di agenda surat masuk, memeriksa kelengkapan, dan memberi lembar disposisi"
+        },
+        {
+          "id": "C",
+          "text": "Menyimpannya di laci 1 minggu"
+        },
+        {
+          "id": "D",
+          "text": "Membagikannya ke media sosial"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Lembar disposisi memudahkan pimpinan memberi arahan. Kunci B pada soal ini adalah Mencatat di agenda surat masuk, memeriksa kelengkapan, dan memberi lembar disposisi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat alur registrasi surat masuk."
+      ],
+      "solutionSteps": [
+        "Pencatatan agenda menjamin surat tidak hilang.",
+        "Lembar disposisi memudahkan pimpinan memberi arahan. Kunci B pada soal ini adalah Mencatat di agenda surat masuk, memeriksa kelengkapan, dan memberi lembar disposisi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Catat agenda + cek kelengkapan + lembar disposisi.",
+      "commonTrap": "Menyampaikan surat ke pimpinan tanpa registrasi.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Staf menggunakan singkatan tidak resmi seperti 'yg', 'dgn', 'utk' di dalam isi surat dinas. Penilaian yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dianjurkan untuk surat resmi"
+        },
+        {
+          "id": "B",
+          "text": "Boleh agar hemat tempat"
+        },
+        {
+          "id": "C",
+          "text": "Tidak sesuai kaidah bahasa baku naskah dinas dan harus ditulis lengkap"
+        },
+        {
+          "id": "D",
+          "text": "Lebih modern"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tulis kata secara lengkap dan baku. Kunci C pada soal ini adalah Tidak sesuai kaidah bahasa baku naskah dinas dan harus ditulis lengkap; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Naskah dinas menggunakan bahasa Indonesia baku."
+      ],
+      "solutionSteps": [
+        "Singkatan percakapan tidak pantas dalam dokumen resmi negara.",
+        "Tulis kata secara lengkap dan baku. Kunci C pada soal ini adalah Tidak sesuai kaidah bahasa baku naskah dinas dan harus ditulis lengkap; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hindari singkatan tidak baku di naskah dinas.",
+      "commonTrap": "Menulis surat dinas dengan gaya pesan singkat.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D068-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas praktik",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Tujuan utama mempelajari tata naskah dinas praktik bagi Penelaah Teknis Kebijakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghindari kerja tim"
+        },
+        {
+          "id": "B",
+          "text": "Sekadar menghafal ukuran margin"
+        },
+        {
+          "id": "C",
+          "text": "Memperbanyak jumlah surat keluar"
+        },
+        {
+          "id": "D",
+          "text": "Memastikan setiap telaahan, rekomendasi, dan korespondensi kebijakan sah secara administrasi dan mudah ditindaklanjuti"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kesalahan administrasi tidak menghambat substansi kebijakan. Kunci D pada soal ini adalah Memastikan setiap telaahan, rekomendasi, dan korespondensi kebijakan sah secara administrasi dan mudah ditindaklanjuti; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan tata naskah dengan efektivitas kebijakan."
+      ],
+      "solutionSteps": [
+        "Naskah yang tertib mempercepat pengambilan keputusan pimpinan.",
+        "Kesalahan administrasi tidak menghambat substansi kebijakan. Kunci D pada soal ini adalah Memastikan setiap telaahan, rekomendasi, dan korespondensi kebijakan sah secara administrasi dan mudah ditindaklanjuti; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tertib naskah dinas = dukungan kuat bagi keputusan kebijakan.",
+      "commonTrap": "Menganggap tata naskah hanya urusan juru ketik.",
+      "source": "curriculum/day-068/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-068/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

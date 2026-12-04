@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-003",
+  "day": 3,
+  "version": 1,
+  "title": "Pancasila dalam kasus",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-001"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-pancasila"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Tunjukkan letak dan urutan rumusan sila pada Pembukaan UUD NRI Tahun 1945.",
+    "Hubungkan tindakan dengan sila yang paling relevan berdasarkan fokus pertanyaan.",
+    "Jelaskan alasan jawaban untuk sedikitnya 4 dari 5 kasus yang ditinjau."
+  ],
+  "sources": [
+    {
+      "id": "uud-pembukaan-alinea-iv",
+      "title": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "locator": "Pembukaan, alinea IV, paragraf yang diawali “Kemudian daripada itu”, bagian dari “dengan berdasar kepada” hingga akhir alinea",
+      "status": "VERIFIED",
+      "url": "https://jdih.dpr.go.id/index/uu1945",
+      "verifiedOn": "2026-12-03",
+      "scope": "Letak, urutan, dan rumusan lima sila. Pemetaan kasus merupakan interpretasi latihan orisinal."
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Di mana rumusan Pancasila tercantum?",
+      "answer": "Pembukaan UUD NRI Tahun 1945 alinea IV, paragraf yang diawali “Kemudian daripada itu”."
+    },
+    {
+      "prompt": "Apa bedanya soal rumusan dan soal kasus?",
+      "answer": "Soal rumusan diperiksa pada naskah. Soal kasus meminta hubungan tindakan tertentu dengan nilai yang paling relevan."
+    },
+    {
+      "prompt": "Apa petunjuk paling langsung untuk sila I?",
+      "answer": "Tindakan yang menghormati agama, keyakinan, atau pelaksanaan ibadah."
+    },
+    {
+      "prompt": "Apa petunjuk paling langsung untuk sila II?",
+      "answer": "Tindakan memperlakukan manusia secara beradab dan menjaga martabatnya."
+    },
+    {
+      "prompt": "Apa petunjuk paling langsung untuk sila III?",
+      "answer": "Tindakan yang membangun kebersamaan sebagai bangsa di tengah perbedaan."
+    },
+    {
+      "prompt": "Apa petunjuk paling langsung untuk sila IV?",
+      "answer": "Pendapat dan alasan ditimbang dalam keputusan bersama atau melalui wakil."
+    },
+    {
+      "prompt": "Apa petunjuk paling langsung untuk sila V?",
+      "answer": "Manfaat, akses, atau beban dibagi secara adil dengan memperhatikan kondisi yang relevan."
+    },
+    {
+      "prompt": "Jika kasus memuat rapat dan alokasi layanan, bagaimana membedakan IV dan V?",
+      "answer": "Cara menimbang usulan dalam rapat berkaitan dengan IV. Dasar pembagian layanan berkaitan dengan V."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

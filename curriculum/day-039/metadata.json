@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-039",
+  "day": 39,
+  "version": 1,
+  "title": "Administrasi pemerintahan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-038"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-administrasi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Memahami asas umum pemerintahan yang baik (AUPB), kewenangan, dan akuntabilitas administrasi."
+  ],
+  "sources": [
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026",
+      "locator": "Lampiran I huruf F (SKD: TWK 30, TIU 35, TKP 45; 100 menit)",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "local-day-039",
+      "title": "Materi latihan asli Hari 39 — Administrasi pemerintahan",
+      "locator": "curriculum/day-039/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "uu-30-2014-day-039",
+      "title": "UU Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan",
+      "locator": "Pasal 1, 8–15, 52, dan AUPB",
+      "status": "VERIFIED",
+      "url": "https://peraturan.bpk.go.id/Download/28023/UU%20Nomor%2030%20Tahun%202014.pdf",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa tujuan utama Hari 39: Administrasi pemerintahan?",
+      "answer": "Memahami asas umum pemerintahan yang baik (AUPB), kewenangan, dan akuntabilitas administrasi."
+    },
+    {
+      "prompt": "Mengapa bukti tertulis/sumber resmi penting?",
+      "answer": "Untuk menjamin akurasi dan akuntabilitas keputusan."
+    },
+    {
+      "prompt": "Apa prinsip utama layanan publik ASN?",
+      "answer": "Ramah, cekatan, solutif, inklusif, dan sesuai prosedur."
+    },
+    {
+      "prompt": "Bagaimana menyikapi perbedaan pendapat atau latar belakang di tim?",
+      "answer": "Dialog terbuka, saling menghormati, dan fokus pada tujuan bersama."
+    },
+    {
+      "prompt": "Apa peran SOP dalam administrasi pemerintahan?",
+      "answer": "Menyamakan mutu layanan dan memperjelas alur tanggung jawab."
+    },
+    {
+      "prompt": "Kapan Nota Dinas digunakan?",
+      "answer": "Untuk komunikasi resmi internal dalam satu instansi."
+    },
+    {
+      "prompt": "Apa fungsi tembusan pada surat dinas?",
+      "answer": "Memberitahukan pihak terkait yang perlu mengetahui isi surat."
+    },
+    {
+      "prompt": "Berapa jumlah soal TWK, TIU, TKP pada SKD menurut KepmenpanRB 674/2026?",
+      "answer": "TWK 30, TIU 35, TKP 45 (total 110 soal dalam 100 menit)."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

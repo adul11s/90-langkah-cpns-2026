@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-007",
+  "day": 7,
+  "version": 1,
+  "title": "Mini tryout dan review awal",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-002",
+    "day-003",
+    "day-004",
+    "day-005",
+    "day-006"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-strategi",
+    "skd-review",
+    "twk-uud",
+    "twk-pancasila",
+    "tiu-hitung",
+    "tiu-pecahan",
+    "tiu-persen",
+    "tiu-verbal",
+    "tiu-logika",
+    "tkp-layanan",
+    "tkp-integritas",
+    "tkp-jejaring",
+    "tkp-inklusi",
+    "skb-analisis-dasar"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 18
+  },
+  "objectives": [
+    "Bandingkan hasil TWK, TIU, dan TKP dari mini tryout soal baru.",
+    "Tandai soal tebakan, ragu, dilewati, dan lambat.",
+    "Tetapkan tiga prioritas perbaikan dari bukti jawaban.",
+    "Pilih bukti yang cocok untuk menilai perubahan layanan pada satu kasus SKB."
+  ],
+  "sources": [
+    {
+      "id": "uud-1945-dpr-day-007",
+      "title": "UUD NRI Tahun 1945, JDIH Sekretariat Jenderal DPR RI",
+      "locator": "Pembukaan alinea IV; Bab XIII Pasal 32 ayat (2); Bab XIV Pasal 34 ayat (3); Bab XV Pasal 35, 36, 36A, 36B; Bab XVI Pasal 37 ayat (5)",
+      "status": "VERIFIED",
+      "url": "https://jdih.dpr.go.id/index/uu1945",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "id": "latihan-asli-day-007",
+      "title": "Materi, skenario, dan rubrik latihan asli Hari 7",
+      "locator": "curriculum/day-007/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "seleksi-cpns-target",
+      "title": "Aturan seleksi dan kisi-kisi formasi target",
+      "locator": "Jadwal, scoring resmi, dan cakupan SKB belum diperiksa dalam modul ini",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi PNS dan Nilai Ambang Batas SKD",
+      "locator": "Lampiran I bagian F, halaman 18–19; Lampiran II halaman 23–24",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf#page=18",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa yang ditandai saat putaran pertama mini tryout?",
+      "answer": "Tandai soal ragu, ditebak, atau dilewati. Catat waktu agar soal lambat mudah ditinjau."
+    },
+    {
+      "prompt": "Apa beda soal TWK fakta dan kasus?",
+      "answer": "Fakta dicocokkan dengan bunyi sumber. Kasus dinilai dengan mencocokkan tindakan pada nilai yang ditanya."
+    },
+    {
+      "prompt": "Di mana status Bahasa Indonesia sebagai bahasa negara ditetapkan?",
+      "answer": "Pasal 36 UUD NRI Tahun 1945."
+    },
+    {
+      "prompt": "Apa penyebut dalam hitung persen kenaikan?",
+      "answer": "Gunakan nilai awal atau basis yang disebutkan eksplisit."
+    },
+    {
+      "prompt": "Bagaimana menguji arah analogi?",
+      "answer": "Baca pasangan pertama sebagai kalimat aktif, lalu gunakan hubungan yang sama pada pasangan kedua."
+    },
+    {
+      "prompt": "Bagaimana merangkum nilai TKP?",
+      "answer": "Bagi poin yang diperoleh dengan poin maksimum semua soal TKP, termasuk maksimum dari soal kosong."
+    },
+    {
+      "prompt": "Data antrean membaik setelah uji coba. Apa yang sudah dapat dikatakan?",
+      "answer": "Data menunjukkan perubahan pada periode yang diukur. Periksa pembanding dan faktor lain sebelum menyimpulkan penyebab."
+    },
+    {
+      "prompt": "Apa isi satu prioritas review?",
+      "answer": "ID soal, bukti kesalahan atau kelambatan, langkah perbaikan, dan cara mengujinya pada soal baru."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

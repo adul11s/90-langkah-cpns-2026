@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-051",
+  "day": 51,
+  "version": 2,
+  "title": "Tryout SKD terukur",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-046",
+    "day-047",
+    "day-048",
+    "day-049",
+    "day-050"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-cat",
+    "skd-strategi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Ukur performa pada pool baru dengan durasi latihan yang ditetapkan"
+  ],
+  "sources": [
+    {
+      "id": "local-day-051",
+      "title": "Materi latihan asli Hari 51",
+      "locator": "curriculum/day-051/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Simulasi SKD — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa simulasi skd pada konteks soal."
+    },
+    {
+      "prompt": "Manajemen waktu — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa manajemen waktu pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa evaluasi hari ini?",
+      "answer": "Rekap skor latihan dan ketuntasan: kenali kategori yang belum stabil sebelum simulasi berikutnya."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

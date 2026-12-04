@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-014",
+  "day": 14,
+  "version": 2,
+  "title": "Review fundamental",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-007",
+    "day-008",
+    "day-009",
+    "day-010",
+    "day-011",
+    "day-012",
+    "day-013"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-review"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Pilih fondasi yang harus diulang sebelum masuk fase inti"
+  ],
+  "sources": [
+    {
+      "id": "local-day-014",
+      "title": "Materi latihan asli Hari 14",
+      "locator": "curriculum/day-014/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "muspada-sejarah-sumpah-pemuda-day-014",
+      "title": "Sejarah Sumpah Pemuda",
+      "locator": "Bagian persiapan dan putusan Kongres Pemuda II",
+      "status": "VERIFIED",
+      "url": "https://muspada.kemenbud.go.id/sejarah-sumpah-pemuda/",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "uud-1945-jdih-dpr-day-014",
+      "title": "UUD Negara Republik Indonesia Tahun 1945",
+      "locator": "Pasal 23E ayat (1), Pasal 24A ayat (1), dan Pasal 24C ayat (1)",
+      "status": "VERIFIED",
+      "url": "https://jdih.dpr.go.id/index/uu1945",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa bukti awal sebuah pola kesalahan berulang?",
+      "answer": "Dua soal berbeda memperlihatkan langkah keliru yang sama."
+    },
+    {
+      "prompt": "Bagaimana memilih tiga prioritas remedial?",
+      "answer": "Dahulukan pola berulang, urutkan proporsi soal kehilangan poin, lalu periksa jumlah soal dan bukti langkahnya."
+    },
+    {
+      "prompt": "Bagaimana urutan 24 ÷ 6 × 2?",
+      "answer": "Kali dan bagi setara. Kerjakan dari kiri: 24 ÷ 6 = 4, lalu 4 × 2 = 8."
+    },
+    {
+      "prompt": "Kapan soal cerita mengarah ke FPB atau KPK?",
+      "answer": "Paket identik sebanyak mungkin yang menghabiskan bahan mengarah ke FPB. Pertemuan pertama dua jadwal yang mulai serentak mengarah ke KPK."
+    },
+    {
+      "prompt": "Apa yang dicatat sebelum membandingkan tanggal sejarah?",
+      "answer": "Pelaku, tindakan, waktu, dan penunjuk sumber. Cocokkan tanggal dengan kegiatan yang diberi tanggal."
+    },
+    {
+      "prompt": "Apa dua petunjuk untuk membedakan MA dan MK pada soal pengujian aturan?",
+      "answer": "Objek yang diuji dan aturan pembanding. MA: peraturan di bawah UU terhadap UU. MK: UU terhadap UUD."
+    },
+    {
+      "prompt": "Bagaimana membantu pengguna menghadapi hambatan akses di loket?",
+      "answer": "Tanyakan bantuan yang diperlukan, sediakan cara yang sesuai, lalu jaga syarat, giliran, dan kerahasiaan."
+    },
+    {
+      "prompt": "Kapan satu pola dicatat membaik dalam rubrik Hari 14?",
+      "answer": "Langkah keliru hilang pada dua soal baru yang sepadan, dan keduanya dijawab dengan langkah atau alasan yang tepat."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

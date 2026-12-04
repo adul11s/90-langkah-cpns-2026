@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-065",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 1,
+      "question": "Log menyebut tiga dari enam kios pendaftaran mengalami putus koneksi pada Senin. Seorang petugas menduga hal itu memicu semua pengajuan ganda. Apa yang langsung didukung log?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiap pengajuan ganda berasal dari kios yang putus koneksi."
+        },
+        {
+          "id": "B",
+          "text": "Tiga kios tercatat putus koneksi pada Senin."
+        },
+        {
+          "id": "C",
+          "text": "Mayoritas warga mengajukan dari tiga kios itu."
+        },
+        {
+          "id": "D",
+          "text": "Koneksi putus karena server pusat penuh."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Log mencatat unit dan waktu gangguan. Penyebab teknis dan hubungan dengan pengajuan ganda memerlukan jejak tambahan. Kunci B pada soal ini adalah Tiga kios tercatat putus koneksi pada Senin.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Garis bawahi jumlah, unit, dan waktu yang eksplisit.",
+        "Log mencatat unit dan waktu gangguan. Penyebab teknis dan hubungan dengan pengajuan ganda memerlukan jejak tambahan. Kunci B pada soal ini adalah Tiga kios tercatat putus koneksi pada Senin.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 45,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Perhatikan apa yang benar-benar dicatat log."
+      ],
+      "quickMethod": "Log mencatat unit dan waktu gangguan. Penyebab teknis dan hubungan dengan pengajuan ganda memerlukan jejak tambahan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Pohon masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Balai pelatihan ingin mengurangi pembatalan sesi. Ruang sering dipesan dua unit pada jam yang sama, lalu peserta perlu menjadwal ulang. Apa yang menjadi batang pohon?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dua unit memesan ruang yang sama."
+        },
+        {
+          "id": "B",
+          "text": "Peserta perlu menjadwal ulang kegiatan."
+        },
+        {
+          "id": "C",
+          "text": "Sesi pelatihan sering batal."
+        },
+        {
+          "id": "D",
+          "text": "Unit perlu menerapkan kalender bersama."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pembatalan adalah kondisi yang ingin diperbaiki. Benturan ruang merupakan dugaan sebab, sedangkan penjadwalan ulang adalah dampak. Kunci C pada soal ini adalah Sesi pelatihan sering batal.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Letakkan tujuan perbaikan di tengah sebelum memilih simpul lain.",
+        "Pembatalan adalah kondisi yang ingin diperbaiki. Benturan ruang merupakan dugaan sebab, sedangkan penjadwalan ulang adalah dampak. Kunci C pada soal ini adalah Sesi pelatihan sering batal.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari kondisi yang disebut setelah kata mengurangi."
+      ],
+      "quickMethod": "Pembatalan adalah kondisi yang ingin diperbaiki. Benturan ruang merupakan dugaan sebab, sedangkan penjadwalan ulang adalah dampak.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Rumusan masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Pada Mei di Kecamatan B, 40 dari 200 laporan warga belum mendapat respons awal dalam dua hari kerja. Mana rumusan yang mencakup cakupan dan patokan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Di Kecamatan B, 40% laporan bulan Mei belum direspons dalam dua hari kerja."
+        },
+        {
+          "id": "B",
+          "text": "Pada Mei, 200 laporan di Kecamatan B menunggu lebih dari dua hari kerja."
+        },
+        {
+          "id": "C",
+          "text": "Kecamatan B perlu menambah giliran respons pada bulan Mei."
+        },
+        {
+          "id": "D",
+          "text": "Pada Mei, 20% laporan di Kecamatan B belum direspons dalam dua hari kerja."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Empat puluh dari 200 berarti 20%. Periode, wilayah, dan patokan dua hari tetap dinyatakan tanpa menetapkan satu tindakan. Kunci D pada soal ini adalah Pada Mei, 20% laporan di Kecamatan B belum direspons dalam dua hari kerja.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bagi jumlah laporan terlambat dengan seluruh laporan yang disebut.",
+        "Empat puluh dari 200 berarti 20%. Periode, wilayah, dan patokan dua hari tetap dinyatakan tanpa menetapkan satu tindakan. Kunci D pada soal ini adalah Pada Mei, 20% laporan di Kecamatan B belum direspons dalam dua hari kerja.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pastikan angka 40 dibaca sebagai jumlah kasus."
+      ],
+      "quickMethod": "Empat puluh dari 200 berarti 20%. Periode, wilayah, dan patokan dua hari tetap dinyatakan tanpa menetapkan satu tindakan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Pemohon penggantian kartu tidak melihat perubahan lokasi loket karena poster lama masih terpasang di pintu masuk. Opsi mana langsung menutup sumber informasi keliru itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tarik poster lama dan pasang lokasi baru di pintu masuk."
+        },
+        {
+          "id": "B",
+          "text": "Tambah kursi tunggu di depan loket."
+        },
+        {
+          "id": "C",
+          "text": "Perpanjang jam petugas di lokasi baru."
+        },
+        {
+          "id": "D",
+          "text": "Terbitkan rekap permohonan tiap bulan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Mengganti poster pada jalur kedatangan menghilangkan arahan lama dan memberi petunjuk sebelum warga berjalan ke lokasi keliru. Kunci A pada soal ini adalah Tarik poster lama dan pasang lokasi baru di pintu masuk.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tempatkan tindakan pada titik pertama warga mendapat instruksi.",
+        "Mengganti poster pada jalur kedatangan menghilangkan arahan lama dan memberi petunjuk sebelum warga berjalan ke lokasi keliru. Kunci A pada soal ini adalah Tarik poster lama dan pasang lokasi baru di pintu masuk.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari opsi yang menghilangkan pesan lama di titik yang sama."
+      ],
+      "quickMethod": "Mengganti poster pada jalur kedatangan menghilangkan arahan lama dan memberi petunjuk sebelum warga berjalan ke lokasi keliru.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Ketepatan distribusi kartu untuk lokasi uji naik dari 50% ke 68%. Lokasi pembanding naik dari 55% ke 63%. Berapa selisih kenaikan kedua lokasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 poin persentase."
+        },
+        {
+          "id": "B",
+          "text": "10 poin persentase."
+        },
+        {
+          "id": "C",
+          "text": "18 poin persentase."
+        },
+        {
+          "id": "D",
+          "text": "26 poin persentase."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Lokasi uji naik 18 poin dan pembanding naik 8 poin. Selisihnya 10 poin. Kunci B pada soal ini adalah 10 poin persentase.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hitung dua perubahan sebelum mengurangkannya.",
+        "Lokasi uji naik 18 poin dan pembanding naik 8 poin. Selisihnya 10 poin. Kunci B pada soal ini adalah 10 poin persentase.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Gunakan dua nilai awal yang berbeda."
+      ],
+      "quickMethod": "Lokasi uji naik 18 poin dan pembanding naik 8 poin. Selisihnya 10 poin.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Tradeoff",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Pengarahan tatap muka membantu keluarga memahami proses pengajuan, tetapi hanya bisa diadakan saat sekolah buka. Kriteria apa paling penting untuk memeriksa apakah manfaatnya merata?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keseragaman warna materi pengarahan."
+        },
+        {
+          "id": "B",
+          "text": "Jumlah papan informasi di ruang pengarahan."
+        },
+        {
+          "id": "C",
+          "text": "Keterjangkauan sesi bagi keluarga yang bekerja pada jam sekolah."
+        },
+        {
+          "id": "D",
+          "text": "Jumlah undangan yang dicetak untuk setiap kelas."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jam sekolah disebut sebagai batas. Ukuran keterjangkauan pada keluarga yang bekerja menguji siapa yang mungkin kehilangan manfaat. Kunci C pada soal ini adalah Keterjangkauan sesi bagi keluarga yang bekerja pada jam sekolah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi kelompok yang terkendala oleh waktu pelaksanaan.",
+        "Jam sekolah disebut sebagai batas. Ukuran keterjangkauan pada keluarga yang bekerja menguji siapa yang mungkin kehilangan manfaat. Kunci C pada soal ini adalah Keterjangkauan sesi bagi keluarga yang bekerja pada jam sekolah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Tanyakan siapa yang sulit hadir pada jam tersebut."
+      ],
+      "quickMethod": "Jam sekolah disebut sebagai batas. Ukuran keterjangkauan pada keluarga yang bekerja menguji siapa yang mungkin kehilangan manfaat.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Banyak siswa gagal mengunggah tugas pada satu malam. Guru menduga server sekolah kewalahan. Data tambahan mana paling langsung untuk menguji dugaan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hitung total tugas yang dikumpulkan sepanjang semester."
+        },
+        {
+          "id": "B",
+          "text": "Catat merek perangkat setiap guru."
+        },
+        {
+          "id": "C",
+          "text": "Bandingkan nilai ujian sebelum dan sesudah malam itu."
+        },
+        {
+          "id": "D",
+          "text": "Padankan waktu gagal unggah dengan log kapasitas dan galat server."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pencocokan waktu mengecek apakah kegagalan bertepatan dengan server penuh atau galat. Jika server normal saat gagal, penjelasan lain perlu diperiksa. Kunci D pada soal ini adalah Padankan waktu gagal unggah dengan log kapasitas dan galat server.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari jejak yang dapat mendukung sekaligus melemahkan dugaan server kewalahan.",
+        "Pencocokan waktu mengecek apakah kegagalan bertepatan dengan server penuh atau galat. Jika server normal saat gagal, penjelasan lain perlu diperiksa. Kunci D pada soal ini adalah Padankan waktu gagal unggah dengan log kapasitas dan galat server.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pilih data berstempel waktu dari proses yang dicurigai."
+      ],
+      "quickMethod": "Pencocokan waktu mengecek apakah kegagalan bertepatan dengan server penuh atau galat. Jika server normal saat gagal, penjelasan lain perlu diperiksa.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Pengecekan stok alat laboratorium memperlihatkan dua unit membeli barang serupa karena mereka melihat daftar stok berbeda. Mana mekanisme alternatif yang sesuai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gunakan daftar stok bersama sebelum menyetujui pembelian."
+        },
+        {
+          "id": "B",
+          "text": "Minta pemasok mempercepat pengiriman."
+        },
+        {
+          "id": "C",
+          "text": "Cetak ulang daftar harga setiap awal bulan."
+        },
+        {
+          "id": "D",
+          "text": "Kurangi jadwal praktikum sampai akhir semester."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Daftar bersama memberi kedua unit informasi yang sama pada saat keputusan beli, sehingga pembelian ganda bisa dicegah. Kunci A pada soal ini adalah Gunakan daftar stok bersama sebelum menyetujui pembelian.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hubungkan tindakan dengan informasi yang tersedia sebelum pembelian.",
+        "Daftar bersama memberi kedua unit informasi yang sama pada saat keputusan beli, sehingga pembelian ganda bisa dicegah. Kunci A pada soal ini adalah Gunakan daftar stok bersama sebelum menyetujui pembelian.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Penyebabnya ketidaksamaan informasi antarunit."
+      ],
+      "quickMethod": "Daftar bersama memberi kedua unit informasi yang sama pada saat keputusan beli, sehingga pembelian ganda bisa dicegah.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Tujuan uji coba adalah memperbanyak siswa sasaran yang bisa meminjam buku sebelum kelas. Apa indikator hasil bersama untuk opsi antar buku dan opsi buka pagi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah buku yang diantar ke halaman sekolah."
+        },
+        {
+          "id": "B",
+          "text": "Proporsi siswa sasaran yang berhasil meminjam sebelum kelas."
+        },
+        {
+          "id": "C",
+          "text": "Jumlah menit perpustakaan buka lebih awal."
+        },
+        {
+          "id": "D",
+          "text": "Total jadwal pengantaran yang dicetak."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keberhasilan meminjam sebelum kelas dapat diukur untuk dua opsi. Jumlah antar dan menit buka hanya menggambarkan pelaksanaan masing-masing opsi. Kunci B pada soal ini adalah Proporsi siswa sasaran yang berhasil meminjam sebelum kelas.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pilih ukuran yang bisa dipakai tanpa mengganti definisi saat opsi berubah.",
+        "Keberhasilan meminjam sebelum kelas dapat diukur untuk dua opsi. Jumlah antar dan menit buka hanya menggambarkan pelaksanaan masing-masing opsi. Kunci B pada soal ini adalah Proporsi siswa sasaran yang berhasil meminjam sebelum kelas.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari perubahan yang dialami siswa."
+      ],
+      "quickMethod": "Keberhasilan meminjam sebelum kelas dapat diukur untuk dua opsi. Jumlah antar dan menit buka hanya menggambarkan pelaksanaan masing-masing opsi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-GUIDED-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Pohon masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Tim menetapkan masalah utama berupa tingginya kategori salah dalam tiket bantuan. Audit menunjukkan petugas baru belum punya panduan kategori. Dua tiket salah kategori diteruskan ke unit yang keliru. Bagian mana ditempatkan sebagai dampak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Petugas baru belum punya panduan kategori."
+        },
+        {
+          "id": "B",
+          "text": "Kategori tiket bantuan sering salah."
+        },
+        {
+          "id": "C",
+          "text": "Tiket salah kategori diteruskan ke unit keliru."
+        },
+        {
+          "id": "D",
+          "text": "Tim berencana menerbitkan panduan kategori."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Salah arah terjadi setelah tiket diberi kategori keliru. Ketiadaan panduan berada di sisi sebab yang perlu diuji. Kunci C pada soal ini adalah Tiket salah kategori diteruskan ke unit keliru.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Susun urutan pembuatan tiket hingga distribusi ke unit.",
+        "Salah arah terjadi setelah tiket diberi kategori keliru. Ketiadaan panduan berada di sisi sebab yang perlu diuji. Kunci C pada soal ini adalah Tiket salah kategori diteruskan ke unit keliru.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Ikuti proses setelah tiket diberi kategori."
+      ],
+      "quickMethod": "Salah arah terjadi setelah tiket diberi kategori keliru. Ketiadaan panduan berada di sisi sebab yang perlu diuji.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Survei sukarela di forum alumni mendapat 20 balasan dari 300 undangan. Empat belas balasan menyebut koneksi lemah saat kelas. Apa simpulan yang sesuai cakupan data?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tujuh puluh persen alumni pasti mengalami koneksi lemah."
+        },
+        {
+          "id": "B",
+          "text": "Koneksi lemah terbukti menurunkan partisipasi forum."
+        },
+        {
+          "id": "C",
+          "text": "Sisa 280 alumni memiliki koneksi stabil."
+        },
+        {
+          "id": "D",
+          "text": "Empat belas dari 20 responden melaporkan koneksi lemah."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rasio 14/20 berlaku pada responden. Pola pada yang tidak merespons dan akibat koneksi belum diketahui. Kunci D pada soal ini adalah Empat belas dari 20 responden melaporkan koneksi lemah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan penyebut yang benar-benar memberi jawaban.",
+        "Rasio 14/20 berlaku pada responden. Pola pada yang tidak merespons dan akibat koneksi belum diketahui. Kunci D pada soal ini adalah Empat belas dari 20 responden melaporkan koneksi lemah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Rasio 14/20 berlaku pada responden. Pola pada yang tidak merespons dan akibat koneksi belum diketahui.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Rumusan masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Rekap menunjukkan 9 dari 45 peserta penyuluhan di Desa E belum mendapat undangan sebelum hari kegiatan pada Februari. Tim menguji beberapa jalur pemberitahuan. Rumusan apa paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada Februari, 9 dari 45 peserta di Desa E belum menerima undangan sebelum hari penyuluhan."
+        },
+        {
+          "id": "B",
+          "text": "Pada Februari, 9 warga Desa E gagal karena tidak mempunyai telepon."
+        },
+        {
+          "id": "C",
+          "text": "Desa E perlu memakai satu kanal pesan untuk semua penyuluhan."
+        },
+        {
+          "id": "D",
+          "text": "Pada Februari, 45 peserta di Desa E tidak mendapat undangan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rumusan memegang kelompok sasaran, jumlah, lokasi, waktu, dan batas penerimaan. Penyebab serta kanal masih terbuka untuk diselidiki. Kunci A pada soal ini adalah Pada Februari, 9 dari 45 peserta di Desa E belum menerima undangan sebelum hari penyuluhan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Ambil hanya informasi yang dapat dipertahankan saat kanal pemberitahuan berubah.",
+        "Rumusan memegang kelompok sasaran, jumlah, lokasi, waktu, dan batas penerimaan. Penyebab serta kanal masih terbuka untuk diselidiki. Kunci A pada soal ini adalah Pada Februari, 9 dari 45 peserta di Desa E belum menerima undangan sebelum hari penyuluhan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Rumusan memegang kelompok sasaran, jumlah, lokasi, waktu, dan batas penerimaan. Penyebab serta kanal masih terbuka untuk diselidiki.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Tradeoff",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Pelayanan keliling mengurangi perjalanan warga dusun jauh. Anggaran tetap sehingga dua petugas harus bergeser dari meja kantor pada hari kunjungan. Apa tradeoff yang perlu diukur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akses dusun membaik, sehingga antrean kantor pasti hilang."
+        },
+        {
+          "id": "B",
+          "text": "Akses dusun membaik, sementara waktu tunggu di kantor dapat bertambah."
+        },
+        {
+          "id": "C",
+          "text": "Jarak gedung kantor ke seluruh dusun menjadi lebih pendek."
+        },
+        {
+          "id": "D",
+          "text": "Jumlah petugas berkurang untuk seluruh pekan, sehingga biaya gaji pasti turun."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Perpindahan petugas memperluas jangkauan sekaligus bisa mengurangi kapasitas meja pada jam kunjungan. Kunci B pada soal ini adalah Akses dusun membaik, sementara waktu tunggu di kantor dapat bertambah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Lacak sumber daya yang dialihkan dan siapa yang terkena dampaknya.",
+        "Perpindahan petugas memperluas jangkauan sekaligus bisa mengurangi kapasitas meja pada jam kunjungan. Kunci B pada soal ini adalah Akses dusun membaik, sementara waktu tunggu di kantor dapat bertambah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Perpindahan petugas memperluas jangkauan sekaligus bisa mengurangi kapasitas meja pada jam kunjungan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Setelah perbaikan portal, 54 dari 60 pemohon menyelesaikan daftar ulang tepat waktu. Sebelumnya 72 dari 90 tepat waktu, dengan batas waktu sama. Bagaimana dua hasil itu diringkas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proporsi turun karena 54 lebih kecil daripada 72."
+        },
+        {
+          "id": "B",
+          "text": "Proporsi naik 18 poin persentase karena selisih jumlahnya 18."
+        },
+        {
+          "id": "C",
+          "text": "Proporsi naik dari 80% ke 90%, meski jumlah pemohon tepat waktu turun."
+        },
+        {
+          "id": "D",
+          "text": "Kedua periode sama karena penyebutnya ikut turun."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "72/90 adalah 80% dan 54/60 adalah 90%. Selisih proporsi 10 poin sementara jumlah keberhasilan turun dari 72 ke 54. Kunci C pada soal ini adalah Proporsi naik dari 80% ke 90%, meski jumlah pemohon tepat waktu turun.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hitung proporsi periode awal dan akhir dengan penyebut masing-masing.",
+        "72/90 adalah 80% dan 54/60 adalah 90%. Selisih proporsi 10 poin sementara jumlah keberhasilan turun dari 72 ke 54. Kunci C pada soal ini adalah Proporsi naik dari 80% ke 90%, meski jumlah pemohon tepat waktu turun.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "72/90 adalah 80% dan 54/60 adalah 90%. Selisih proporsi 10 poin sementara jumlah keberhasilan turun dari 72 ke 54.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Audit pembayaran kegiatan menemukan dokumen bolak-balik karena petunjuk lampiran berbeda antara email konfirmasi dan formulir. Tindakan manakah paling langsung menyasar penyebab?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tambah ruang penyimpanan hasil pemindaian."
+        },
+        {
+          "id": "B",
+          "text": "Buat laporan jumlah dokumen setiap akhir bulan."
+        },
+        {
+          "id": "C",
+          "text": "Kurangi jam layanan untuk mengurangi volume pengajuan."
+        },
+        {
+          "id": "D",
+          "text": "Gunakan satu daftar syarat yang sama pada formulir dan email."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Daftar yang konsisten mengurangi peluang pengguna mengikuti instruksi yang bertentangan. Ruang penyimpanan dan laporan volume tidak mengubah isi petunjuk. Kunci D pada soal ini adalah Gunakan satu daftar syarat yang sama pada formulir dan email.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari pilihan yang mengubah kedua sumber instruksi sebelum berkas diajukan.",
+        "Daftar yang konsisten mengurangi peluang pengguna mengikuti instruksi yang bertentangan. Ruang penyimpanan dan laporan volume tidak mengubah isi petunjuk. Kunci D pada soal ini adalah Gunakan satu daftar syarat yang sama pada formulir dan email.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Daftar yang konsisten mengurangi peluang pengguna mengikuti instruksi yang bertentangan. Ruang penyimpanan dan laporan volume tidak mengubah isi petunjuk.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Pohon masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Pusat ujian menetapkan keterlambatan mulai sesi sebagai masalah. Pemeriksaan identitas terkumpul di satu meja, sementara penutupan ruang bergeser sehingga sesi berikutnya ikut mundur. Apa peran penutupan ruang yang bergeser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dampak dari mulai sesi yang terlambat dan penghubung ke keterlambatan sesi berikutnya."
+        },
+        {
+          "id": "B",
+          "text": "Fakta yang membuktikan kekurangan meja pemeriksaan sebagai satu-satunya sebab."
+        },
+        {
+          "id": "C",
+          "text": "Ukuran langsung jumlah petugas pemeriksaan."
+        },
+        {
+          "id": "D",
+          "text": "Alternatif aturan untuk membatasi antrean identitas."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Mulai lambat membuat akhir sesi bergeser pada durasi yang sama. Pergeseran akhir dapat mengurangi jeda persiapan sesi berikutnya. Kunci A pada soal ini adalah Dampak dari mulai sesi yang terlambat dan penghubung ke keterlambatan sesi berikutnya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan letaknya dalam urutan waktu pelaksanaan dua sesi.",
+        "Mulai lambat membuat akhir sesi bergeser pada durasi yang sama. Pergeseran akhir dapat mengurangi jeda persiapan sesi berikutnya. Kunci A pada soal ini adalah Dampak dari mulai sesi yang terlambat dan penghubung ke keterlambatan sesi berikutnya.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Mulai lambat membuat akhir sesi bergeser pada durasi yang sama. Pergeseran akhir dapat mengurangi jeda persiapan sesi berikutnya.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Tim hendak menguji tambahan jam baca. Opsi dianggap layak bila akses setelah sekolah membaik tanpa mengurangi akses kelas pagi. Paket indikator mana menguji syarat itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah jam buka tambahan dan ukuran ruang baca."
+        },
+        {
+          "id": "B",
+          "text": "Proporsi siswa yang berhasil meminjam sebelum pulang, dipisah menurut kelompok kelas pagi dan kelompok lain."
+        },
+        {
+          "id": "C",
+          "text": "Jumlah peminjam total tanpa membedakan kelompok kelas."
+        },
+        {
+          "id": "D",
+          "text": "Total biaya buku dan jumlah rak terisi."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pemilahan hasil memeriksa apakah perbaikan agregat menyembunyikan penurunan pada kelas pagi. Jam buka hanya mengukur proses. Kunci B pada soal ini adalah Proporsi siswa yang berhasil meminjam sebelum pulang, dipisah menurut kelompok kelas pagi dan kelompok lain.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Ukur hasil untuk tiap kelompok yang dapat terdampak berbeda.",
+        "Pemilahan hasil memeriksa apakah perbaikan agregat menyembunyikan penurunan pada kelas pagi. Jam buka hanya mengukur proses. Kunci B pada soal ini adalah Proporsi siswa yang berhasil meminjam sebelum pulang, dipisah menurut kelompok kelas pagi dan kelompok lain.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pemilahan hasil memeriksa apakah perbaikan agregat menyembunyikan penurunan pada kelas pagi. Jam buka hanya mengukur proses.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Peta menunjukkan dua wilayah jauh sekaligus paling sering menerima berkas rusak. Semua berkas untuk dua wilayah itu juga dikemas oleh unit yang sama. Pemeriksaan apa membantu membedakan dua dugaan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hitung persentase berkas rusak di dua wilayah tanpa melihat proses kemas."
+        },
+        {
+          "id": "B",
+          "text": "Ambil ulang foto hanya dari dua wilayah terjauh."
+        },
+        {
+          "id": "C",
+          "text": "Bandingkan kondisi berkas menurut jarak dan unit pengemas pada kiriman dengan kombinasi berbeda."
+        },
+        {
+          "id": "D",
+          "text": "Langsung gunakan petugas antar tambahan di dua wilayah."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Kombinasi jarak dan pengemas yang berbeda memberi variasi untuk menilai apakah kerusakan mengikuti kondisi pengiriman atau proses kemas. Kunci C pada soal ini adalah Bandingkan kondisi berkas menurut jarak dan unit pengemas pada kiriman dengan kombinasi berbeda.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan faktor yang bertumpuk pada dua wilayah awal.",
+        "Kombinasi jarak dan pengemas yang berbeda memberi variasi untuk menilai apakah kerusakan mengikuti kondisi pengiriman atau proses kemas. Kunci C pada soal ini adalah Bandingkan kondisi berkas menurut jarak dan unit pengemas pada kiriman dengan kombinasi berbeda.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Kombinasi jarak dan pengemas yang berbeda memberi variasi untuk menilai apakah kerusakan mengikuti kondisi pengiriman atau proses kemas.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Tradeoff",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Opsi X menurunkan waktu proses rata-rata tetapi memerlukan semua pemohon mengunggah dari rumah. Sebagian pemohon berbagi perangkat di pusat layanan. Apa pertanyaan paling informatif sebelum memilih X?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apakah biaya listrik kantor turun sesaat setelah ruang tunggu kosong?"
+        },
+        {
+          "id": "B",
+          "text": "Apakah nama fitur unggah dapat dibuat lebih singkat?"
+        },
+        {
+          "id": "C",
+          "text": "Apakah rata-rata waktu proses internal bisa dilaporkan tiap bulan?"
+        },
+        {
+          "id": "D",
+          "text": "Apakah waktu total dan tingkat penyelesaian membaik juga bagi pemohon yang berbagi perangkat?"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Opsi dapat memindahkan waktu dan beban dari kantor ke pemohon. Ukuran hasil pada pengguna dengan akses terbatas menguji efek yang mungkin tertutup rata-rata. Kunci D pada soal ini adalah Apakah waktu total dan tingkat penyelesaian membaik juga bagi pemohon yang berbagi perangkat?; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Periksa sisi pengguna dan bedakan durasi internal dari waktu total.",
+        "Opsi dapat memindahkan waktu dan beban dari kantor ke pemohon. Ukuran hasil pada pengguna dengan akses terbatas menguji efek yang mungkin tertutup rata-rata. Kunci D pada soal ini adalah Apakah waktu total dan tingkat penyelesaian membaik juga bagi pemohon yang berbagi perangkat?; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Opsi dapat memindahkan waktu dan beban dari kantor ke pemohon. Ukuran hasil pada pengguna dengan akses terbatas menguji efek yang mungkin tertutup rata-rata.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-INDEPENDENT-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Ketidakhadiran tutor meningkat. Audit menemukan pemberitahuan perubahan kelas sering tiba sesudah tutor berangkat ke lokasi semula. Opsi manakah mencegah masalah pada titik perubahan jadwal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kirim perubahan kepada tutor sebelum keberangkatan dan eskalasi jika belum dikonfirmasi."
+        },
+        {
+          "id": "B",
+          "text": "Sediakan lebih banyak kursi di lokasi pengganti."
+        },
+        {
+          "id": "C",
+          "text": "Berikan sertifikat setelah tutor mencapai target kehadiran."
+        },
+        {
+          "id": "D",
+          "text": "Tinjau rekap kehadiran setiap akhir tahun."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Notifikasi sebelum berangkat dan konfirmasi memberi kesempatan memperbaiki salah tujuan sebelum jadwal kelas lewat. Kunci A pada soal ini adalah Kirim perubahan kepada tutor sebelum keberangkatan dan eskalasi jika belum dikonfirmasi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hubungkan waktu pesan dengan saat tutor mengambil keputusan berangkat.",
+        "Notifikasi sebelum berangkat dan konfirmasi memberi kesempatan memperbaiki salah tujuan sebelum jadwal kelas lewat. Kunci A pada soal ini adalah Kirim perubahan kepada tutor sebelum keberangkatan dan eskalasi jika belum dikonfirmasi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Notifikasi sebelum berangkat dan konfirmasi memberi kesempatan memperbaiki salah tujuan sebelum jadwal kelas lewat.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Koordinator menerima enam keluhan katalog yang sulit dibuka. Sistem telepon merekam waktu dan isi keluhan. Kalimat mana yang cocok dimasukkan ke memo sebagai observasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Enam pemohon gagal karena pustaka digital kehabisan kuota."
+        },
+        {
+          "id": "B",
+          "text": "Enam keluhan tentang katalog tercatat di sistem telepon."
+        },
+        {
+          "id": "C",
+          "text": "Katalog tidak bisa dibuka oleh semua pengguna."
+        },
+        {
+          "id": "D",
+          "text": "Sistem jaringan lama adalah penyebab keluhan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rekaman menunjukkan isi dan jumlah keluhan. Data jaringan dan pengalaman pengguna lain belum diketahui. Kunci B pada soal ini adalah Enam keluhan tentang katalog tercatat di sistem telepon.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Batasi klaim pada unit yang dicatat, yaitu keluhan.",
+        "Rekaman menunjukkan isi dan jumlah keluhan. Data jaringan dan pengalaman pengguna lain belum diketahui. Kunci B pada soal ini adalah Enam keluhan tentang katalog tercatat di sistem telepon.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Rekaman menunjukkan isi dan jumlah keluhan. Data jaringan dan pengalaman pengguna lain belum diketahui.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Pohon masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Unit ingin mengurangi jumlah peserta yang tidak menyelesaikan asesmen sampai tenggat. Kredensial terlambat dikirim, dan masa asesmen beberapa peserta perlu diperpanjang. Apa posisi pengiriman kredensial terlambat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Batang karena sama dengan asesmen belum selesai."
+        },
+        {
+          "id": "B",
+          "text": "Cabang karena terjadi sesudah perpanjangan."
+        },
+        {
+          "id": "C",
+          "text": "Calon akar yang dapat menunda peserta memulai asesmen."
+        },
+        {
+          "id": "D",
+          "text": "Indikator hasil karena langsung menghitung peserta yang selesai."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Keterlambatan kredensial terjadi sebelum peserta bisa mencoba asesmen dan dapat menyisakan waktu lebih singkat. Ukuran akhirnya tetap penyelesaian sampai tenggat. Kunci C pada soal ini adalah Calon akar yang dapat menunda peserta memulai asesmen.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Urutkan pengiriman akses, pengerjaan, dan perpanjangan.",
+        "Keterlambatan kredensial terjadi sebelum peserta bisa mencoba asesmen dan dapat menyisakan waktu lebih singkat. Ukuran akhirnya tetap penyelesaian sampai tenggat. Kunci C pada soal ini adalah Calon akar yang dapat menunda peserta memulai asesmen.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Keterlambatan kredensial terjadi sebelum peserta bisa mencoba asesmen dan dapat menyisakan waktu lebih singkat. Ukuran akhirnya tetap penyelesaian sampai tenggat.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Rumusan masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Dari 80 pengajar di empat sekolah yang wajib menyerahkan jadwal, 16 belum menyerahkannya saat rekap Agustus ditutup. Rumusan apa yang membiarkan beberapa opsi tetap terbuka?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rekap jadwal terlambat karena para pengajar tidak disiplin."
+        },
+        {
+          "id": "B",
+          "text": "Pada Agustus, empat sekolah perlu mewajibkan pengingat dua kali."
+        },
+        {
+          "id": "C",
+          "text": "Saat rekap Agustus ditutup, 16% dari 80 pengajar belum menyerahkan jadwal."
+        },
+        {
+          "id": "D",
+          "text": "Saat rekap Agustus ditutup, 16 dari 80 pengajar sasaran di empat sekolah belum menyerahkan jadwal."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Kondisi yang diketahui mencakup 16 orang dari 80, atau 20%, pada saat rekap ditutup. Mekanisme kegagalannya masih terbuka. Kunci D pada soal ini adalah Saat rekap Agustus ditutup, 16 dari 80 pengajar sasaran di empat sekolah belum menyerahkan jadwal.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pertahankan cakupan dan tenggat, lalu buang klaim penyebab tanpa bukti.",
+        "Kondisi yang diketahui mencakup 16 orang dari 80, atau 20%, pada saat rekap ditutup. Mekanisme kegagalannya masih terbuka. Kunci D pada soal ini adalah Saat rekap Agustus ditutup, 16 dari 80 pengajar sasaran di empat sekolah belum menyerahkan jadwal.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Kondisi yang diketahui mencakup 16 orang dari 80, atau 20%, pada saat rekap ditutup. Mekanisme kegagalannya masih terbuka.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 2,
+      "question": "Materi bacaan gagal dicetak karena file terlalu besar untuk antrean printer lama. Tim tidak dapat mengganti perangkat pada putaran berikutnya. Tindakan apa sesuai dengan sebab dan kendala?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kompres salinan untuk cetak dan cek keterbacaannya sebelum distribusi."
+        },
+        {
+          "id": "B",
+          "text": "Tambah jadwal lab untuk siswa yang akan membaca materi."
+        },
+        {
+          "id": "C",
+          "text": "Pesan printer baru untuk putaran berikutnya."
+        },
+        {
+          "id": "D",
+          "text": "Tambah jumlah salinan dari file yang sama tanpa penyesuaian."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Salinan yang lebih kecil mengurangi beban pada antrean perangkat yang ada. Pemeriksaan keterbacaan menjaga manfaat materi. Kunci A pada soal ini adalah Kompres salinan untuk cetak dan cek keterbacaannya sebelum distribusi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari opsi yang menurunkan ukuran file sambil memenuhi kendala perangkat.",
+        "Salinan yang lebih kecil mengurangi beban pada antrean perangkat yang ada. Pemeriksaan keterbacaan menjaga manfaat materi. Kunci A pada soal ini adalah Kompres salinan untuk cetak dan cek keterbacaannya sebelum distribusi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 60,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Salinan yang lebih kecil mengurangi beban pada antrean perangkat yang ada. Pemeriksaan keterbacaan menjaga manfaat materi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Tradeoff",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Pemindahan loket ke dekat halte memudahkan pengguna bus, tetapi gedung baru memiliki tangga tanpa jalur landai. Pembandingan apa dibutuhkan sebelum keputusan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perubahan jumlah spanduk di gedung baru dan gedung lama."
+        },
+        {
+          "id": "B",
+          "text": "Perubahan keterjangkauan pengguna bus dan pengguna dengan keterbatasan mobilitas."
+        },
+        {
+          "id": "C",
+          "text": "Perubahan jumlah lantai tanpa melihat jalur menuju loket."
+        },
+        {
+          "id": "D",
+          "text": "Perubahan jarak ke halte saja karena paling mudah dihitung."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Lokasi baru dapat memperbaiki satu jenis akses sambil memperburuk jenis lain. Ukur akses nyata kedua kelompok. Kunci B pada soal ini adalah Perubahan keterjangkauan pengguna bus dan pengguna dengan keterbatasan mobilitas.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Peta siapa yang diuntungkan dan siapa yang menghadapi hambatan baru.",
+        "Lokasi baru dapat memperbaiki satu jenis akses sambil memperburuk jenis lain. Ukur akses nyata kedua kelompok. Kunci B pada soal ini adalah Perubahan keterjangkauan pengguna bus dan pengguna dengan keterbatasan mobilitas.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Lokasi baru dapat memperbaiki satu jenis akses sambil memperburuk jenis lain. Ukur akses nyata kedua kelompok.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Tim ingin menurunkan pengembalian dokumen keliru. Selama uji coba, petugas melaporkan 70 orang mengikuti konsultasi. Indikator apa diperlukan untuk menilai sasaran akhir?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah undangan konsultasi yang dikirim."
+        },
+        {
+          "id": "B",
+          "text": "Jumlah ruang konsultasi yang digunakan."
+        },
+        {
+          "id": "C",
+          "text": "Proporsi dokumen yang dikembalikan karena kesalahan dari seluruh dokumen yang diperiksa."
+        },
+        {
+          "id": "D",
+          "text": "Rerata durasi setiap konsultasi."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tingkat pengembalian karena kesalahan mengukur kondisi yang hendak diturunkan. Konsultasi menunjukkan kegiatan berlangsung. Kunci C pada soal ini adalah Proporsi dokumen yang dikembalikan karena kesalahan dari seluruh dokumen yang diperiksa.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cocokkan pembilang dengan kondisi buruk yang ingin dikurangi.",
+        "Tingkat pengembalian karena kesalahan mengukur kondisi yang hendak diturunkan. Konsultasi menunjukkan kegiatan berlangsung. Kunci C pada soal ini adalah Proporsi dokumen yang dikembalikan karena kesalahan dari seluruh dokumen yang diperiksa.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Tingkat pengembalian karena kesalahan mengukur kondisi yang hendak diturunkan. Konsultasi menunjukkan kegiatan berlangsung.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Keluhan tentang ruang kelas panas meningkat setelah kipas direlokasi, bersamaan dengan pergantian musim. Bukti tambahan mana membantu membedakan kedua penjelasan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hitung keluhan sesudah relokasi hanya untuk ruang yang kipasnya dipindah."
+        },
+        {
+          "id": "B",
+          "text": "Bandingkan harga kipas sebelum dan sesudah musim berganti."
+        },
+        {
+          "id": "C",
+          "text": "Tanyakan kepada pengelola mengapa kipas direlokasi."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan suhu dan keluhan sebelum dan sesudah di ruang serupa dengan dan tanpa relokasi pada periode sama."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pembanding pada periode sama membantu memeriksa pengaruh perubahan umum seperti musim. Data kedua periode menunjukkan apakah pola memburuk terutama di ruang relokasi. Kunci D pada soal ini adalah Bandingkan suhu dan keluhan sebelum dan sesudah di ruang serupa dengan dan tanpa relokasi pada periode sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pilih rancangan yang mengamati perbedaan antarwaktu dan antarruang.",
+        "Pembanding pada periode sama membantu memeriksa pengaruh perubahan umum seperti musim. Data kedua periode menunjukkan apakah pola memburuk terutama di ruang relokasi. Kunci D pada soal ini adalah Bandingkan suhu dan keluhan sebelum dan sesudah di ruang serupa dengan dan tanpa relokasi pada periode sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pembanding pada periode sama membantu memeriksa pengaruh perubahan umum seperti musim. Data kedua periode menunjukkan apakah pola memburuk terutama di ruang relokasi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Rekap bulanan gagal digabung karena setiap unit memberi kode kegiatan menurut konvensi berbeda. Alternatif mana mencegah ketidaksesuaian saat data dimasukkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetapkan kamus kode bersama dan validasi isian terhadapnya pada saat input."
+        },
+        {
+          "id": "B",
+          "text": "Minta analis membersihkan kode secara manual setelah laporan terkumpul."
+        },
+        {
+          "id": "C",
+          "text": "Tambah kapasitas penyimpanan data setiap unit."
+        },
+        {
+          "id": "D",
+          "text": "Percepat tenggat rekap tanpa mengubah cara input."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kamus dan validasi menyamakan kode sebelum data terkumpul. Pembersihan manual menangani ketidaksesuaian yang sudah terjadi. Kunci A pada soal ini adalah Tetapkan kamus kode bersama dan validasi isian terhadapnya pada saat input.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan pencegahan saat input dari perbaikan sesudah pengumpulan.",
+        "Kamus dan validasi menyamakan kode sebelum data terkumpul. Pembersihan manual menangani ketidaksesuaian yang sudah terjadi. Kunci A pada soal ini adalah Tetapkan kamus kode bersama dan validasi isian terhadapnya pada saat input.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Kamus dan validasi menyamakan kode sebelum data terkumpul. Pembersihan manual menangani ketidaksesuaian yang sudah terjadi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Rumusan masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Dua pusat kursus memiliki data keluhan jumlah kursi, tetapi tujuan tim sebenarnya mengurangi peserta yang pulang tanpa layanan. Rumusan mana memakai data tambahan yang dibutuhkan dengan tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pakai jumlah keluhan kursi sebagai jumlah peserta yang pulang."
+        },
+        {
+          "id": "B",
+          "text": "Ukur proporsi peserta yang pulang tanpa layanan per pusat dan periode sebelum menentukan apakah kursi perlu ditambah."
+        },
+        {
+          "id": "C",
+          "text": "Tetapkan kondisi utama sebagai kurangnya kursi di setiap pusat."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan luas ruang tunggu sebagai satu-satunya ukuran hasil."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Proporsi peserta pulang tanpa layanan mengukur sasaran tim. Keluhan kursi bisa jadi petunjuk sebab tetapi belum mengukur hasil itu. Kunci B pada soal ini adalah Ukur proporsi peserta yang pulang tanpa layanan per pusat dan periode sebelum menentukan apakah kursi perlu ditambah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Mulai dari keputusan yang ingin dibuat dan tentukan data langsung untuk kondisinya.",
+        "Proporsi peserta pulang tanpa layanan mengukur sasaran tim. Keluhan kursi bisa jadi petunjuk sebab tetapi belum mengukur hasil itu. Kunci B pada soal ini adalah Ukur proporsi peserta yang pulang tanpa layanan per pusat dan periode sebelum menentukan apakah kursi perlu ditambah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Proporsi peserta pulang tanpa layanan mengukur sasaran tim. Keluhan kursi bisa jadi petunjuk sebab tetapi belum mengukur hasil itu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Jumlah penerima laporan tepat waktu bertambah dari 30 menjadi 44 setelah jadwal diubah, tetapi jumlah sasaran akhir belum tersedia. Apa yang bisa dilaporkan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proporsi meningkat 14 poin persentase."
+        },
+        {
+          "id": "B",
+          "text": "Tingkat ketepatan waktu naik 46,7 poin persentase."
+        },
+        {
+          "id": "C",
+          "text": "Jumlah tepat waktu naik 14. Perubahan proporsi menunggu penyebut yang sebanding."
+        },
+        {
+          "id": "D",
+          "text": "Proporsi pasti naik karena jumlahnya naik."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Dua pembilang cukup untuk menyatakan selisih jumlah. Proporsi dapat naik atau turun tergantung jumlah sasaran akhir. Kunci C pada soal ini adalah Jumlah tepat waktu naik 14. Perubahan proporsi menunggu penyebut yang sebanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Periksa apakah pembilang dan penyebut tersedia pada kedua periode.",
+        "Dua pembilang cukup untuk menyatakan selisih jumlah. Proporsi dapat naik atau turun tergantung jumlah sasaran akhir. Kunci C pada soal ini adalah Jumlah tepat waktu naik 14. Perubahan proporsi menunggu penyebut yang sebanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Dua pembilang cukup untuk menyatakan selisih jumlah. Proporsi dapat naik atau turun tergantung jumlah sasaran akhir.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Tradeoff",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Tim punya dua pilihan untuk mempercepat bantuan teknis. Chat memberi respons awal cepat, sementara telepon lebih mudah menyelesaikan kasus rumit. Mana pembandingan yang adil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nilai chat dari waktu respons pertama dan telepon dari jumlah kasus selesai, lalu pilih angka terbesar."
+        },
+        {
+          "id": "B",
+          "text": "Pilih kanal dengan kasus harian terbanyak tanpa melihat proses maupun hasil."
+        },
+        {
+          "id": "C",
+          "text": "Bandingkan durasi pada kasus mudah di chat dengan kasus rumit di telepon saja."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan waktu hingga masalah selesai dan tingkat penyelesaian per kelompok kerumitan pada kedua kanal."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Hasil dinilai dengan ukuran dan kelompok yang sama. Pemisahan tingkat kerumitan mengurangi risiko beda jenis kasus menutupi perbandingan kanal. Kunci D pada soal ini adalah Bandingkan waktu hingga masalah selesai dan tingkat penyelesaian per kelompok kerumitan pada kedua kanal.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Samakan titik akhir pengukuran dan bandingkan kasus dengan karakteristik serupa.",
+        "Hasil dinilai dengan ukuran dan kelompok yang sama. Pemisahan tingkat kerumitan mengurangi risiko beda jenis kasus menutupi perbandingan kanal. Kunci D pada soal ini adalah Bandingkan waktu hingga masalah selesai dan tingkat penyelesaian per kelompok kerumitan pada kedua kanal.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Hasil dinilai dengan ukuran dan kelompok yang sama. Pemisahan tingkat kerumitan mengurangi risiko beda jenis kasus menutupi perbandingan kanal.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Pohon masalah",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 3,
+      "question": "Tujuan analisis adalah mengurangi siswa yang melewatkan praktik wajib. Catatan menunjukkan beberapa ruang praktik terkunci dan siswa terdampak kemudian perlu sesi pengganti. Panah mana paling masuk akal untuk diuji?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ruang terkunci → praktik terlewat → kebutuhan sesi pengganti."
+        },
+        {
+          "id": "B",
+          "text": "Praktik terlewat → kebutuhan sesi pengganti → ruang terkunci."
+        },
+        {
+          "id": "C",
+          "text": "Kebutuhan sesi pengganti → ruang terkunci → praktik terlewat."
+        },
+        {
+          "id": "D",
+          "text": "Praktik terlewat → ruang terkunci → jumlah ruang tersedia."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Akses ruang yang tertutup dapat memicu praktik terlewat, lalu menimbulkan pekerjaan tambahan berupa sesi pengganti. Kunci A pada soal ini adalah Ruang terkunci → praktik terlewat → kebutuhan sesi pengganti.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tempatkan keadaan yang hendak dikurangi di tengah dan periksa urutan waktu.",
+        "Akses ruang yang tertutup dapat memicu praktik terlewat, lalu menimbulkan pekerjaan tambahan berupa sesi pengganti. Kunci A pada soal ini adalah Ruang terkunci → praktik terlewat → kebutuhan sesi pengganti.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Akses ruang yang tertutup dapat memicu praktik terlewat, lalu menimbulkan pekerjaan tambahan berupa sesi pengganti.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Evaluasi",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 5,
+      "question": "Tim menguji sistem pengingat pengembalian buku. Jumlah buku terlambat turun di cabang uji setelah tenggat diperpanjang, sedangkan cabang pembanding memakai batas awal. Apa perbaikan evaluasi paling penting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bandingkan langsung jumlah terlambat yang tercatat pada masing-masing sistem."
+        },
+        {
+          "id": "B",
+          "text": "Hitung ulang keterlambatan memakai batas hari yang sama dari tanggal pinjam dan catat perpanjangan sebagai perubahan terpisah."
+        },
+        {
+          "id": "C",
+          "text": "Hapus cabang pembanding dan simpulkan pengingat efektif."
+        },
+        {
+          "id": "D",
+          "text": "Ukurlah jumlah pengingat saja agar data tenggat tidak diperlukan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Batas berbeda mengubah siapa yang dihitung terlambat. Definisi bersama memulihkan keterbandingan ukuran, sementara perpanjangan tetap perlu dipertimbangkan sebagai faktor lain. Kunci B pada soal ini adalah Hitung ulang keterlambatan memakai batas hari yang sama dari tanggal pinjam dan catat perpanjangan sebagai perubahan terpisah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Periksa apakah kategori hasil berubah karena perlakuan atau karena aturan pencatatannya.",
+        "Batas berbeda mengubah siapa yang dihitung terlambat. Definisi bersama memulihkan keterbandingan ukuran, sementara perpanjangan tetap perlu dipertimbangkan sebagai faktor lain. Kunci B pada soal ini adalah Hitung ulang keterlambatan memakai batas hari yang sama dari tanggal pinjam dan catat perpanjangan sebagai perubahan terpisah.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Batas berbeda mengubah siapa yang dihitung terlambat. Definisi bersama memulihkan keterbandingan ukuran, sementara perpanjangan tetap perlu dipertimbangkan sebagai faktor lain.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Mekanisme alternatif",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 4,
+      "question": "Tim ingin menekan salah antar bahan ajar. Observasi memperlihatkan label dua sekolah hampir sama, perubahan rute lambat diteruskan, dan alamat diperbarui tanpa konfirmasi. Paket tiga opsi mana paling tepat mewakili ketiga akar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tambah gudang, perpanjang jam kantor, serta laporkan volume pengiriman."
+        },
+        {
+          "id": "B",
+          "text": "Label lebih besar, label lebih tebal, serta tambah warna pada label."
+        },
+        {
+          "id": "C",
+          "text": "Kode label unik, notifikasi rute dengan konfirmasi, serta verifikasi alamat sebelum kirim."
+        },
+        {
+          "id": "D",
+          "text": "Kirim lebih awal, tambah kendaraan, serta tingkatkan kapasitas penyimpanan."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tiga opsi menyasar pengenal sekolah, komunikasi rute, dan ketepatan alamat. Opsi yang hanya mengubah label meninggalkan dua akar lain. Kunci C pada soal ini adalah Kode label unik, notifikasi rute dengan konfirmasi, serta verifikasi alamat sebelum kirim.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cocokkan tiga tindakan satu per satu dengan tiga kondisi yang diamati.",
+        "Tiga opsi menyasar pengenal sekolah, komunikasi rute, dan ketepatan alamat. Opsi yang hanya mengubah label meninggalkan dua akar lain. Kunci C pada soal ini adalah Kode label unik, notifikasi rute dengan konfirmasi, serta verifikasi alamat sebelum kirim.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Tiga opsi menyasar pengenal sekolah, komunikasi rute, dan ketepatan alamat. Opsi yang hanya mengubah label meninggalkan dua akar lain.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Tradeoff",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 5,
+      "question": "Untuk layanan konsultasi, data menunjukkan pekerja malam gagal hadir karena jadwal pagi. Membuka jam sore mungkin membantu, tetapi kapasitas pagi hanya bisa dipertahankan bila ada tambahan relawan. Apa keputusan uji yang paling beralasan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ganti semua jam pagi menjadi sore dan nilai hasil dari total sesi dibuka."
+        },
+        {
+          "id": "B",
+          "text": "Pertahankan semua jam dan perluas jumlah poster tanpa memeriksa bentrok jadwal."
+        },
+        {
+          "id": "C",
+          "text": "Terapkan jam sore penuh segera dan ukur hanya kepuasan relawan."
+        },
+        {
+          "id": "D",
+          "text": "Uji jam sore terbatas setelah memastikan relawan tersedia, lalu pantau kehadiran pekerja malam dan akses pengguna pagi."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Uji terbatas menyasar bentrok waktu sambil menguji prasyarat kapasitas. Pengukuran dua kelompok menangkap pergeseran manfaat atau beban. Kunci D pada soal ini adalah Uji jam sore terbatas setelah memastikan relawan tersedia, lalu pantau kehadiran pekerja malam dan akses pengguna pagi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Gabungkan bukti tentang sebab, batas kapasitas, dan kelompok yang harus dipantau.",
+        "Uji terbatas menyasar bentrok waktu sambil menguji prasyarat kapasitas. Pengukuran dua kelompok menangkap pergeseran manfaat atau beban. Kunci D pada soal ini adalah Uji jam sore terbatas setelah memastikan relawan tersedia, lalu pantau kehadiran pekerja malam dan akses pengguna pagi.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Uji terbatas menyasar bentrok waktu sambil menguji prasyarat kapasitas. Pengukuran dua kelompok menangkap pergeseran manfaat atau beban.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D065-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Formulasi kebijakan",
+      "topic": "Fakta dan dugaan",
+      "competencyId": "skb-kebijakan",
+      "difficulty": 5,
+      "question": "Sekolah melihat lebih banyak keterlambatan di rute barat. Catatan GPS menunjukkan bus tepat waktu di halte pertama, tetapi belum ada data waktu tiba di halte akhir atau waktu siswa berangkat dari rumah. Apa investigasi terarah berikutnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cocokkan waktu bus di setiap halte dengan kedatangan siswa di halte untuk membedakan keterlambatan bus dan siswa yang kehilangan bus."
+        },
+        {
+          "id": "B",
+          "text": "Ganti rute seluruh bus barat sebelum memeriksa titik munculnya keterlambatan."
+        },
+        {
+          "id": "C",
+          "text": "Tanya hanya siswa yang datang tepat waktu apakah rute barat nyaman."
+        },
+        {
+          "id": "D",
+          "text": "Simpulkan bus selalu tepat waktu di semua halte berdasarkan catatan halte pertama."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Waktu per halte dan kedatangan siswa bisa menunjukkan apakah keterlambatan muncul selama perjalanan atau ketika bus terlewat. Data halte pertama belum menjawab keduanya. Kunci A pada soal ini adalah Cocokkan waktu bus di setiap halte dengan kedatangan siswa di halte untuk membedakan keterlambatan bus dan siswa yang kehilangan bus.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari data pada mata rantai yang masih kosong dan dapat membedakan dua dugaan.",
+        "Waktu per halte dan kedatangan siswa bisa menunjukkan apakah keterlambatan muncul selama perjalanan atau ketika bus terlewat. Data halte pertama belum menjawab keduanya. Kunci A pada soal ini adalah Cocokkan waktu bus di setiap halte dengan kedatangan siswa di halte untuk membedakan keterlambatan bus dan siswa yang kehilangan bus.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 105,
+      "sourceType": "original-practice",
+      "sourceReference": "latihan-asli-day-065",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Waktu per halte dan kedatangan siswa bisa menunjukkan apakah keterlambatan muncul selama perjalanan atau ketika bus terlewat. Data halte pertama belum menjawab keduanya.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D065-GD-01"
+    }
+  ]
+}

@@ -1,0 +1,1621 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-060",
+  "day": 60,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa kalender belajar Hari 60 harus disusun relatif terhadap tanggal ujian aktual?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar terlihat rapi saja"
+        },
+        {
+          "id": "B",
+          "text": "Agar porsi remedial SKD dan transisi SKB sesuai sisa waktu nyata"
+        },
+        {
+          "id": "C",
+          "text": "Supaya tidak perlu ikut tryout"
+        },
+        {
+          "id": "D",
+          "text": "Karena semua peserta ujiannya di hari yang sama"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jadwal relatif memastikan persiapan tepat waktu. Kunci B pada soal ini adalah Agar porsi remedial SKD dan transisi SKB sesuai sisa waktu nyata; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pertimbangkan perbedaan jadwal antar-peserta."
+      ],
+      "solutionSteps": [
+        "Tanggal SKD tiap peserta bisa berbeda.",
+        "Jadwal relatif memastikan persiapan tepat waktu. Kunci B pada soal ini adalah Agar porsi remedial SKD dan transisi SKB sesuai sisa waktu nyata; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jangkar jadwal pada tanggal ujian pribadi.",
+      "commonTrap": "Mengikuti nomor hari tanpa melihat tanggal ujian.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika skor TWK Anda 85% namun TIU masih 50% karena banyak salah konsep, tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengabaikan TIU"
+        },
+        {
+          "id": "B",
+          "text": "Terus mengulang TWK agar jadi 100%"
+        },
+        {
+          "id": "C",
+          "text": "Menjadwalkan remedial konsep TIU sebagai prioritas utama"
+        },
+        {
+          "id": "D",
+          "text": "Menebak jawaban TIU saat ujian"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Remedial konsep TIU memberi kenaikan skor paling signifikan. Kunci C pada soal ini adalah Menjadwalkan remedial konsep TIU sebagai prioritas utama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tutup celah skor terbesar terlebih dahulu."
+      ],
+      "solutionSteps": [
+        "TWK sudah cukup stabil di 85%.",
+        "Remedial konsep TIU memberi kenaikan skor paling signifikan. Kunci C pada soal ini adalah Menjadwalkan remedial konsep TIU sebagai prioritas utama; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fokus pada kategori dengan gap terbesar.",
+      "commonTrap": "Menghabiskan waktu di zona nyaman.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa risiko utama jika peserta belajar materi baru yang sangat berat pada H-1 sebelum SKD?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah ketenangan"
+        },
+        {
+          "id": "B",
+          "text": "Skor otomatis naik drastis"
+        },
+        {
+          "id": "C",
+          "text": "Menghemat waktu tidur"
+        },
+        {
+          "id": "D",
+          "text": "Kelelahan mental dan penurunan fokus saat hari-H"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Gunakan H-1 untuk review ringan dan tidur cukup. Kunci D pada soal ini adalah Kelelahan mental dan penurunan fokus saat hari-H; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat kondisi otak saat hari ujian."
+      ],
+      "solutionSteps": [
+        "Materi baru menjelang ujian memicu kecemasan dan kelelahan.",
+        "Gunakan H-1 untuk review ringan dan tidur cukup. Kunci D pada soal ini adalah Kelelahan mental dan penurunan fokus saat hari-H; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Hindari materi berat di H-1.",
+      "commonTrap": "Panik mengejar materi tertinggal di malam sebelum ujian.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Ketika fase transisi penuh ke SKB dimulai (Hari 61–90), topik utama untuk Penelaah Teknis Kebijakan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Analisis kebijakan, regulasi, tata naskah, dan studi kasus unit kerja"
+        },
+        {
+          "id": "B",
+          "text": "Hitungan akar kuadrat cepat"
+        },
+        {
+          "id": "C",
+          "text": "Sinonim dan antonim dasar"
+        },
+        {
+          "id": "D",
+          "text": "Menghafal tahun peristiwa sejarah"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Fokus pada telaahan kebijakan, regulasi, dan administrasi. Kunci A pada soal ini adalah Analisis kebijakan, regulasi, tata naskah, dan studi kasus unit kerja; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Sesuaikan dengan jabatan target."
+      ],
+      "solutionSteps": [
+        "SKB menguji kompetensi teknis jabatan.",
+        "Fokus pada telaahan kebijakan, regulasi, dan administrasi. Kunci A pada soal ini adalah Analisis kebijakan, regulasi, tata naskah, dan studi kasus unit kerja; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "SKB = kompetensi spesifik jabatan.",
+      "commonTrap": "Masih terpaku pada pola soal SKD.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang peserta memilih 3 prioritas hanya karena topik tersebut terasa mudah. Kesalahan pada keputusan ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terlalu banyak menggunakan data"
+        },
+        {
+          "id": "B",
+          "text": "Tidak menggunakan bukti skor dan dampak terhadap nilai akhir"
+        },
+        {
+          "id": "C",
+          "text": "Terlalu fokus pada kelemahan"
+        },
+        {
+          "id": "D",
+          "text": "Mengikuti jadwal resmi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Prioritas harus berbasis frekuensi kesalahan dan dampak skor. Kunci B pada soal ini adalah Tidak menggunakan bukti skor dan dampak terhadap nilai akhir; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bandingkan dengan kriteria berbasis bukti."
+      ],
+      "solutionSteps": [
+        "Topik mudah biasanya sudah dikuasai.",
+        "Prioritas harus berbasis frekuensi kesalahan dan dampak skor. Kunci B pada soal ini adalah Tidak menggunakan bukti skor dan dampak terhadap nilai akhir; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan data tryout, bukan perasaan.",
+      "commonTrap": "Memilih topik favorit sebagai prioritas.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Status informasi jadwal SKD dan bobot integrasi nilai di repositori sebelum dicek ke pengumuman resmi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "FINAL"
+        },
+        {
+          "id": "B",
+          "text": "VERIFIED"
+        },
+        {
+          "id": "C",
+          "text": "UNVERIFIED"
+        },
+        {
+          "id": "D",
+          "text": "ARCHIVED"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Wajib diverifikasi dari sumber resmi BKN/instansi. Kunci C pada soal ini adalah UNVERIFIED; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat aturan verifikasi sumber."
+      ],
+      "solutionSteps": [
+        "Semua jadwal dan bobot di config lokal berstatus UNVERIFIED.",
+        "Wajib diverifikasi dari sumber resmi BKN/instansi. Kunci C pada soal ini adalah UNVERIFIED; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Belum cek sumber resmi = UNVERIFIED.",
+      "commonTrap": "Menganggap catatan draf sebagai aturan resmi.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam memetakan kesalahan tryout, kesalahan akibat salah membaca kata kecuali dikelompokkan sebagai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kekurangan soal"
+        },
+        {
+          "id": "B",
+          "text": "Tidak tahu rumus"
+        },
+        {
+          "id": "C",
+          "text": "Kerusakan sistem"
+        },
+        {
+          "id": "D",
+          "text": "Salah baca / kurang teliti"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Latih teknik menggarisbawahi kata kunci pertanyaan. Kunci D pada soal ini adalah Salah baca / kurang teliti; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Kelompokkan jenis kesalahan secara jujur."
+      ],
+      "solutionSteps": [
+        "Peserta sebenarnya tahu materi, tetapi terlewat kata kunci.",
+        "Latih teknik menggarisbawahi kata kunci pertanyaan. Kunci D pada soal ini adalah Salah baca / kurang teliti; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Terlewat kata kunci = salah baca.",
+      "commonTrap": "Menganggapnya salah konsep dan mengulang bab panjang.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika kapasitas belajar hari kerja adalah 2 jam dan akhir pekan 4 jam, rencana transisi yang realistis harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyesuaikan beban tugas harian dengan durasi 2 jam (weekday) dan 4 jam (weekend)"
+        },
+        {
+          "id": "B",
+          "text": "Memaksakan 6 jam setiap hari kerja"
+        },
+        {
+          "id": "C",
+          "text": "Belajar hanya sebulan sekali"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus jadwal akhir pekan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Gunakan 2 jam weekday untuk drill/materi inti dan 4 jam weekend untuk tryout. Kunci A pada soal ini adalah Menyesuaikan beban tugas harian dengan durasi 2 jam (weekday) dan 4 jam (weekend); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Konsistensi lebih penting daripada durasi ekstrem."
+      ],
+      "solutionSteps": [
+        "Jadwal realistis mencegah burnout.",
+        "Gunakan 2 jam weekday untuk drill/materi inti dan 4 jam weekend untuk tryout. Kunci A pada soal ini adalah Menyesuaikan beban tugas harian dengan durasi 2 jam (weekday) dan 4 jam (weekend); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sesuaikan target dengan kapasitas waktu nyata.",
+      "commonTrap": "Membuat jadwal ideal di atas kertas yang gagal dijalankan.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Tujuan menyertakan skenario sebelum SKD dan sesudah SKD dalam satu dokumen rencana adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar dokumen terlihat tebal"
+        },
+        {
+          "id": "B",
+          "text": "Agar peserta siap menghadapi perubahan jadwal atau transisi fase tanpa panik"
+        },
+        {
+          "id": "C",
+          "text": "Untuk mengganti pengumuman resmi"
+        },
+        {
+          "id": "D",
+          "text": "Supaya tidak perlu belajar SKB"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Peserta tahu persis apa yang harus dilakukan di tiap fase. Kunci B pada soal ini adalah Agar peserta siap menghadapi perubahan jadwal atau transisi fase tanpa panik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pikirkan fleksibilitas rencana."
+      ],
+      "solutionSteps": [
+        "Dua skenario membuat rencana adaptif terhadap kalender.",
+        "Peserta tahu persis apa yang harus dilakukan di tiap fase. Kunci B pada soal ini adalah Agar peserta siap menghadapi perubahan jadwal atau transisi fase tanpa panik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dua skenario = rencana adaptif.",
+      "commonTrap": "Hanya membuat satu rencana kaku.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sumber belajar paling kuat saat menyusun materi dan rujukan SKB regulasi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blog pribadi tanpa rujukan"
+        },
+        {
+          "id": "B",
+          "text": "Tangkapan layar grup percakapan tanpa sumber"
+        },
+        {
+          "id": "C",
+          "text": "Naskah peraturan perundang-undangan resmi dan dokumen kementerian terkait"
+        },
+        {
+          "id": "D",
+          "text": "Rumor tahun sebelumnya"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Selalu catat nomor peraturan dan tanggal verifikasinya. Kunci C pada soal ini adalah Naskah peraturan perundang-undangan resmi dan dokumen kementerian terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Utamakan sumber primer."
+      ],
+      "solutionSteps": [
+        "Regulasi resmi menjamin ketepatan isi.",
+        "Selalu catat nomor peraturan dan tanggal verifikasinya. Kunci C pada soal ini adalah Naskah peraturan perundang-undangan resmi dan dokumen kementerian terkait; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan sumber primer resmi.",
+      "commonTrap": "Mengutip aturan dari pesan berantai.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika tanggal SKD ternyata dimajukan 7 hari dari perkiraan awal, langkah pertama pada rencana transisi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung pindah ke Hari 80"
+        },
+        {
+          "id": "B",
+          "text": "Tetap memakai jadwal lama"
+        },
+        {
+          "id": "C",
+          "text": "Membatalkan semua latihan"
+        },
+        {
+          "id": "D",
+          "text": "Memangkas sesi materi baru dan memfokuskan sisa hari pada remedial prioritas tinggi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Fokuskan sisa waktu pada topik berdampak tinggi. Kunci D pada soal ini adalah Memangkas sesi materi baru dan memfokuskan sisa hari pada remedial prioritas tinggi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Sesuaikan rencana dengan sisa hari aktual."
+      ],
+      "solutionSteps": [
+        "Perubahan tanggal menuntut penyesuaian porsi belajar.",
+        "Fokuskan sisa waktu pada topik berdampak tinggi. Kunci D pada soal ini adalah Memangkas sesi materi baru dan memfokuskan sisa hari pada remedial prioritas tinggi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tanggal berubah = sesuaikan prioritas.",
+      "commonTrap": "Mengabaikan perubahan kalender.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang peserta memiliki skor TKP stabil 88%, TWK 78%, dan TIU 52%. Sesi prioritas nomor 1 sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remedial dan drill TIU"
+        },
+        {
+          "id": "B",
+          "text": "Pendalaman TKP lanjutan"
+        },
+        {
+          "id": "C",
+          "text": "Mengulang TWK dasar"
+        },
+        {
+          "id": "D",
+          "text": "Istirahat penuh 2 minggu"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Menjaga TKP dan TWK cukup dengan pemeliharaan ringan. Kunci A pada soal ini adalah Remedial dan drill TIU; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat selisih terbesar terhadap target."
+      ],
+      "solutionSteps": [
+        "TIU 52% memiliki ruang perbaikan paling besar.",
+        "Menjaga TKP dan TWK cukup dengan pemeliharaan ringan. Kunci A pada soal ini adalah Remedial dan drill TIU; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Prioritaskan kategori terlemah.",
+      "commonTrap": "Menambah porsi kategori yang sudah tinggi.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Mengapa catatan kesalahan (error log) dari Hari 45–59 sangat penting di Hari 60?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk dipamerkan ke peserta lain"
+        },
+        {
+          "id": "B",
+          "text": "Menjadi bukti objektif untuk memilih tiga sesi prioritas"
+        },
+        {
+          "id": "C",
+          "text": "Sebagai pengganti kartu ujian"
+        },
+        {
+          "id": "D",
+          "text": "Agar tidak perlu ikut SKB"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dari pola tersebut, 3 prioritas dapat dipilih tepat sasaran. Kunci B pada soal ini adalah Menjadi bukti objektif untuk memilih tiga sesi prioritas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Hubungkan dengan prinsip berbasis bukti."
+      ],
+      "solutionSteps": [
+        "Error log menunjukkan pola kesalahan berulang.",
+        "Dari pola tersebut, 3 prioritas dapat dipilih tepat sasaran. Kunci B pada soal ini adalah Menjadi bukti objektif untuk memilih tiga sesi prioritas; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Error log = dasar pemilihan prioritas.",
+      "commonTrap": "Memilih prioritas tanpa melihat riwayat kesalahan.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam skenario sebelum SKD (sisa 14 hari), pembagian waktu yang seimbang antara SKD dan pengantar SKB adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "50% istirahat tanpa belajar"
+        },
+        {
+          "id": "B",
+          "text": "100% SKB dan 0% SKD"
+        },
+        {
+          "id": "C",
+          "text": "70–80% pemantapan SKD dan 20–30% pengantar SKB"
+        },
+        {
+          "id": "D",
+          "text": "10% SKD dan 90% SKB"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Porsi kecil SKB menjaga kesiapan transisi. Kunci C pada soal ini adalah 70–80% pemantapan SKD dan 20–30% pengantar SKB; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga fokus utama pada ujian terdekat."
+      ],
+      "solutionSteps": [
+        "Ujian terdekat adalah SKD sehingga porsinya dominan.",
+        "Porsi kecil SKB menjaga kesiapan transisi. Kunci C pada soal ini adalah 70–80% pemantapan SKD dan 20–30% pengantar SKB; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dominan ujian terdekat, sisipkan pengantar fase berikutnya.",
+      "commonTrap": "Mengorbankan persiapan SKD sebelum SKD terlaksana.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kriteria evaluasi yang menandakan rencana transisi Hari 60 sudah layak dijalankan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak mencantumkan tanggal sama sekali"
+        },
+        {
+          "id": "B",
+          "text": "Hanya berisi daftar keinginan nilai 500"
+        },
+        {
+          "id": "C",
+          "text": "Berisi 20 prioritas sekaligus"
+        },
+        {
+          "id": "D",
+          "text": "Memuat tanggal target, dua skenario fase, tiga prioritas berbasis bukti, dan durasi realistis"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Empat kriteria memastikan rencana bisa dieksekusi. Kunci D pada soal ini adalah Memuat tanggal target, dua skenario fase, tiga prioritas berbasis bukti, dan durasi realistis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cek empat kriteria evaluasi di lesson.md."
+      ],
+      "solutionSteps": [
+        "Rencana harus terukur, realistis, dan berbasis bukti.",
+        "Empat kriteria memastikan rencana bisa dieksekusi. Kunci D pada soal ini adalah Memuat tanggal target, dua skenario fase, tiga prioritas berbasis bukti, dan durasi realistis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "4 kriteria: tanggal, 2 skenario, 3 prioritas, durasi realistis.",
+      "commonTrap": "Menulis target skor tanpa rencana aksi.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika Anda sering tertukar antara opsi TKP berbobot 4 dan 5, bentuk latihan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membandingkan dampak dan kelengkapan solusi tiap opsi pada 10 kasus TKP"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal soal TWK"
+        },
+        {
+          "id": "C",
+          "text": "Berlatih hitung cepat pecahan"
+        },
+        {
+          "id": "D",
+          "text": "Mengurangi waktu tidur"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Latihan membandingkan alasan tiap opsi mempertajam kepekaan. Kunci A pada soal ini adalah Membandingkan dampak dan kelengkapan solusi tiap opsi pada 10 kasus TKP; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Analisis perbedaan kualitas tindakan."
+      ],
+      "solutionSteps": [
+        "Opsi 4 vs 5 dibedakan oleh inisiatif solusi dan dampak layanan.",
+        "Latihan membandingkan alasan tiap opsi mempertajam kepekaan. Kunci A pada soal ini adalah Membandingkan dampak dan kelengkapan solusi tiap opsi pada 10 kasus TKP; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Bandingkan dampak & solusi opsi 4 vs 5.",
+      "commonTrap": "Menebak opsi terpanjang.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada masa transisi ke SKB Penelaah Teknis Kebijakan, kemampuan dasar Hari 1 yang kembali dipakai adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal deret angka"
+        },
+        {
+          "id": "B",
+          "text": "Memisahkan fakta terverifikasi, dugaan, dan opsi rekomendasi"
+        },
+        {
+          "id": "C",
+          "text": "Menghitung debit air"
+        },
+        {
+          "id": "D",
+          "text": "Mencari sinonim kata"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keterampilan ini menjadi inti Hari 61–90. Kunci B pada soal ini adalah Memisahkan fakta terverifikasi, dugaan, dan opsi rekomendasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat pengantar SKB di Hari 1."
+      ],
+      "solutionSteps": [
+        "Telaah kebijakan bertumpu pada pemisahan fakta dan asumsi.",
+        "Keterampilan ini menjadi inti Hari 61–90. Kunci B pada soal ini adalah Memisahkan fakta terverifikasi, dugaan, dan opsi rekomendasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Fakta vs dugaan = inti telaah kebijakan.",
+      "commonTrap": "Mencampuradukkan opini dengan data.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika waktu menuju SKD masih 4 minggu, kapan sebaiknya simulasi CAT penuh dilakukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak perlu simulasi sama sekali"
+        },
+        {
+          "id": "B",
+          "text": "Setiap pagi dan malam setiap hari"
+        },
+        {
+          "id": "C",
+          "text": "Secara berkala di akhir pekan (durasi 4 jam) diikuti review kesalahan"
+        },
+        {
+          "id": "D",
+          "text": "Hanya di hari-H ujian"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hari kerja fokus pada perbaikan target spesifik. Kunci C pada soal ini adalah Secara berkala di akhir pekan (durasi 4 jam) diikuti review kesalahan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Manfaatkan slot 4 jam akhir pekan."
+      ],
+      "solutionSteps": [
+        "Akhir pekan memberi waktu cukup untuk simulasi + evaluasi.",
+        "Hari kerja fokus pada perbaikan target spesifik. Kunci C pada soal ini adalah Secara berkala di akhir pekan (durasi 4 jam) diikuti review kesalahan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Simulasi penuh di akhir pekan, drill di hari kerja.",
+      "commonTrap": "Simulasi terus-menerus tanpa waktu review.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Apa manfaat membatasi pilihan prioritas hanya pada TIGA sesi utama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk mengurangi jumlah soal"
+        },
+        {
+          "id": "B",
+          "text": "Karena hanya ada 3 hari dalam seminggu"
+        },
+        {
+          "id": "C",
+          "text": "Agar materi lain tidak perlu dibaca selamanya"
+        },
+        {
+          "id": "D",
+          "text": "Menjaga fokus dan memastikan setiap prioritas benar-benar tuntas diperbaiki"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Setelah tuntas, baru bergeser ke prioritas berikutnya. Kunci D pada soal ini adalah Menjaga fokus dan memastikan setiap prioritas benar-benar tuntas diperbaiki; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Terlalu banyak prioritas berarti tidak ada prioritas."
+      ],
+      "solutionSteps": [
+        "Tiga fokus utama realistis diselesaikan dalam 1–2 minggu.",
+        "Setelah tuntas, baru bergeser ke prioritas berikutnya. Kunci D pada soal ini adalah Menjaga fokus dan memastikan setiap prioritas benar-benar tuntas diperbaiki; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Maksimal 3 prioritas menjaga eksekusi tetap fokus.",
+      "commonTrap": "Menumpuk 10 prioritas hingga tidak ada yang selesai.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Setelah menyusun rencana transisi di Hari 60, langkah penutup sesi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyimpan jadwal di sistem lokal dan menandai tanggal review berikutnya"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus semua riwayat tryout lama"
+        },
+        {
+          "id": "C",
+          "text": "Menutup aplikasi tanpa menyimpan"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah status sumber menjadi VERIFIED tanpa cek"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Review berkala menjaga jadwal tetap relevan. Kunci A pada soal ini adalah Menyimpan jadwal di sistem lokal dan menandai tanggal review berikutnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Pastikan rencana terdokumentasi untuk diikuti."
+      ],
+      "solutionSteps": [
+        "Dokumentasi lokal memudahkan pemantauan progres.",
+        "Review berkala menjaga jadwal tetap relevan. Kunci A pada soal ini adalah Menyimpan jadwal di sistem lokal dan menandai tanggal review berikutnya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Simpan rencana dan pantau progresnya.",
+      "commonTrap": "Menyusun rencana hanya di ingatan.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Sisa waktu ke SKD 5 hari, skor TIU 58% karena lambat di soal cerita. Keputusan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membaca ulang seluruh buku TIU dari bab 1"
+        },
+        {
+          "id": "B",
+          "text": "Fokus drill soal cerita TIU berbatas waktu selama 3 hari lalu review ringan H-2 s.d. H-1"
+        },
+        {
+          "id": "C",
+          "text": "Mulai belajar SKB anggaran secara penuh"
+        },
+        {
+          "id": "D",
+          "text": "Berhenti berlatih TIU"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Drill berbatas waktu menargetkan langsung masalah kecepatan, lalu konsolidasi ringan sebelum hari-H. Kunci B pada soal ini adalah Fokus drill soal cerita TIU berbatas waktu selama 3 hari lalu review ringan H-2 s.d. H-1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Perhatikan sisa hari (5 hari) dan penyebab skor rendah (lambat)."
+      ],
+      "solutionSteps": [
+        "5 hari sangat singkat; tidak cukup untuk mengulang semua teori.",
+        "Drill berbatas waktu menargetkan langsung masalah kecepatan, lalu konsolidasi ringan sebelum hari-H. Kunci B pada soal ini adalah Fokus drill soal cerita TIU berbatas waktu selama 3 hari lalu review ringan H-2 s.d. H-1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Sisa sedikit + masalah lambat = drill fokus + istirahat H-2.",
+      "commonTrap": "Memulai materi baru saat ujian tinggal 5 hari.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dalam 3 tryout berturut-turut, Anda salah pada soal FPB/KPK karena tertukar kapan memakai FPB dan KPK. Jenis masalah ini adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Masalah kurang tidur"
+        },
+        {
+          "id": "B",
+          "text": "Masalah teknis komputer"
+        },
+        {
+          "id": "C",
+          "text": "Salah konsep dasar yang membutuhkan sesi remedial khusus"
+        },
+        {
+          "id": "D",
+          "text": "Keberuntungan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Jadwalkan remedial 1 sesi untuk membandingkan kata kunci FPB vs KPK. Kunci C pada soal ini adalah Salah konsep dasar yang membutuhkan sesi remedial khusus; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Kesalahan berulang pada topik sama menandakan celah konsep."
+      ],
+      "solutionSteps": [
+        "Tertukar FPB dan KPK berarti konsep pembeda belum kuat.",
+        "Jadwalkan remedial 1 sesi untuk membandingkan kata kunci FPB vs KPK. Kunci C pada soal ini adalah Salah konsep dasar yang membutuhkan sesi remedial khusus; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Salah berulang di topik sama = remedial konsep.",
+      "commonTrap": "Menganggapnya sekadar kurang teliti.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Jadwal SKD resmi ternyata mundur 3 minggu. Penyesuaian paling tepat pada rencana transisi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus semua catatan"
+        },
+        {
+          "id": "B",
+          "text": "Berhenti belajar selama 3 minggu"
+        },
+        {
+          "id": "C",
+          "text": "Memajukan tanggal ujian sendiri"
+        },
+        {
+          "id": "D",
+          "text": "Menambah siklus remedial + simulasi mingguan sambil menyisipkan pengantar SKB"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pengantar SKB bisa dicicil ringan. Kunci D pada soal ini adalah Menambah siklus remedial + simulasi mingguan sambil menyisipkan pengantar SKB; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Manfaatkan tambahan waktu secara produktif."
+      ],
+      "solutionSteps": [
+        "Tambahan 3 minggu memberi ruang memperkuat titik lemah SKD.",
+        "Pengantar SKB bisa dicicil ringan. Kunci D pada soal ini adalah Menambah siklus remedial + simulasi mingguan sambil menyisipkan pengantar SKB; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Waktu bertambah = perkuat remedial + cicil pengantar SKB.",
+      "commonTrap": "Santai berlebihan karena merasa waktu masih lama.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Anda baru saja selesai melaksanakan SKD hari ini. Langkah transisi paling efektif besok (H+1) adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencatat evaluasi singkat SKD lalu memulai Hari 61 (fase SKB)"
+        },
+        {
+          "id": "B",
+          "text": "Mengerjakan 100 soal TIU lagi besok"
+        },
+        {
+          "id": "C",
+          "text": "Menunggu 1 bulan sebelum membuka materi SKB"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus semua file belajar"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Memulai Hari 61 lebih awal memberi keunggulan waktu untuk SKB. Kunci A pada soal ini adalah Mencatat evaluasi singkat SKD lalu memulai Hari 61 (fase SKB); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Segera masuk ke fase berikutnya setelah evaluasi singkat."
+      ],
+      "solutionSteps": [
+        "Evaluasi singkat menutup fase SKD dengan rapi.",
+        "Memulai Hari 61 lebih awal memberi keunggulan waktu untuk SKB. Kunci A pada soal ini adalah Mencatat evaluasi singkat SKD lalu memulai Hari 61 (fase SKB); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Pasca-SKD: evaluasi singkat → mulai Hari 61.",
+      "commonTrap": "Menunda persiapan SKB hingga pengumuman hasil SKD.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Peserta A belajar 6 jam/hari tanpa jeda di minggu terakhir dan merasa jenuh. Perbaikan jadwal yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah jadi 10 jam/hari"
+        },
+        {
+          "id": "B",
+          "text": "Kembali ke ritme realistis 2–4 jam/hari dengan jeda istirahat teratur"
+        },
+        {
+          "id": "C",
+          "text": "Berhenti total sampai ujian"
+        },
+        {
+          "id": "D",
+          "text": "Minum kopi tanpa tidur"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ritme 2–4 jam terstruktur menjaga daya tahan. Kunci B pada soal ini adalah Kembali ke ritme realistis 2–4 jam/hari dengan jeda istirahat teratur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Kualitas fokus lebih penting dari jumlah jam ekstrem."
+      ],
+      "solutionSteps": [
+        "Kelelahan menurunkan ketelitian membaca soal.",
+        "Ritme 2–4 jam terstruktur menjaga daya tahan. Kunci B pada soal ini adalah Kembali ke ritme realistis 2–4 jam/hari dengan jeda istirahat teratur; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jaga ritme berkelanjutan 2–4 jam/hari.",
+      "commonTrap": "Memaksakan jam belajar ekstrem hingga burnout.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Anda menemukan angka passing grade di sebuah blog, namun belum ada di pengumuman resmi tahun berjalan. Status data tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "FINAL — pasti berlaku"
+        },
+        {
+          "id": "B",
+          "text": "VERIFIED — langsung dipakai"
+        },
+        {
+          "id": "C",
+          "text": "UNVERIFIED — tidak boleh dijadikan patokan resmi"
+        },
+        {
+          "id": "D",
+          "text": "VALIDATED — bebas dipakai"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Tandai UNVERIFIED hingga ada dokumen resmi. Kunci C pada soal ini adalah UNVERIFIED — tidak boleh dijadikan patokan resmi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Terapkan aturan verifikasi sumber."
+      ],
+      "solutionSteps": [
+        "Blog bukan sumber resmi instansi/BKN.",
+        "Tandai UNVERIFIED hingga ada dokumen resmi. Kunci C pada soal ini adalah UNVERIFIED — tidak boleh dijadikan patokan resmi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Bukan sumber resmi = UNVERIFIED.",
+      "commonTrap": "Mempercayai angka dari sumber tidak resmi.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Skor TWK Anda turun dari 80% ke 65% pada paket soal baru yang banyak studi kasus. Prioritas perbaikan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya menghafal pembukaan UUD"
+        },
+        {
+          "id": "B",
+          "text": "Menghafal daftar tahun lahir tokoh"
+        },
+        {
+          "id": "C",
+          "text": "Berhenti mengerjakan TWK"
+        },
+        {
+          "id": "D",
+          "text": "Melatih analisis penerapan nilai Pancasila/UUD pada studi kasus, bukan sekadar hafalan pasal"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Latih identifikasi nilai inti pada kasus nyata. Kunci D pada soal ini adalah Melatih analisis penerapan nilai Pancasila/UUD pada studi kasus, bukan sekadar hafalan pasal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat jenis soal yang membuat skor turun."
+      ],
+      "solutionSteps": [
+        "Soal studi kasus menguji penerapan nilai, bukan hafalan.",
+        "Latih identifikasi nilai inti pada kasus nyata. Kunci D pada soal ini adalah Melatih analisis penerapan nilai Pancasila/UUD pada studi kasus, bukan sekadar hafalan pasal; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Skor turun di studi kasus = latih analisis penerapan.",
+      "commonTrap": "Menghafal definisi saat soal menuntut penerapan.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Dari 5 topik lemah, Anda diminta memilih 3 prioritas. Topik mana yang didahulukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Topik dengan frekuensi muncul tinggi dan dampak skor besar"
+        },
+        {
+          "id": "B",
+          "text": "Topik yang paling pendek halamannya"
+        },
+        {
+          "id": "C",
+          "text": "Topik yang paling jarang keluar"
+        },
+        {
+          "id": "D",
+          "text": "Topik yang paling mudah"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Topik jarang keluar bisa ditangani belakangan. Kunci A pada soal ini adalah Topik dengan frekuensi muncul tinggi dan dampak skor besar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gunakan rumus Prioritas = Frekuensi × Dampak."
+      ],
+      "solutionSteps": [
+        "Memilih topik berdampak besar memberi kenaikan nilai tercepat.",
+        "Topik jarang keluar bisa ditangani belakangan. Kunci A pada soal ini adalah Topik dengan frekuensi muncul tinggi dan dampak skor besar; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Dahulukan frekuensi tinggi + dampak besar.",
+      "commonTrap": "Memilih berdasarkan kemudahan semata.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Rencana transisi Anda hanya berisi daftar materi tanpa alokasi menit atau hari. Kekurangannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terlalu rinci"
+        },
+        {
+          "id": "B",
+          "text": "Tidak operasional karena tidak terhubung ke kalender dan kapasitas waktu harian"
+        },
+        {
+          "id": "C",
+          "text": "Sudah sempurna"
+        },
+        {
+          "id": "D",
+          "text": "Terlalu banyak angka"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tambahkan target hari/minggu untuk tiap prioritas. Kunci B pada soal ini adalah Tidak operasional karena tidak terhubung ke kalender dan kapasitas waktu harian; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Rencana tanpa waktu sulit dieksekusi."
+      ],
+      "solutionSteps": [
+        "Alokasi waktu memastikan rencana sesuai kapasitas 2–4 jam/hari.",
+        "Tambahkan target hari/minggu untuk tiap prioritas. Kunci B pada soal ini adalah Tidak operasional karena tidak terhubung ke kalender dan kapasitas waktu harian; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Rencana harus punya materi + alokasi waktu.",
+      "commonTrap": "Menulis daftar topik tanpa jadwal eksekusi.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Saat simulasi, Anda selalu kehabisan waktu di 10 soal terakhir karena terlalu lama di soal hitungan sulit. Strategi perbaikan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengosongkan 20 soal awal"
+        },
+        {
+          "id": "B",
+          "text": "Mengerjakan soal sulit sampai tuntas meski 5 menit"
+        },
+        {
+          "id": "C",
+          "text": "Menerapkan batas 60 detik/soal: tandai dan lewati soal sulit, selesaikan yang cepat dulu"
+        },
+        {
+          "id": "D",
+          "text": "Tidak melihat jam"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Melewati soal sulit mengamankan poin dari soal-soal mudah di belakang. Kunci C pada soal ini adalah Menerapkan batas 60 detik/soal: tandai dan lewati soal sulit, selesaikan yang cepat dulu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat strategi CAT."
+      ],
+      "solutionSteps": [
+        "Semua soal bernilai sama dalam satu kategori objektif.",
+        "Melewati soal sulit mengamankan poin dari soal-soal mudah di belakang. Kunci C pada soal ini adalah Menerapkan batas 60 detik/soal: tandai dan lewati soal sulit, selesaikan yang cepat dulu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Batas 60 detik/soal; lewati yang macet.",
+      "commonTrap": "Terjebak satu soal sulit hingga waktu habis.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Anda ingin memasukkan target bobot 40% SKD dan 60% SKB ke rencana transisi. Sikap yang benar terhadap angka tersebut adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebarkannya sebagai aturan final"
+        },
+        {
+          "id": "B",
+          "text": "Menganggapnya pasti 100% tidak mungkin berubah"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus SKD dari belajar"
+        },
+        {
+          "id": "D",
+          "text": "Mencatatnya sebagai asumsi rencana berstatus UNVERIFIED hingga pengumuman resmi terbit"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Catat status UNVERIFIED sampai diverifikasi dokumen resmi. Kunci D pada soal ini adalah Mencatatnya sebagai asumsi rencana berstatus UNVERIFIED hingga pengumuman resmi terbit; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga kejujuran status sumber."
+      ],
+      "solutionSteps": [
+        "Aturan seleksi dapat berubah tiap tahun anggaran.",
+        "Catat status UNVERIFIED sampai diverifikasi dokumen resmi. Kunci D pada soal ini adalah Mencatatnya sebagai asumsi rencana berstatus UNVERIFIED hingga pengumuman resmi terbit; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Catat sebagai UNVERIFIED sampai cek dokumen resmi.",
+      "commonTrap": "Menganggap catatan draf sebagai kepastian hukum.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Pada akhir pekan (4 jam), kombinasi kegiatan paling efektif untuk fase transisi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Simulasi berbatas waktu + analisis kesalahan + menyusun 3 prioritas minggu depan"
+        },
+        {
+          "id": "B",
+          "text": "Membaca materi pasif 4 jam tanpa latihan"
+        },
+        {
+          "id": "C",
+          "text": "Mengerjakan soal tanpa memeriksa jawaban"
+        },
+        {
+          "id": "D",
+          "text": "Menonton video hiburan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hasilnya langsung menjadi input jadwal minggu berikutnya. Kunci A pada soal ini adalah Simulasi berbatas waktu + analisis kesalahan + menyusun 3 prioritas minggu depan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Gabungkan uji coba dan evaluasi."
+      ],
+      "solutionSteps": [
+        "Simulasi mengukur kondisi nyata, analisis kesalahan menemukan akar masalah.",
+        "Hasilnya langsung menjadi input jadwal minggu berikutnya. Kunci A pada soal ini adalah Simulasi berbatas waktu + analisis kesalahan + menyusun 3 prioritas minggu depan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Simulasi + analisis kesalahan + rencana aksi.",
+      "commonTrap": "Latihan banyak soal tanpa pernah mereview kesalahan.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skd-review",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Di error log, 8 dari 10 kesalahan Anda terjadi karena terburu-buru di 15 menit terakhir. Akar masalahnya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Materi tidak pernah dipelajari"
+        },
+        {
+          "id": "B",
+          "text": "Manajemen waktu di awal sesi terlalu lambat sehingga akhir sesi panik"
+        },
+        {
+          "id": "C",
+          "text": "Semua soal terlalu sulit"
+        },
+        {
+          "id": "D",
+          "text": "Kurang hafalan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Gunakan checkpoint waktu setiap 25 menit. Kunci B pada soal ini adalah Manajemen waktu di awal sesi terlalu lambat sehingga akhir sesi panik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Lihat penyebab kepanikan di akhir sesi."
+      ],
+      "solutionSteps": [
+        "Lambat di awal memaksa terburu-buru di akhir.",
+        "Gunakan checkpoint waktu setiap 25 menit. Kunci B pada soal ini adalah Manajemen waktu di awal sesi terlalu lambat sehingga akhir sesi panik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Gunakan checkpoint waktu berkala.",
+      "commonTrap": "Hanya menyalahkan ketidaktelitian tanpa memperbaiki ritme.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Rencana transisi sudah selesai dibuat di Hari 60. Kapan rencana ini perlu ditinjau ulang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya setelah pengumuman kelulusan"
+        },
+        {
+          "id": "B",
+          "text": "Tidak pernah diubah lagi"
+        },
+        {
+          "id": "C",
+          "text": "Setiap ada pembaruan tanggal ujian resmi atau setiap selesai evaluasi mingguan"
+        },
+        {
+          "id": "D",
+          "text": "Setiap jam"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Peninjauan mingguan menjaga rencana tetap akurat. Kunci C pada soal ini adalah Setiap ada pembaruan tanggal ujian resmi atau setiap selesai evaluasi mingguan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Rencana harus tetap hidup dan adaptif."
+      ],
+      "solutionSteps": [
+        "Perubahan jadwal resmi atau hasil tryout baru dapat menggeser prioritas.",
+        "Peninjauan mingguan menjaga rencana tetap akurat. Kunci C pada soal ini adalah Setiap ada pembaruan tanggal ujian resmi atau setiap selesai evaluasi mingguan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Tinjau ulang saat jadwal berubah atau evaluasi mingguan.",
+      "commonTrap": "Membiarkan rencana usang tidak diperbarui.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D060-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Perencanaan",
+      "topic": "Rencana transisi setelah SKD",
+      "competencyId": "skb-perencanaan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kasus: Jika Anda sudah siap secara SKD dan tanggal SKD masih 3 minggu lagi, bagaimana memanfaatkan waktu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menunggu tanpa kegiatan"
+        },
+        {
+          "id": "B",
+          "text": "Berhenti belajar SKD sama sekali"
+        },
+        {
+          "id": "C",
+          "text": "Hanya mengulang Hari 1 setiap hari"
+        },
+        {
+          "id": "D",
+          "text": "Pertahankan ritme SKD dengan simulasi mingguan dan mulai cicil fondasi SKB (kebijakan & regulasi)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Mencicil fondasi SKB meringankan beban di Hari 61–90. Kunci D pada soal ini adalah Pertahankan ritme SKD dengan simulasi mingguan dan mulai cicil fondasi SKB (kebijakan & regulasi); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Jaga ketajaman SKD sekaligus curi start SKB."
+      ],
+      "solutionSteps": [
+        "Simulasi mingguan menjaga skor SKD tidak turun.",
+        "Mencicil fondasi SKB meringankan beban di Hari 61–90. Kunci D pada soal ini adalah Pertahankan ritme SKD dengan simulasi mingguan dan mulai cicil fondasi SKB (kebijakan & regulasi); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Jaga ritme SKD + cicil fondasi SKB.",
+      "commonTrap": "Menghentikan latihan SKD terlalu dini.",
+      "source": "curriculum/day-060/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-060/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

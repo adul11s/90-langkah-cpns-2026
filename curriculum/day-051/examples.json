@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-051",
+  "day": 51,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D051-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD terukur",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Hitung 40% dari 250.",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "90"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "0,4 × 250 = 100. Kunci A pada soal ini adalah 100; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,4 × 250 = 100. Kunci A pada soal ini adalah 100; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-051/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-051/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D051-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D051-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD terukur",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Jika 5x = 35, maka 2x + 1 = ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "x = 7 → 2(7)+1 = 15. Kunci B pada soal ini adalah 15; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "x = 7 → 2(7)+1 = 15. Kunci B pada soal ini adalah 15; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-051/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-051/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D051-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D051-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD terukur",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: KPK dari 6 dan 8 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "24"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "KPK(6, 8) = 24. Kunci C pada soal ini adalah 24; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "KPK(6, 8) = 24. Kunci C pada soal ini adalah 24; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-051/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-051/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D051-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D051-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD terukur",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Pasal 33 UUD 1945 mengatur tentang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemilu"
+        },
+        {
+          "id": "B",
+          "text": "Pendidikan"
+        },
+        {
+          "id": "C",
+          "text": "Pertahanan"
+        },
+        {
+          "id": "D",
+          "text": "Perekonomian nasional"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 33 mengatur perekonomian dan kesejahteraan sosial. Kunci D pada soal ini adalah Perekonomian nasional; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 33 mengatur perekonomian dan kesejahteraan sosial. Kunci D pada soal ini adalah Perekonomian nasional; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-051/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-051/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D051-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D051-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout SKD terukur",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Sinonim 'TRANSPARAN' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terbuka"
+        },
+        {
+          "id": "B",
+          "text": "Tertutup"
+        },
+        {
+          "id": "C",
+          "text": "Gelap"
+        },
+        {
+          "id": "D",
+          "text": "Rahasia"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Transparan berarti terbuka dan jelas. Kunci A pada soal ini adalah Terbuka; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Transparan berarti terbuka dan jelas. Kunci A pada soal ini adalah Terbuka; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-051/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-051/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D051-GD-05"
+    }
+  ]
+}

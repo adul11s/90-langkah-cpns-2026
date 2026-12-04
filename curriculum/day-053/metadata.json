@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-053",
+  "day": 53,
+  "version": 2,
+  "title": "SKD paket soal baru",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-051",
+    "day-052"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-review"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Uji apakah perbaikan bertahan pada variasi soal"
+  ],
+  "sources": [
+    {
+      "id": "local-day-053",
+      "title": "Materi latihan asli Hari 53",
+      "locator": "curriculum/day-053/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "TWK — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa twk pada konteks soal."
+    },
+    {
+      "prompt": "TIU — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa tiu pada konteks soal."
+    },
+    {
+      "prompt": "TKP — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa tkp pada konteks soal."
+    },
+    {
+      "prompt": "Soal baru — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa soal baru pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

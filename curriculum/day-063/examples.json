@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-063",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-EXAMPLES-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pelibatan pengguna",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Vendor mengusulkan portal sebagai satu-satunya kanal pengesahan. Standar belum ditetapkan. Apa yang perlu dilakukan penyelenggara?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bahas rancangan bersama pengguna yang beragam dan pihak terkait."
+        },
+        {
+          "id": "B",
+          "text": "Serahkan penetapan standar kepada vendor."
+        },
+        {
+          "id": "C",
+          "text": "Tetapkan rancangan vendor lalu sosialisasikan."
+        },
+        {
+          "id": "D",
+          "text": "Undang hanya pengguna yang sudah lancar memakai portal."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pasal 20 ayat (1), (2), dan (4) menghubungkan penetapan standar dengan kebutuhan, kemampuan dan kondisi lingkungan serta mewajibkan pelibatan masyarakat dan pihak terkait. Kunci A pada soal ini adalah Bahas rancangan bersama pengguna yang beragam dan pihak terkait.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tandai bahwa tahapnya masih penyusunan.",
+        "Identifikasi pengguna yang akan terdampak, termasuk pengguna yang kesulitan mengakses portal.",
+        "Pasal 20 ayat (1), (2), dan (4) menghubungkan penetapan standar dengan kebutuhan, kemampuan dan kondisi lingkungan serta mewajibkan pelibatan masyarakat dan pihak terkait. Kunci A pada soal ini adalah Bahas rancangan bersama pengguna yang beragam dan pihak terkait.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-25-2009-bpk-day-063",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Siapa yang belum terlibat?",
+        "Pelibatan dilakukan pada tahap apa?"
+      ],
+      "quickMethod": "Cari siapa yang menetapkan dan siapa yang diajak.",
+      "commonTrap": "Menganggap sosialisasi sesudah penetapan memenuhi kewajiban pelibatan.",
+      "similarQuestionId": "D063-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-EXAMPLES-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Cap waktu",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Tenggat salinan Selasa pukul 10.00. Produk siap pukul 09.00 dan pemohon diberi tahu pukul 10.20. Acuan mensyaratkan keduanya. Apa hasilnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tepat waktu dengan sisa 60 menit."
+        },
+        {
+          "id": "B",
+          "text": "Terlambat 20 menit."
+        },
+        {
+          "id": "C",
+          "text": "Terlambat 80 menit."
+        },
+        {
+          "id": "D",
+          "text": "Belum bisa dinilai sampai diambil."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kedua syarat baru terpenuhi pukul 10.20, yaitu 20 menit lewat tenggat. Kunci B pada soal ini adalah Terlambat 20 menit.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Catat tenggat pukul 10.00.",
+        "Ambil waktu yang lebih akhir dari siap dan diberi tahu, yaitu 10.20.",
+        "Kedua syarat baru terpenuhi pukul 10.20, yaitu 20 menit lewat tenggat. Kunci B pada soal ini adalah Terlambat 20 menit.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Apa dua kejadian yang wajib tercatat?",
+        "Kapan semua syarat pertama kali terpenuhi?"
+      ],
+      "quickMethod": "Bandingkan waktu terakhir dengan tenggat.",
+      "commonTrap": "Memakai waktu siap sebagai akhir meski warga belum diberi tahu.",
+      "similarQuestionId": "D063-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-EXAMPLES-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Audit produk",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Dari 120 kartu terbit, 30 diaudit. Sebanyak 27 cocok pada nama dan nomor, dua salah nama dan satu salah nomor. Berapa tingkat benar pada audit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "22,5% dari seluruh kartu terbit."
+        },
+        {
+          "id": "B",
+          "text": "93,3% dari sampel."
+        },
+        {
+          "id": "C",
+          "text": "90% dari sampel."
+        },
+        {
+          "id": "D",
+          "text": "97,5% dari seluruh kartu terbit."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sebanyak 27 dari 30 kartu yang diperiksa memenuhi kedua kriteria, sehingga hasilnya 90% pada sampel. Kunci C pada soal ini adalah 90% dari sampel.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan pembagi dari kartu yang diperiksa, yaitu 30.",
+        "Hitung pembilang yang lolos kedua kriteria, yaitu 27.",
+        "Sebanyak 27 dari 30 kartu yang diperiksa memenuhi kedua kriteria, sehingga hasilnya 90% pada sampel. Kunci C pada soal ini adalah 90% dari sampel.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pisahkan volume terbit dan volume audit.",
+        "Satu unsur salah menggugurkan kartu."
+      ],
+      "quickMethod": "Kurangi 100% dengan persentase tiga kartu yang gagal.",
+      "commonTrap": "Menganggap semua kartu di luar sampel sudah terbukti benar.",
+      "similarQuestionId": "D063-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-EXAMPLES-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Penutupan keluhan",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Pemohon melaporkan salah cetak di loket, lalu mengirim foto kasus yang sama lewat surel. Petugas mengganti cetakan dan belum mengabari pemohon. Acuan meminta tindakan dan kabar hasil. Bagaimana mencatatnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dua tiket selesai karena ada dua kanal."
+        },
+        {
+          "id": "B",
+          "text": "Dua tiket terbuka karena setiap kanal perlu koreksi sendiri."
+        },
+        {
+          "id": "C",
+          "text": "Satu tiket selesai sejak foto diterima."
+        },
+        {
+          "id": "D",
+          "text": "Satu tiket dengan tindakan tercatat dan kabar hasil tertunda."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Dua pesan merujuk pada satu kejadian. Penutupan mensyaratkan koreksi dan pemberitahuan hasil. Kunci D pada soal ini adalah Satu tiket dengan tindakan tercatat dan kabar hasil tertunda.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cocokkan identitas kejadian dari kedua kanal.",
+        "Gabungkan riwayat di tiket yang sama dan simpan bukti penggantian.",
+        "Dua pesan merujuk pada satu kejadian. Penutupan mensyaratkan koreksi dan pemberitahuan hasil. Kunci D pada soal ini adalah Satu tiket dengan tindakan tercatat dan kabar hasil tertunda.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Hitung kejadian unik.",
+        "Cek syarat terakhir yang masih tertunda."
+      ],
+      "quickMethod": "Pisahkan pesan, tiket, tindakan, dan pemberitahuan.",
+      "commonTrap": "Menutup tiket begitu pekerjaan internal selesai.",
+      "similarQuestionId": "D063-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Baseline",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Sebelum verifikasi ganda, 42 dari 60 surat lolos audit. Sesudahnya, 51 dari 60 lolos dengan metode sama. Bagaimana menulis hasil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Baseline 70%, hasil berikutnya 85%, naik 15 poin persentase."
+        },
+        {
+          "id": "B",
+          "text": "Baseline 85%, hasil berikutnya 70%, turun 15 poin persentase."
+        },
+        {
+          "id": "C",
+          "text": "Baseline 42%, hasil berikutnya 51%, naik 9 poin persentase."
+        },
+        {
+          "id": "D",
+          "text": "Baseline 70%, hasil berikutnya 85%, naik 15% relatif."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "42 dibagi 60 menghasilkan 70% dan 51 dibagi 60 menghasilkan 85%. Selisihnya 15 poin persentase. Kunci A pada soal ini adalah Baseline 70%, hasil berikutnya 85%, naik 15 poin persentase.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hitung 42 ÷ 60 × 100 untuk periode awal.",
+        "Hitung 51 ÷ 60 × 100 untuk periode berikutnya.",
+        "42 dibagi 60 menghasilkan 70% dan 51 dibagi 60 menghasilkan 85%. Selisihnya 15 poin persentase. Kunci A pada soal ini adalah Baseline 70%, hasil berikutnya 85%, naik 15 poin persentase.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Kapan perubahan mulai diterapkan?",
+        "Ubah jumlah surat menjadi persentase."
+      ],
+      "quickMethod": "Hitung dua persentase dulu, lalu kurangi.",
+      "commonTrap": "Menyebut selisih poin sebagai kenaikan relatif.",
+      "similarQuestionId": "D063-GUIDED-05"
+    }
+  ]
+}

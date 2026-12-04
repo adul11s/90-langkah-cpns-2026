@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-040",
+  "day": 40,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Format penulisan tanggal yang paling jelas dalam surat dinas adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "04-12-26"
+        },
+        {
+          "id": "B",
+          "text": "4 Desember 2026"
+        },
+        {
+          "id": "C",
+          "text": "Desember, 4 2026"
+        },
+        {
+          "id": "D",
+          "text": "4/XII/26"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Tanggal dengan angka, nama bulan lengkap, dan tahun mengurangi ambiguitas.",
+      "hints": [
+        "Tanggal dengan angka, nama bulan lengkap, dan tahun mengurangi ambiguitas."
+      ],
+      "solutionSteps": [
+        "Tanggal dengan angka, nama bulan lengkap, dan tahun mengurangi ambiguitas."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Subjek surat sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikosongkan agar fleksibel"
+        },
+        {
+          "id": "B",
+          "text": "Berisi seluruh isi surat"
+        },
+        {
+          "id": "C",
+          "text": "Ringkas dan langsung menunjukkan pokok urusan"
+        },
+        {
+          "id": "D",
+          "text": "Ditulis dengan singkatan tidak umum"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Subjek membantu penerima memahami pokok surat sebelum membaca seluruh isi.",
+      "hints": [
+        "Subjek membantu penerima memahami pokok surat sebelum membaca seluruh isi."
+      ],
+      "solutionSteps": [
+        "Subjek membantu penerima memahami pokok surat sebelum membaca seluruh isi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tembusan diberikan kepada pihak yang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta semua dokumen"
+        },
+        {
+          "id": "B",
+          "text": "Tidak berkaitan dengan urusan"
+        },
+        {
+          "id": "C",
+          "text": "Paling banyak pengikutnya"
+        },
+        {
+          "id": "D",
+          "text": "Perlu mengetahui atau menindaklanjuti isi surat"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tembusan harus berbasis kebutuhan kedinasan, bukan sekadar memperluas distribusi.",
+      "hints": [
+        "Tembusan harus berbasis kebutuhan kedinasan, bukan sekadar memperluas distribusi."
+      ],
+      "solutionSteps": [
+        "Tembusan harus berbasis kebutuhan kedinasan, bukan sekadar memperluas distribusi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Lampiran dicantumkan apabila...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ada dokumen pendukung yang benar-benar menyertai surat"
+        },
+        {
+          "id": "B",
+          "text": "Surat pasti bersifat rahasia"
+        },
+        {
+          "id": "C",
+          "text": "Surat lebih dari satu paragraf"
+        },
+        {
+          "id": "D",
+          "text": "Penerima meminta tanpa isi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Keterangan lampiran harus sesuai berkas pendukung yang benar-benar disertakan.",
+      "hints": [
+        "Keterangan lampiran harus sesuai berkas pendukung yang benar-benar disertakan."
+      ],
+      "solutionSteps": [
+        "Keterangan lampiran harus sesuai berkas pendukung yang benar-benar disertakan."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penandatangan naskah harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu staf paling junior"
+        },
+        {
+          "id": "B",
+          "text": "Memiliki kewenangan sesuai urusan dan jenis naskah"
+        },
+        {
+          "id": "C",
+          "text": "Orang yang mengetik surat"
+        },
+        {
+          "id": "D",
+          "text": "Penerima tembusan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kewenangan penandatangan memastikan naskah memiliki otorisasi yang sah.",
+      "hints": [
+        "Kewenangan penandatangan memastikan naskah memiliki otorisasi yang sah."
+      ],
+      "solutionSteps": [
+        "Kewenangan penandatangan memastikan naskah memiliki otorisasi yang sah."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Paraf koordinasi pada konsep naskah menunjukkan bahwa...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penerima menyetujui semua isi"
+        },
+        {
+          "id": "B",
+          "text": "Surat sudah dikirim ke publik"
+        },
+        {
+          "id": "C",
+          "text": "Unit terkait telah menelaah bagian yang menjadi tanggung jawabnya"
+        },
+        {
+          "id": "D",
+          "text": "Nomor surat tidak diperlukan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Paraf koordinasi menjadi jejak telaah internal sebelum penandatanganan.",
+      "hints": [
+        "Paraf koordinasi menjadi jejak telaah internal sebelum penandatanganan."
+      ],
+      "solutionSteps": [
+        "Paraf koordinasi menjadi jejak telaah internal sebelum penandatanganan."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Isi surat dinas yang baik minimal menjelaskan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Informasi yang tidak berkaitan"
+        },
+        {
+          "id": "B",
+          "text": "Riwayat pribadi penulis"
+        },
+        {
+          "id": "C",
+          "text": "Semua percakapan informal"
+        },
+        {
+          "id": "D",
+          "text": "Konteks, maksud atau permintaan, dan tindak lanjut yang diharapkan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Isi harus cukup untuk membuat penerima memahami alasan dan tindakan yang diminta.",
+      "hints": [
+        "Isi harus cukup untuk membuat penerima memahami alasan dan tindakan yang diminta."
+      ],
+      "solutionSteps": [
+        "Isi harus cukup untuk membuat penerima memahami alasan dan tindakan yang diminta."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika surat meminta data kepada instansi lain, bagian penting yang perlu dicantumkan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rincian data, dasar atau konteks permintaan, dan batas waktu"
+        },
+        {
+          "id": "B",
+          "text": "Nomor rekening pribadi"
+        },
+        {
+          "id": "C",
+          "text": "Komentar tentang pegawai penerima"
+        },
+        {
+          "id": "D",
+          "text": "Kata-kata yang mengancam"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rincian, konteks, dan batas waktu membuat permintaan dapat diproses secara jelas.",
+      "hints": [
+        "Rincian, konteks, dan batas waktu membuat permintaan dapat diproses secara jelas."
+      ],
+      "solutionSteps": [
+        "Rincian, konteks, dan batas waktu membuat permintaan dapat diproses secara jelas."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Surat edaran sebaiknya tidak digunakan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyampaikan pemberitahuan dalam lingkup tertentu"
+        },
+        {
+          "id": "B",
+          "text": "Menciptakan kewajiban baru tanpa dasar kewenangan"
+        },
+        {
+          "id": "C",
+          "text": "Menjelaskan cara pelaksanaan aturan"
+        },
+        {
+          "id": "D",
+          "text": "Menyamakan informasi kepada unit sasaran"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Surat edaran tidak boleh melampaui dasar kewenangan atau membuat norma baru secara sepihak.",
+      "hints": [
+        "Surat edaran tidak boleh melampaui dasar kewenangan atau membuat norma baru secara sepihak."
+      ],
+      "solutionSteps": [
+        "Surat edaran tidak boleh melampaui dasar kewenangan atau membuat norma baru secara sepihak."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-GD-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika tujuan komunikasi hanya meminta persetujuan internal, pilihan yang paling proporsional adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Undang-undang"
+        },
+        {
+          "id": "B",
+          "text": "Surat edaran ke seluruh masyarakat"
+        },
+        {
+          "id": "C",
+          "text": "Nota dinas sesuai pedoman instansi"
+        },
+        {
+          "id": "D",
+          "text": "Akta notaris"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Nota dinas menghindari penggunaan instrumen yang lebih luas dari kebutuhan.",
+      "hints": [
+        "Nota dinas menghindari penggunaan instrumen yang lebih luas dari kebutuhan."
+      ],
+      "solutionSteps": [
+        "Nota dinas menghindari penggunaan instrumen yang lebih luas dari kebutuhan."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebelum surat dikirim, nama dan jabatan penerima perlu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diganti dengan nama panggilan"
+        },
+        {
+          "id": "B",
+          "text": "Diisi berdasarkan ingatan saja"
+        },
+        {
+          "id": "C",
+          "text": "Dikosongkan"
+        },
+        {
+          "id": "D",
+          "text": "Diverifikasi dari sumber kedinasan yang benar"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Verifikasi identitas mencegah salah alamat dan menjaga ketepatan komunikasi.",
+      "hints": [
+        "Verifikasi identitas mencegah salah alamat dan menjaga ketepatan komunikasi."
+      ],
+      "solutionSteps": [
+        "Verifikasi identitas mencegah salah alamat dan menjaga ketepatan komunikasi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penamaan file naskah final sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konsisten dan membedakan versi atau tanggal secara jelas"
+        },
+        {
+          "id": "B",
+          "text": "Selalu final-final-final"
+        },
+        {
+          "id": "C",
+          "text": "Menggunakan nama pribadi saja"
+        },
+        {
+          "id": "D",
+          "text": "Tidak memakai ekstensi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Penamaan yang konsisten membantu pengendalian versi dan temu kembali.",
+      "hints": [
+        "Penamaan yang konsisten membantu pengendalian versi dan temu kembali."
+      ],
+      "solutionSteps": [
+        "Penamaan yang konsisten membantu pengendalian versi dan temu kembali."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika ada kesalahan tanggal setelah surat ditandatangani, tindakan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengedit diam-diam file final"
+        },
+        {
+          "id": "B",
+          "text": "Mengikuti mekanisme ralat atau surat pengganti yang tercatat"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus semua salinan"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan penerima"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Koreksi tercatat mencegah beredarnya dua versi tanpa penjelasan.",
+      "hints": [
+        "Koreksi tercatat mencegah beredarnya dua versi tanpa penjelasan."
+      ],
+      "solutionSteps": [
+        "Koreksi tercatat mencegah beredarnya dua versi tanpa penjelasan."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Distribusi naskah rahasia sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diteruskan ke akun pribadi"
+        },
+        {
+          "id": "B",
+          "text": "Dikirim ke grup umum"
+        },
+        {
+          "id": "C",
+          "text": "Mengikuti klasifikasi dan kanal resmi yang ditetapkan"
+        },
+        {
+          "id": "D",
+          "text": "Diunggah ke media sosial"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Klasifikasi dan kanal resmi melindungi informasi serta menjaga jejak distribusi.",
+      "hints": [
+        "Klasifikasi dan kanal resmi melindungi informasi serta menjaga jejak distribusi."
+      ],
+      "solutionSteps": [
+        "Klasifikasi dan kanal resmi melindungi informasi serta menjaga jejak distribusi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tembusan yang terlalu luas berisiko...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat tanda tangan sah"
+        },
+        {
+          "id": "B",
+          "text": "Memperjelas semua tugas"
+        },
+        {
+          "id": "C",
+          "text": "Menggantikan lampiran"
+        },
+        {
+          "id": "D",
+          "text": "Menyebarkan informasi kepada pihak yang tidak berkepentingan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tembusan harus dibatasi pada kebutuhan kedinasan dan prinsip need to know.",
+      "hints": [
+        "Tembusan harus dibatasi pada kebutuhan kedinasan dan prinsip need to know."
+      ],
+      "solutionSteps": [
+        "Tembusan harus dibatasi pada kebutuhan kedinasan dan prinsip need to know."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Surat dinas yang mengandung permintaan tanpa batas waktu dapat diperbaiki dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambahkan tenggat atau waktu tindak lanjut yang realistis"
+        },
+        {
+          "id": "B",
+          "text": "Menghapus permintaan"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti penerima dengan siapa saja"
+        },
+        {
+          "id": "D",
+          "text": "Menambah kop dua kali"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Tenggat membantu penerima merencanakan dan memberi kepastian tindak lanjut.",
+      "hints": [
+        "Tenggat membantu penerima merencanakan dan memberi kepastian tindak lanjut."
+      ],
+      "solutionSteps": [
+        "Tenggat membantu penerima merencanakan dan memberi kepastian tindak lanjut."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Bahasa naskah dinas sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penuh jargon tanpa penjelasan"
+        },
+        {
+          "id": "B",
+          "text": "Lugas, sopan, jelas, dan tidak ambigu"
+        },
+        {
+          "id": "C",
+          "text": "Menggunakan ancaman"
+        },
+        {
+          "id": "D",
+          "text": "Bersifat percakapan pribadi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bahasa lugas mengurangi perbedaan penafsiran dan menjaga profesionalitas.",
+      "hints": [
+        "Bahasa lugas mengurangi perbedaan penafsiran dan menjaga profesionalitas."
+      ],
+      "solutionSteps": [
+        "Bahasa lugas mengurangi perbedaan penafsiran dan menjaga profesionalitas."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Lampiran harus disebut sesuai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah penerima tembusan"
+        },
+        {
+          "id": "B",
+          "text": "Perkiraan penulis"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah dan jenis berkas yang benar-benar disertakan"
+        },
+        {
+          "id": "D",
+          "text": "Ukuran kop surat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Keterangan lampiran harus cocok dengan berkas yang dikirim.",
+      "hints": [
+        "Keterangan lampiran harus cocok dengan berkas yang dikirim."
+      ],
+      "solutionSteps": [
+        "Keterangan lampiran harus cocok dengan berkas yang dikirim."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika naskah memerlukan persetujuan unit hukum, staf sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus bagian yang dipersoalkan"
+        },
+        {
+          "id": "B",
+          "text": "Mengirim tanpa telaah"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah dasar hukum sendiri"
+        },
+        {
+          "id": "D",
+          "text": "Mengikuti alur telaah sebelum meminta tanda tangan final"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alur telaah menjaga substansi dan mengurangi risiko kesalahan sebelum otorisasi.",
+      "hints": [
+        "Alur telaah menjaga substansi dan mengurangi risiko kesalahan sebelum otorisasi."
+      ],
+      "solutionSteps": [
+        "Alur telaah menjaga substansi dan mengurangi risiko kesalahan sebelum otorisasi."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-IN-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Surat yang ditujukan ke banyak unit dengan isi informasi yang sama perlu memastikan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar penerima dan lingkup distribusi tepat"
+        },
+        {
+          "id": "B",
+          "text": "Semua data pribadi dicantumkan"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada nomor surat"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada penandatangan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Lingkup dan daftar penerima menentukan apakah informasi sampai kepada sasaran yang benar.",
+      "hints": [
+        "Lingkup dan daftar penerima menentukan apakah informasi sampai kepada sasaran yang benar."
+      ],
+      "solutionSteps": [
+        "Lingkup dan daftar penerima menentukan apakah informasi sampai kepada sasaran yang benar."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Arsip naskah final sebaiknya disimpan pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perangkat pribadi tanpa cadangan"
+        },
+        {
+          "id": "B",
+          "text": "Repositori atau sistem kearsipan resmi"
+        },
+        {
+          "id": "C",
+          "text": "Pesan chat sementara"
+        },
+        {
+          "id": "D",
+          "text": "Flashdisk siapa saja"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Repositori resmi mendukung keamanan, temu kembali, dan akuntabilitas.",
+      "hints": [
+        "Repositori resmi mendukung keamanan, temu kembali, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Repositori resmi mendukung keamanan, temu kembali, dan akuntabilitas."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Perubahan isi setelah paraf koordinasi sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus paraf lama"
+        },
+        {
+          "id": "B",
+          "text": "Dilakukan tanpa memberi tahu"
+        },
+        {
+          "id": "C",
+          "text": "Dikembalikan ke alur telaah bila perubahan memengaruhi substansi"
+        },
+        {
+          "id": "D",
+          "text": "Melewati penandatangan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Perubahan substansial perlu ditelaah ulang agar jejak persetujuan tetap akurat.",
+      "hints": [
+        "Perubahan substansial perlu ditelaah ulang agar jejak persetujuan tetap akurat."
+      ],
+      "solutionSteps": [
+        "Perubahan substansial perlu ditelaah ulang agar jejak persetujuan tetap akurat."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Disposisi pada surat masuk berfungsi untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjadi tembusan otomatis"
+        },
+        {
+          "id": "B",
+          "text": "Menggantikan surat keluar"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus nomor surat"
+        },
+        {
+          "id": "D",
+          "text": "Memberi arahan tindak lanjut kepada unit atau staf"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Disposisi meneruskan arahan pimpinan untuk penanganan surat masuk.",
+      "hints": [
+        "Disposisi meneruskan arahan pimpinan untuk penanganan surat masuk."
+      ],
+      "solutionSteps": [
+        "Disposisi meneruskan arahan pimpinan untuk penanganan surat masuk."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika surat menyebut dasar hukum, penulis perlu memastikan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nomor, tahun, dan judul peraturan sesuai sumber resmi"
+        },
+        {
+          "id": "B",
+          "text": "Dasar hukum dibuat ringkas tanpa cek"
+        },
+        {
+          "id": "C",
+          "text": "Semua peraturan dicantumkan"
+        },
+        {
+          "id": "D",
+          "text": "Dasar hukum diganti opini"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Akurasi sitasi memperkuat alasan dan mencegah rujukan yang keliru.",
+      "hints": [
+        "Akurasi sitasi memperkuat alasan dan mencegah rujukan yang keliru."
+      ],
+      "solutionSteps": [
+        "Akurasi sitasi memperkuat alasan dan mencegah rujukan yang keliru."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Kanal pengiriman naskah digital harus dipilih berdasarkan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenyamanan pribadi saja"
+        },
+        {
+          "id": "B",
+          "text": "Keamanan, kewenangan penerima, dan kemampuan menelusuri pengiriman"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah emoji"
+        },
+        {
+          "id": "D",
+          "text": "Kecepatan tanpa rekam jejak"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kanal resmi harus memenuhi kebutuhan keamanan dan ketertelusuran.",
+      "hints": [
+        "Kanal resmi harus memenuhi kebutuhan keamanan dan ketertelusuran."
+      ],
+      "solutionSteps": [
+        "Kanal resmi harus memenuhi kebutuhan keamanan dan ketertelusuran."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika penerima meminta perubahan yang mengubah substansi surat, staf perlu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus penandatangan"
+        },
+        {
+          "id": "B",
+          "text": "Mengubah sendiri tanpa catatan"
+        },
+        {
+          "id": "C",
+          "text": "Meminta telaah dan persetujuan ulang sesuai alur"
+        },
+        {
+          "id": "D",
+          "text": "Mengirim versi lama"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Perubahan substansi memengaruhi otorisasi dan perlu melewati alur yang benar.",
+      "hints": [
+        "Perubahan substansi memengaruhi otorisasi dan perlu melewati alur yang benar."
+      ],
+      "solutionSteps": [
+        "Perubahan substansi memengaruhi otorisasi dan perlu melewati alur yang benar."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Naskah yang baik membedakan fakta dan pendapat agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua informasi menjadi rahasia"
+        },
+        {
+          "id": "B",
+          "text": "Pembaca sulit memahami isi"
+        },
+        {
+          "id": "C",
+          "text": "Penulis bebas menghindari bukti"
+        },
+        {
+          "id": "D",
+          "text": "Alasan dan rekomendasi dapat diperiksa secara objektif"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemisahan fakta dan pendapat membantu pembaca menilai dasar keputusan.",
+      "hints": [
+        "Pemisahan fakta dan pendapat membantu pembaca menilai dasar keputusan."
+      ],
+      "solutionSteps": [
+        "Pemisahan fakta dan pendapat membantu pembaca menilai dasar keputusan."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Pada pemeriksaan akhir, prioritas pertama adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketepatan tujuan, isi, kewenangan, dan lampiran"
+        },
+        {
+          "id": "B",
+          "text": "Warna latar dokumen"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah halaman sebanyak mungkin"
+        },
+        {
+          "id": "D",
+          "text": "Ukuran tanda tangan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pemeriksaan substansi dan otorisasi lebih penting daripada hiasan dokumen.",
+      "hints": [
+        "Pemeriksaan substansi dan otorisasi lebih penting daripada hiasan dokumen."
+      ],
+      "solutionSteps": [
+        "Pemeriksaan substansi dan otorisasi lebih penting daripada hiasan dokumen."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Surat dinas yang sudah tidak berlaku sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dihapus tanpa catatan"
+        },
+        {
+          "id": "B",
+          "text": "Dikelola sesuai retensi dan status arsip, bukan dihapus sembarangan"
+        },
+        {
+          "id": "C",
+          "text": "Dikirim ulang"
+        },
+        {
+          "id": "D",
+          "text": "Diubah menjadi surat baru"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Status dan retensi arsip menentukan perlakuan terhadap naskah lama.",
+      "hints": [
+        "Status dan retensi arsip menentukan perlakuan terhadap naskah lama."
+      ],
+      "solutionSteps": [
+        "Status dan retensi arsip menentukan perlakuan terhadap naskah lama."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika ada dua versi surat beredar, langkah korektif pertama adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus semua versi"
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan penerima memilih"
+        },
+        {
+          "id": "C",
+          "text": "Menetapkan versi yang berlaku dan memberi pemberitahuan resmi"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan operator"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penetapan versi dan pemberitahuan mencegah tindak lanjut berdasarkan dokumen yang salah.",
+      "hints": [
+        "Penetapan versi dan pemberitahuan mencegah tindak lanjut berdasarkan dokumen yang salah."
+      ],
+      "solutionSteps": [
+        "Penetapan versi dan pemberitahuan mencegah tindak lanjut berdasarkan dokumen yang salah."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Tujuan utama tata naskah dinas adalah menjaga...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerumitan alur"
+        },
+        {
+          "id": "B",
+          "text": "Kebebasan format tanpa batas"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah dokumen sebanyak mungkin"
+        },
+        {
+          "id": "D",
+          "text": "Kejelasan, keseragaman, kewenangan, dan ketertelusuran komunikasi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tata naskah dinas mendukung komunikasi resmi yang jelas dan dapat ditelusuri.",
+      "hints": [
+        "Tata naskah dinas mendukung komunikasi resmi yang jelas dan dapat ditelusuri."
+      ],
+      "solutionSteps": [
+        "Tata naskah dinas mendukung komunikasi resmi yang jelas dan dapat ditelusuri."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Saat pedoman instansi lebih spesifik daripada pedoman umum, penulis harus...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikuti pedoman instansi yang berlaku dan memeriksa kewenangannya"
+        },
+        {
+          "id": "B",
+          "text": "Mengabaikan semua pedoman"
+        },
+        {
+          "id": "C",
+          "text": "Memakai format pribadi"
+        },
+        {
+          "id": "D",
+          "text": "Mencampur format secara acak"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pedoman internal yang berlaku perlu diperhatikan karena dapat mengatur format dan alur lebih rinci.",
+      "hints": [
+        "Pedoman internal yang berlaku perlu diperhatikan karena dapat mengatur format dan alur lebih rinci."
+      ],
+      "solutionSteps": [
+        "Pedoman internal yang berlaku perlu diperhatikan karena dapat mengatur format dan alur lebih rinci."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Bagian penutup surat dinas umumnya memuat...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar semua pegawai"
+        },
+        {
+          "id": "B",
+          "text": "Jabatan, tanda tangan, nama, dan identitas penandatangan sesuai pedoman"
+        },
+        {
+          "id": "C",
+          "text": "Riwayat penyusunan surat"
+        },
+        {
+          "id": "D",
+          "text": "Komentar pribadi pengetik"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bagian penutup menunjukkan otorisasi pejabat yang berwenang.",
+      "hints": [
+        "Bagian penutup menunjukkan otorisasi pejabat yang berwenang."
+      ],
+      "solutionSteps": [
+        "Bagian penutup menunjukkan otorisasi pejabat yang berwenang."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Surat masuk yang membutuhkan arahan pimpinan pertama-tama perlu...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dihapus setelah dibaca"
+        },
+        {
+          "id": "B",
+          "text": "Dikirim ke semua pegawai"
+        },
+        {
+          "id": "C",
+          "text": "Dicatat dan diteruskan melalui alur disposisi yang berlaku"
+        },
+        {
+          "id": "D",
+          "text": "Dibalas oleh siapa saja"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Registrasi dan disposisi menjaga surat masuk dapat ditelusuri dan ditindaklanjuti.",
+      "hints": [
+        "Registrasi dan disposisi menjaga surat masuk dapat ditelusuri dan ditindaklanjuti."
+      ],
+      "solutionSteps": [
+        "Registrasi dan disposisi menjaga surat masuk dapat ditelusuri dan ditindaklanjuti."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D040-DG-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Tata Naskah",
+      "topic": "Tata naskah dinas pengantar",
+      "competencyId": "skb-tata-naskah",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika naskah memuat data pribadi yang tidak diperlukan untuk tujuan surat, penulis sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengunggah ke kanal umum"
+        },
+        {
+          "id": "B",
+          "text": "Mencantumkan semuanya"
+        },
+        {
+          "id": "C",
+          "text": "Mengirim ke tembusan seluas mungkin"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus atau menyamarkan data yang tidak relevan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Prinsip data minimum mengurangi risiko penyebaran informasi yang tidak diperlukan.",
+      "hints": [
+        "Prinsip data minimum mengurangi risiko penyebaran informasi yang tidak diperlukan."
+      ],
+      "solutionSteps": [
+        "Prinsip data minimum mengurangi risiko penyebaran informasi yang tidak diperlukan."
+      ],
+      "source": "curriculum/day-040/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-040/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

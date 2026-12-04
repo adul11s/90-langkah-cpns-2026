@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-059",
+  "day": 59,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D059-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Simulasi",
+      "topic": "Simulasi akhir fase SKD",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Jika 6 orang selesai 12 hari, 9 orang selesai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 hari"
+        },
+        {
+          "id": "B",
+          "text": "6 hari"
+        },
+        {
+          "id": "C",
+          "text": "9 hari"
+        },
+        {
+          "id": "D",
+          "text": "18 hari"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "6×12 = 9×t → t = 8 hari. Kunci A pada soal ini adalah 8 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "6×12 = 9×t → t = 8 hari. Kunci A pada soal ini adalah 8 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-059/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-059/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D059-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D059-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Simulasi",
+      "topic": "Simulasi akhir fase SKD",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Lanjutkan deret: 2, 5, 8, 11, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Selisih +3 → 14. Kunci B pada soal ini adalah 14; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Selisih +3 → 14. Kunci B pada soal ini adalah 14; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-059/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-059/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D059-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D059-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Simulasi",
+      "topic": "Simulasi akhir fase SKD",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Rumusan Pancasila ada pada Pembukaan UUD 1945 alinea...",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Alinea ke-4 Pembukaan UUD 1945. Kunci C pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Alinea ke-4 Pembukaan UUD 1945. Kunci C pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-059/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-059/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D059-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D059-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Simulasi",
+      "topic": "Simulasi akhir fase SKD",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Sinonim 'AKUNTABEL' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bebas"
+        },
+        {
+          "id": "B",
+          "text": "Rahasia"
+        },
+        {
+          "id": "C",
+          "text": "Cepat"
+        },
+        {
+          "id": "D",
+          "text": "Dapat dipertanggungjawabkan"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Akuntabel berarti dapat dipertanggungjawabkan. Kunci D pada soal ini adalah Dapat dipertanggungjawabkan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Akuntabel berarti dapat dipertanggungjawabkan. Kunci D pada soal ini adalah Dapat dipertanggungjawabkan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-059/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-059/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D059-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D059-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Simulasi",
+      "topic": "Simulasi akhir fase SKD",
+      "competencyId": "skd-cat",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: 20% dari 500 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "100"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "150"
+        },
+        {
+          "id": "D",
+          "text": "200"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "0,2 × 500 = 100. Kunci A pada soal ini adalah 100; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "0,2 × 500 = 100. Kunci A pada soal ini adalah 100; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-059/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-059/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D059-GD-05"
+    }
+  ]
+}

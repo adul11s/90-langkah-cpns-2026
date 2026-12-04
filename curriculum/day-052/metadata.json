@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-052",
+  "day": 52,
+  "version": 2,
+  "title": "Tinjau strategi waktu",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-051"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-strategi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Sesuaikan alokasi waktu berdasarkan soal lambat dan kosong"
+  ],
+  "sources": [
+    {
+      "id": "local-day-052",
+      "title": "Materi latihan asli Hari 52",
+      "locator": "curriculum/day-052/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Anggaran waktu — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa anggaran waktu pada konteks soal."
+    },
+    {
+      "prompt": "Soal ragu — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa soal ragu pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa evaluasi hari ini?",
+      "answer": "Rencana putaran pertama dan kedua: buat batas waktu per kategori dan aturan pindah soal."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

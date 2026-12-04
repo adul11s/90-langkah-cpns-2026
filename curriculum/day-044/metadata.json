@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-044",
+  "day": 44,
+  "version": 2,
+  "title": "SKB pendidikan pengantar",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-026",
+    "day-041"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-pendidikan"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Pisahkan deskripsi masalah pendidikan dari dugaan penyebab"
+  ],
+  "sources": [
+    {
+      "id": "local-day-044",
+      "title": "Materi latihan asli Hari 44",
+      "locator": "curriculum/day-044/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Layanan pendidikan — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa layanan pendidikan pada konteks soal."
+    },
+    {
+      "prompt": "Akses — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa akses pada konteks soal."
+    },
+    {
+      "prompt": "Data dasar — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa data dasar pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

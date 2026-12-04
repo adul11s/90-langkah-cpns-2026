@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-067",
+  "day": 67,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-EX-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Evaluasi yang menilai apakah program berjalan sesuai SOP dan jadwal disebut...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluasi proses"
+        },
+        {
+          "id": "B",
+          "text": "Evaluasi anggaran"
+        },
+        {
+          "id": "C",
+          "text": "Audit fisik"
+        },
+        {
+          "id": "D",
+          "text": "Perencanaan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kesesuaian dengan SOP dan jadwal adalah evaluasi proses. Kunci A pada soal ini adalah Evaluasi proses; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Fokus pada kata kunci kesesuaian SOP dan jadwal."
+      ],
+      "solutionSteps": [
+        "Proses melihat bagaimana kegiatan dijalankan.",
+        "Kesesuaian dengan SOP dan jadwal adalah evaluasi proses. Kunci A pada soal ini adalah Evaluasi proses; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Kesesuaian SOP & jadwal = evaluasi proses.",
+      "commonTrap": "Menyamakan evaluasi proses dengan evaluasi dampak.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D067-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-EX-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Perbedaan utama antara output dan outcome adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Outcome selalu berupa uang"
+        },
+        {
+          "id": "B",
+          "text": "Output adalah keluaran langsung; outcome adalah manfaat/dampak bagi penerima"
+        },
+        {
+          "id": "C",
+          "text": "Output lebih penting dari dampak"
+        },
+        {
+          "id": "D",
+          "text": "Keduanya identik"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Outcome = manfaat nyata setelah produk/kegiatan digunakan. Kunci B pada soal ini adalah Output adalah keluaran langsung; outcome adalah manfaat/dampak bagi penerima; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Bedakan hasil langsung kegiatan vs perubahan yang dirasakan penerima."
+      ],
+      "solutionSteps": [
+        "Output = jumlah produk/kegiatan yang dihasilkan.",
+        "Outcome = manfaat nyata setelah produk/kegiatan digunakan. Kunci B pada soal ini adalah Output adalah keluaran langsung; outcome adalah manfaat/dampak bagi penerima; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Output = keluaran langsung; outcome = dampak/manfaat.",
+      "commonTrap": "Mengira jumlah peserta hadir sudah merupakan outcome.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D067-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-EX-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Program pelatihan selesai 100% sesuai jadwal, namun 70% peserta belum bisa mempraktikkannya. Masalahnya ada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar hadir"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah peserta"
+        },
+        {
+          "id": "C",
+          "text": "Outcome / efektivitas program"
+        },
+        {
+          "id": "D",
+          "text": "Konsumsi"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Peserta belum bisa mempraktikkan = outcome gagal. Kunci C pada soal ini adalah Outcome / efektivitas program; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Output sudah 100%, cek apa yang gagal."
+      ],
+      "solutionSteps": [
+        "Pelatihan selesai = output tercapai.",
+        "Peserta belum bisa mempraktikkan = outcome gagal. Kunci C pada soal ini adalah Outcome / efektivitas program; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Kegiatan selesai tapi manfaat tidak tercapai = gagal outcome.",
+      "commonTrap": "Menganggap serapan 100% berarti program sukses.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D067-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-EX-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Manakah contoh indikator evaluasi yang paling terukur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Petugas bekerja lebih rajin"
+        },
+        {
+          "id": "B",
+          "text": "Layanan menjadi jauh lebih baik"
+        },
+        {
+          "id": "C",
+          "text": "Warga merasa sangat senang sekali"
+        },
+        {
+          "id": "D",
+          "text": "Waktu tunggu layanan turun dari 30 menit menjadi 10 menit"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Angka 30 menit ke 10 menit dapat diverifikasi objektif. Kunci D pada soal ini adalah Waktu tunggu layanan turun dari 30 menit menjadi 10 menit; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Cari indikator yang memiliki angka pembanding."
+      ],
+      "solutionSteps": [
+        "Indikator baik harus spesifik dan terukur.",
+        "Angka 30 menit ke 10 menit dapat diverifikasi objektif. Kunci D pada soal ini adalah Waktu tunggu layanan turun dari 30 menit menjadi 10 menit; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Indikator baik = spesifik & punya angka ukur.",
+      "commonTrap": "Memilih kalimat subjektif tanpa ukuran.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D067-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D067-EX-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Kebijakan Publik",
+      "topic": "Evaluasi kebijakan",
+      "competencyId": "skb-evaluasi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Hasil evaluasi kebijakan digunakan sebagai dasar untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perbaikan, kelanjutan, atau penghentian program"
+        },
+        {
+          "id": "B",
+          "text": "Menghukum pelaksana tanpa data"
+        },
+        {
+          "id": "C",
+          "text": "Menutup akses publik"
+        },
+        {
+          "id": "D",
+          "text": "Menambah birokrasi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Keputusan bisa berupa perbaikan, lanjut, atau henti. Kunci A pada soal ini adalah Perbaikan, kelanjutan, atau penghentian program; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Ingat fungsi umpan balik evaluasi."
+      ],
+      "solutionSteps": [
+        "Evaluasi memberi bukti objektif bagi pimpinan.",
+        "Keputusan bisa berupa perbaikan, lanjut, atau henti. Kunci A pada soal ini adalah Perbaikan, kelanjutan, atau penghentian program; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "quickMethod": "Evaluasi = dasar perbaikan/kelanjutan program.",
+      "commonTrap": "Menganggap evaluasi hanya untuk mencari kesalahan.",
+      "source": "curriculum/day-067/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-067/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "similarQuestionId": "D067-GD-05"
+    }
+  ]
+}

@@ -1,0 +1,1811 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-012",
+  "day": 12,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-01",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Listrik padam dan nomor layar terakhir tidak terlihat. Beberapa warga menyimpan tiket, sedangkan petugas memegang catatan nomor yang sudah dipanggil. Koordinator mengizinkan pencatatan manual. Apa langkahmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cocokkan tiket dengan catatan panggilan dan langsung lanjutkan."
+        },
+        {
+          "id": "B",
+          "text": "Beri nomor baru menurut posisi warga di depan meja."
+        },
+        {
+          "id": "C",
+          "text": "Tampung berkas tanpa menetapkan urutan pemeriksaan sementara."
+        },
+        {
+          "id": "D",
+          "text": "Utamakan klaim petugas kenal wajahnya."
+        },
+        {
+          "id": "E",
+          "text": "Cocokkan tiket dengan catatan panggilan, umumkan daftar sementara, lalu terima koreksi sebelum melanjutkan."
+        }
+      ],
+      "optionScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Pelayanan cepat berjalan, tetapi selisih yang diketahui warga dapat terlewat.",
+        "B": "Proses mudah dibuka, tetapi warga yang sebelumnya menunggu sambil duduk dapat tergeser.",
+        "C": "Berkas terkumpul, tetapi siapa yang mendapat giliran berikutnya belum jelas.",
+        "D": "Beberapa warga cepat dipanggil, tetapi pengenalan wajah mengalahkan bukti yang tersedia.",
+        "E": "Posisi dapat dipulihkan dan keberatan terwadahi, dengan jeda singkat untuk pencocokan."
+      },
+      "explanation": "Opsi E berbobot 5. Posisi dapat dipulihkan dan keberatan terwadahi, dengan jeda singkat untuk pencocokan. Opsi A berbobot 4. Pelayanan cepat berjalan, tetapi selisih yang diketahui warga dapat terlewat.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Catatan panggilan dan tiket warga masing-masing hanya memberi sebagian urutan.",
+        "Periksa opsi A sebagai pilihan yang layak. Pelayanan cepat berjalan, tetapi selisih yang diketahui warga dapat terlewat.",
+        "Bandingkan dengan opsi E sebelum menetapkan urutan. Posisi dapat dipulihkan dan keberatan terwadahi, dengan jeda singkat untuk pencocokan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Bukti apa yang perlu dipadankan agar nomor yang sudah dipanggil tidak terulang?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-02",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Pengantar dokumen harus kembali ke tempat kerja sebelum pergantian sif. Ia meminta menyisipkan satu berkas. Di meja informasi, status antrean dapat dipantau tanpa membuat pengajuan baru. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Buat nomor cadangan supaya pemohon punya pilihan kembali."
+        },
+        {
+          "id": "B",
+          "text": "Pertahankan urutan, tunjukkan cara memantau antrean, dan jelaskan kapan nomor dianggap terlewat menurut alur yang tersedia."
+        },
+        {
+          "id": "C",
+          "text": "Terima berkasnya melalui pintu staf sebelum giliran."
+        },
+        {
+          "id": "D",
+          "text": "Minta pemohon tetap di depan loket agar tidak kehilangan giliran."
+        },
+        {
+          "id": "E",
+          "text": "Pertahankan urutan dan beri perkiraan tunggu saat ini."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Jadwal pemohon lebih lentur, tetapi satu kebutuhan mengisi dua posisi antrean.",
+        "B": "Pemohon bisa merencanakan waktu dengan nomor lama, tetapi tetap perlu memantau perubahan.",
+        "C": "Berkas masuk lebih cepat, tetapi pemohon lain tidak memiliki akses yang sama.",
+        "D": "Pemohon mudah mendengar panggilan, tetapi akses warga lain ke meja bisa terganggu.",
+        "E": "Pemohon mendapat gambaran cepat, tetapi tidak tahu cara memeriksa perubahan."
+      },
+      "explanation": "Opsi B berbobot 5. Pemohon bisa merencanakan waktu dengan nomor lama, tetapi tetap perlu memantau perubahan. Opsi E berbobot 4. Pemohon mendapat gambaran cepat, tetapi tidak tahu cara memeriksa perubahan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Pemantauan status membantu pemohon menilai waktunya sambil mempertahankan nomor awal.",
+        "Periksa opsi E sebagai pilihan yang layak. Pemohon mendapat gambaran cepat, tetapi tidak tahu cara memeriksa perubahan.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Pemohon bisa merencanakan waktu dengan nomor lama, tetapi tetap perlu memantau perubahan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Apa pilihan yang bisa membantu pemohon mengatur waktu tanpa duplikasi?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-03",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Pemohon menawarkan paket makanan agar koreksi berkasnya masuk sebelum tutup. Jalur koreksi bersama masih terbuka lima belas menit. Usulan tindakan apa yang menjaga akses sekaligus integritas?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Terima paket dan sisipkan berkas ke tumpukan selesai."
+        },
+        {
+          "id": "B",
+          "text": "Tolak pemberian dan jelaskan bahwa koreksi bisa dilakukan pada hari lain."
+        },
+        {
+          "id": "C",
+          "text": "Tolak pemberian, jelaskan jalur koreksi dan batas waktunya, lalu dokumentasikan penawaran lewat koordinator."
+        },
+        {
+          "id": "D",
+          "text": "Minta paket ditaruh di ruang staf sambil memproses lewat jalur biasa."
+        },
+        {
+          "id": "E",
+          "text": "Tolak pemberian dan arahkan ke jalur koreksi."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pemohon mendapat hasil cepat, tetapi jalur koreksi dan catatan proses kehilangan keandalan.",
+        "B": "Risiko pengaruh hadiah berkurang, tetapi peluang menyelesaikan koreksi hari ini hilang.",
+        "C": "Pemohon tetap punya akses dan kejadian tercatat, dengan waktu tambahan untuk koordinasi.",
+        "D": "Antrean sementara terjaga, tetapi penerimaan paket menimbulkan kesan adanya imbalan.",
+        "E": "Akses terjaga, tetapi koordinator kehilangan informasi untuk meninjau penawaran serupa."
+      },
+      "explanation": "Opsi C berbobot 5. Pemohon tetap punya akses dan kejadian tercatat, dengan waktu tambahan untuk koordinasi. Opsi E berbobot 4. Akses terjaga, tetapi koordinator kehilangan informasi untuk meninjau penawaran serupa.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Jalur koreksi bersama memberi bantuan nyata tanpa mengaitkannya dengan pemberian.",
+        "Periksa opsi E sebagai pilihan yang layak. Akses terjaga, tetapi koordinator kehilangan informasi untuk meninjau penawaran serupa.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Pemohon tetap punya akses dan kejadian tercatat, dengan waktu tambahan untuk koordinasi."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Adakah jalur yang bisa dipakai setelah menolak tawaran?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-04",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Warga dengan gangguan pendengaran meminta cara mengetahui nomor panggilan. Layar loket rusak, tetapi petugas boleh menunjukkan nomor tertulis. Bagaimana membantu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta warga duduk dekat pengeras suara."
+        },
+        {
+          "id": "B",
+          "text": "Panggil warga lebih dulu supaya ia tidak melewatkan nomor."
+        },
+        {
+          "id": "C",
+          "text": "Tandai warga absen jika tidak membalas panggilan lisan."
+        },
+        {
+          "id": "D",
+          "text": "Sepakati titik yang terlihat dan tunjukkan nomor tertulis saat gilirannya."
+        },
+        {
+          "id": "E",
+          "text": "Tulis nomor yang sedang dilayani di papan yang terlihat."
+        }
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Jarak berkurang, tetapi suara mungkin tetap tidak bisa diandalkan.",
+        "B": "Hambatan langsung selesai, tetapi warga lain bergeser walau bantuan tertulis tersedia.",
+        "C": "Antrean cepat bergerak, tetapi informasi panggilan belum dapat ia akses.",
+        "D": "Informasi bisa diterima tanpa menggeser urutan, tetapi perlu koordinasi dengan pemanggil.",
+        "E": "Warga dapat memantau sendiri, tetapi bisa terlewat jika perhatian berpindah."
+      },
+      "explanation": "Opsi D berbobot 5. Informasi bisa diterima tanpa menggeser urutan, tetapi perlu koordinasi dengan pemanggil. Opsi E berbobot 4. Warga dapat memantau sendiri, tetapi bisa terlewat jika perhatian berpindah.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Panggilan tertulis mengganti informasi yang hilang ketika layar mati.",
+        "Periksa opsi E sebagai pilihan yang layak. Warga dapat memantau sendiri, tetapi bisa terlewat jika perhatian berpindah.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Informasi bisa diterima tanpa menggeser urutan, tetapi perlu koordinasi dengan pemanggil."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Apa bentuk pemberitahuan yang dapat diterima warga dalam skenario ini?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-05",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Menjelang tutup, dua berkas masih perlu diperiksa. Rekan mengusulkan status selesai sekarang agar rekap cepat; sistem menyediakan status pemeriksaan tertunda. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catat status tertunda, alasan, dan tindak lanjut yang dapat dikonfirmasi pemohon."
+        },
+        {
+          "id": "B",
+          "text": "Gunakan status tertunda tanpa mengisi rencana lanjutan."
+        },
+        {
+          "id": "C",
+          "text": "Catat selesai dengan komentar bahwa pemeriksaan menyusul."
+        },
+        {
+          "id": "D",
+          "text": "Tunda rekap sampai besok tanpa mengubah status saat ini."
+        },
+        {
+          "id": "E",
+          "text": "Catat selesai dan hapus tugas pemeriksaan."
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Rekap akurat dan tindak lanjut jelas, dengan tambahan waktu untuk mencatat.",
+        "B": "Rekap akurat, tetapi petugas berikutnya harus mencari sendiri apa yang diperlukan.",
+        "C": "Rekan bisa membaca komentar, tetapi pengguna rekap bisa tetap mengira berkas selesai.",
+        "D": "Pencatatan keliru terhindar, tetapi laporan hari ini tidak mencerminkan kondisi terbaru.",
+        "E": "Rekap langsung rapi, tetapi berkas berisiko tidak pernah diperiksa."
+      },
+      "explanation": "Opsi A berbobot 5. Rekap akurat dan tindak lanjut jelas, dengan tambahan waktu untuk mencatat. Opsi B berbobot 4. Rekap akurat, tetapi petugas berikutnya harus mencari sendiri apa yang diperlukan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Status tertunda memberi informasi yang bisa dipakai petugas lanjutan dan pemohon.",
+        "Periksa opsi B sebagai pilihan yang layak. Rekap akurat, tetapi petugas berikutnya harus mencari sendiri apa yang diperlukan.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Rekap akurat dan tindak lanjut jelas, dengan tambahan waktu untuk mencatat."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Status mana yang menggambarkan pekerjaan yang benar-benar dilakukan?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-06",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Seorang warga salah mengambil tiket layanan pengambilan, padahal hendak mengajukan berkas. Koordinator dapat memeriksa waktu tiket dan memutuskan penyesuaian. Apa yang kamu lakukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Periksa tiket, minta keputusan koordinator, dan jelaskan posisi sementara kepada warga."
+        },
+        {
+          "id": "B",
+          "text": "Bantu mengambil tiket yang sesuai dan jelaskan perbedaan jalur."
+        },
+        {
+          "id": "C",
+          "text": "Serahkan masalah ke koordinator tanpa menerangkan posisi warga."
+        },
+        {
+          "id": "D",
+          "text": "Pindahkan langsung ke depan jalur pengajuan."
+        },
+        {
+          "id": "E",
+          "text": "Buang tiket lama dan minta warga pulang."
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Dasar koreksi dapat diuji, walau perlu waktu menunggu keputusan.",
+        "B": "Warga mendapat akses jelas, tetapi waktu menunggunya bisa dihitung ulang.",
+        "C": "Keputusan masuk ke pihak tepat, tetapi warga belum tahu tempat menunggu.",
+        "D": "Kesalahan jalur cepat teratasi, tetapi pemohon di jalur tujuan tersisih tanpa pemeriksaan.",
+        "E": "Meja cepat kosong, tetapi warga kehilangan akses dan bukti waktu kedatangan."
+      },
+      "explanation": "Opsi A berbobot 5. Dasar koreksi dapat diuji, walau perlu waktu menunggu keputusan. Opsi B berbobot 4. Warga mendapat akses jelas, tetapi waktu menunggunya bisa dihitung ulang.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Waktu tiket membantu menilai koreksi tanpa mengandalkan klaim lisan.",
+        "Periksa opsi B sebagai pilihan yang layak. Warga mendapat akses jelas, tetapi waktu menunggunya bisa dihitung ulang.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Dasar koreksi dapat diuji, walau perlu waktu menunggu keputusan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Siapa berwenang mengoreksi jalur?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-07",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Pemohon sudah dua kali kembali karena petunjuk dokumen di dua meja berbeda. Daftar acuan yang disepakati bisa diperiksa di meja informasi. Apa respons paling tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arahkan kembali ke meja informasi tanpa menerangkan perbedaan."
+        },
+        {
+          "id": "B",
+          "text": "Pilih daftar yang lebih singkat tanpa mengecek acuan."
+        },
+        {
+          "id": "C",
+          "text": "Cocokkan daftar acuan, jelaskan yang kurang, dan laporkan perbedaan petunjuk ke koordinator."
+        },
+        {
+          "id": "D",
+          "text": "Cocokkan daftar acuan dan beri daftar kebutuhan tertulis."
+        },
+        {
+          "id": "E",
+          "text": "Izinkan berkas langsung lolos pemeriksaan kelengkapan."
+        }
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pemeriksaan mungkin terjadi, tetapi warga harus mengulang penjelasan.",
+        "B": "Jawaban cepat diberikan, tetapi ada risiko berkas kembali ditolak.",
+        "C": "Warga mendapat jawaban dan sumber masalah bisa diperbaiki, dengan waktu verifikasi tambahan.",
+        "D": "Warga punya pegangan, tetapi petunjuk yang berbeda masih bisa menyesatkan orang lain.",
+        "E": "Warga menghemat perjalanan, tetapi kebutuhan dokumen belum diperiksa secara konsisten."
+      },
+      "explanation": "Opsi C berbobot 5. Warga mendapat jawaban dan sumber masalah bisa diperbaiki, dengan waktu verifikasi tambahan. Opsi D berbobot 4. Warga punya pegangan, tetapi petunjuk yang berbeda masih bisa menyesatkan orang lain.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Cek daftar acuan menurunkan risiko mengulang informasi yang saling bertentangan.",
+        "Periksa opsi D sebagai pilihan yang layak. Warga punya pegangan, tetapi petunjuk yang berbeda masih bisa menyesatkan orang lain.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Warga mendapat jawaban dan sumber masalah bisa diperbaiki, dengan waktu verifikasi tambahan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Bagaimana mencegah perjalanan ketiga yang gagal?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-08",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Loket sedang kosong sebentar. Satu pemohon menunggu nomor lama dan satu rombongan datang untuk menanyakan syarat. Ada meja informasi yang siap menerima pertanyaan. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panggil seluruh rombongan ke loket utama lebih dulu."
+        },
+        {
+          "id": "B",
+          "text": "Layani nomor lama dan beri tahu rombongan kapan bisa bertanya."
+        },
+        {
+          "id": "C",
+          "text": "Tandai nomor lama sudah selesai agar loket bisa menjawab rombongan."
+        },
+        {
+          "id": "D",
+          "text": "Panggil pemegang nomor dan arahkan rombongan ke meja informasi dengan penjelasan singkat."
+        },
+        {
+          "id": "E",
+          "text": "Jawab satu pertanyaan singkat rombongan sebelum memanggil nomor lama."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Banyak orang langsung mendengar penjelasan, tetapi nomor lama tertunda walau meja informasi tersedia.",
+        "B": "Urutan aman, tetapi kesempatan memakai meja informasi langsung terlewat.",
+        "C": "Daftar terlihat lancar, tetapi pemohon kehilangan giliran tanpa menerima layanan.",
+        "D": "Kedua kebutuhan berjalan bersamaan, meski petugas perlu membedakan konteks dengan jelas.",
+        "E": "Rombongan mendapat sebagian informasi, tetapi penundaan bisa melebar jika ada pertanyaan lanjutan."
+      },
+      "explanation": "Opsi D berbobot 5. Kedua kebutuhan berjalan bersamaan, meski petugas perlu membedakan konteks dengan jelas. Opsi B berbobot 4. Urutan aman, tetapi kesempatan memakai meja informasi langsung terlewat.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Pemisahan fungsi dapat mempercepat layanan tanpa memindahkan urutan pengajuan.",
+        "Periksa opsi B sebagai pilihan yang layak. Urutan aman, tetapi kesempatan memakai meja informasi langsung terlewat.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Kedua kebutuhan berjalan bersamaan, meski petugas perlu membedakan konteks dengan jelas."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Tugas mana bisa berlangsung bersamaan?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-09",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Rekan meminta nomor antrean kosong untuk disisihkan bagi kesepuluh berkas komunitasnya yang belum tiba. Tiket normal diberikan saat pemohon hadir. Apa respons yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Buat sepuluh tiket dan catat seolah pemohon sudah hadir."
+        },
+        {
+          "id": "B",
+          "text": "Jelaskan pemberian tiket saat hadir dan kirim daftar persiapan berkas yang dapat dipakai komunitas."
+        },
+        {
+          "id": "C",
+          "text": "Sisihkan satu tiket untuk mewakili seluruh rombongan."
+        },
+        {
+          "id": "D",
+          "text": "Tunda memberi jawaban sampai rombongan hampir tiba."
+        },
+        {
+          "id": "E",
+          "text": "Tolak penyisihan dan jelaskan cara memperoleh tiket."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Rombongan cepat dilayani, tetapi catatan kedatangan palsu merugikan warga yang hadir.",
+        "B": "Waktu transaksi dapat dipersingkat dengan aturan antrean yang sama, walau perlu menyiapkan informasi.",
+        "C": "Jumlah tiket yang ditahan kecil, tetapi satu slot dapat menunda banyak orang.",
+        "D": "Slot masih terbuka, tetapi rombongan bisa datang dengan ekspektasi yang salah.",
+        "E": "Reservasi tak adil terhindar, tetapi potensi mempercepat persiapan tidak dipakai."
+      },
+      "explanation": "Opsi B berbobot 5. Waktu transaksi dapat dipersingkat dengan aturan antrean yang sama, walau perlu menyiapkan informasi. Opsi E berbobot 4. Reservasi tak adil terhindar, tetapi potensi mempercepat persiapan tidak dipakai.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Nomor yang ditahan menciptakan tempat di depan orang yang benar-benar hadir.",
+        "Periksa opsi E sebagai pilihan yang layak. Reservasi tak adil terhindar, tetapi potensi mempercepat persiapan tidak dipakai.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Waktu transaksi dapat dipersingkat dengan aturan antrean yang sama, walau perlu menyiapkan informasi."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Siapa yang akan menanggung slot kosong?"
+      ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-GD-10",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Papan waktu tunggu masih menampilkan 10 menit, padahal antrean melambat akibat pemeriksaan tambahan. Kamu bisa mengubah pengumuman. Apa tindakannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hapus angka lama dan umumkan bahwa layanan melambat."
+        },
+        {
+          "id": "B",
+          "text": "Pertahankan perkiraan 10 menit supaya antrean tetap tenang."
+        },
+        {
+          "id": "C",
+          "text": "Perbarui angka hanya ketika ada warga bertanya."
+        },
+        {
+          "id": "D",
+          "text": "Panggil beberapa nomor sebagai selesai untuk mengejar papan waktu."
+        },
+        {
+          "id": "E",
+          "text": "Perbarui perkiraan dengan rentang, jelaskan penyebab singkat, dan tetapkan waktu pembaruan berikutnya."
+        }
+      ],
+      "optionScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Informasi keliru tidak lagi ditampilkan, tetapi warga belum punya gambaran waktu.",
+        "B": "Koreksi bisa ditunda, tetapi warga membuat keputusan dengan angka yang sudah diketahui keliru.",
+        "C": "Penanya mendapat info lebih baik, tetapi warga lain masih melihat perkiraan lama.",
+        "D": "Angka tampak sesuai, tetapi sebagian warga kehilangan giliran dan data menjadi salah.",
+        "E": "Warga dapat merencanakan ulang, meski rentang perlu ditinjau bila laju berubah lagi."
+      },
+      "explanation": "Opsi E berbobot 5. Warga dapat merencanakan ulang, meski rentang perlu ditinjau bila laju berubah lagi. Opsi A berbobot 4. Informasi keliru tidak lagi ditampilkan, tetapi warga belum punya gambaran waktu.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Perkiraan baru harus terkait kondisi terkini dan punya batas kepastian.",
+        "Periksa opsi A sebagai pilihan yang layak. Informasi keliru tidak lagi ditampilkan, tetapi warga belum punya gambaran waktu.",
+        "Bandingkan dengan opsi E sebelum menetapkan urutan. Warga dapat merencanakan ulang, meski rentang perlu ditinjau bila laju berubah lagi."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Informasi apa yang perlu berubah saat laju antrean berubah?"
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-01",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Sebuah loket pendamping dapat membantu pengisian. Satu warga belum siap saat nomornya dipanggil. Alur sementara membolehkan penerbitan tanda kembali yang dicatat. Apa tindakan terbaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lewati nomor dan minta mengambil antrean baru tanpa memeriksa alur kembali."
+        },
+        {
+          "id": "B",
+          "text": "Jelaskan alur, rujuk ke loket pendamping, catat tanda kembali, lalu lanjutkan panggilan."
+        },
+        {
+          "id": "C",
+          "text": "Tandai berkas siap walau kolomnya belum lengkap."
+        },
+        {
+          "id": "D",
+          "text": "Bantu mengisi semuanya di loket utama."
+        },
+        {
+          "id": "E",
+          "text": "Bantu warga pindah ke pendamping dan lanjutkan antrean tanpa tanda kembali."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Antrean bergerak, tetapi kesempatan kembali yang sudah tersedia hilang.",
+        "B": "Warga mendapat bantuan dan antrean bergerak, dengan tambahan pencatatan.",
+        "C": "Waktu loket berkurang, tetapi pemeriksaan lanjutan menerima data yang belum siap.",
+        "D": "Warga mendapat bantuan langsung, tetapi nomor lain menunggu pekerjaan yang bisa dilakukan paralel.",
+        "E": "Loket segera bergerak, tetapi posisi warga saat kembali tidak jelas."
+      },
+      "explanation": "Opsi B berbobot 5. Warga mendapat bantuan dan antrean bergerak, dengan tambahan pencatatan. Opsi E berbobot 4. Loket segera bergerak, tetapi posisi warga saat kembali tidak jelas.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Tanda kembali mengurangi kebingungan jika warga harus meninggalkan loket utama.",
+        "Periksa opsi E sebagai pilihan yang layak. Loket segera bergerak, tetapi posisi warga saat kembali tidak jelas.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Warga mendapat bantuan dan antrean bergerak, dengan tambahan pencatatan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-02",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Pemohon melapor struk pengambilan nomor mencetak data pribadi orang sebelumnya. Antrean masih dapat berjalan dengan token kertas polos yang diizinkan. Apa langkahmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bagikan contoh struk lengkap ke grup warga agar semua waspada."
+        },
+        {
+          "id": "B",
+          "text": "Tarik struk yang dilaporkan dan terus gunakan mesin sambil menunggu arahan."
+        },
+        {
+          "id": "C",
+          "text": "Hentikan cetakan bermasalah, pertahankan urutan dengan token polos, dan laporkan insiden secara terbatas."
+        },
+        {
+          "id": "D",
+          "text": "Kumpulkan seluruh struk di meja terbuka agar cepat diperiksa."
+        },
+        {
+          "id": "E",
+          "text": "Hentikan cetakan dan beri kabar bahwa antrean dijeda sambil melapor."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pesan tersebar cepat, tetapi data yang bocor ikut tersebar.",
+        "B": "Bukti bisa diamankan, tetapi cetakan berikutnya mungkin masih memuat data orang lain.",
+        "C": "Layanan tetap berjalan dan paparan berkurang, dengan pekerjaan tambahan untuk memadankan token.",
+        "D": "Petugas mudah memilah, tetapi orang di sekitar dapat melihat data.",
+        "E": "Paparan berhenti, tetapi opsi kelanjutan yang aman belum digunakan."
+      },
+      "explanation": "Opsi C berbobot 5. Layanan tetap berjalan dan paparan berkurang, dengan pekerjaan tambahan untuk memadankan token. Opsi E berbobot 4. Paparan berhenti, tetapi opsi kelanjutan yang aman belum digunakan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Token polos menjaga giliran sambil memberi waktu menangani kebocoran cetak.",
+        "Periksa opsi E sebagai pilihan yang layak. Paparan berhenti, tetapi opsi kelanjutan yang aman belum digunakan.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Layanan tetap berjalan dan paparan berkurang, dengan pekerjaan tambahan untuk memadankan token."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-03",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Loket baru dibuka dan dapat menerima kasus yang sama. Sebagian pemohon hendak langsung pindah walau nomornya masih jauh. Petugas kedua bisa memanggil dari daftar bersama. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Buat antrean terpisah untuk pendatang berikutnya dan pertahankan daftar lama di satu loket."
+        },
+        {
+          "id": "B",
+          "text": "Izinkan orang terdekat membentuk antrean pertama di loket baru."
+        },
+        {
+          "id": "C",
+          "text": "Pindahkan kenalan petugas ke loket baru tanpa memanggil nomor."
+        },
+        {
+          "id": "D",
+          "text": "Panggil dari daftar bersama dan umumkan loket tujuan tiap nomor."
+        },
+        {
+          "id": "E",
+          "text": "Gunakan daftar bersama tanpa papan atau pengumuman alur baru."
+        }
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Pembagian mudah dipahami, tetapi pendatang baru bisa selesai lebih dulu saat kelompok lama menumpuk.",
+        "B": "Loket langsung terisi, tetapi posisi fisik mengalahkan nomor yang sudah sah.",
+        "C": "Beberapa berkas langsung diproses, tetapi akses diberikan berdasarkan kedekatan.",
+        "D": "Kapasitas bertambah dan giliran konsisten, tetapi panggilan perlu dikoordinasikan.",
+        "E": "Kedua loket dapat bekerja, tetapi warga berisiko salah menuju meja."
+      },
+      "explanation": "Opsi D berbobot 5. Kapasitas bertambah dan giliran konsisten, tetapi panggilan perlu dikoordinasikan. Opsi E berbobot 4. Kedua loket dapat bekerja, tetapi warga berisiko salah menuju meja.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Daftar bersama memungkinkan dua meja bekerja sambil memakai urutan yang sama.",
+        "Periksa opsi E sebagai pilihan yang layak. Kedua loket dapat bekerja, tetapi warga berisiko salah menuju meja.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Kapasitas bertambah dan giliran konsisten, tetapi panggilan perlu dikoordinasikan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-04",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Koordinator meminta daftar orang yang terlewat untuk meninjau gangguan panggilan. Ada nomor dan waktu panggilan, tetapi penyebab absen belum diketahui. Apa yang kamu tulis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catat nomor dan waktu, tandai sebab belum diketahui, dan ajukan pemeriksaan kanal panggilan."
+        },
+        {
+          "id": "B",
+          "text": "Kirim daftar nomor dan waktu tanpa dugaan."
+        },
+        {
+          "id": "C",
+          "text": "Tulis mereka mungkin pergi tanpa memisahkan dugaan dari observasi."
+        },
+        {
+          "id": "D",
+          "text": "Kirim total orang terlewat tanpa nomor."
+        },
+        {
+          "id": "E",
+          "text": "Ubah status menjadi hadir supaya catatan panggilan terlihat baik."
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Rekap dapat dipakai menelusuri gangguan, dengan tindak lanjut yang perlu waktu.",
+        "B": "Data akurat, tetapi kebutuhan menyelidiki panggilan tidak dinyatakan.",
+        "C": "Rekap punya penjelasan awal, tetapi dugaan bisa dibaca sebagai fakta.",
+        "D": "Cepat diringkas, tetapi catatan sulit dicocokkan per kejadian.",
+        "E": "Angka terlewat turun, tetapi riwayat layanan tidak lagi akurat."
+      },
+      "explanation": "Opsi A berbobot 5. Rekap dapat dipakai menelusuri gangguan, dengan tindak lanjut yang perlu waktu. Opsi B berbobot 4. Data akurat, tetapi kebutuhan menyelidiki panggilan tidak dinyatakan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Nomor serta waktu cukup menjadi awal pengecekan; penyebab harus ditandai belum diketahui.",
+        "Periksa opsi B sebagai pilihan yang layak. Data akurat, tetapi kebutuhan menyelidiki panggilan tidak dinyatakan.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Rekap dapat dipakai menelusuri gangguan, dengan tindak lanjut yang perlu waktu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-05",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Anda melihat rekan menerima berkas melalui pintu belakang. Ia menyebut ada pengalihan resmi, tetapi daftar pengalihan belum kamu lihat. Berkas belum diproses. Apa langkah pertama?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta bukti pengalihan, tahan hanya berkas yang dipertanyakan, dan minta arahan koordinator bila belum jelas."
+        },
+        {
+          "id": "B",
+          "text": "Minta penjelasan dan cocokkan daftar pengalihan seusai sesi."
+        },
+        {
+          "id": "C",
+          "text": "Tanyakan peristiwa itu secara umum kepada rekan lain."
+        },
+        {
+          "id": "D",
+          "text": "Umumkan bahwa rekan melanggar antrean sebelum memeriksa daftar."
+        },
+        {
+          "id": "E",
+          "text": "Samarkan waktu penerimaan agar posisi berkas tidak dipertanyakan."
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Urutan terlindungi tanpa menghambat antrean lain, walau berkas tersebut tertunda.",
+        "B": "Hubungan kerja terjaga, tetapi berkas bisa terproses sebelum dasar pengalihan jelas.",
+        "C": "Kamu mungkin mendapat konteks, tetapi kabar bisa menyebar tanpa verifikasi.",
+        "D": "Warga tahu ada masalah, tetapi tuduhan bisa salah dan memperkeruh layanan.",
+        "E": "Berkas bisa segera diproses, tetapi bukti pemeriksaan justru hilang."
+      },
+      "explanation": "Opsi A berbobot 5. Urutan terlindungi tanpa menghambat antrean lain, walau berkas tersebut tertunda. Opsi B berbobot 4. Hubungan kerja terjaga, tetapi berkas bisa terproses sebelum dasar pengalihan jelas.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Bukti pengalihan dan status berkas dapat diperiksa tanpa menuduh rekan di ruang tunggu.",
+        "Periksa opsi B sebagai pilihan yang layak. Hubungan kerja terjaga, tetapi berkas bisa terproses sebelum dasar pengalihan jelas.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Urutan terlindungi tanpa menghambat antrean lain, walau berkas tersebut tertunda."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-06",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Aplikasi menampilkan dua pemohon dengan jam kedatangan sama. Bukti tiket punya nomor urut yang berbeda. Seorang petugas ingin memilih berkas yang paling tipis dahulu. Apa keputusanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta kedua warga bersepakat siapa yang maju."
+        },
+        {
+          "id": "B",
+          "text": "Ubah jam kedatangan satu pemohon untuk membuat urutan baru."
+        },
+        {
+          "id": "C",
+          "text": "Gunakan nomor urut tiket dan jelaskan cara membedakan jam yang sama."
+        },
+        {
+          "id": "D",
+          "text": "Pakai nomor tiket tanpa penjelasan kecuali ditanya."
+        },
+        {
+          "id": "E",
+          "text": "Pilih berkas tipis karena mungkin cepat selesai."
+        }
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Konflik mungkin selesai cepat, tetapi dasar yang tersedia tak dipakai dan salah satu warga bisa tertekan.",
+        "B": "Tampilan jadi mudah diurutkan, tetapi jejak kedatangan dirusak.",
+        "C": "Dasar konsisten dan mudah dipahami, meski perlu memeriksa tiket.",
+        "D": "Giliran tepat, tetapi warga yang hanya melihat jam bisa mengira urutannya acak.",
+        "E": "Loket tampak bergerak, tetapi urutan tiket dilewati dengan perkiraan yang belum pasti."
+      },
+      "explanation": "Opsi C berbobot 5. Dasar konsisten dan mudah dipahami, meski perlu memeriksa tiket. Opsi D berbobot 4. Giliran tepat, tetapi warga yang hanya melihat jam bisa mengira urutannya acak.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Nomor tiket memberi dasar pembeda yang lebih kuat daripada ketebalan berkas.",
+        "Periksa opsi D sebagai pilihan yang layak. Giliran tepat, tetapi warga yang hanya melihat jam bisa mengira urutannya acak.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Dasar konsisten dan mudah dipahami, meski perlu memeriksa tiket."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-07",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Orang tua membawa anak yang tampak lelah saat menunggu. Ada kursi dekat loket dan panggilan terdengar dari sana. Jalur prioritas khusus hanya boleh ditetapkan koordinator. Apa yang bisa dilakukan sekarang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panggil keluarga lebih dulu atas keputusan sendiri."
+        },
+        {
+          "id": "B",
+          "text": "Tawarkan kursi dan pertahankan nomor."
+        },
+        {
+          "id": "C",
+          "text": "Hapus nomor keluarga karena anak membuat antrean gaduh."
+        },
+        {
+          "id": "D",
+          "text": "Tawarkan kursi, pastikan panggilan terdengar, dan hubungkan ke koordinator jika perlu penyesuaian lebih lanjut."
+        },
+        {
+          "id": "E",
+          "text": "Minta orang tua keluar untuk menenangkan anak tanpa menyepakati cara memantau giliran."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Waktu tunggu keluarga turun, tetapi perubahan giliran melampaui peran yang dijelaskan.",
+        "B": "Bantuan langsung tersedia, tetapi belum ada tindak lanjut jika hambatan tetap muncul.",
+        "C": "Antrean terlihat terkendali, tetapi akses layanan diputus tanpa dasar yang disebutkan.",
+        "D": "Beban menunggu berkurang dan penyesuaian punya jalur jelas, meski proses koordinasi butuh waktu.",
+        "E": "Suasana ruangan mungkin lebih tenang, tetapi keluarga bisa kehilangan panggilan."
+      },
+      "explanation": "Opsi D berbobot 5. Beban menunggu berkurang dan penyesuaian punya jalur jelas, meski proses koordinasi butuh waktu. Opsi B berbobot 4. Bantuan langsung tersedia, tetapi belum ada tindak lanjut jika hambatan tetap muncul.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Tempat duduk mengurangi beban menunggu sambil memberi waktu memeriksa kebutuhan lain.",
+        "Periksa opsi B sebagai pilihan yang layak. Bantuan langsung tersedia, tetapi belum ada tindak lanjut jika hambatan tetap muncul.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Beban menunggu berkurang dan penyesuaian punya jalur jelas, meski proses koordinasi butuh waktu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-08",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Pengaduan tentang lamanya proses masuk saat loket sibuk. Pemohon menunjukkan tanda terima kemarin. Kamu bisa cek status singkat dan mengarahkan tindak lanjut ke meja pengaduan. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ubah catatan agar pengajuan tampak baru masuk hari ini."
+        },
+        {
+          "id": "B",
+          "text": "Cek tanda terima, jelaskan status yang tercatat, lalu arahkan tindak lanjut ke meja pengaduan."
+        },
+        {
+          "id": "C",
+          "text": "Janji selesai hari ini tanpa mengecek status."
+        },
+        {
+          "id": "D",
+          "text": "Hentikan panggilan untuk memeriksa seluruh riwayat pengajuan."
+        },
+        {
+          "id": "E",
+          "text": "Arahkan ke meja pengaduan dan jelaskan agar membawa tanda terima."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Keterlambatan tampak berkurang, tetapi pengaduan tidak bisa diperiksa dengan jujur.",
+        "B": "Pemohon punya informasi yang dapat dirujuk tanpa menghentikan antrean lama, tetapi cek tetap memakan waktu.",
+        "C": "Ketegangan mungkin turun sesaat, tetapi pemohon bergantung pada janji yang belum berdasar.",
+        "D": "Pemohon mendapat perhatian penuh, tetapi warga lain menunggu pekerjaan yang bisa dilanjutkan di meja lain.",
+        "E": "Loket tetap bergerak, tetapi pemohon belum mendapat konteks status yang tersedia."
+      },
+      "explanation": "Opsi B berbobot 5. Pemohon punya informasi yang dapat dirujuk tanpa menghentikan antrean lama, tetapi cek tetap memakan waktu. Opsi E berbobot 4. Loket tetap bergerak, tetapi pemohon belum mendapat konteks status yang tersedia.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Cek singkat memberi konteks bagi pengaduan dan meja lain dapat menangani sisanya.",
+        "Periksa opsi E sebagai pilihan yang layak. Loket tetap bergerak, tetapi pemohon belum mendapat konteks status yang tersedia.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Pemohon punya informasi yang dapat dirujuk tanpa menghentikan antrean lama, tetapi cek tetap memakan waktu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-09",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Layanan pengambilan dokumen bisa selesai dalam satu menit. Satu loket melayani pengambilan dan pengajuan dari satu daftar. Pimpinan meminta usulan, dan ada meja cadangan yang dapat ditugaskan besok. Apa usulanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pertahankan urutan dan siapkan dokumen pengambilan sebelum nomor dipanggil."
+        },
+        {
+          "id": "B",
+          "text": "Selipkan pengambilan saat pengajuan tampak rumit tanpa memberi tahu antrean."
+        },
+        {
+          "id": "C",
+          "text": "Pisahkan pengambilan ke jam tertentu tanpa menguji kebutuhan pengguna."
+        },
+        {
+          "id": "D",
+          "text": "Laporkan waktu pengambilan sebagai waktu tunggu semua jenis layanan."
+        },
+        {
+          "id": "E",
+          "text": "Usulkan uji meja pengambilan dengan kriteria terbuka dan ukur waktu tunggu kedua layanan."
+        }
+      ],
+      "optionScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Risiko penggeseran kecil, tetapi kapasitas meja cadangan belum diuji.",
+        "B": "Jumlah transaksi cepat meningkat, tetapi pemohon pengajuan tidak tahu kapan gilirannya bergeser.",
+        "C": "Beban loket lebih mudah dijadwalkan, tetapi pilihan waktu warga menyempit.",
+        "D": "Rekap mudah dibuat, tetapi antrean pengajuan tersamarkan.",
+        "E": "Waktu pengambilan bisa turun dan dampak ke pengajuan terlihat, meski perlu pembagian petugas dan pengukuran."
+      },
+      "explanation": "Opsi E berbobot 5. Waktu pengambilan bisa turun dan dampak ke pengajuan terlihat, meski perlu pembagian petugas dan pengukuran. Opsi A berbobot 4. Risiko penggeseran kecil, tetapi kapasitas meja cadangan belum diuji.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Kapasitas tambahan bisa diuji dengan syarat akses yang diumumkan dan waktu tunggu yang dicatat.",
+        "Periksa opsi A sebagai pilihan yang layak. Risiko penggeseran kecil, tetapi kapasitas meja cadangan belum diuji.",
+        "Bandingkan dengan opsi E sebelum menetapkan urutan. Waktu pengambilan bisa turun dan dampak ke pengajuan terlihat, meski perlu pembagian petugas dan pengukuran."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-IN-10",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Petugas menelepon pemohon dengan pengeras suara untuk memastikan dokumen yang tertinggal. Ia hendak membacakan alamat lengkap agar semua cepat mendengar. Ada ruang telepon yang bisa dipakai. Apa usulanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebut potongan alamat keras-keras agar pemilik mendekat."
+        },
+        {
+          "id": "B",
+          "text": "Hubungi pemohon di ruang telepon dengan verifikasi seperlunya dan panggil antrean dengan nomor."
+        },
+        {
+          "id": "C",
+          "text": "Umumkan alamat lengkap dan nomor telepon untuk meminta konfirmasi bersama."
+        },
+        {
+          "id": "D",
+          "text": "Tunda semua panggilan pribadi sampai loket tutup."
+        },
+        {
+          "id": "E",
+          "text": "Matikan pengeras suara dan telepon dari meja dengan volume rendah."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Pencarian cepat, tetapi sebagian data pribadi tetap tersebar.",
+        "B": "Rincian lebih terlindungi dan layanan berjalan, dengan waktu untuk berpindah tempat.",
+        "C": "Konfirmasi mungkin cepat, tetapi rincian tersebar ke orang yang tidak membutuhkannya.",
+        "D": "Paparan di ruang tunggu berkurang, tetapi pemohon bisa kehilangan waktu untuk melengkapi dokumen.",
+        "E": "Proses cepat berlanjut, tetapi orang terdekat masih mungkin mendengar."
+      },
+      "explanation": "Opsi B berbobot 5. Rincian lebih terlindungi dan layanan berjalan, dengan waktu untuk berpindah tempat. Opsi E berbobot 4. Proses cepat berlanjut, tetapi orang terdekat masih mungkin mendengar.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Verifikasi identitas dapat dilakukan lewat kanal pribadi tanpa membuka rincian di ruang umum.",
+        "Periksa opsi E sebagai pilihan yang layak. Proses cepat berlanjut, tetapi orang terdekat masih mungkin mendengar.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Rincian lebih terlindungi dan layanan berjalan, dengan waktu untuk berpindah tempat."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-01",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Konfirmasi pengiriman tiket daring lambat. Pemohon menunjukkan bukti pendaftaran, sementara daftar loket belum memuat namanya. Petugas bisa mencatat pemeriksaan sementara di meja informasi. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tambahkan nama ke daftar dengan jam yang dibuat lebih awal."
+        },
+        {
+          "id": "B",
+          "text": "Minta pemohon mengambil tiket fisik cadangan dan menanti keduanya."
+        },
+        {
+          "id": "C",
+          "text": "Catat bukti di meja informasi, cek status penerimaan, dan jelaskan kapan posisi dapat ditetapkan."
+        },
+        {
+          "id": "D",
+          "text": "Panggil pemohon segera hanya berdasarkan bukti pengiriman."
+        },
+        {
+          "id": "E",
+          "text": "Arahkan ke meja informasi untuk mengecek bukti tanpa menjelaskan langkah berikutnya."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pemohon memperoleh tempat, tetapi jejak antrean tidak lagi dapat dipercaya.",
+        "B": "Ada peluang mendapat layanan, tetapi permintaan dapat menempati dua posisi.",
+        "C": "Klaim dapat ditelusuri tanpa menghambat loket, tetapi pemohon masih menunggu konfirmasi.",
+        "D": "Pemohon cepat maju, tetapi bukti belum menentukan posisi yang sah.",
+        "E": "Pemeriksaan dimulai, tetapi pemohon belum tahu cara mendapatkan keputusan."
+      },
+      "explanation": "Opsi C berbobot 5. Klaim dapat ditelusuri tanpa menghambat loket, tetapi pemohon masih menunggu konfirmasi. Opsi E berbobot 4. Pemeriksaan dimulai, tetapi pemohon belum tahu cara mendapatkan keputusan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Bukti pengiriman perlu dicocokkan dengan status penerimaan.",
+        "Periksa opsi E sebagai pilihan yang layak. Pemeriksaan dimulai, tetapi pemohon belum tahu cara mendapatkan keputusan.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Klaim dapat ditelusuri tanpa menghambat loket, tetapi pemohon masih menunggu konfirmasi."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-02",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Gedung memiliki dua pintu. Petugas baru mendapati warga dari pintu samping tidak melihat petunjuk mengambil tiket. Nomor yang sudah terbit tetap tercatat. Apa perbaikan hari ini?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pindahkan mesin ke pintu samping tanpa pemberitahuan di pintu utama."
+        },
+        {
+          "id": "B",
+          "text": "Mulai penomoran ulang untuk semua orang."
+        },
+        {
+          "id": "C",
+          "text": "Berikan petugas pintu samping hak memilih siapa yang langsung masuk."
+        },
+        {
+          "id": "D",
+          "text": "Pertahankan tiket, pasang petunjuk di kedua pintu, dan arahkan warga yang salah menunggu ke meja informasi."
+        },
+        {
+          "id": "E",
+          "text": "Pasang petunjuk di kedua pintu dan lanjutkan nomor."
+        }
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Satu kelompok terbantu, tetapi masalah berpindah ke kelompok lain.",
+        "B": "Alur baru segera seragam, tetapi posisi warga dengan tiket lama hilang.",
+        "C": "Pintu samping terasa cepat, tetapi dasar giliran tak dapat diterapkan secara konsisten.",
+        "D": "Akses membaik dan keluhan bisa diperiksa, meski butuh petugas untuk mengarahkan.",
+        "E": "Pendatang baru terbantu, tetapi warga yang telanjur salah menunggu mungkin tidak melihat perubahan."
+      },
+      "explanation": "Opsi D berbobot 5. Akses membaik dan keluhan bisa diperiksa, meski butuh petugas untuk mengarahkan. Opsi E berbobot 4. Pendatang baru terbantu, tetapi warga yang telanjur salah menunggu mungkin tidak melihat perubahan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Petunjuk di titik masuk mencegah orang menunggu di lokasi yang salah.",
+        "Periksa opsi E sebagai pilihan yang layak. Pendatang baru terbantu, tetapi warga yang telanjur salah menunggu mungkin tidak melihat perubahan.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Akses membaik dan keluhan bisa diperiksa, meski butuh petugas untuk mengarahkan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-03",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Nomor dipanggil dua kali hampir bersamaan karena dua petugas membuka layar yang sama. Ada daftar transaksi aktif yang dapat dikunci sementara oleh koordinator. Apa responsmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cocokkan transaksi aktif, sepakati pembagian panggilan bersama koordinator, dan jelaskan koreksi kepada warga."
+        },
+        {
+          "id": "B",
+          "text": "Sepakati pembagian panggilan berikutnya tanpa mengecek transaksi yang sedang aktif."
+        },
+        {
+          "id": "C",
+          "text": "Lewati nomor ganda demi mengejar antrean."
+        },
+        {
+          "id": "D",
+          "text": "Minta warga memilih salah satu loket dan lanjutkan dari layar masing-masing."
+        },
+        {
+          "id": "E",
+          "text": "Catat kedua transaksi sebagai selesai untuk merapikan daftar."
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pemrosesan ganda berkurang dan posisi jelas, dengan jeda koordinasi singkat.",
+        "B": "Gangguan baru berkurang, tetapi kasus yang sudah dipanggil ganda belum dibereskan.",
+        "C": "Nomor lain maju cepat, tetapi warga yang sedang dipanggil kehilangan akses.",
+        "D": "Kasus ini mungkin cepat kembali berjalan, tetapi panggilan ganda dapat terulang.",
+        "E": "Layar mudah dibersihkan, tetapi dua status selesai tidak mencerminkan pemeriksaan nyata."
+      },
+      "explanation": "Opsi A berbobot 5. Pemrosesan ganda berkurang dan posisi jelas, dengan jeda koordinasi singkat. Opsi B berbobot 4. Gangguan baru berkurang, tetapi kasus yang sudah dipanggil ganda belum dibereskan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Pencocokan transaksi aktif memungkinkan pembagian kerja yang jelas.",
+        "Periksa opsi B sebagai pilihan yang layak. Gangguan baru berkurang, tetapi kasus yang sudah dipanggil ganda belum dibereskan.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Pemrosesan ganda berkurang dan posisi jelas, dengan jeda koordinasi singkat."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-04",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Seorang pemohon datang bersama penerjemah, tetapi loket memanggil dalam bahasa yang tidak dipahaminya. Papan nomor berfungsi dan penerjemah bersedia mendampingi. Apa tindakanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tunjukkan papan nomor dan gunakan penerjemah dengan persetujuan pemohon saat giliran tiba."
+        },
+        {
+          "id": "B",
+          "text": "Tunjukkan papan nomor dan gunakan petunjuk tertulis yang tersedia."
+        },
+        {
+          "id": "C",
+          "text": "Arahkan penerjemah untuk menjelaskan proses tanpa mengecek kembali pemahaman pemohon."
+        },
+        {
+          "id": "D",
+          "text": "Pindahkan pemohon ke akhir agar petugas punya waktu lebih banyak tanpa membahas alternatif."
+        },
+        {
+          "id": "E",
+          "text": "Abaikan nomor saat warga tidak merespons pengumuman lisan."
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pemohon dapat mengikuti proses, walau penerjemahan membutuhkan waktu.",
+        "B": "Panggilan terbantu, tetapi instruksi berkas mungkin tetap sulit dipahami.",
+        "C": "Loket cepat berlanjut, tetapi salah tafsir sulit diketahui.",
+        "D": "Petugas mendapat ruang waktu, tetapi hambatan bahasa dibayar dengan tambahan tunggu.",
+        "E": "Panggilan bergerak cepat, tetapi sarana yang bisa ia pahami tidak dipakai."
+      },
+      "explanation": "Opsi A berbobot 5. Pemohon dapat mengikuti proses, walau penerjemahan membutuhkan waktu. Opsi B berbobot 4. Panggilan terbantu, tetapi instruksi berkas mungkin tetap sulit dipahami.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Nomor visual membantu panggilan, sementara penerjemah membantu percakapan layanan.",
+        "Periksa opsi B sebagai pilihan yang layak. Panggilan terbantu, tetapi instruksi berkas mungkin tetap sulit dipahami.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Pemohon dapat mengikuti proses, walau penerjemahan membutuhkan waktu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-05",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Laporan harian menunjukkan waktu rata-rata turun, tetapi beberapa pemohon lama menunggu lebih dari satu jam. Data mencakup waktu datang, jenis layanan, dan waktu dipanggil. Apa evaluasi awalmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kumpulkan keluhan tambahan tanpa meninjau catatan waktu."
+        },
+        {
+          "id": "B",
+          "text": "Hapus pencatatan kasus lebih dari satu jam supaya tren lebih rapi."
+        },
+        {
+          "id": "C",
+          "text": "Periksa sebaran waktu dan kasus terlama per jenis layanan, lalu bahas penyebab bersama koordinator."
+        },
+        {
+          "id": "D",
+          "text": "Tampilkan waktu terlama bersama rata-rata."
+        },
+        {
+          "id": "E",
+          "text": "Publikasikan rata-rata saja sebagai bukti semua makin cepat."
+        }
+      ],
+      "optionScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pengalaman warga terwakili sebagian, tetapi ukuran penundaan yang tersedia belum dipakai.",
+        "B": "Angka lebih baik, tetapi dasar evaluasi menjadi menyesatkan.",
+        "C": "Percepatan dan beban antrean terlihat bersamaan, meski analisis menambah pekerjaan.",
+        "D": "Masalah paling besar terlihat, tetapi kelompok dan penyebabnya belum jelas.",
+        "E": "Laporan singkat, tetapi pernyataan menyembunyikan pengalaman warga yang tertunda."
+      },
+      "explanation": "Opsi C berbobot 5. Percepatan dan beban antrean terlihat bersamaan, meski analisis menambah pekerjaan. Opsi D berbobot 4. Masalah paling besar terlihat, tetapi kelompok dan penyebabnya belum jelas.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Lonjakan waktu tunggu sebagian kelompok dapat terlihat saat data ditinjau per jenis layanan.",
+        "Periksa opsi D sebagai pilihan yang layak. Masalah paling besar terlihat, tetapi kelompok dan penyebabnya belum jelas.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Percepatan dan beban antrean terlihat bersamaan, meski analisis menambah pekerjaan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-06",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Hujan membuat area antre luar tidak nyaman. Aula tersedia dengan izin; nomor bisa dipanggil lewat papan portabel. Bagaimana memindahkan tempat tunggu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Layani hanya orang yang mau tetap mengantre di luar."
+        },
+        {
+          "id": "B",
+          "text": "Pindahkan warga dan pertahankan panggilan di pintu lama."
+        },
+        {
+          "id": "C",
+          "text": "Batalkan semua tiket tanpa catatan saat memindahkan antrean."
+        },
+        {
+          "id": "D",
+          "text": "Pindahkan warga ke aula dengan nomor yang sama, tampilkan panggilan portabel, dan arahkan pendatang baru dari pintu lama."
+        },
+        {
+          "id": "E",
+          "text": "Pindahkan warga ke aula dan gunakan urutan kedatangan di aula."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Loket terus bekerja, tetapi akses bergantung pada kesediaan menunggu dalam hujan.",
+        "B": "Warga berhenti kehujanan, tetapi bisa melewatkan panggilan dari aula.",
+        "C": "Penataan ulang mudah, tetapi hak atas posisi dan bukti sebelumnya hilang.",
+        "D": "Warga terlindung dan giliran berlanjut, dengan kebutuhan koordinasi dua lokasi.",
+        "E": "Pemindahan cepat, tetapi warga yang berjalan lebih pelan bisa kehilangan posisi."
+      },
+      "explanation": "Opsi D berbobot 5. Warga terlindung dan giliran berlanjut, dengan kebutuhan koordinasi dua lokasi. Opsi B berbobot 4. Warga berhenti kehujanan, tetapi bisa melewatkan panggilan dari aula.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Pemindahan tempat dapat menjaga posisi jika daftar dan panggilan ikut dibawa.",
+        "Periksa opsi B sebagai pilihan yang layak. Warga berhenti kehujanan, tetapi bisa melewatkan panggilan dari aula.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Warga terlindung dan giliran berlanjut, dengan kebutuhan koordinasi dua lokasi."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-07",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Koordinator mengizinkan nomor kembali setelah koreksi selama bukti kembali dicatat. Dua warga kembali, tetapi hanya satu memiliki tanda. Buku koreksi dapat dipakai untuk memeriksa klaim lainnya. Apa keputusanmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coret catatan penanda lalu buat keputusan berdasarkan siapa yang lebih mendesak."
+        },
+        {
+          "id": "B",
+          "text": "Proses tanda yang sah, cocokkan klaim kedua dengan buku koreksi, dan jelaskan keputusan masing-masing."
+        },
+        {
+          "id": "C",
+          "text": "Masukkan keduanya sebagai nomor kembali berdasarkan pengakuan lisan."
+        },
+        {
+          "id": "D",
+          "text": "Tunda keduanya sampai seluruh buku koreksi diperiksa."
+        },
+        {
+          "id": "E",
+          "text": "Proses tanda yang sah dan minta pemohon kedua menghubungi koordinator untuk penelusuran."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Ketegangan mungkin cepat reda, tetapi dasar pemeriksaan dihilangkan.",
+        "B": "Satu kasus berjalan dan kasus kedua punya jalur verifikasi, meski butuh pengecekan tambahan.",
+        "C": "Pelayanan cepat, tetapi klaim kedua belum diperiksa dan bisa menggeser warga lain.",
+        "D": "Keputusan bisa dibuat bersamaan, tetapi kasus dengan bukti cukup ikut tertunda.",
+        "E": "Bukti pertama terpakai, tetapi pemohon kedua menunggu pemeriksaan yang bisa dimulai sekarang."
+      },
+      "explanation": "Opsi B berbobot 5. Satu kasus berjalan dan kasus kedua punya jalur verifikasi, meski butuh pengecekan tambahan. Opsi E berbobot 4. Bukti pertama terpakai, tetapi pemohon kedua menunggu pemeriksaan yang bisa dimulai sekarang.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Catatan koreksi dapat membantu memeriksa klaim tanpa memberi posisi berdasarkan ingatan semata.",
+        "Periksa opsi E sebagai pilihan yang layak. Bukti pertama terpakai, tetapi pemohon kedua menunggu pemeriksaan yang bisa dimulai sekarang.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Satu kasus berjalan dan kasus kedua punya jalur verifikasi, meski butuh pengecekan tambahan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-08",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Warga mengeluhkan petugas menjanjikan bahwa biaya akan dipotong bila berkas diserahkan lewat temannya. Informasi biaya resmi unit dapat dicek di meja informasi. Apa langkahmu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Periksa informasi biaya dan jelaskan jalur pengajuan biasa."
+        },
+        {
+          "id": "B",
+          "text": "Minta warga mencoba penawaran dulu agar terlihat apakah benar lebih murah."
+        },
+        {
+          "id": "C",
+          "text": "Minta warga mengabaikan penawaran tanpa menunjukkan acuan biaya."
+        },
+        {
+          "id": "D",
+          "text": "Arahkan warga membayar lewat teman tersebut supaya antrean lebih pendek."
+        },
+        {
+          "id": "E",
+          "text": "Ajak warga mengecek informasi biaya melalui meja informasi, jelaskan jalur pengajuan biasa, dan teruskan laporan melalui koordinator."
+        }
+      ],
+      "optionScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Warga punya acuan, tetapi potensi penawaran serupa tidak tercatat untuk ditinjau.",
+        "B": "Hasil mungkin cepat diketahui, tetapi warga dipaparkan pada jalur yang belum dapat dipertanggungjawabkan.",
+        "C": "Warga mungkin terhindar dari transaksi, tetapi masih bingung tentang biaya.",
+        "D": "Loket tampak lebih longgar, tetapi proses biaya dan akses tidak dapat diawasi.",
+        "E": "Warga bisa memilih berdasarkan informasi yang dapat diperiksa dan laporan ditangani, dengan waktu untuk koordinasi."
+      },
+      "explanation": "Opsi E berbobot 5. Warga bisa memilih berdasarkan informasi yang dapat diperiksa dan laporan ditangani, dengan waktu untuk koordinasi. Opsi A berbobot 4. Warga punya acuan, tetapi potensi penawaran serupa tidak tercatat untuk ditinjau.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Acuan biaya unit dan jalur pengaduan membantu warga menghindari transaksi yang tidak jelas.",
+        "Periksa opsi A sebagai pilihan yang layak. Warga punya acuan, tetapi potensi penawaran serupa tidak tercatat untuk ditinjau.",
+        "Bandingkan dengan opsi E sebelum menetapkan urutan. Warga bisa memilih berdasarkan informasi yang dapat diperiksa dan laporan ditangani, dengan waktu untuk koordinasi."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-09",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Mendekati jam istirahat, dua petugas harus bergantian. Satu transaksi sedang memerlukan konfirmasi. Petugas pengganti boleh meneruskan dengan catatan serah terima. Apa langkahnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minta pemohon mengambil nomor baru agar petugas pengganti mudah memulai."
+        },
+        {
+          "id": "B",
+          "text": "Catat tahap yang sudah dicek, serahkan kebutuhan konfirmasi, dan beri tahu pemohon bahwa posisinya tetap."
+        },
+        {
+          "id": "C",
+          "text": "Tandai konfirmasi selesai agar transaksi bisa langsung ditutup."
+        },
+        {
+          "id": "D",
+          "text": "Lanjutkan sendiri sampai konfirmasi datang tanpa memberi informasi kepada petugas pengganti."
+        },
+        {
+          "id": "E",
+          "text": "Serahkan berkas dengan catatan yang lengkap tanpa memberi kabar kepada pemohon."
+        }
+      ],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Pembagian kerja sederhana, tetapi pemohon mengulang waktu tunggu.",
+        "B": "Proses berlanjut dan pemohon tahu statusnya, dengan jeda singkat untuk mencatat.",
+        "C": "Pergantian cepat, tetapi catatan menyatakan pemeriksaan yang belum terjadi.",
+        "D": "Konteks tetap dipegang satu petugas, tetapi pergantian loket tertahan tanpa kepastian.",
+        "E": "Pemeriksaan dapat dilanjutkan, tetapi pemohon berisiko mengira gilirannya hilang."
+      },
+      "explanation": "Opsi B berbobot 5. Proses berlanjut dan pemohon tahu statusnya, dengan jeda singkat untuk mencatat. Opsi E berbobot 4. Pemeriksaan dapat dilanjutkan, tetapi pemohon berisiko mengira gilirannya hilang.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Serah terima perlu membedakan bagian yang sudah selesai dan yang masih menunggu.",
+        "Periksa opsi E sebagai pilihan yang layak. Pemeriksaan dapat dilanjutkan, tetapi pemohon berisiko mengira gilirannya hilang.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Proses berlanjut dan pemohon tahu statusnya, dengan jeda singkat untuk mencatat."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D012-DG-10",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Hari ini kapasitas pencetakan turun. Sebagian warga hanya perlu bukti sementara yang tersedia dan sebagian menunggu dokumen final. Apa cara memberi pilihan tanpa menutup akses cetak?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catat dokumen final sudah dicetak ketika hanya menyerahkan bukti sementara."
+        },
+        {
+          "id": "B",
+          "text": "Tawarkan bukti sementara hanya kepada warga yang bertanya lebih dulu."
+        },
+        {
+          "id": "C",
+          "text": "Jelaskan keterbatasan dan pilihan bukti sementara, lalu pertahankan giliran bagi warga yang masih perlu dokumen final."
+        },
+        {
+          "id": "D",
+          "text": "Keluarkan semua pemohon yang tampak dapat memakai bukti sementara dari daftar cetak."
+        },
+        {
+          "id": "E",
+          "text": "Pertahankan semua giliran cetak dan umumkan bahwa proses melambat."
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Laporan terlihat lancar, tetapi warga dan petugas kehilangan informasi status sebenarnya.",
+        "B": "Beban cetak mungkin berkurang, tetapi akses informasi tidak merata.",
+        "C": "Beban cetak dapat turun tanpa mencabut akses warga, meski petugas perlu menjelaskan pilihan.",
+        "D": "Daftar berkurang cepat, tetapi petugas belum tahu kebutuhan masing-masing.",
+        "E": "Akses final terjaga, tetapi beberapa warga bisa menunggu padahal bukti sementara cukup."
+      },
+      "explanation": "Opsi C berbobot 5. Beban cetak dapat turun tanpa mencabut akses warga, meski petugas perlu menjelaskan pilihan. Opsi E berbobot 4. Akses final terjaga, tetapi beberapa warga bisa menunggu padahal bukti sementara cukup.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Kebutuhan warga berbeda, sehingga pilihan perlu dijelaskan sebelum mengubah antrean cetak.",
+        "Periksa opsi E sebagai pilihan yang layak. Akses final terjaga, tetapi beberapa warga bisa menunggu padahal bukti sementara cukup.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Beban cetak dapat turun tanpa mencabut akses warga, meski petugas perlu menjelaskan pilihan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED"
+    }
+  ]
+}

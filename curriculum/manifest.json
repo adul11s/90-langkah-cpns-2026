@@ -1,0 +1,2870 @@
+{
+  "schemaVersion": "1.0",
+  "status": "DRAFT",
+  "defaultStartDate": "2026-12-03",
+  "totalDays": 90,
+  "timezone": "Asia/Jakarta",
+  "lessons": [
+    {
+      "id": "day-001",
+      "day": 1,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Diagnostik awal SKD dan pengantar analisis kebijakan",
+      "prerequisites": [],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-pancasila",
+        "twk-uud",
+        "tiu-hitung",
+        "tiu-persen",
+        "tiu-verbal",
+        "tiu-logika",
+        "tkp-layanan",
+        "tkp-integritas",
+        "tkp-jejaring",
+        "tkp-inklusi",
+        "skb-analisis-dasar"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 30
+      },
+      "sourceIds": [
+        "uud-1945-mpr",
+        "seleksi-cpns-target",
+        "kepmenpanrb-674-2026"
+      ],
+      "files": {
+        "metadata": "curriculum/day-001/metadata.json",
+        "lesson": "curriculum/day-001/lesson.md",
+        "examples": "curriculum/day-001/examples.json",
+        "practice": "curriculum/day-001/practice.json"
+      }
+    },
+    {
+      "id": "day-002",
+      "day": 2,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Operasi hitung dasar",
+      "prerequisites": [
+        "day-001"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-hitung"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "aritmetika-lokal-day-002"
+      ],
+      "files": {
+        "metadata": "curriculum/day-002/metadata.json",
+        "lesson": "curriculum/day-002/lesson.md",
+        "examples": "curriculum/day-002/examples.json",
+        "practice": "curriculum/day-002/practice.json"
+      }
+    },
+    {
+      "id": "day-003",
+      "day": 3,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Pancasila dalam kasus",
+      "prerequisites": [
+        "day-001"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-pancasila"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "uud-pembukaan-alinea-iv"
+      ],
+      "files": {
+        "metadata": "curriculum/day-003/metadata.json",
+        "lesson": "curriculum/day-003/lesson.md",
+        "examples": "curriculum/day-003/examples.json",
+        "practice": "curriculum/day-003/practice.json"
+      }
+    },
+    {
+      "id": "day-004",
+      "day": 4,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Pecahan, desimal, dan pengantar ASN",
+      "prerequisites": [
+        "day-002"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-pecahan",
+        "skb-asn"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 18
+      },
+      "sourceIds": [
+        "aritmetika-day-004",
+        "uu20-2023-entri",
+        "uu20-2023-naskah",
+        "uu25-2009-layanan"
+      ],
+      "files": {
+        "metadata": "curriculum/day-004/metadata.json",
+        "lesson": "curriculum/day-004/lesson.md",
+        "examples": "curriculum/day-004/examples.json",
+        "practice": "curriculum/day-004/practice.json"
+      }
+    },
+    {
+      "id": "day-005",
+      "day": 5,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Persentase dan respons TKP",
+      "prerequisites": [
+        "day-004"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-persen",
+        "tkp-layanan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 18
+      },
+      "sourceIds": [
+        "materi-lokal-day-005",
+        "uu-25-2009-pasal-4"
+      ],
+      "files": {
+        "metadata": "curriculum/day-005/metadata.json",
+        "lesson": "curriculum/day-005/lesson.md",
+        "examples": "curriculum/day-005/examples.json",
+        "practice": "curriculum/day-005/practice.json"
+      }
+    },
+    {
+      "id": "day-006",
+      "day": 6,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "UUD dan hubungan verbal",
+      "prerequisites": [
+        "day-003"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-uud",
+        "tiu-verbal"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 16
+      },
+      "sourceIds": [
+        "uud-1945-jdih-dpr-day-006"
+      ],
+      "files": {
+        "metadata": "curriculum/day-006/metadata.json",
+        "lesson": "curriculum/day-006/lesson.md",
+        "examples": "curriculum/day-006/examples.json",
+        "practice": "curriculum/day-006/practice.json"
+      }
+    },
+    {
+      "id": "day-007",
+      "day": 7,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Mini tryout dan review awal",
+      "prerequisites": [
+        "day-002",
+        "day-003",
+        "day-004",
+        "day-005",
+        "day-006"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi",
+        "skd-review",
+        "twk-uud",
+        "twk-pancasila",
+        "tiu-hitung",
+        "tiu-pecahan",
+        "tiu-persen",
+        "tiu-verbal",
+        "tiu-logika",
+        "tkp-layanan",
+        "tkp-integritas",
+        "tkp-jejaring",
+        "tkp-inklusi",
+        "skb-analisis-dasar"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 18
+      },
+      "sourceIds": [
+        "uud-1945-dpr-day-007",
+        "latihan-asli-day-007",
+        "seleksi-cpns-target",
+        "kepmenpanrb-674-2026"
+      ],
+      "files": {
+        "metadata": "curriculum/day-007/metadata.json",
+        "lesson": "curriculum/day-007/lesson.md",
+        "examples": "curriculum/day-007/examples.json",
+        "practice": "curriculum/day-007/practice.json"
+      }
+    },
+    {
+      "id": "day-008",
+      "day": 8,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "FPB dan KPK",
+      "prerequisites": [
+        "day-002"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-fpb-kpk"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-008"
+      ],
+      "files": {
+        "metadata": "curriculum/day-008/metadata.json",
+        "lesson": "curriculum/day-008/lesson.md",
+        "examples": "curriculum/day-008/examples.json",
+        "practice": "curriculum/day-008/practice.json"
+      }
+    },
+    {
+      "id": "day-009",
+      "day": 9,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Sejarah pergerakan nasional",
+      "prerequisites": [
+        "day-006"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-sejarah"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-009",
+        "day009-r1-yogyakarta-sejarah",
+        "day009-r2-arsip-muhammadiyah",
+        "day009-r3-ki-hajar-dewantara",
+        "day009-r4-panduan-museum-sumpah-pemuda",
+        "day009-r5-museum-sumpah-pemuda",
+        "day009-r6-panduan-kliping",
+        "day009-r7-pedoman-hari-ibu-2017"
+      ],
+      "files": {
+        "metadata": "curriculum/day-009/metadata.json",
+        "lesson": "curriculum/day-009/lesson.md",
+        "examples": "curriculum/day-009/examples.json",
+        "practice": "curriculum/day-009/practice.json"
+      }
+    },
+    {
+      "id": "day-010",
+      "day": 10,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Bahasa Indonesia efektif",
+      "prerequisites": [
+        "day-006"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-bahasa"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-010"
+      ],
+      "files": {
+        "metadata": "curriculum/day-010/metadata.json",
+        "lesson": "curriculum/day-010/lesson.md",
+        "examples": "curriculum/day-010/examples.json",
+        "practice": "curriculum/day-010/practice.json"
+      }
+    },
+    {
+      "id": "day-011",
+      "day": 11,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "NKRI dan lembaga negara",
+      "prerequisites": [
+        "day-006"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-nkri",
+        "twk-lembaga"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "uud-1945-jdih-dpr-day-011",
+        "local-day-011"
+      ],
+      "files": {
+        "metadata": "curriculum/day-011/metadata.json",
+        "lesson": "curriculum/day-011/lesson.md",
+        "examples": "curriculum/day-011/examples.json",
+        "practice": "curriculum/day-011/practice.json"
+      }
+    },
+    {
+      "id": "day-012",
+      "day": 12,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Etika pelayanan dasar",
+      "prerequisites": [
+        "day-005"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "tkp-integritas"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-012"
+      ],
+      "files": {
+        "metadata": "curriculum/day-012/metadata.json",
+        "lesson": "curriculum/day-012/lesson.md",
+        "examples": "curriculum/day-012/examples.json",
+        "practice": "curriculum/day-012/practice.json"
+      }
+    },
+    {
+      "id": "day-013",
+      "day": 13,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Bhinneka dan akses layanan",
+      "prerequisites": [
+        "day-003",
+        "day-012"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-bhinneka",
+        "tkp-inklusi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-013"
+      ],
+      "files": {
+        "metadata": "curriculum/day-013/metadata.json",
+        "lesson": "curriculum/day-013/lesson.md",
+        "examples": "curriculum/day-013/examples.json",
+        "practice": "curriculum/day-013/practice.json"
+      }
+    },
+    {
+      "id": "day-014",
+      "day": 14,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Review fundamental",
+      "prerequisites": [
+        "day-007",
+        "day-008",
+        "day-009",
+        "day-010",
+        "day-011",
+        "day-012",
+        "day-013"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-014",
+        "muspada-sejarah-sumpah-pemuda-day-014",
+        "uud-1945-jdih-dpr-day-014"
+      ],
+      "files": {
+        "metadata": "curriculum/day-014/metadata.json",
+        "lesson": "curriculum/day-014/lesson.md",
+        "examples": "curriculum/day-014/examples.json",
+        "practice": "curriculum/day-014/practice.json"
+      }
+    },
+    {
+      "id": "day-015",
+      "day": 15,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Rasio dan proporsi",
+      "prerequisites": [
+        "day-004",
+        "day-008"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-rasio"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-015"
+      ],
+      "files": {
+        "metadata": "curriculum/day-015/metadata.json",
+        "lesson": "curriculum/day-015/lesson.md",
+        "examples": "curriculum/day-015/examples.json",
+        "practice": "curriculum/day-015/practice.json"
+      }
+    },
+    {
+      "id": "day-016",
+      "day": 16,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Aljabar satu variabel",
+      "prerequisites": [
+        "day-002",
+        "day-015"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-aljabar"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-016"
+      ],
+      "files": {
+        "metadata": "curriculum/day-016/metadata.json",
+        "lesson": "curriculum/day-016/lesson.md",
+        "examples": "curriculum/day-016/examples.json",
+        "practice": "curriculum/day-016/practice.json"
+      }
+    },
+    {
+      "id": "day-017",
+      "day": 17,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Deret aritmetika dan pola",
+      "prerequisites": [
+        "day-002"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-deret"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-017"
+      ],
+      "files": {
+        "metadata": "curriculum/day-017/metadata.json",
+        "lesson": "curriculum/day-017/lesson.md",
+        "examples": "curriculum/day-017/examples.json",
+        "practice": "curriculum/day-017/practice.json"
+      }
+    },
+    {
+      "id": "day-018",
+      "day": 18,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Silogisme dasar",
+      "prerequisites": [
+        "day-001",
+        "day-006"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-logika"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-018"
+      ],
+      "files": {
+        "metadata": "curriculum/day-018/metadata.json",
+        "lesson": "curriculum/day-018/lesson.md",
+        "examples": "curriculum/day-018/examples.json",
+        "practice": "curriculum/day-018/practice.json"
+      }
+    },
+    {
+      "id": "day-019",
+      "day": 19,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Analogi dan padanan",
+      "prerequisites": [
+        "day-006",
+        "day-010"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-verbal"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-019",
+        "kepmenpanrb-674-2026-day-019"
+      ],
+      "files": {
+        "metadata": "curriculum/day-019/metadata.json",
+        "lesson": "curriculum/day-019/lesson.md",
+        "examples": "curriculum/day-019/examples.json",
+        "practice": "curriculum/day-019/practice.json"
+      }
+    },
+    {
+      "id": "day-020",
+      "day": 20,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Penalaran analitis",
+      "prerequisites": [
+        "day-018"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-analitis"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-020"
+      ],
+      "files": {
+        "metadata": "curriculum/day-020/metadata.json",
+        "lesson": "curriculum/day-020/lesson.md",
+        "examples": "curriculum/day-020/examples.json",
+        "practice": "curriculum/day-020/practice.json"
+      }
+    },
+    {
+      "id": "day-021",
+      "day": 21,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Figural dasar",
+      "prerequisites": [
+        "day-017"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-figural"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-021",
+        "kepmenpanrb-674-2026-day-021"
+      ],
+      "files": {
+        "metadata": "curriculum/day-021/metadata.json",
+        "lesson": "curriculum/day-021/lesson.md",
+        "examples": "curriculum/day-021/examples.json",
+        "practice": "curriculum/day-021/practice.json"
+      }
+    },
+    {
+      "id": "day-022",
+      "day": 22,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Nasionalisme dalam praktik",
+      "prerequisites": [
+        "day-009",
+        "day-013"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-nasionalisme"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-022"
+      ],
+      "files": {
+        "metadata": "curriculum/day-022/metadata.json",
+        "lesson": "curriculum/day-022/lesson.md",
+        "examples": "curriculum/day-022/examples.json",
+        "practice": "curriculum/day-022/practice.json"
+      }
+    },
+    {
+      "id": "day-023",
+      "day": 23,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Integritas dan konflik kepentingan",
+      "prerequisites": [
+        "day-012"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-integritas",
+        "tkp-integritas"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-023"
+      ],
+      "files": {
+        "metadata": "curriculum/day-023/metadata.json",
+        "lesson": "curriculum/day-023/lesson.md",
+        "examples": "curriculum/day-023/examples.json",
+        "practice": "curriculum/day-023/practice.json"
+      }
+    },
+    {
+      "id": "day-024",
+      "day": 24,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Bela negara dan literasi informasi",
+      "prerequisites": [
+        "day-011",
+        "day-022"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-bela-negara"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-024"
+      ],
+      "files": {
+        "metadata": "curriculum/day-024/metadata.json",
+        "lesson": "curriculum/day-024/lesson.md",
+        "examples": "curriculum/day-024/examples.json",
+        "practice": "curriculum/day-024/practice.json"
+      }
+    },
+    {
+      "id": "day-025",
+      "day": 25,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Layanan publik berbasis kebutuhan",
+      "prerequisites": [
+        "day-012",
+        "day-013"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "skb-layanan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-025"
+      ],
+      "files": {
+        "metadata": "curriculum/day-025/metadata.json",
+        "lesson": "curriculum/day-025/lesson.md",
+        "examples": "curriculum/day-025/examples.json",
+        "practice": "curriculum/day-025/practice.json"
+      }
+    },
+    {
+      "id": "day-026",
+      "day": 26,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Dasar kebijakan publik",
+      "prerequisites": [
+        "day-001",
+        "day-025"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-kebijakan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-026"
+      ],
+      "files": {
+        "metadata": "curriculum/day-026/metadata.json",
+        "lesson": "curriculum/day-026/lesson.md",
+        "examples": "curriculum/day-026/examples.json",
+        "practice": "curriculum/day-026/practice.json"
+      }
+    },
+    {
+      "id": "day-027",
+      "day": 27,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Aritmetika sosial",
+      "prerequisites": [
+        "day-005",
+        "day-015"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-aritmetika-sosial"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-027"
+      ],
+      "files": {
+        "metadata": "curriculum/day-027/metadata.json",
+        "lesson": "curriculum/day-027/lesson.md",
+        "examples": "curriculum/day-027/examples.json",
+        "practice": "curriculum/day-027/practice.json"
+      }
+    },
+    {
+      "id": "day-028",
+      "day": 28,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Jarak, waktu, dan kecepatan",
+      "prerequisites": [
+        "day-015",
+        "day-016"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-jarak-waktu"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-028"
+      ],
+      "files": {
+        "metadata": "curriculum/day-028/metadata.json",
+        "lesson": "curriculum/day-028/lesson.md",
+        "examples": "curriculum/day-028/examples.json",
+        "practice": "curriculum/day-028/practice.json"
+      }
+    },
+    {
+      "id": "day-029",
+      "day": 29,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Jejaring kerja dan profesionalisme",
+      "prerequisites": [
+        "day-012",
+        "day-025"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-jejaring",
+        "tkp-integritas"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-029"
+      ],
+      "files": {
+        "metadata": "curriculum/day-029/metadata.json",
+        "lesson": "curriculum/day-029/lesson.md",
+        "examples": "curriculum/day-029/examples.json",
+        "practice": "curriculum/day-029/practice.json"
+      }
+    },
+    {
+      "id": "day-030",
+      "day": 30,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Tryout inti dan perbaikan",
+      "prerequisites": [
+        "day-014",
+        "day-015",
+        "day-016",
+        "day-017",
+        "day-018",
+        "day-019",
+        "day-020",
+        "day-021",
+        "day-022",
+        "day-023",
+        "day-024",
+        "day-027",
+        "day-028",
+        "day-029"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi",
+        "skd-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-030",
+        "kepmenpanrb-674-2026"
+      ],
+      "files": {
+        "metadata": "curriculum/day-030/metadata.json",
+        "lesson": "curriculum/day-030/lesson.md",
+        "examples": "curriculum/day-030/examples.json",
+        "practice": "curriculum/day-030/practice.json"
+      }
+    },
+    {
+      "id": "day-031",
+      "day": 31,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Kerja bersama dan debit",
+      "prerequisites": [
+        "day-015",
+        "day-016",
+        "day-028"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-laju"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "local-day-031"
+      ],
+      "files": {
+        "metadata": "curriculum/day-031/metadata.json",
+        "lesson": "curriculum/day-031/lesson.md",
+        "examples": "curriculum/day-031/examples.json",
+        "practice": "curriculum/day-031/practice.json"
+      }
+    },
+    {
+      "id": "day-032",
+      "day": 32,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Perbandingan kuantitatif",
+      "prerequisites": [
+        "day-015",
+        "day-016"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-perbandingan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "local-day-032"
+      ],
+      "files": {
+        "metadata": "curriculum/day-032/metadata.json",
+        "lesson": "curriculum/day-032/lesson.md",
+        "examples": "curriculum/day-032/examples.json",
+        "practice": "curriculum/day-032/practice.json"
+      }
+    },
+    {
+      "id": "day-033",
+      "day": 33,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Soal cerita numerik kompleks",
+      "prerequisites": [
+        "day-016",
+        "day-027",
+        "day-031"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-aljabar",
+        "tiu-rasio"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "local-day-033"
+      ],
+      "files": {
+        "metadata": "curriculum/day-033/metadata.json",
+        "lesson": "curriculum/day-033/lesson.md",
+        "examples": "curriculum/day-033/examples.json",
+        "practice": "curriculum/day-033/practice.json"
+      }
+    },
+    {
+      "id": "day-034",
+      "day": 34,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Analitis dan figural lanjutan",
+      "prerequisites": [
+        "day-020",
+        "day-021"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-analitis",
+        "tiu-figural"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "local-day-034"
+      ],
+      "files": {
+        "metadata": "curriculum/day-034/metadata.json",
+        "lesson": "curriculum/day-034/lesson.md",
+        "examples": "curriculum/day-034/examples.json",
+        "practice": "curriculum/day-034/practice.json"
+      }
+    },
+    {
+      "id": "day-035",
+      "day": 35,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "TWK berbasis bukti",
+      "prerequisites": [
+        "day-034"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-uud",
+        "twk-integritas"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-035"
+      ],
+      "files": {
+        "metadata": "curriculum/day-035/metadata.json",
+        "lesson": "curriculum/day-035/lesson.md",
+        "examples": "curriculum/day-035/examples.json",
+        "practice": "curriculum/day-035/practice.json"
+      }
+    },
+    {
+      "id": "day-036",
+      "day": 36,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "TKP dilema layanan",
+      "prerequisites": [
+        "day-035"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "tkp-inklusi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-036"
+      ],
+      "files": {
+        "metadata": "curriculum/day-036/metadata.json",
+        "lesson": "curriculum/day-036/lesson.md",
+        "examples": "curriculum/day-036/examples.json",
+        "practice": "curriculum/day-036/practice.json"
+      }
+    },
+    {
+      "id": "day-037",
+      "day": 37,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "TKP dan penggunaan TIK",
+      "prerequisites": [
+        "day-036"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-tik",
+        "tkp-integritas"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-037"
+      ],
+      "files": {
+        "metadata": "curriculum/day-037/metadata.json",
+        "lesson": "curriculum/day-037/lesson.md",
+        "examples": "curriculum/day-037/examples.json",
+        "practice": "curriculum/day-037/practice.json"
+      }
+    },
+    {
+      "id": "day-038",
+      "day": 38,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "TKP menghadapi intoleransi",
+      "prerequisites": [
+        "day-037"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-inklusi",
+        "tkp-antiradikalisme"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-038"
+      ],
+      "files": {
+        "metadata": "curriculum/day-038/metadata.json",
+        "lesson": "curriculum/day-038/lesson.md",
+        "examples": "curriculum/day-038/examples.json",
+        "practice": "curriculum/day-038/practice.json"
+      }
+    },
+    {
+      "id": "day-039",
+      "day": 39,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Administrasi pemerintahan",
+      "prerequisites": [
+        "day-038"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-039",
+        "uu-30-2014-day-039"
+      ],
+      "files": {
+        "metadata": "curriculum/day-039/metadata.json",
+        "lesson": "curriculum/day-039/lesson.md",
+        "examples": "curriculum/day-039/examples.json",
+        "practice": "curriculum/day-039/practice.json"
+      }
+    },
+    {
+      "id": "day-040",
+      "day": 40,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Tata naskah dinas pengantar",
+      "prerequisites": [
+        "day-039"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tata-naskah"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-040",
+        "peraturan-anri-5-2021-day-040"
+      ],
+      "files": {
+        "metadata": "curriculum/day-040/metadata.json",
+        "lesson": "curriculum/day-040/lesson.md",
+        "examples": "curriculum/day-040/examples.json",
+        "practice": "curriculum/day-040/practice.json"
+      }
+    },
+    {
+      "id": "day-041",
+      "day": 41,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Struktur kementerian dan unit kerja",
+      "prerequisites": [
+        "day-011",
+        "day-039"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-organisasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-041"
+      ],
+      "files": {
+        "metadata": "curriculum/day-041/metadata.json",
+        "lesson": "curriculum/day-041/lesson.md",
+        "examples": "curriculum/day-041/examples.json",
+        "practice": "curriculum/day-041/practice.json"
+      }
+    },
+    {
+      "id": "day-042",
+      "day": 42,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Kecepatan numerik",
+      "prerequisites": [
+        "day-017",
+        "day-031",
+        "day-032",
+        "day-033"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-kecepatan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-042"
+      ],
+      "files": {
+        "metadata": "curriculum/day-042/metadata.json",
+        "lesson": "curriculum/day-042/lesson.md",
+        "examples": "curriculum/day-042/examples.json",
+        "practice": "curriculum/day-042/practice.json"
+      }
+    },
+    {
+      "id": "day-043",
+      "day": 43,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "TWK dan tafsir kasus",
+      "prerequisites": [
+        "day-022",
+        "day-024",
+        "day-035"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-nasionalisme",
+        "twk-bhinneka"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-043"
+      ],
+      "files": {
+        "metadata": "curriculum/day-043/metadata.json",
+        "lesson": "curriculum/day-043/lesson.md",
+        "examples": "curriculum/day-043/examples.json",
+        "practice": "curriculum/day-043/practice.json"
+      }
+    },
+    {
+      "id": "day-044",
+      "day": 44,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "SKB pendidikan pengantar",
+      "prerequisites": [
+        "day-026",
+        "day-041"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-pendidikan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-044"
+      ],
+      "files": {
+        "metadata": "curriculum/day-044/metadata.json",
+        "lesson": "curriculum/day-044/lesson.md",
+        "examples": "curriculum/day-044/examples.json",
+        "practice": "curriculum/day-044/practice.json"
+      }
+    },
+    {
+      "id": "day-045",
+      "day": 45,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Tryout lanjutan",
+      "prerequisites": [
+        "day-030",
+        "day-034",
+        "day-035",
+        "day-036",
+        "day-037",
+        "day-038",
+        "day-042",
+        "day-043"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi",
+        "skd-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-045"
+      ],
+      "files": {
+        "metadata": "curriculum/day-045/metadata.json",
+        "lesson": "curriculum/day-045/lesson.md",
+        "examples": "curriculum/day-045/examples.json",
+        "practice": "curriculum/day-045/practice.json"
+      }
+    },
+    {
+      "id": "day-046",
+      "day": 46,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Simulasi CAT awal",
+      "prerequisites": [
+        "day-045"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-strategi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-046"
+      ],
+      "files": {
+        "metadata": "curriculum/day-046/metadata.json",
+        "lesson": "curriculum/day-046/lesson.md",
+        "examples": "curriculum/day-046/examples.json",
+        "practice": "curriculum/day-046/practice.json"
+      }
+    },
+    {
+      "id": "day-047",
+      "day": 47,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Remedial numerik terarah",
+      "prerequisites": [
+        "day-042",
+        "day-045"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-remedial"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-047"
+      ],
+      "files": {
+        "metadata": "curriculum/day-047/metadata.json",
+        "lesson": "curriculum/day-047/lesson.md",
+        "examples": "curriculum/day-047/examples.json",
+        "practice": "curriculum/day-047/practice.json"
+      }
+    },
+    {
+      "id": "day-048",
+      "day": 48,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Remedial verbal dan logika",
+      "prerequisites": [
+        "day-034",
+        "day-045"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-verbal",
+        "tiu-logika"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-048"
+      ],
+      "files": {
+        "metadata": "curriculum/day-048/metadata.json",
+        "lesson": "curriculum/day-048/lesson.md",
+        "examples": "curriculum/day-048/examples.json",
+        "practice": "curriculum/day-048/practice.json"
+      }
+    },
+    {
+      "id": "day-049",
+      "day": 49,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Remedial TWK",
+      "prerequisites": [
+        "day-043",
+        "day-045"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-remedial"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-049"
+      ],
+      "files": {
+        "metadata": "curriculum/day-049/metadata.json",
+        "lesson": "curriculum/day-049/lesson.md",
+        "examples": "curriculum/day-049/examples.json",
+        "practice": "curriculum/day-049/practice.json"
+      }
+    },
+    {
+      "id": "day-050",
+      "day": 50,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Remedial TKP",
+      "prerequisites": [
+        "day-038",
+        "day-045"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-remedial"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-050"
+      ],
+      "files": {
+        "metadata": "curriculum/day-050/metadata.json",
+        "lesson": "curriculum/day-050/lesson.md",
+        "examples": "curriculum/day-050/examples.json",
+        "practice": "curriculum/day-050/practice.json"
+      }
+    },
+    {
+      "id": "day-051",
+      "day": 51,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Tryout SKD terukur",
+      "prerequisites": [
+        "day-046",
+        "day-047",
+        "day-048",
+        "day-049",
+        "day-050"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-strategi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-051"
+      ],
+      "files": {
+        "metadata": "curriculum/day-051/metadata.json",
+        "lesson": "curriculum/day-051/lesson.md",
+        "examples": "curriculum/day-051/examples.json",
+        "practice": "curriculum/day-051/practice.json"
+      }
+    },
+    {
+      "id": "day-052",
+      "day": 52,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Tinjau strategi waktu",
+      "prerequisites": [
+        "day-051"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-strategi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-052"
+      ],
+      "files": {
+        "metadata": "curriculum/day-052/metadata.json",
+        "lesson": "curriculum/day-052/lesson.md",
+        "examples": "curriculum/day-052/examples.json",
+        "practice": "curriculum/day-052/practice.json"
+      }
+    },
+    {
+      "id": "day-053",
+      "day": 53,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "SKD paket soal baru",
+      "prerequisites": [
+        "day-051",
+        "day-052"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-053"
+      ],
+      "files": {
+        "metadata": "curriculum/day-053/metadata.json",
+        "lesson": "curriculum/day-053/lesson.md",
+        "examples": "curriculum/day-053/examples.json",
+        "practice": "curriculum/day-053/practice.json"
+      }
+    },
+    {
+      "id": "day-054",
+      "day": 54,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Review pola kesalahan",
+      "prerequisites": [
+        "day-053"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-054"
+      ],
+      "files": {
+        "metadata": "curriculum/day-054/metadata.json",
+        "lesson": "curriculum/day-054/lesson.md",
+        "examples": "curriculum/day-054/examples.json",
+        "practice": "curriculum/day-054/practice.json"
+      }
+    },
+    {
+      "id": "day-055",
+      "day": 55,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Tryout SKD sebelum penyesuaian kalender",
+      "prerequisites": [
+        "day-052",
+        "day-053",
+        "day-054"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-strategi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-055"
+      ],
+      "files": {
+        "metadata": "curriculum/day-055/metadata.json",
+        "lesson": "curriculum/day-055/lesson.md",
+        "examples": "curriculum/day-055/examples.json",
+        "practice": "curriculum/day-055/practice.json"
+      }
+    },
+    {
+      "id": "day-056",
+      "day": 56,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "TWK cepat dengan sumber",
+      "prerequisites": [
+        "day-049",
+        "day-055"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "twk-uud",
+        "twk-lembaga"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-056"
+      ],
+      "files": {
+        "metadata": "curriculum/day-056/metadata.json",
+        "lesson": "curriculum/day-056/lesson.md",
+        "examples": "curriculum/day-056/examples.json",
+        "practice": "curriculum/day-056/practice.json"
+      }
+    },
+    {
+      "id": "day-057",
+      "day": 57,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "TIU paket batas waktu",
+      "prerequisites": [
+        "day-047",
+        "day-048",
+        "day-055"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tiu-kecepatan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-057"
+      ],
+      "files": {
+        "metadata": "curriculum/day-057/metadata.json",
+        "lesson": "curriculum/day-057/lesson.md",
+        "examples": "curriculum/day-057/examples.json",
+        "practice": "curriculum/day-057/practice.json"
+      }
+    },
+    {
+      "id": "day-058",
+      "day": 58,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "TKP paket respons prioritas",
+      "prerequisites": [
+        "day-050",
+        "day-055"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "tkp-layanan",
+        "tkp-integritas",
+        "tkp-jejaring"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-058"
+      ],
+      "files": {
+        "metadata": "curriculum/day-058/metadata.json",
+        "lesson": "curriculum/day-058/lesson.md",
+        "examples": "curriculum/day-058/examples.json",
+        "practice": "curriculum/day-058/practice.json"
+      }
+    },
+    {
+      "id": "day-059",
+      "day": 59,
+      "version": 2,
+      "status": "VALIDATED",
+      "title": "Simulasi akhir fase SKD",
+      "prerequisites": [
+        "day-056",
+        "day-057",
+        "day-058"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-cat",
+        "skd-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 10
+      },
+      "sourceIds": [
+        "local-day-059"
+      ],
+      "files": {
+        "metadata": "curriculum/day-059/metadata.json",
+        "lesson": "curriculum/day-059/lesson.md",
+        "examples": "curriculum/day-059/examples.json",
+        "practice": "curriculum/day-059/practice.json"
+      }
+    },
+    {
+      "id": "day-060",
+      "day": 60,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Rencana transisi setelah SKD",
+      "prerequisites": [
+        "day-059"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skd-review",
+        "skb-perencanaan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "local-day-060"
+      ],
+      "files": {
+        "metadata": "curriculum/day-060/metadata.json",
+        "lesson": "curriculum/day-060/lesson.md",
+        "examples": "curriculum/day-060/examples.json",
+        "practice": "curriculum/day-060/practice.json"
+      }
+    },
+    {
+      "id": "day-061",
+      "day": 61,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "ASN dan BerAKHLAK",
+      "prerequisites": [
+        "day-004",
+        "day-039"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-asn",
+        "skb-etika"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 16
+      },
+      "sourceIds": [
+        "uu-20-2023-day-061",
+        "uu-20-2023-ditjen-pp-day-061",
+        "ppid-panrb-berakhlak-day-061"
+      ],
+      "files": {
+        "metadata": "curriculum/day-061/metadata.json",
+        "lesson": "curriculum/day-061/lesson.md",
+        "examples": "curriculum/day-061/examples.json",
+        "practice": "curriculum/day-061/practice.json"
+      }
+    },
+    {
+      "id": "day-062",
+      "day": 62,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Etika dan konflik kepentingan ASN",
+      "prerequisites": [
+        "day-023",
+        "day-061"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-etika"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 16
+      },
+      "sourceIds": [
+        "permenpanrb-17-2024-day-062",
+        "latihan-asli-day-062"
+      ],
+      "files": {
+        "metadata": "curriculum/day-062/metadata.json",
+        "lesson": "curriculum/day-062/lesson.md",
+        "examples": "curriculum/day-062/examples.json",
+        "practice": "curriculum/day-062/practice.json"
+      }
+    },
+    {
+      "id": "day-063",
+      "day": 63,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Standar dan mutu pelayanan",
+      "prerequisites": [
+        "day-025",
+        "day-061"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-layanan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 16
+      },
+      "sourceIds": [
+        "uu-25-2009-bpk-day-063"
+      ],
+      "files": {
+        "metadata": "curriculum/day-063/metadata.json",
+        "lesson": "curriculum/day-063/lesson.md",
+        "examples": "curriculum/day-063/examples.json",
+        "practice": "curriculum/day-063/practice.json"
+      }
+    },
+    {
+      "id": "day-064",
+      "day": 64,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Administrasi keputusan",
+      "prerequisites": [
+        "day-039",
+        "day-040"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 16
+      },
+      "sourceIds": [
+        "uu-30-2014-day-064",
+        "seleksi-cpns-day-064"
+      ],
+      "files": {
+        "metadata": "curriculum/day-064/metadata.json",
+        "lesson": "curriculum/day-064/lesson.md",
+        "examples": "curriculum/day-064/examples.json",
+        "practice": "curriculum/day-064/practice.json"
+      }
+    },
+    {
+      "id": "day-065",
+      "day": 65,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Formulasi kebijakan",
+      "prerequisites": [
+        "day-026",
+        "day-044"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-kebijakan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 16
+      },
+      "sourceIds": [
+        "latihan-asli-day-065"
+      ],
+      "files": {
+        "metadata": "curriculum/day-065/metadata.json",
+        "lesson": "curriculum/day-065/lesson.md",
+        "examples": "curriculum/day-065/examples.json",
+        "practice": "curriculum/day-065/practice.json"
+      }
+    },
+    {
+      "id": "day-066",
+      "day": 66,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Implementasi kebijakan",
+      "prerequisites": [
+        "day-065"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-kebijakan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-066"
+      ],
+      "files": {
+        "metadata": "curriculum/day-066/metadata.json",
+        "lesson": "curriculum/day-066/lesson.md",
+        "examples": "curriculum/day-066/examples.json",
+        "practice": "curriculum/day-066/practice.json"
+      }
+    },
+    {
+      "id": "day-067",
+      "day": 67,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Evaluasi kebijakan",
+      "prerequisites": [
+        "day-063",
+        "day-066"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-evaluasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-067"
+      ],
+      "files": {
+        "metadata": "curriculum/day-067/metadata.json",
+        "lesson": "curriculum/day-067/lesson.md",
+        "examples": "curriculum/day-067/examples.json",
+        "practice": "curriculum/day-067/practice.json"
+      }
+    },
+    {
+      "id": "day-068",
+      "day": 68,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Tata naskah dinas praktik",
+      "prerequisites": [
+        "day-040",
+        "day-064"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tata-naskah"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-068"
+      ],
+      "files": {
+        "metadata": "curriculum/day-068/metadata.json",
+        "lesson": "curriculum/day-068/lesson.md",
+        "examples": "curriculum/day-068/examples.json",
+        "practice": "curriculum/day-068/practice.json"
+      }
+    },
+    {
+      "id": "day-069",
+      "day": 69,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Arsip dan temu kembali",
+      "prerequisites": [
+        "day-037",
+        "day-068"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-arsip"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-069"
+      ],
+      "files": {
+        "metadata": "curriculum/day-069/metadata.json",
+        "lesson": "curriculum/day-069/lesson.md",
+        "examples": "curriculum/day-069/examples.json",
+        "practice": "curriculum/day-069/practice.json"
+      }
+    },
+    {
+      "id": "day-070",
+      "day": 70,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Administrasi pimpinan",
+      "prerequisites": [
+        "day-068",
+        "day-069"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi-pimpinan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-070"
+      ],
+      "files": {
+        "metadata": "curriculum/day-070/metadata.json",
+        "lesson": "curriculum/day-070/lesson.md",
+        "examples": "curriculum/day-070/examples.json",
+        "practice": "curriculum/day-070/practice.json"
+      }
+    },
+    {
+      "id": "day-071",
+      "day": 71,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Organisasi dan koordinasi Kemendikdasmen",
+      "prerequisites": [
+        "day-041",
+        "day-070"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-organisasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-071"
+      ],
+      "files": {
+        "metadata": "curriculum/day-071/metadata.json",
+        "lesson": "curriculum/day-071/lesson.md",
+        "examples": "curriculum/day-071/examples.json",
+        "practice": "curriculum/day-071/practice.json"
+      }
+    },
+    {
+      "id": "day-072",
+      "day": 72,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Regulasi pendidikan",
+      "prerequisites": [
+        "day-044",
+        "day-071"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-pendidikan",
+        "skb-regulasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-072"
+      ],
+      "files": {
+        "metadata": "curriculum/day-072/metadata.json",
+        "lesson": "curriculum/day-072/lesson.md",
+        "examples": "curriculum/day-072/examples.json",
+        "practice": "curriculum/day-072/practice.json"
+      }
+    },
+    {
+      "id": "day-073",
+      "day": 73,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Analisis data dan laporan",
+      "prerequisites": [
+        "day-033",
+        "day-067"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-data",
+        "skb-laporan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-073"
+      ],
+      "files": {
+        "metadata": "curriculum/day-073/metadata.json",
+        "lesson": "curriculum/day-073/lesson.md",
+        "examples": "curriculum/day-073/examples.json",
+        "practice": "curriculum/day-073/practice.json"
+      }
+    },
+    {
+      "id": "day-074",
+      "day": 74,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Anggaran dasar",
+      "prerequisites": [
+        "day-066",
+        "day-073"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-anggaran"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-074"
+      ],
+      "files": {
+        "metadata": "curriculum/day-074/metadata.json",
+        "lesson": "curriculum/day-074/lesson.md",
+        "examples": "curriculum/day-074/examples.json",
+        "practice": "curriculum/day-074/practice.json"
+      }
+    },
+    {
+      "id": "day-075",
+      "day": 75,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Tryout SKB dasar",
+      "prerequisites": [
+        "day-061",
+        "day-062",
+        "day-063",
+        "day-064",
+        "day-065",
+        "day-066",
+        "day-067",
+        "day-068",
+        "day-069",
+        "day-070",
+        "day-071",
+        "day-072",
+        "day-073",
+        "day-074"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout",
+        "skb-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-075"
+      ],
+      "files": {
+        "metadata": "curriculum/day-075/metadata.json",
+        "lesson": "curriculum/day-075/lesson.md",
+        "examples": "curriculum/day-075/examples.json",
+        "practice": "curriculum/day-075/practice.json"
+      }
+    },
+    {
+      "id": "day-076",
+      "day": 76,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Telaahan staf: merumuskan masalah",
+      "prerequisites": [
+        "day-065",
+        "day-073",
+        "day-075"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-076"
+      ],
+      "files": {
+        "metadata": "curriculum/day-076/metadata.json",
+        "lesson": "curriculum/day-076/lesson.md",
+        "examples": "curriculum/day-076/examples.json",
+        "practice": "curriculum/day-076/practice.json"
+      }
+    },
+    {
+      "id": "day-077",
+      "day": 77,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Telaahan staf: membandingkan opsi",
+      "prerequisites": [
+        "day-074",
+        "day-076"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan",
+        "skb-anggaran"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-077"
+      ],
+      "files": {
+        "metadata": "curriculum/day-077/metadata.json",
+        "lesson": "curriculum/day-077/lesson.md",
+        "examples": "curriculum/day-077/examples.json",
+        "practice": "curriculum/day-077/practice.json"
+      }
+    },
+    {
+      "id": "day-078",
+      "day": 78,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Telaahan staf: rekomendasi",
+      "prerequisites": [
+        "day-066",
+        "day-067",
+        "day-077"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-078"
+      ],
+      "files": {
+        "metadata": "curriculum/day-078/metadata.json",
+        "lesson": "curriculum/day-078/lesson.md",
+        "examples": "curriculum/day-078/examples.json",
+        "practice": "curriculum/day-078/practice.json"
+      }
+    },
+    {
+      "id": "day-079",
+      "day": 79,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Kasus mutu layanan pendidikan",
+      "prerequisites": [
+        "day-063",
+        "day-072",
+        "day-078"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-pendidikan",
+        "skb-layanan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-079"
+      ],
+      "files": {
+        "metadata": "curriculum/day-079/metadata.json",
+        "lesson": "curriculum/day-079/lesson.md",
+        "examples": "curriculum/day-079/examples.json",
+        "practice": "curriculum/day-079/practice.json"
+      }
+    },
+    {
+      "id": "day-080",
+      "day": 80,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Kasus arus kerja pimpinan",
+      "prerequisites": [
+        "day-069",
+        "day-070",
+        "day-078"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-administrasi-pimpinan",
+        "skb-arsip"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-080"
+      ],
+      "files": {
+        "metadata": "curriculum/day-080/metadata.json",
+        "lesson": "curriculum/day-080/lesson.md",
+        "examples": "curriculum/day-080/examples.json",
+        "practice": "curriculum/day-080/practice.json"
+      }
+    },
+    {
+      "id": "day-081",
+      "day": 81,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Kasus data dan anggaran",
+      "prerequisites": [
+        "day-073",
+        "day-074",
+        "day-077"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-data",
+        "skb-anggaran"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-081"
+      ],
+      "files": {
+        "metadata": "curriculum/day-081/metadata.json",
+        "lesson": "curriculum/day-081/lesson.md",
+        "examples": "curriculum/day-081/examples.json",
+        "practice": "curriculum/day-081/practice.json"
+      }
+    },
+    {
+      "id": "day-082",
+      "day": 82,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Review regulasi dan perubahan",
+      "prerequisites": [
+        "day-072",
+        "day-079"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-regulasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-082"
+      ],
+      "files": {
+        "metadata": "curriculum/day-082/metadata.json",
+        "lesson": "curriculum/day-082/lesson.md",
+        "examples": "curriculum/day-082/examples.json",
+        "practice": "curriculum/day-082/practice.json"
+      }
+    },
+    {
+      "id": "day-083",
+      "day": 83,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Tryout SKB studi kasus",
+      "prerequisites": [
+        "day-075",
+        "day-078",
+        "day-079",
+        "day-080",
+        "day-081",
+        "day-082"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-083"
+      ],
+      "files": {
+        "metadata": "curriculum/day-083/metadata.json",
+        "lesson": "curriculum/day-083/lesson.md",
+        "examples": "curriculum/day-083/examples.json",
+        "practice": "curriculum/day-083/practice.json"
+      }
+    },
+    {
+      "id": "day-084",
+      "day": 84,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Remedial SKB berdasarkan bukti",
+      "prerequisites": [
+        "day-083"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-084"
+      ],
+      "files": {
+        "metadata": "curriculum/day-084/metadata.json",
+        "lesson": "curriculum/day-084/lesson.md",
+        "examples": "curriculum/day-084/examples.json",
+        "practice": "curriculum/day-084/practice.json"
+      }
+    },
+    {
+      "id": "day-085",
+      "day": 85,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Presentasi rekomendasi singkat",
+      "prerequisites": [
+        "day-078",
+        "day-084"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-komunikasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-085"
+      ],
+      "files": {
+        "metadata": "curriculum/day-085/metadata.json",
+        "lesson": "curriculum/day-085/lesson.md",
+        "examples": "curriculum/day-085/examples.json",
+        "practice": "curriculum/day-085/practice.json"
+      }
+    },
+    {
+      "id": "day-086",
+      "day": 86,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Tryout SKB paket baru",
+      "prerequisites": [
+        "day-083",
+        "day-084",
+        "day-085"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout",
+        "skb-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-086"
+      ],
+      "files": {
+        "metadata": "curriculum/day-086/metadata.json",
+        "lesson": "curriculum/day-086/lesson.md",
+        "examples": "curriculum/day-086/examples.json",
+        "practice": "curriculum/day-086/practice.json"
+      }
+    },
+    {
+      "id": "day-087",
+      "day": 87,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Kasus terpadu pendidikan dan kebijakan",
+      "prerequisites": [
+        "day-079",
+        "day-081",
+        "day-082",
+        "day-086"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-telaahan",
+        "skb-pendidikan"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-087"
+      ],
+      "files": {
+        "metadata": "curriculum/day-087/metadata.json",
+        "lesson": "curriculum/day-087/lesson.md",
+        "examples": "curriculum/day-087/examples.json",
+        "practice": "curriculum/day-087/practice.json"
+      }
+    },
+    {
+      "id": "day-088",
+      "day": 88,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Review final lintas kompetensi",
+      "prerequisites": [
+        "day-084",
+        "day-086",
+        "day-087"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-review",
+        "skb-regulasi"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-088"
+      ],
+      "files": {
+        "metadata": "curriculum/day-088/metadata.json",
+        "lesson": "curriculum/day-088/lesson.md",
+        "examples": "curriculum/day-088/examples.json",
+        "practice": "curriculum/day-088/practice.json"
+      }
+    },
+    {
+      "id": "day-089",
+      "day": 89,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Tryout SKB akhir roadmap",
+      "prerequisites": [
+        "day-086",
+        "day-087",
+        "day-088"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-tryout",
+        "skb-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-089"
+      ],
+      "files": {
+        "metadata": "curriculum/day-089/metadata.json",
+        "lesson": "curriculum/day-089/lesson.md",
+        "examples": "curriculum/day-089/examples.json",
+        "practice": "curriculum/day-089/practice.json"
+      }
+    },
+    {
+      "id": "day-090",
+      "day": 90,
+      "version": 1,
+      "status": "VALIDATED",
+      "title": "Evaluasi final dan penjadwalan lanjutan",
+      "prerequisites": [
+        "day-088",
+        "day-089"
+      ],
+      "durationMinutes": 120,
+      "competencies": [
+        "skb-perencanaan",
+        "skb-review"
+      ],
+      "questionCounts": {
+        "examples": 5,
+        "guided": 10,
+        "independent": 10,
+        "diagnostic": 15
+      },
+      "sourceIds": [
+        "kepmenpanrb-674-2026",
+        "local-day-090"
+      ],
+      "files": {
+        "metadata": "curriculum/day-090/metadata.json",
+        "lesson": "curriculum/day-090/lesson.md",
+        "examples": "curriculum/day-090/examples.json",
+        "practice": "curriculum/day-090/practice.json"
+      }
+    }
+  ],
+  "notes": [
+    "Status tiap modul berasal dari metadata paket lokal.",
+    "Jadwal seleksi dan kisi-kisi SKB masih perlu konfirmasi."
+  ],
+  "roadmap": "curriculum/roadmap.json"
+}

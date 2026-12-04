@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-063",
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pelibatan pengguna",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Forum standar layanan keliling hanya menerima warga desa terdekat meski tiga desa adalah pengguna. Prinsip mana paling relevan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pengawasan internal dan jumlah pelaksana."
+        },
+        {
+          "id": "B",
+          "text": "Nondiskriminasi dan perhatian pada keberagaman."
+        },
+        {
+          "id": "C",
+          "text": "Penyeragaman kanal dan tarif."
+        },
+        {
+          "id": "D",
+          "text": "Pengutamaan kenyamanan panitia."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pasal 20 ayat (4) mengatur nondiskriminasi dan perhatian pada keberagaman dalam pelibatan. Kunci B pada soal ini adalah Nondiskriminasi dan perhatian pada keberagaman.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan pembatasan dalam undangan.",
+        "Pasal 20 ayat (4) mengatur nondiskriminasi dan perhatian pada keberagaman dalam pelibatan. Kunci B pada soal ini adalah Nondiskriminasi dan perhatian pada keberagaman.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-25-2009-bpk-day-063",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Fokus pada akses warga ke forum."
+      ],
+      "quickMethod": "Pasal 20 ayat (4) mengatur nondiskriminasi dan perhatian pada keberagaman dalam pelibatan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Cap waktu",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Berkas diterima 08.00, dinyatakan lengkap 09.30, dan kartu dicetak 11.00. Definisi mulai saat lengkap. Cap mana dipakai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "08.00."
+        },
+        {
+          "id": "B",
+          "text": "11.00."
+        },
+        {
+          "id": "C",
+          "text": "09.30."
+        },
+        {
+          "id": "D",
+          "text": "Jam loket dibuka."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pukul 09.30 mencatat peristiwa awal sesuai definisi. Penerimaan awal dapat dipakai dalam ukuran pengalaman lain. Kunci C pada soal ini adalah 09.30.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan peristiwa awal.",
+        "Pukul 09.30 mencatat peristiwa awal sesuai definisi. Penerimaan awal dapat dipakai dalam ukuran pengalaman lain. Kunci C pada soal ini adalah 09.30.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bedakan berkas diterima dan dinyatakan lengkap."
+      ],
+      "quickMethod": "Pukul 09.30 mencatat peristiwa awal sesuai definisi. Penerimaan awal dapat dipakai dalam ukuran pengalaman lain.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pembagi audit",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Tim memeriksa 18 dari 75 sertifikat. Tiga sampel salah kode. Pecahan mana menunjukkan bagian sampel yang benar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "72/75."
+        },
+        {
+          "id": "B",
+          "text": "3/18."
+        },
+        {
+          "id": "C",
+          "text": "15/75."
+        },
+        {
+          "id": "D",
+          "text": "15/18."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sebanyak 18 sertifikat diperiksa dan 15 benar. Tiga adalah jumlah yang gagal audit. Kunci D pada soal ini adalah 15/18.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kurangi 18 dengan 3.",
+        "Sebanyak 18 sertifikat diperiksa dan 15 benar. Tiga adalah jumlah yang gagal audit. Kunci D pada soal ini adalah 15/18.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Batasi perhitungan pada sertifikat yang diperiksa."
+      ],
+      "quickMethod": "Sebanyak 18 sertifikat diperiksa dan 15 benar. Tiga adalah jumlah yang gagal audit.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Bukti keluhan",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Tiket akses portal mendapat balasan otomatis dan akun sudah pulih. Acuan meminta tindakan serta kabar hasil. Bukti apa yang masih diperlukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catatan pengiriman hasil pemulihan kepada pemohon."
+        },
+        {
+          "id": "B",
+          "text": "Pesan otomatis kedua berisi nomor antrean."
+        },
+        {
+          "id": "C",
+          "text": "Rekap pembukaan akun bulanan."
+        },
+        {
+          "id": "D",
+          "text": "Catatan petugas membuka tiket."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Log pemulihan membuktikan tindakan. Catatan pemberitahuan membuktikan hasil disampaikan. Kunci A pada soal ini adalah Catatan pengiriman hasil pemulihan kepada pemohon.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Daftar dua syarat penutupan.",
+        "Log pemulihan membuktikan tindakan. Catatan pemberitahuan membuktikan hasil disampaikan. Kunci A pada soal ini adalah Catatan pengiriman hasil pemulihan kepada pemohon.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bedakan konfirmasi penerimaan dan kabar hasil."
+      ],
+      "quickMethod": "Log pemulihan membuktikan tindakan. Catatan pemberitahuan membuktikan hasil disampaikan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Periode baseline",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Formulir diganti awal Agustus. Pada Juli 34 dari 50 berkas lolos pemeriksaan, dan Agustus 40 dari 50. Apa baseline?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80% pada Agustus."
+        },
+        {
+          "id": "B",
+          "text": "68% pada Juli."
+        },
+        {
+          "id": "C",
+          "text": "12 poin persentase antarkeduanya."
+        },
+        {
+          "id": "D",
+          "text": "74% dari gabungan dua bulan."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Juli terjadi sebelum perubahan. Nilainya 34 ÷ 50 × 100 = 68%. Kunci B pada soal ini adalah 68% pada Juli.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pilih periode sebelum perubahan.",
+        "Juli terjadi sebelum perubahan. Nilainya 34 ÷ 50 × 100 = 68%. Kunci B pada soal ini adalah 68% pada Juli.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Tandai kapan formulir diganti."
+      ],
+      "quickMethod": "Juli terjadi sebelum perubahan. Nilainya 34 ÷ 50 × 100 = 68%.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Komponen standar",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Warga meminta kepastian apakah bukti registrasi dikenai pembayaran. Komponen Pasal 21 mana yang menjawabnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah petugas."
+        },
+        {
+          "id": "B",
+          "text": "Jangka penyelesaian."
+        },
+        {
+          "id": "C",
+          "text": "Biaya atau tarif."
+        },
+        {
+          "id": "D",
+          "text": "Pengawasan internal."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pasal 21 huruf e berkenaan dengan biaya atau tarif layanan. Kunci C pada soal ini adalah Biaya atau tarif.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kenali informasi yang diminta warga.",
+        "Pasal 21 huruf e berkenaan dengan biaya atau tarif layanan. Kunci C pada soal ini adalah Biaya atau tarif.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-25-2009-bpk-day-063",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari unsur standar yang menjelaskan beban biaya."
+      ],
+      "quickMethod": "Pasal 21 huruf e berkenaan dengan biaya atau tarif layanan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Kohor tenggat",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Permohonan lengkap 30 Juni dengan tenggat 2 Juli. Laporan mengelompokkan kasus berdasarkan bulan tenggat. Di mana kasus masuk?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pembagi Juni."
+        },
+        {
+          "id": "B",
+          "text": "Pembagi Juni dan Juli."
+        },
+        {
+          "id": "C",
+          "text": "Pembagi bulan pengambilan produk."
+        },
+        {
+          "id": "D",
+          "text": "Pembagi Juli."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Tenggat 2 Juli menentukan kohor Juli, terlepas dari tanggal berkas lengkap. Kunci D pada soal ini adalah Pembagi Juli.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cari tanggal acuan pengelompokan.",
+        "Tenggat 2 Juli menentukan kohor Juli, terlepas dari tanggal berkas lengkap. Kunci D pada soal ini adalah Pembagi Juli.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Perhatikan peristiwa yang menjadi dasar kohor."
+      ],
+      "quickMethod": "Tenggat 2 Juli menentukan kohor Juli, terlepas dari tanggal berkas lengkap.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pembagi nol",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Periode pemantauan tanpa keluhan jatuh tempo. Bagaimana melaporkan persentase penyelesaian tepat waktu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak dapat dihitung dengan catatan nol tiket jatuh tempo."
+        },
+        {
+          "id": "B",
+          "text": "100% karena tiada keluhan terlambat."
+        },
+        {
+          "id": "C",
+          "text": "Pakai nilai bulan sebelumnya sebagai aktual."
+        },
+        {
+          "id": "D",
+          "text": "0% karena tiada keluhan selesai."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pembagi nol membuat persentase tidak terdefinisi. Volume tetap dapat dilaporkan. Kunci A pada soal ini adalah Tidak dapat dihitung dengan catatan nol tiket jatuh tempo.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan jumlah kasus layak hitung.",
+        "Pembagi nol membuat persentase tidak terdefinisi. Volume tetap dapat dilaporkan. Kunci A pada soal ini adalah Tidak dapat dihitung dengan catatan nol tiket jatuh tempo.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Tulis pecahan sebelum menghitung."
+      ],
+      "quickMethod": "Pembagi nol membuat persentase tidak terdefinisi. Volume tetap dapat dilaporkan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Sumber data",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Tim perlu mengukur waktu dari nomor antrean diambil hingga pengguna dipanggil. Bukti mana yang paling langsung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Total kunjungan mingguan."
+        },
+        {
+          "id": "B",
+          "text": "Log waktu ambil dan panggil untuk nomor antrean yang sama."
+        },
+        {
+          "id": "C",
+          "text": "Rekap pembayaran."
+        },
+        {
+          "id": "D",
+          "text": "Jadwal piket."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dua cap pada ID yang sama memungkinkan durasi tiap pengguna dihitung. Kunci B pada soal ini adalah Log waktu ambil dan panggil untuk nomor antrean yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan awal dan akhir.",
+        "Dua cap pada ID yang sama memungkinkan durasi tiap pengguna dihitung. Kunci B pada soal ini adalah Log waktu ambil dan panggil untuk nomor antrean yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari pasangan cap waktu."
+      ],
+      "quickMethod": "Dua cap pada ID yang sama memungkinkan durasi tiap pengguna dihitung.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-GUIDED-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akses keluhan",
+      "competencyId": "skb-layanan",
+      "difficulty": 2,
+      "question": "Aplikasi pengaduan gagal diakses tiga hari dan tiket turun. Apa pemeriksaan pertama sebelum menilai mutu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gunakan penurunan sebagai bukti perbaikan."
+        },
+        {
+          "id": "B",
+          "text": "Ganti target agar sesuai jumlah tiket."
+        },
+        {
+          "id": "C",
+          "text": "Cek gangguan, kanal alternatif, dan volume layanan pada periode tersebut."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan hanya jam yang paling sepi."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Gangguan menghambat masuknya laporan. Kanal alternatif dan volume memberi konteks atas penurunan tiket. Kunci C pada soal ini adalah Cek gangguan, kanal alternatif, dan volume layanan pada periode tersebut.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan bagaimana pencatatan terganggu.",
+        "Gangguan menghambat masuknya laporan. Kanal alternatif dan volume memberi konteks atas penurunan tiket. Kunci C pada soal ini adalah Cek gangguan, kanal alternatif, dan volume layanan pada periode tersebut.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 75,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Pikirkan apa yang bisa membuat keluhan tidak masuk sistem."
+      ],
+      "quickMethod": "Gangguan menghambat masuknya laporan. Kanal alternatif dan volume memberi konteks atas penurunan tiket.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Penerapan standar",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Standar waktu telah ditetapkan. Petugas tetap mengikuti prosedur lama yang bertentangan. Kewajiban apa yang langsung belum dijalankan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengikutsertakan masyarakat dalam penetapan."
+        },
+        {
+          "id": "B",
+          "text": "Mempertimbangkan kondisi lingkungan saat menyusun."
+        },
+        {
+          "id": "C",
+          "text": "Mengatur pedoman lewat peraturan pemerintah."
+        },
+        {
+          "id": "D",
+          "text": "Menerapkan standar yang ditetapkan."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 20 ayat (3) mewajibkan penerapan. Kasus menunjukkan masalah setelah standar ditetapkan. Kunci D pada soal ini adalah Menerapkan standar yang ditetapkan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kenali tahap pascapenetapan.",
+        "Pasal 20 ayat (3) mewajibkan penerapan. Kasus menunjukkan masalah setelah standar ditetapkan. Kunci D pada soal ini adalah Menerapkan standar yang ditetapkan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-25-2009-bpk-day-063",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pasal 20 ayat (3) mewajibkan penerapan. Kasus menunjukkan masalah setelah standar ditetapkan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Persyaratan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Acuan kasus hanya meminta bukti registrasi. Loket juga meminta surat tambahan. Bagaimana memeriksanya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cocokkan praktik loket dengan persyaratan yang ditetapkan dan catat penyimpangan."
+        },
+        {
+          "id": "B",
+          "text": "Nilai setiap berkas tambahan sebagai perbaikan."
+        },
+        {
+          "id": "C",
+          "text": "Asumsikan poster mencerminkan praktik semua petugas."
+        },
+        {
+          "id": "D",
+          "text": "Ukur hanya waktu setelah lengkap."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Selisih antara syarat resmi dalam kasus dan permintaan loket menunjukkan masalah kepatuhan yang perlu dicatat. Kunci A pada soal ini adalah Cocokkan praktik loket dengan persyaratan yang ditetapkan dan catat penyimpangan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi syarat yang ditambah.",
+        "Selisih antara syarat resmi dalam kasus dan permintaan loket menunjukkan masalah kepatuhan yang perlu dicatat. Kunci A pada soal ini adalah Cocokkan praktik loket dengan persyaratan yang ditetapkan dan catat penyimpangan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Selisih antara syarat resmi dalam kasus dan permintaan loket menunjukkan masalah kepatuhan yang perlu dicatat.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Kohor jatuh tempo",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Dari 64 kasus jatuh tempo, 48 selesai tepat waktu, 10 selesai telat, dan enam tetap terbuka. Berapa tingkat tepat waktu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "82,8%."
+        },
+        {
+          "id": "B",
+          "text": "75%."
+        },
+        {
+          "id": "C",
+          "text": "90,6%."
+        },
+        {
+          "id": "D",
+          "text": "93,8%."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pembaginya 64 kasus jatuh tempo, termasuk kasus terbuka. Hanya 48 tepat waktu. Kunci B pada soal ini adalah 75%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pertahankan seluruh kasus jatuh tempo.",
+        "Pembaginya 64 kasus jatuh tempo, termasuk kasus terbuka. Hanya 48 tepat waktu. Kunci B pada soal ini adalah 75%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pembaginya 64 kasus jatuh tempo, termasuk kasus terbuka. Hanya 48 tepat waktu.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Perbaikan informasi",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Warga sering kembali karena ketentuan foto berbeda di loket dan portal. Tindakan mana paling tepat sasaran?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perpanjang jam loket tanpa meninjau petunjuk."
+        },
+        {
+          "id": "B",
+          "text": "Tutup semua keluhan foto."
+        },
+        {
+          "id": "C",
+          "text": "Selaraskan ketentuan dua kanal lalu ukur pengembalian berkas karena foto."
+        },
+        {
+          "id": "D",
+          "text": "Tambah petugas pencetakan produk akhir."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penyelarasan langsung mengatasi informasi tidak konsisten. Ukuran pengembalian menguji hasilnya. Kunci C pada soal ini adalah Selaraskan ketentuan dua kanal lalu ukur pengembalian berkas karena foto.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hubungkan pola keluhan dengan sumber hambatan.",
+        "Penyelarasan langsung mengatasi informasi tidak konsisten. Ukuran pengembalian menguji hasilnya. Kunci C pada soal ini adalah Selaraskan ketentuan dua kanal lalu ukur pengembalian berkas karena foto.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Penyelarasan langsung mengatasi informasi tidak konsisten. Ukuran pengembalian menguji hasilnya.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Gabungan volume",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Loket A mencatat 9 dari 10 tepat waktu. Loket B mencatat 54 dari 90. Berapa tingkat tepat waktu seluruh permohonan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "69%."
+        },
+        {
+          "id": "B",
+          "text": "75%."
+        },
+        {
+          "id": "C",
+          "text": "60%."
+        },
+        {
+          "id": "D",
+          "text": "63%."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Jumlahkan kedua pembilang dan kedua pembagi. Hasilnya 63/100. Kunci D pada soal ini adalah 63%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Gabungkan 9 dan 54.",
+        "Jumlahkan kedua pembilang dan kedua pembagi. Hasilnya 63/100. Kunci D pada soal ini adalah 63%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Jumlahkan kedua pembilang dan kedua pembagi. Hasilnya 63/100.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Bias sampel",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Audit biasanya acak. Bulan ini hanya surat yang dikoreksi yang diperiksa. Apa perlakuan yang tepat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Laporkan audit koreksi sebagai pemeriksaan khusus dan ulangi sampel acak untuk pembanding."
+        },
+        {
+          "id": "B",
+          "text": "Gabungkan semua tanpa penanda."
+        },
+        {
+          "id": "C",
+          "text": "Bandingkan langsung karena jenis produknya sama."
+        },
+        {
+          "id": "D",
+          "text": "Anggap surat yang tidak dikoreksi sudah diaudit."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sampel kasus koreksi punya cakupan berbeda. Metode pemilihan yang konsisten diperlukan untuk membandingkan audit rutin. Kunci A pada soal ini adalah Laporkan audit koreksi sebagai pemeriksaan khusus dan ulangi sampel acak untuk pembanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bandingkan kerangka sampel.",
+        "Sampel kasus koreksi punya cakupan berbeda. Metode pemilihan yang konsisten diperlukan untuk membandingkan audit rutin. Kunci A pada soal ini adalah Laporkan audit koreksi sebagai pemeriksaan khusus dan ulangi sampel acak untuk pembanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Sampel kasus koreksi punya cakupan berbeda. Metode pemilihan yang konsisten diperlukan untuk membandingkan audit rutin.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Unit tiket",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Dua pemohon mengeluhkan surat masing-masing tertukar. Ukuran memakai kejadian per pemohon. Bagaimana mencatatnya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satu tiket karena tanggalnya sama."
+        },
+        {
+          "id": "B",
+          "text": "Dua tiket pemohon yang ditautkan ke satu insiden."
+        },
+        {
+          "id": "C",
+          "text": "Empat tiket karena masing-masing surat memiliki pengirim dan penerima."
+        },
+        {
+          "id": "D",
+          "text": "Satu tiket karena penyebabnya sama."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ada dua pengalaman pemohon dan satu insiden yang mungkin sama. Penautan menjaga kedua informasi. Kunci B pada soal ini adalah Dua tiket pemohon yang ditautkan ke satu insiden.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi unit hitung.",
+        "Ada dua pengalaman pemohon dan satu insiden yang mungkin sama. Penautan menjaga kedua informasi. Kunci B pada soal ini adalah Dua tiket pemohon yang ditautkan ke satu insiden.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Ada dua pengalaman pemohon dan satu insiden yang mungkin sama. Penautan menjaga kedua informasi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Satuan rerata",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Empat pengguna menunggu 8, 12, 14, dan 18 menit. Berapa rerata tunggunya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "52 menit per pengguna."
+        },
+        {
+          "id": "B",
+          "text": "13% pengguna."
+        },
+        {
+          "id": "C",
+          "text": "13 menit per pengguna."
+        },
+        {
+          "id": "D",
+          "text": "12 menit per pengguna."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Total 52 menit untuk empat pengguna menghasilkan rerata 13 menit. Kunci C pada soal ini adalah 13 menit per pengguna.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Jumlahkan durasi.",
+        "Total 52 menit untuk empat pengguna menghasilkan rerata 13 menit. Kunci C pada soal ini adalah 13 menit per pengguna.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Total 52 menit untuk empat pengguna menghasilkan rerata 13 menit.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Target",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Sebelum penataan antrean, 88% dipanggil dalam batas waktu. Tim ingin 95% pada kuartal depan. Bagaimana memberi label?",
+      "options": [
+        {
+          "id": "A",
+          "text": "95% baseline dan 88% target."
+        },
+        {
+          "id": "B",
+          "text": "91,5% baseline gabungan."
+        },
+        {
+          "id": "C",
+          "text": "7% baseline karena itu selisihnya."
+        },
+        {
+          "id": "D",
+          "text": "88% baseline dan 95% target."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Baseline adalah angka terukur sebelum tindakan. Target adalah nilai yang diinginkan. Kunci D pada soal ini adalah 88% baseline dan 95% target.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan waktu pengamatan.",
+        "Baseline adalah angka terukur sebelum tindakan. Target adalah nilai yang diinginkan. Kunci D pada soal ini adalah 88% baseline dan 95% target.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Baseline adalah angka terukur sebelum tindakan. Target adalah nilai yang diinginkan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-INDEPENDENT-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Indikator produk",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Pelatihan petugas selesai. Warga ingin surat minim salah. Ukuran apa menilai kebutuhan itu paling langsung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persentase surat yang lolos audit terhadap arsip pada penerbitan pertama."
+        },
+        {
+          "id": "B",
+          "text": "Persentase petugas yang hadir di pelatihan."
+        },
+        {
+          "id": "C",
+          "text": "Jam penggunaan ruang pelatihan."
+        },
+        {
+          "id": "D",
+          "text": "Jumlah panduan yang dicetak."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Audit penerbitan pertama menguji ketepatan produk yang diterima warga. Kehadiran hanya merekam aktivitas pelatihan. Kunci A pada soal ini adalah Persentase surat yang lolos audit terhadap arsip pada penerbitan pertama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Definisikan hasil yang dirasakan warga.",
+        "Audit penerbitan pertama menguji ketepatan produk yang diterima warga. Kehadiran hanya merekam aktivitas pelatihan. Kunci A pada soal ini adalah Persentase surat yang lolos audit terhadap arsip pada penerbitan pertama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Audit penerbitan pertama menguji ketepatan produk yang diterima warga. Kehadiran hanya merekam aktivitas pelatihan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Komponen standar",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Rancangan sudah menetapkan kanal untuk koreksi produk, tetapi belum menyebutkan cara menilai kinerja petugas. Huruf mana di Pasal 21 menangani celah itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Huruf j."
+        },
+        {
+          "id": "B",
+          "text": "Huruf n."
+        },
+        {
+          "id": "C",
+          "text": "Huruf h."
+        },
+        {
+          "id": "D",
+          "text": "Huruf k."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Huruf n mengatur evaluasi kinerja pelaksana. Huruf j, h, dan k masing-masing membahas keluhan, kompetensi, dan jumlah pelaksana. Kunci B pada soal ini adalah Huruf n.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan evaluasi kinerja dari kapasitas dan pengaduan.",
+        "Huruf n mengatur evaluasi kinerja pelaksana. Huruf j, h, dan k masing-masing membahas keluhan, kompetensi, dan jumlah pelaksana. Kunci B pada soal ini adalah Huruf n.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-25-2009-bpk-day-063",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Huruf n mengatur evaluasi kinerja pelaksana. Huruf j, h, dan k masing-masing membahas keluhan, kompetensi, dan jumlah pelaksana.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Produk layanan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Warga datang mengambil salinan sah, tetapi operator menganggap tanda terima pengajuan sebagai hasil akhir. Bagian standar mana perlu diperjelas terlebih dulu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah petugas piket."
+        },
+        {
+          "id": "B",
+          "text": "Jenis formulir audit."
+        },
+        {
+          "id": "C",
+          "text": "Produk yang diterima setelah layanan selesai."
+        },
+        {
+          "id": "D",
+          "text": "Kalender evaluasi petugas."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Identifikasi produk menyelaraskan harapan warga dan pelaksana tentang hasil akhir. Tanda terima menandai pengajuan. Kunci C pada soal ini adalah Produk yang diterima setelah layanan selesai.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Temukan perbedaan hasil yang diharapkan.",
+        "Identifikasi produk menyelaraskan harapan warga dan pelaksana tentang hasil akhir. Tanda terima menandai pengajuan. Kunci C pada soal ini adalah Produk yang diterima setelah layanan selesai.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Identifikasi produk menyelaraskan harapan warga dan pelaksana tentang hasil akhir. Tanda terima menandai pengajuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Rekonsiliasi tarif",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Papan simulasi menyebut Rp10.000. Ada warga melaporkan diminta Rp15.000. Bukti awal apa yang paling membantu menguji klaim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rata-rata harga fotokopi di sekitar kantor."
+        },
+        {
+          "id": "B",
+          "text": "Daftar petugas yang hadir bulan lalu."
+        },
+        {
+          "id": "C",
+          "text": "Jumlah formulir yang diambil warga."
+        },
+        {
+          "id": "D",
+          "text": "Acuan tarif pada tanggal transaksi dan bukti pembayaran dari transaksi terkait."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Bukti transaksi perlu dibandingkan dengan tarif yang berlaku saat transaksi untuk menguji selisih. Kunci D pada soal ini adalah Acuan tarif pada tanggal transaksi dan bukti pembayaran dari transaksi terkait.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cocokkan layanan dan tanggal.",
+        "Bukti transaksi perlu dibandingkan dengan tarif yang berlaku saat transaksi untuk menguji selisih. Kunci D pada soal ini adalah Acuan tarif pada tanggal transaksi dan bukti pembayaran dari transaksi terkait.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Bukti transaksi perlu dibandingkan dengan tarif yang berlaku saat transaksi untuk menguji selisih.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pengukuran sebelum lengkap",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Ketepatan sesudah berkas lengkap tinggi. Warga tetap berulang kali datang karena instruksi awal membingungkan. Ukuran tambahan apa paling relevan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persentase pengajuan pertama yang harus diulang karena syarat pada petunjuk tidak jelas."
+        },
+        {
+          "id": "B",
+          "text": "Persentase berkas lengkap selesai dalam batas standar."
+        },
+        {
+          "id": "C",
+          "text": "Jumlah produk tercetak per staf."
+        },
+        {
+          "id": "D",
+          "text": "Rerata lama penyusunan laporan."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hambatan terjadi sebelum status lengkap. Ukuran pengulangan pengajuan karena ketidakjelasan menangkap tahap tersebut. Kunci A pada soal ini adalah Persentase pengajuan pertama yang harus diulang karena syarat pada petunjuk tidak jelas.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Petakan waktu hambatan.",
+        "Hambatan terjadi sebelum status lengkap. Ukuran pengulangan pengajuan karena ketidakjelasan menangkap tahap tersebut. Kunci A pada soal ini adalah Persentase pengajuan pertama yang harus diulang karena syarat pada petunjuk tidak jelas.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Hambatan terjadi sebelum status lengkap. Ukuran pengulangan pengajuan karena ketidakjelasan menangkap tahap tersebut.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Mutu pencatatan",
+      "competencyId": "skb-layanan",
+      "difficulty": 4,
+      "question": "Ada 80 kasus jatuh tempo. Lima tidak memiliki cap akhir dan statusnya belum dapat dipastikan. Apa yang harus muncul dalam laporan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kelima kasus dicatat tepat waktu."
+        },
+        {
+          "id": "B",
+          "text": "Jumlah kasus tak dapat dinilai serta aturan penyajian dan dampaknya pada hasil."
+        },
+        {
+          "id": "C",
+          "text": "Kelima kasus diam-diam dikeluarkan."
+        },
+        {
+          "id": "D",
+          "text": "Kelima kasus dicatat selesai dengan tanggal tenggat."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Catatan yang hilang menimbulkan ketidakpastian. Mengungkap cakupan dan aturan mencegah pembaca mengira semua status telah diukur. Kunci B pada soal ini adalah Jumlah kasus tak dapat dinilai serta aturan penyajian dan dampaknya pada hasil.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan kasus tak diketahui dari status terkonfirmasi.",
+        "Catatan yang hilang menimbulkan ketidakpastian. Mengungkap cakupan dan aturan mencegah pembaca mengira semua status telah diukur. Kunci B pada soal ini adalah Jumlah kasus tak dapat dinilai serta aturan penyajian dan dampaknya pada hasil.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Catatan yang hilang menimbulkan ketidakpastian. Mengungkap cakupan dan aturan mencegah pembaca mengira semua status telah diukur.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-06",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pemulihan keluhan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Dari 20 tiket unik jatuh tempo, 16 mendapat tindakan sebelum tenggat. Hanya 13 dari 16 mendapat kabar hasil sebelum tenggat. Berapa tingkat selesai tepat waktu jika kedua syarat diperlukan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80%."
+        },
+        {
+          "id": "B",
+          "text": "81,25%."
+        },
+        {
+          "id": "C",
+          "text": "65%."
+        },
+        {
+          "id": "D",
+          "text": "35%."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sebanyak 13 memenuhi kedua syarat dari 20 tiket jatuh tempo, sehingga hasilnya 65%. Kunci C pada soal ini adalah 65%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pilih kasus yang memenuhi kedua syarat.",
+        "Sebanyak 13 memenuhi kedua syarat dari 20 tiket jatuh tempo, sehingga hasilnya 65%. Kunci C pada soal ini adalah 65%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Sebanyak 13 memenuhi kedua syarat dari 20 tiket jatuh tempo, sehingga hasilnya 65%.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-07",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Keterbandingan",
+      "competencyId": "skb-layanan",
+      "difficulty": 4,
+      "question": "Unit memperpanjang batas simulasi dari satu ke tiga hari kerja. Persentase tepat waktu naik. Bagaimana menilai apakah durasi riil juga membaik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Simpulkan durasi turun karena tingkat tepat waktu naik."
+        },
+        {
+          "id": "B",
+          "text": "Bandingkan jumlah pegawai kedua periode."
+        },
+        {
+          "id": "C",
+          "text": "Pakai hanya periode dengan batas tiga hari."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan durasi aktual atau hitung ulang kedua periode dengan batas yang sama."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Perubahan batas bisa menaikkan persentase meski durasi tetap. Definisi yang sama membuat ukuran dapat dibandingkan. Kunci D pada soal ini adalah Bandingkan durasi aktual atau hitung ulang kedua periode dengan batas yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Kenali definisi yang berubah.",
+        "Perubahan batas bisa menaikkan persentase meski durasi tetap. Definisi yang sama membuat ukuran dapat dibandingkan. Kunci D pada soal ini adalah Bandingkan durasi aktual atau hitung ulang kedua periode dengan batas yang sama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Perubahan batas bisa menaikkan persentase meski durasi tetap. Definisi yang sama membuat ukuran dapat dibandingkan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-08",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Jejak data",
+      "competencyId": "skb-layanan",
+      "difficulty": 4,
+      "question": "Audit mendapati dua register mengandung nomor permohonan yang sama untuk orang berbeda. Langkah mana paling membantu menggabungkan bukti?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rekonsiliasi identitas dengan pengenal stabil yang unik dan verifikasi pasangan catatan."
+        },
+        {
+          "id": "B",
+          "text": "Ambil catatan yang terakhir diperbarui."
+        },
+        {
+          "id": "C",
+          "text": "Gabungkan seluruh catatan berdasar nomor saja."
+        },
+        {
+          "id": "D",
+          "text": "Samakan nama semua berkas dengan nomor terendah."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pengenal yang tidak unik menimbulkan pasangan salah. Rekonsiliasi memerlukan pengenal yang konsisten dan pemeriksaan pasangan. Kunci A pada soal ini adalah Rekonsiliasi identitas dengan pengenal stabil yang unik dan verifikasi pasangan catatan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Validasi keunikan penghubung.",
+        "Pengenal yang tidak unik menimbulkan pasangan salah. Rekonsiliasi memerlukan pengenal yang konsisten dan pemeriksaan pasangan. Kunci A pada soal ini adalah Rekonsiliasi identitas dengan pengenal stabil yang unik dan verifikasi pasangan catatan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pengenal yang tidak unik menimbulkan pasangan salah. Rekonsiliasi memerlukan pengenal yang konsisten dan pemeriksaan pasangan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-09",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Besaran perubahan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Kelengkapan produk meningkat dari 60% ke 75%. Pimpinan meminta kenaikan relatif terhadap baseline. Berapa nilainya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15%."
+        },
+        {
+          "id": "B",
+          "text": "25%."
+        },
+        {
+          "id": "C",
+          "text": "20%."
+        },
+        {
+          "id": "D",
+          "text": "125%."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kenaikan 15 poin dibagi baseline 60 dan dikalikan 100 menghasilkan 25%. Kunci B pada soal ini adalah 25%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Hitung selisih 75 − 60.",
+        "Kenaikan 15 poin dibagi baseline 60 dan dikalikan 100 menghasilkan 25%. Kunci B pada soal ini adalah 25%.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Kenaikan 15 poin dibagi baseline 60 dan dikalikan 100 menghasilkan 25%.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-10",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Bukti baseline",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Unit ingin mengukur aksesibilitas sebelum memasang panduan baru. Log lama hanya berisi total layanan dan tidak menyimpan kebutuhan bantuan. Apa keputusan paling kuat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isi baseline dengan angka target."
+        },
+        {
+          "id": "B",
+          "text": "Anggap seluruh pengguna lama mandiri."
+        },
+        {
+          "id": "C",
+          "text": "Kumpulkan data terdefinisi sebelum perubahan bila memungkinkan, atau catat bahwa baseline lama tidak tersedia."
+        },
+        {
+          "id": "D",
+          "text": "Samakan baseline dengan total layanan sebelumnya."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Volume umum tidak mengukur kebutuhan bantuan. Pengamatan yang sesuai sebelum perubahan dapat menjadi baseline. Kunci C pada soal ini adalah Kumpulkan data terdefinisi sebelum perubahan bila memungkinkan, atau catat bahwa baseline lama tidak tersedia.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cek apakah sumber lama memuat peristiwa yang diukur.",
+        "Volume umum tidak mengukur kebutuhan bantuan. Pengamatan yang sesuai sebelum perubahan dapat menjadi baseline. Kunci C pada soal ini adalah Kumpulkan data terdefinisi sebelum perubahan bila memungkinkan, atau catat bahwa baseline lama tidak tersedia.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Volume umum tidak mengukur kebutuhan bantuan. Pengamatan yang sesuai sebelum perubahan dapat menjadi baseline.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-11",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Respons awal",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Tiket diajukan Senin, dibalas Selasa, ditindak Rabu, dan diberi kabar hasil Kamis. Ukuran mana memakai kejadian Senin dan Selasa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Waktu hingga tindakan korektif."
+        },
+        {
+          "id": "B",
+          "text": "Waktu hingga pemberitahuan hasil."
+        },
+        {
+          "id": "C",
+          "text": "Lama evaluasi hasil setelah pemberitahuan."
+        },
+        {
+          "id": "D",
+          "text": "Waktu menuju respons pertama."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Selasa adalah saat respons pertama. Tindakan dan kabar hasil terjadi setelahnya. Kunci D pada soal ini adalah Waktu menuju respons pertama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Cocokkan setiap cap dengan peristiwa.",
+        "Selasa adalah saat respons pertama. Tindakan dan kabar hasil terjadi setelahnya. Kunci D pada soal ini adalah Waktu menuju respons pertama.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Selasa adalah saat respons pertama. Tindakan dan kabar hasil terjadi setelahnya.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-12",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Indikator keadilan akses",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Portal cepat melayani warga yang berhasil mengirim formulir. Banyak pemohon dengan koneksi lambat gugur sebelum kirim. Ukuran apa menangkap hambatan ini?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Persentase sesi pengisian yang berhasil mengirim, ditinjau menurut kelas koneksi jika tercatat secara layak."
+        },
+        {
+          "id": "B",
+          "text": "Persentase formulir terkirim yang diterbitkan pada hari yang sama."
+        },
+        {
+          "id": "C",
+          "text": "Total daftar pengguna terdaftar."
+        },
+        {
+          "id": "D",
+          "text": "Jumlah petugas yang masuk ke portal."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Dengan memasukkan sesi pengisian sebelum pengiriman, indikator dapat melihat kegagalan yang hilang dari register permohonan masuk. Kunci A pada soal ini adalah Persentase sesi pengisian yang berhasil mengirim, ditinjau menurut kelas koneksi jika tercatat secara layak.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi siapa yang hilang dari data saat ini.",
+        "Dengan memasukkan sesi pengisian sebelum pengiriman, indikator dapat melihat kegagalan yang hilang dari register permohonan masuk. Kunci A pada soal ini adalah Persentase sesi pengisian yang berhasil mengirim, ditinjau menurut kelas koneksi jika tercatat secara layak.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Dengan memasukkan sesi pengisian sebelum pengiriman, indikator dapat melihat kegagalan yang hilang dari register permohonan masuk.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-13",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Proporsi keluhan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Bulan A punya 12 keluhan unik dari 300 transaksi. Bulan B punya 15 dari 600 transaksi. Berapa keluhan per seratus transaksi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 4 dan B 5."
+        },
+        {
+          "id": "B",
+          "text": "A 4 dan B 2,5."
+        },
+        {
+          "id": "C",
+          "text": "A 12 dan B 15."
+        },
+        {
+          "id": "D",
+          "text": "A 2,5 dan B 4."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "12 ÷ 300 × 100 = 4. Untuk B, 15 ÷ 600 × 100 = 2,5. Volume transaksi mengubah pembacaan jumlah mentah. Kunci B pada soal ini adalah A 4 dan B 2,5.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bagi keluhan tiap bulan dengan transaksi bulan yang sama.",
+        "12 ÷ 300 × 100 = 4. Untuk B, 15 ÷ 600 × 100 = 2,5. Volume transaksi mengubah pembacaan jumlah mentah. Kunci B pada soal ini adalah A 4 dan B 2,5.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "12 ÷ 300 × 100 = 4. Untuk B, 15 ÷ 600 × 100 = 2,5. Volume transaksi mengubah pembacaan jumlah mentah.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-14",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Pemeriksaan penyebab",
+      "competencyId": "skb-layanan",
+      "difficulty": 4,
+      "question": "Setelah satu loket dipindah, ketepatan waktu membaik. Pada bulan yang sama volume turun tajam. Kesimpulan mana didukung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pemindahan pasti menyebabkan seluruh kenaikan."
+        },
+        {
+          "id": "B",
+          "text": "Penurunan volume pasti satu-satunya penyebab."
+        },
+        {
+          "id": "C",
+          "text": "Ketepatan membaik pada periode tersebut, dan pengaruh pemindahan perlu diuji dengan mempertimbangkan volume."
+        },
+        {
+          "id": "D",
+          "text": "Perubahan ketepatan tidak boleh dilaporkan."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Perbandingan menunjukkan perubahan kinerja, tetapi dua kondisi berubah bersama sehingga kontribusi masing-masing belum terpisah. Kunci C pada soal ini adalah Ketepatan membaik pada periode tersebut, dan pengaruh pemindahan perlu diuji dengan mempertimbangkan volume.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan catatan perubahan dari kesimpulan sebab.",
+        "Perbandingan menunjukkan perubahan kinerja, tetapi dua kondisi berubah bersama sehingga kontribusi masing-masing belum terpisah. Kunci C pada soal ini adalah Ketepatan membaik pada periode tersebut, dan pengaruh pemindahan perlu diuji dengan mempertimbangkan volume.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Perbandingan menunjukkan perubahan kinerja, tetapi dua kondisi berubah bersama sehingga kontribusi masing-masing belum terpisah.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-15",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut pengawasan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Rekap menunjukkan kesalahan identitas sering terjadi pada penerbitan ulang. Bukti apa paling tepat untuk menguji pemeriksaan identitas yang baru?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bandingkan jumlah seluruh permohonan baru."
+        },
+        {
+          "id": "B",
+          "text": "Hitung rapat pembahasan prosedur tiap bulan."
+        },
+        {
+          "id": "C",
+          "text": "Catat jumlah formulir standar yang dicetak."
+        },
+        {
+          "id": "D",
+          "text": "Bandingkan proporsi penerbitan ulang yang lolos pencocokan identitas sebelum dan sesudah, memakai audit sebanding."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pemeriksaan diarahkan ke identitas pada penerbitan ulang. Ukuran yang menguji produk tersebut sesuai intervensi. Kunci D pada soal ini adalah Bandingkan proporsi penerbitan ulang yang lolos pencocokan identitas sebelum dan sesudah, memakai audit sebanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan produk dan atribut yang terdampak.",
+        "Pemeriksaan diarahkan ke identitas pada penerbitan ulang. Ukuran yang menguji produk tersebut sesuai intervensi. Kunci D pada soal ini adalah Bandingkan proporsi penerbitan ulang yang lolos pencocokan identitas sebelum dan sesudah, memakai audit sebanding.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Pemeriksaan diarahkan ke identitas pada penerbitan ulang. Ukuran yang menguji produk tersebut sesuai intervensi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D063-DIAGNOSTIC-16",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Pelayanan publik",
+      "topic": "Rancangan pemantauan",
+      "competencyId": "skb-layanan",
+      "difficulty": 3,
+      "question": "Tim menulis indikator “akses layanan makin baik”. Tambahan mana membuatnya bisa dihitung ulang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Definisi peristiwa, satuan, pembilang, pembagi, sumber dan periode data."
+        },
+        {
+          "id": "B",
+          "text": "Target tahunan dan nama pejabat penandatangan."
+        },
+        {
+          "id": "C",
+          "text": "Jadwal rapat dan ringkasan visi unit."
+        },
+        {
+          "id": "D",
+          "text": "Nama aplikasi laporan serta desain grafik."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Definisi hitung dan cakupan data memungkinkan orang lain mereplikasi angka. Grafik dan target bisa ditambahkan setelah ukuran jelas. Kunci A pada soal ini adalah Definisi peristiwa, satuan, pembilang, pembagi, sumber dan periode data.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan kejadian yang mewakili akses.",
+        "Definisi hitung dan cakupan data memungkinkan orang lain mereplikasi angka. Grafik dan target bisa ditambahkan setelah ukuran jelas. Kunci A pada soal ini adalah Definisi peristiwa, satuan, pembilang, pembagi, sumber dan periode data.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 90,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-063/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "quickMethod": "Definisi hitung dan cakupan data memungkinkan orang lain mereplikasi angka. Grafik dan target bisa ditambahkan setelah ukuran jelas.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D063-GD-01"
+    }
+  ]
+}

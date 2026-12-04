@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-041",
+  "day": 41,
+  "version": 2,
+  "title": "Struktur kementerian dan unit kerja",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-011",
+    "day-039"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-organisasi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Telusuri peran unit melalui sumber resmi yang berlaku"
+  ],
+  "sources": [
+    {
+      "id": "local-day-041",
+      "title": "Materi latihan asli Hari 41",
+      "locator": "curriculum/day-041/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Kemendikdasmen — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa kemendikdasmen pada konteks soal."
+    },
+    {
+      "prompt": "Rantai koordinasi — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa rantai koordinasi pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa evaluasi hari ini?",
+      "answer": "Bagan dan daftar sumber: tandai fungsi tiga unit serta tanggal dan status sumber."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

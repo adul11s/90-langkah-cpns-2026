@@ -1,0 +1,261 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-031",
+  "day": 31,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D031-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Kerja bersama",
+      "topic": "Kerja bersama dan debit",
+      "competencyId": "tiu-laju",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Pak A menyelesaikan suatu pekerjaan dalam 6 hari dan Pak B dalam 3 hari. Jika bekerja bersama, pekerjaan selesai dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 hari"
+        },
+        {
+          "id": "B",
+          "text": "3 hari"
+        },
+        {
+          "id": "C",
+          "text": "4,5 hari"
+        },
+        {
+          "id": "D",
+          "text": "9 hari"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Laju gabungan adalah 1/6 + 1/3 = 1/2 pekerjaan per hari, sehingga pekerjaan selesai dalam 2 hari.",
+      "hints": [
+        "Jumlahkan laju per hari tiap pekerja, bukan hari penyelesaian mereka."
+      ],
+      "solutionSteps": [
+        "Tulis laju tiap pekerja: Pak A 1/6 pekerjaan per hari dan Pak B 1/3 pekerjaan per hari.",
+        "Jumlahkan lajunya: 1/6 + 1/3 = 1/2 pekerjaan per hari.",
+        "Balikkan menjadi waktu: 1 ÷ (1/2) = 2 hari, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-031/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-031/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Untuk dua pekerja: (t1 × t2) ÷ (t1 + t2), yaitu (6 × 3) ÷ (6 + 3) = 2 hari.",
+      "commonTrap": "Menjumlahkan hari kedua pekerja menjadi 9 hari, atau membagi rata hari keduanya menjadi 4,5 hari.",
+      "similarQuestionId": "D031-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D031-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Debit",
+      "topic": "Kerja bersama dan debit",
+      "competencyId": "tiu-laju",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 45,
+      "question": "Sebuah keran mengalir 12 liter per menit selama 25 menit. Volume air yang keluar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "27 liter"
+        },
+        {
+          "id": "B",
+          "text": "240 liter"
+        },
+        {
+          "id": "C",
+          "text": "300 liter"
+        },
+        {
+          "id": "D",
+          "text": "360 liter"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Volume = debit × waktu, sehingga 12 × 25 = 300 liter.",
+      "hints": [
+        "Yang ditanya volume, jadi kalikan debit dengan waktunya."
+      ],
+      "solutionSteps": [
+        "Tulis rumusnya: volume = debit × waktu.",
+        "Hitung 12 liter per menit × 25 menit = 300 liter, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-031/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-031/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kalikan angka debit dengan angka waktu; satuan menit saling menghapus sehingga tersisa liter.",
+      "commonTrap": "Membagi 25 dengan 12 karena terbiasa mencari laju, sehingga memilih sekitar 2 liter.",
+      "similarQuestionId": "D031-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D031-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Isi dan kuras",
+      "topic": "Kerja bersama dan debit",
+      "competencyId": "tiu-laju",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Bak berisi 600 liter. Keran mengisi 40 liter per menit dan lubang penguras menguras 25 liter per menit. Jika keduanya dibuka bersamaan, bak penuh dalam...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 menit"
+        },
+        {
+          "id": "B",
+          "text": "24 menit"
+        },
+        {
+          "id": "C",
+          "text": "40 menit"
+        },
+        {
+          "id": "D",
+          "text": "60 menit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Laju bersih adalah 40 − 25 = 15 liter per menit, sehingga 600 ÷ 15 = 40 menit.",
+      "hints": [
+        "Penguras mengurangi isi, jadi laju kuras dikurangkan dari laju isi."
+      ],
+      "solutionSteps": [
+        "Hitung laju bersih: 40 − 25 = 15 liter per menit.",
+        "Bagi volume dengan laju bersih: 600 ÷ 15 = 40 menit, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-031/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-031/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Laju bersih = laju isi − laju kuras, lalu waktu = volume ÷ laju bersih.",
+      "commonTrap": "Menambah laju isi dan kuras menjadi 65 liter per menit sehingga waktunya jadi sekitar 9 menit.",
+      "similarQuestionId": "D031-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D031-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Konversi satuan",
+      "topic": "Kerja bersama dan debit",
+      "competencyId": "tiu-laju",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Air mengalir 3 liter per detik. Dalam 20 menit, volume air yang mengalir adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 liter"
+        },
+        {
+          "id": "B",
+          "text": "600 liter"
+        },
+        {
+          "id": "C",
+          "text": "3.600 liter"
+        },
+        {
+          "id": "D",
+          "text": "6.000 liter"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Satuan disamakan lebih dahulu: 3 liter per detik = 180 liter per menit, lalu 180 × 20 = 3.600 liter.",
+      "hints": [
+        "Samakan satuan waktu sebelum mengalikan."
+      ],
+      "solutionSteps": [
+        "Ubah detik menjadi menit: 3 × 60 = 180 liter per menit.",
+        "Kalikan dengan waktu: 180 × 20 = 3.600 liter, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-031/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-031/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Kalikan laju per detik dengan 60 untuk dapat liter per menit, baru kalikan menitnya.",
+      "commonTrap": "Langsung mengalikan 3 dengan 20 tanpa konversi sehingga memilih 60 liter.",
+      "similarQuestionId": "D031-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D031-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Pemeriksaan satuan",
+      "topic": "Kerja bersama dan debit",
+      "competencyId": "tiu-laju",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Hasil hitungan Anda menunjukkan '48' untuk soal bak yang ditanya waktunya. Tindakan paling tepat sebelum memilih opsi adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung memilih opsi yang angkanya 48"
+        },
+        {
+          "id": "B",
+          "text": "Memeriksa kembali apakah hasilnya memiliki satuan waktu dan apakah laju isi-kuras sudah ditulis bertanda"
+        },
+        {
+          "id": "C",
+          "text": "Mengganti hasil menjadi bulat terdekat agar cocok dengan opsi"
+        },
+        {
+          "id": "D",
+          "text": "Menghitung ulang dengan laju isi dan kuras ditambah"
+        },
+        {
+          "id": "E",
+          "text": "Melewati soal tanpa memeriksa satuan"
+        }
+      ],
+      "explanation": "B memeriksa dua sumber kesalahan paling umum pada soal laju, yaitu satuan waktu dan tanda laju, sehingga paling tepat.",
+      "solutionSteps": [
+        "Kenali bahwa angka tanpa satuan belum tentu waktu: bisa saja satuan hasilnya berbeda.",
+        "Periksa satuan hasil dan tanda laju isi-kuras sebelum mencocokkan angka dengan opsi, sehingga jawabannya B."
+      ],
+      "source": "curriculum/day-031/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-031/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Cocok angka tanpa memeriksa satuan berisiko memilih jawaban yang keliru.",
+        "B": "Memeriksa satuan dan tanda laju menangkap dua penyebab kesalahan terbanyak pada soal ini.",
+        "C": "Membulatkan hasil mengubah angka yang sebenarnya dan bukan pemeriksaan.",
+        "D": "Menambah laju justru mengulang kesalahan yang seharusnya dicegah.",
+        "E": "Melewati pemeriksaan membuat kesalahan satuan tidak pernah ketahuan."
+      },
+      "hints": [
+        "Cara cepat menangkap kesalahan laju adalah memeriksa satuan dan tanda, bukan hanya angkanya."
+      ],
+      "quickMethod": "Sebelum memilih opsi, tulis satuan hasil hitungan dan tanda laju bersihnya.",
+      "commonTrap": "Langsung memilih opsi yang angkanya sama dengan hasil hitungan tanpa memeriksa satuan.",
+      "similarQuestionId": "D031-GD-05"
+    }
+  ]
+}

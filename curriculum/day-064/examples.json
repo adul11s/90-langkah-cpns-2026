@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-064",
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D064-EXAMPLES-01",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi keputusan",
+      "topic": "Bahan pertimbangan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 1,
+      "question": "Tim loket mencatat bahwa 18 pengunjung kembali karena penunjuk ruang sulit ditemukan. Dalam telaahan, tim mengusulkan papan arah tambahan. Apa fungsi usulan itu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bahan pertimbangan"
+        },
+        {
+          "id": "B",
+          "text": "Penetapan penggunaan papan"
+        },
+        {
+          "id": "C",
+          "text": "Instruksi pemasangan"
+        },
+        {
+          "id": "D",
+          "text": "Bukti pemasangan selesai"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A. Kata mengusulkan menunjukkan opsi disampaikan untuk dinilai. Bahan pertimbangan mencakup opsi yang diajukan beserta alasannya. Kunci A pada soal ini adalah Bahan pertimbangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Bedakan angka 18 sebagai data dari usulan sebagai pilihan respons.",
+        "Kata mengusulkan menunjukkan opsi disampaikan untuk dinilai.",
+        "A. Kata mengusulkan menunjukkan opsi disampaikan untuk dinilai. Bahan pertimbangan mencakup opsi yang diajukan beserta alasannya. Kunci A pada soal ini adalah Bahan pertimbangan; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-064/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari fakta, alasan, atau pilihan yang diajukan.",
+        "Cari apakah kalimat menawarkan pilihan atau mengunci pilihan."
+      ],
+      "quickMethod": "Cari apakah kalimat menawarkan pilihan atau mengunci pilihan.",
+      "commonTrap": "Membaca solusi yang konkret sebagai persetujuan tersirat.",
+      "similarQuestionId": "D064-GUIDED-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D064-EXAMPLES-02",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi keputusan",
+      "topic": "Penetapan dan status naskah",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "question": "Draf mengusulkan Unit B untuk uji coba. Naskah final yang telah ditetapkan pejabat berwenang menetapkan Unit D. Daftar persiapan masih menulis Unit B. Lokasi mana yang harus dijadikan acuan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unit B sesuai draf paling awal"
+        },
+        {
+          "id": "B",
+          "text": "Unit D sesuai naskah final"
+        },
+        {
+          "id": "C",
+          "text": "Kedua unit karena keduanya tertulis"
+        },
+        {
+          "id": "D",
+          "text": "Unit B sesuai daftar persiapan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "D. Naskah final menentukan Unit D; daftar persiapan masih memuat usulan lama. Gunakan Unit D dan cocokkan dokumen pelaksanaan dengan naskah final. Kunci B pada soal ini adalah Unit D sesuai naskah final; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Tentukan status setiap dokumen dalam kronologi.",
+        "Naskah final menentukan Unit D; daftar persiapan masih memuat usulan lama.",
+        "D. Naskah final menentukan Unit D; daftar persiapan masih memuat usulan lama. Gunakan Unit D dan cocokkan dokumen pelaksanaan dengan naskah final. Kunci B pada soal ini adalah Unit D sesuai naskah final; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-064/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Cari bukti bahwa pilihan sudah ditetapkan.",
+        "Temukan versi penetapan sebelum membandingkan nama unit."
+      ],
+      "quickMethod": "Temukan versi penetapan sebelum membandingkan nama unit.",
+      "commonTrap": "Mengikuti berkas yang paling sering dipakai karena mudah ditemukan.",
+      "similarQuestionId": "D064-GUIDED-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D064-EXAMPLES-03",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi keputusan",
+      "topic": "Instruksi dan batas pelaksanaan",
+      "competencyId": "skb-administrasi",
+      "difficulty": 2,
+      "question": "Pejabat menetapkan meja bantuan di gedung A selama tiga hari. Koordinator diminta menyiapkan giliran jaga. Manakah rumusan yang melaksanakan penetapan sesuai cakupannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tambah gedung B dengan jadwal yang sama"
+        },
+        {
+          "id": "B",
+          "text": "Lanjutkan giliran sampai akhir bulan"
+        },
+        {
+          "id": "C",
+          "text": "Atur giliran jaga gedung A untuk tiga hari"
+        },
+        {
+          "id": "D",
+          "text": "Alihkan meja bantuan ke gedung B"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "C. Pembagian giliran menerjemahkan penetapan menjadi pekerjaan petugas. Jadwal gedung A selama tiga hari mempertahankan kedua batas tersebut. Kunci C pada soal ini adalah Atur giliran jaga gedung A untuk tiga hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Ambil dua batas dari penetapan: satu lokasi dan tiga hari.",
+        "Pembagian giliran menerjemahkan penetapan menjadi pekerjaan petugas.",
+        "C. Pembagian giliran menerjemahkan penetapan menjadi pekerjaan petugas. Jadwal gedung A selama tiga hari mempertahankan kedua batas tersebut. Kunci C pada soal ini adalah Atur giliran jaga gedung A untuk tiga hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 50,
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-064/lesson.md",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Bandingkan tugas pelaksana dengan objek dan batas penetapan.",
+        "Lingkari lokasi dan periode, kemudian uji keduanya pada setiap opsi."
+      ],
+      "quickMethod": "Lingkari lokasi dan periode, kemudian uji keduanya pada setiap opsi.",
+      "commonTrap": "Menambah lokasi dengan alasan tugasnya tetap sama.",
+      "similarQuestionId": "D064-GUIDED-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D064-EXAMPLES-04",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi keputusan",
+      "topic": "Kewenangan pejabat",
+      "competencyId": "skb-administrasi",
+      "difficulty": 3,
+      "question": "Seorang kepala seksi menandatangani penetapan layanan rutin atas nama kepala unit. Berkas hanya berisi naskah final dan bagan organisasi. Bukti tambahan mana yang langsung menjawab celah kewenangan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daftar antrean selama sebulan"
+        },
+        {
+          "id": "B",
+          "text": "Laporan kerja petugas sesudah penetapan"
+        },
+        {
+          "id": "C",
+          "text": "Daftar hadir penyusun naskah"
+        },
+        {
+          "id": "D",
+          "text": "Dokumen pemberian mandat beserta cakupan dan masa berlakunya"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "B. Bagan menunjukkan hubungan organisasi, sedangkan dasar mandat perlu ditelusuri. Periksa pemberian mandat serta cakupan dan waktu berlakunya untuk layanan tersebut. Kunci D pada soal ini adalah Dokumen pemberian mandat beserta cakupan dan masa berlakunya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Identifikasi bahwa penandatangan bertindak atas nama pejabat lain.",
+        "Bagan menunjukkan hubungan organisasi, sedangkan dasar mandat perlu ditelusuri.",
+        "B. Bagan menunjukkan hubungan organisasi, sedangkan dasar mandat perlu ditelusuri. Periksa pemberian mandat serta cakupan dan waktu berlakunya untuk layanan tersebut. Kunci D pada soal ini adalah Dokumen pemberian mandat beserta cakupan dan masa berlakunya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 65,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-30-2014-day-064",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Telusuri dasar kewenangan dan cakupannya pada tanggal kasus.",
+        "Kaitkan tanda tangan atas nama dengan dasar mandat."
+      ],
+      "quickMethod": "Kaitkan tanda tangan atas nama dengan dasar mandat.",
+      "commonTrap": "Mengira hubungan atasan dan bawahan cukup membuktikan mandat.",
+      "similarQuestionId": "D064-GUIDED-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D064-EXAMPLES-05",
+      "version": 1,
+      "category": "SKB",
+      "subcategory": "Administrasi keputusan",
+      "topic": "Keabsahan dan celah bukti",
+      "competencyId": "skb-administrasi",
+      "difficulty": 3,
+      "question": "Dalam simulasi, prosedur mengharuskan pemeriksaan berkas sebelum penetapan peserta. Bukti kewenangan dan daftar final tersedia. Apa bukti paling relevan untuk mengecek urutan prosedur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Catatan pemeriksaan bertanggal yang ditautkan ke berkas peserta"
+        },
+        {
+          "id": "B",
+          "text": "Salinan dasar kewenangan dalam ukuran lebih besar"
+        },
+        {
+          "id": "C",
+          "text": "Foto pembagian kartu peserta sesudah acara"
+        },
+        {
+          "id": "D",
+          "text": "Daftar ruangan yang digunakan panitia"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "B. Petakan tahap yang dinyatakan wajib, yaitu pemeriksaan sebelum penetapan. Gunakan catatan pemeriksaan yang dapat dicocokkan dengan berkas dan tanggal penetapan. Kunci A pada soal ini adalah Catatan pemeriksaan bertanggal yang ditautkan ke berkas peserta; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "solutionSteps": [
+        "Pisahkan bukti pejabat dan bukti isi dari bukti tahapan.",
+        "Petakan tahap yang dinyatakan wajib, yaitu pemeriksaan sebelum penetapan.",
+        "B. Petakan tahap yang dinyatakan wajib, yaitu pemeriksaan sebelum penetapan. Gunakan catatan pemeriksaan yang dapat dicocokkan dengan berkas dan tanggal penetapan. Kunci A pada soal ini adalah Catatan pemeriksaan bertanggal yang ditautkan ke berkas peserta; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "estimatedTimeSeconds": 65,
+      "sourceType": "original-practice",
+      "sourceReference": "uu-30-2014-day-064",
+      "media": [],
+      "status": "DRAFT",
+      "hints": [
+        "Tentukan unsur mana yang sedang diuji dan bukti yang menjawabnya.",
+        "Cocokkan bukti tahap dengan urutan waktunya."
+      ],
+      "quickMethod": "Cocokkan bukti tahap dengan urutan waktunya.",
+      "commonTrap": "Menganggap daftar final membuktikan kapan pemeriksaan dilakukan.",
+      "similarQuestionId": "D064-GUIDED-05"
+    }
+  ]
+}

@@ -1,0 +1,2356 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-037",
+  "day": 37,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menemukan akun bersama dipakai banyak orang tanpa catatan akses. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengusulkan akun individual atau kontrol akses yang dapat diaudit.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membagikan kata sandi baru ke grup.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Membiarkannya karena praktis.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menghapus akun tanpa koordinasi.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mencatat kata sandi di kertas terbuka.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Akses individual dan audit mengurangi risiko penyalahgunaan serta memudahkan penelusuran.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan kata sandi baru ke grup.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkannya karena praktis.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus akun tanpa koordinasi.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mencatat kata sandi di kertas terbuka."
+      },
+      "explanation": "Akses individual dan audit mengurangi risiko penyalahgunaan serta memudahkan penelusuran.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akses individual dan audit mengurangi risiko penyalahgunaan serta memudahkan penelusuran."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Email berisi lampiran tidak dikenal meminta Anda mengaktifkan makro. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengaktifkan makro.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Tidak membuka, memverifikasi pengirim melalui kanal terpisah, dan melaporkan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Meneruskan lampiran.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membuka di komputer teman.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengubah nama file lalu membuka.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengaktifkan makro.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Lampiran mencurigakan perlu ditahan dan diverifikasi tanpa mengeksekusi kode.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan lampiran.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuka di komputer teman.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah nama file lalu membuka."
+      },
+      "explanation": "Lampiran mencurigakan perlu ditahan dan diverifikasi tanpa mengeksekusi kode.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Lampiran mencurigakan perlu ditahan dan diverifikasi tanpa mengeksekusi kode."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan meminta data pemohon dikirim ke akun email pribadi karena server kantor lambat. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim semua data.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengompres lalu mengirim tanpa izin.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mencari kanal resmi alternatif dan membatasi data sesuai kebutuhan.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengunggah ke penyimpanan publik.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan kebutuhan rekan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim semua data.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengompres lalu mengirim tanpa izin.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Produktivitas harus tetap berada dalam kanal yang disetujui dan prinsip minimisasi data.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah ke penyimpanan publik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan kebutuhan rekan."
+      },
+      "explanation": "Produktivitas harus tetap berada dalam kanal yang disetujui dan prinsip minimisasi data.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Produktivitas harus tetap berada dalam kanal yang disetujui dan prinsip minimisasi data."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda akan memakai aplikasi baru untuk data produksi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Langsung mencoba pada semua data.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta rekan mengirim kata sandi.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menolak tanpa membaca.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Membaca panduan, mengikuti pelatihan, dan memakai lingkungan uji bila tersedia.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Mengunduh versi tidak resmi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Langsung mencoba pada semua data.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta rekan mengirim kata sandi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak tanpa membaca.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Adaptasi aman dimulai dari pemahaman, uji terbatas, dan akses yang tepat.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunduh versi tidak resmi."
+      },
+      "explanation": "Adaptasi aman dimulai dari pemahaman, uji terbatas, dan akses yang tepat.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Adaptasi aman dimulai dari pemahaman, uji terbatas, dan akses yang tepat."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Nama pada formulir berbeda dengan basis data digital. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah basis data tanpa catatan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membuat entri kedua.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Membagikan tangkapan layar ke grup.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menghapus entri lama.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mencocokkan dokumen sumber dan memakai prosedur koreksi dengan jejak perubahan.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah basis data tanpa catatan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat entri kedua.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan tangkapan layar ke grup.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus entri lama.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Keutuhan data dijaga melalui verifikasi dan koreksi yang dapat diaudit."
+      },
+      "explanation": "Keutuhan data dijaga melalui verifikasi dan koreksi yang dapat diaudit.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Keutuhan data dijaga melalui verifikasi dan koreksi yang dapat diaudit."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menerima permintaan OTP dari orang yang mengaku admin. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak membagikan OTP dan menghubungi admin melalui kanal resmi.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membalas dengan OTP palsu.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mengirim OTP.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Meneruskan pesan ke semua kontak.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyimpan OTP di dokumen bersama.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena OTP adalah kredensial sensitif dan harus diverifikasi tanpa dibagikan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan OTP palsu.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim OTP.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan pesan ke semua kontak.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan OTP di dokumen bersama."
+      },
+      "explanation": "OTP adalah kredensial sensitif dan harus diverifikasi tanpa dibagikan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "OTP adalah kredensial sensitif dan harus diverifikasi tanpa dibagikan."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Sistem meminta hak akses lebih tinggi dari yang dibutuhkan tugas Anda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyetujui agar cepat.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Meminta admin menjelaskan kebutuhan dan memberi akses minimum yang diperlukan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Memakai akun rekan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menonaktifkan semua pengamanan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membuat akun pribadi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyetujui agar cepat.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Prinsip akses minimum membatasi risiko tanpa menghambat tugas yang sah.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai akun rekan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menonaktifkan semua pengamanan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat akun pribadi."
+      },
+      "explanation": "Prinsip akses minimum membatasi risiko tanpa menghambat tugas yang sah.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Prinsip akses minimum membatasi risiko tanpa menghambat tugas yang sah."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "File berisi data pribadi hendak dibagikan untuk rapat. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim seluruh file ke semua peserta.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus semua konteks.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Membagikan data minimum melalui kanal resmi dan menyamarkan bagian yang tidak perlu.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengunggah ke forum umum.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengirim ke akun pribadi peserta.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim seluruh file ke semua peserta.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua konteks.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Data yang dibagikan harus relevan, minimum, dan terlindungi sesuai kewenangan penerima.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah ke forum umum.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim ke akun pribadi peserta."
+      },
+      "explanation": "Data yang dibagikan harus relevan, minimum, dan terlindungi sesuai kewenangan penerima.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Data yang dibagikan harus relevan, minimum, dan terlindungi sesuai kewenangan penerima."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menemukan perubahan data tanpa identitas pengubah. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus riwayat.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengubah kembali tanpa catatan.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Menuduh rekan tertentu.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mencatat temuan, membatasi perubahan lanjutan, dan melaporkan untuk pemeriksaan log.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan karena data tampak benar.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus riwayat.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah kembali tanpa catatan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menuduh rekan tertentu.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Anomali perlu dipertahankan buktinya dan diperiksa melalui jalur keamanan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena data tampak benar."
+      },
+      "explanation": "Anomali perlu dipertahankan buktinya dan diperiksa melalui jalur keamanan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Anomali perlu dipertahankan buktinya dan diperiksa melalui jalur keamanan."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-GD-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Aplikasi baru memiliki fitur yang belum Anda pahami tetapi tampak memengaruhi data. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencoba langsung.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyebarkan asumsi ke tim.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menggunakan akun admin.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menonaktifkan aplikasi.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membaca dokumentasi atau meminta bantuan sebelum memakai fitur tersebut.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mencoba langsung.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan asumsi ke tim.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menggunakan akun admin.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menonaktifkan aplikasi.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Belajar sebelum bertindak mencegah perubahan yang tidak disengaja pada data."
+      },
+      "explanation": "Belajar sebelum bertindak mencegah perubahan yang tidak disengaja pada data.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Belajar sebelum bertindak mencegah perubahan yang tidak disengaja pada data."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda perlu bekerja dari luar kantor dengan perangkat pribadi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memakai akses dan VPN resmi sesuai kebijakan, tanpa menyimpan data yang tidak perlu.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Menyalin semua data ke perangkat.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengirim password ke diri sendiri.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memakai Wi-Fi terbuka tanpa perlindungan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengunduh database penuh.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Akses jarak jauh harus mengikuti kontrol keamanan dan prinsip data minimum.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalin semua data ke perangkat.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim password ke diri sendiri.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai Wi-Fi terbuka tanpa perlindungan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunduh database penuh."
+      },
+      "explanation": "Akses jarak jauh harus mengikuti kontrol keamanan dan prinsip data minimum.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akses jarak jauh harus mengikuti kontrol keamanan dan prinsip data minimum."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tautan dalam pesan internal mengarah ke domain yang mirip tetapi berbeda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap login.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memastikan alamat dan membuka portal dari bookmark resmi, lalu melaporkan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Meneruskan untuk meminta pendapat.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengisi data palsu.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengabaikan semua peringatan browser.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Tetap login.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Perbedaan domain adalah sinyal verifikasi sebelum kredensial dimasukkan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan untuk meminta pendapat.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengisi data palsu.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan semua peringatan browser."
+      },
+      "explanation": "Perbedaan domain adalah sinyal verifikasi sebelum kredensial dimasukkan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Perbedaan domain adalah sinyal verifikasi sebelum kredensial dimasukkan."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan meminta Anda menghapus log karena dianggap memenuhi penyimpanan. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus semua log.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyalin ke akun pribadi.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memeriksa kebijakan retensi dan meminta admin melakukan pengelolaan resmi.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengubah tanggal log.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mematikan pencatatan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua log.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalin ke akun pribadi.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Log adalah bagian dari akuntabilitas dan hanya boleh dikelola melalui kebijakan resmi.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah tanggal log.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mematikan pencatatan."
+      },
+      "explanation": "Log adalah bagian dari akuntabilitas dan hanya boleh dikelola melalui kebijakan resmi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Log adalah bagian dari akuntabilitas dan hanya boleh dikelola melalui kebijakan resmi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda melihat layar rekan terbuka saat ia meninggalkan meja dan berisi data sensitif. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memotret layar.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membaca isinya.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan sebagai contoh.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Mengingatkan rekan dan mengunci layar bila prosedur mengizinkan, tanpa menyalin data.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan karena bukan akun Anda.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memotret layar.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membaca isinya.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan sebagai contoh.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Perlindungan data dilakukan segera tanpa mengakses atau menyebarkan informasi.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena bukan akun Anda."
+      },
+      "explanation": "Perlindungan data dilakukan segera tanpa mengakses atau menyebarkan informasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Perlindungan data dilakukan segera tanpa mengakses atau menyebarkan informasi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sistem digital menolak berkas yang sebenarnya memenuhi format. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah isi dokumen sembarangan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengunggah melalui akun pribadi.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menghapus berkas sumber.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan pemohon.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mencatat pesan kesalahan, mencoba langkah resmi, dan melapor dengan bukti teknis.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah isi dokumen sembarangan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah melalui akun pribadi.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus berkas sumber.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan pemohon.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Bukti teknis membantu perbaikan tanpa merusak dokumen asli."
+      },
+      "explanation": "Bukti teknis membantu perbaikan tanpa merusak dokumen asli.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Bukti teknis membantu perbaikan tanpa merusak dokumen asli."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda harus memberi akses sementara kepada pegawai pengganti. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta admin membuat akses berbatas waktu sesuai peran.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan ia memakai komputer terbuka.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memberi password akun Anda.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menggunakan akun umum.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menulis password di papan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Akses sementara harus individual, terbatas, dan dapat dicabut.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan ia memakai komputer terbuka.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi password akun Anda.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menggunakan akun umum.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menulis password di papan."
+      },
+      "explanation": "Akses sementara harus individual, terbatas, dan dapat dicabut.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akses sementara harus individual, terbatas, dan dapat dicabut."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rekan menyarankan aplikasi gratis untuk mengolah dokumen resmi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menginstal langsung.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Memeriksa persetujuan, keamanan, dan kebutuhan data sebelum memakai.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Mengunggah dokumen rahasia untuk uji.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memakai versi bajakan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan tautan instalasi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menginstal langsung.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Kegunaan aplikasi harus ditimbang bersama keamanan, lisensi, dan klasifikasi data.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah dokumen rahasia untuk uji.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai versi bajakan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan tautan instalasi."
+      },
+      "explanation": "Kegunaan aplikasi harus ditimbang bersama keamanan, lisensi, dan klasifikasi data.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kegunaan aplikasi harus ditimbang bersama keamanan, lisensi, dan klasifikasi data."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menerima file hasil pemindaian yang mengandung data tidak diperlukan untuk rapat. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membagikan file utuh.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus sumber tanpa catatan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menyusun salinan dengan data minimum dan menyimpan sumber pada lokasi resmi.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Mengirim ke grup umum.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyimpan di ponsel pribadi.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan file utuh.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus sumber tanpa catatan.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Data minimum mengurangi paparan sambil menjaga sumber resmi tetap tersedia.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim ke grup umum.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan di ponsel pribadi."
+      },
+      "explanation": "Data minimum mengurangi paparan sambil menjaga sumber resmi tetap tersedia.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Data minimum mengurangi paparan sambil menjaga sumber resmi tetap tersedia."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Kredensial Anda diduga sudah diketahui orang lain. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tetap memakai akun.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus email peringatan.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Membalas dengan membagikan kredensial palsu.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengubah password, melaporkan insiden, dan mengikuti pemulihan resmi.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menggunakan akun rekan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Tetap memakai akun.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus email peringatan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan membagikan kredensial palsu.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Perubahan kredensial dan pelaporan membatasi dampak serta memulai pemeriksaan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menggunakan akun rekan."
+      },
+      "explanation": "Perubahan kredensial dan pelaporan membatasi dampak serta memulai pemeriksaan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Perubahan kredensial dan pelaporan membatasi dampak serta memulai pemeriksaan."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-IN-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda diminta mengirim rekap pekerjaan melalui aplikasi pesan pribadi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengirim tanpa memeriksa isi.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyimpan di publik.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Meneruskan ke semua kontak.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus nama lalu mengirim seluruh detail.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta kanal resmi atau persetujuan pengecualian sebelum berbagi.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim tanpa memeriksa isi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan di publik.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan ke semua kontak.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus nama lalu mengirim seluruh detail.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Kanal pribadi tidak otomatis aman; kebutuhan dan persetujuan harus diverifikasi."
+      },
+      "explanation": "Kanal pribadi tidak otomatis aman; kebutuhan dan persetujuan harus diverifikasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kanal pribadi tidak otomatis aman; kebutuhan dan persetujuan harus diverifikasi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Tim berdebat tentang aplikasi lama dan baru tanpa data kinerja. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengumpulkan kebutuhan, risiko, dan hasil uji sebelum merekomendasikan.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Memilih yang paling populer.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menghapus aplikasi lama hari itu.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengikuti suara terbanyak tanpa uji.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menolak semua perubahan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Keputusan teknologi berbasis bukti mengurangi risiko dan mendukung adaptasi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memilih yang paling populer.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus aplikasi lama hari itu.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti suara terbanyak tanpa uji.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak semua perubahan."
+      },
+      "explanation": "Keputusan teknologi berbasis bukti mengurangi risiko dan mendukung adaptasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Keputusan teknologi berbasis bukti mengurangi risiko dan mendukung adaptasi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda melihat dokumen digital memiliki dua versi dengan isi berbeda. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih versi terakhir berdasarkan nama file.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menetapkan sumber resmi, membandingkan perubahan, dan mengarsipkan versi sesuai prosedur.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Menggabungkan tanpa review.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menghapus keduanya.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengirim dua-duanya tanpa penjelasan.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memilih versi terakhir berdasarkan nama file.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Pengendalian versi memerlukan sumber resmi dan catatan perubahan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menggabungkan tanpa review.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus keduanya.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim dua-duanya tanpa penjelasan."
+      },
+      "explanation": "Pengendalian versi memerlukan sumber resmi dan catatan perubahan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pengendalian versi memerlukan sumber resmi dan catatan perubahan."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sebuah laporan otomatis menghasilkan angka tidak wajar. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengubah angka agar terlihat normal.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengirim tanpa catatan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memeriksa input dan logika, membandingkan sumber, lalu melaporkan sebelum dipakai.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menghapus laporan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyalahkan sistem di grup.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah angka agar terlihat normal.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim tanpa catatan.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Angka harus divalidasi sebelum menjadi dasar keputusan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus laporan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan sistem di grup."
+      },
+      "explanation": "Angka harus divalidasi sebelum menjadi dasar keputusan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Angka harus divalidasi sebelum menjadi dasar keputusan."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda perlu mengajari rekan memakai sistem tetapi tidak yakin dengan langkahnya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengarang langkah.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyuruh rekan mencoba sendiri.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memberi akses admin.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Mengecek panduan resmi atau meminta bantuan admin sebelum mengajar.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Memakai akun orang lain.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengarang langkah.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh rekan mencoba sendiri.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi akses admin.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Pengetahuan yang diverifikasi mencegah kesalahan menyebar ke pengguna lain.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai akun orang lain."
+      },
+      "explanation": "Pengetahuan yang diverifikasi mencegah kesalahan menyebar ke pengguna lain.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pengetahuan yang diverifikasi mencegah kesalahan menyebar ke pengguna lain."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Backup data penting tidak pernah diuji pemulihannya. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggap backup pasti berguna.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus backup lama.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menunggu insiden.",
+          "weight": 1
+        },
+        {
+          "id": "D",
+          "text": "Menyalin ke perangkat pribadi.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengusulkan uji pemulihan terkontrol dan mencatat hasilnya.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap backup pasti berguna.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus backup lama.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menunggu insiden.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalin ke perangkat pribadi.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Backup perlu diuji agar ketersediaan data tidak hanya menjadi asumsi."
+      },
+      "explanation": "Backup perlu diuji agar ketersediaan data tidak hanya menjadi asumsi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Backup perlu diuji agar ketersediaan data tidak hanya menjadi asumsi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-06",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menerima permintaan data dari alamat resmi tetapi pengirimnya tidak berwenang atas data itu. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa kewenangan dan meminta persetujuan pemilik data atau pejabat terkait.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Mengirim karena domain resmi.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengirim sebagian tanpa catatan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengunggah ke drive publik.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membalas dengan seluruh database.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Domain resmi tidak otomatis membuktikan hak akses; kewenangan penerima tetap harus diverifikasi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim karena domain resmi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim sebagian tanpa catatan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah ke drive publik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan seluruh database."
+      },
+      "explanation": "Domain resmi tidak otomatis membuktikan hak akses; kewenangan penerima tetap harus diverifikasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Domain resmi tidak otomatis membuktikan hak akses; kewenangan penerima tetap harus diverifikasi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-07",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Aplikasi mengubah data tanpa meminta konfirmasi pengguna. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan karena otomatis.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mencatat kejadian, menghentikan penggunaan berisiko, dan melapor untuk pemeriksaan.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Menghapus semua data.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyembunyikan dari tim.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membagikan akses ke publik.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena otomatis.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Perubahan otomatis yang tidak terkontrol perlu dihentikan dan diperiksa sebelum merusak data.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua data.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyembunyikan dari tim.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan akses ke publik."
+      },
+      "explanation": "Perubahan otomatis yang tidak terkontrol perlu dihentikan dan diperiksa sebelum merusak data.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Perubahan otomatis yang tidak terkontrol perlu dihentikan dan diperiksa sebelum merusak data."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-08",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Rapat daring akan membahas informasi terbatas. Persiapan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menggunakan tautan terbuka.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Membagikan rekaman otomatis.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Memeriksa peserta, pengaturan akses, dan dokumen yang tampil sebelum rapat.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Memakai akun pribadi.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengirim bahan ke grup besar.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menggunakan tautan terbuka.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan rekaman otomatis.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kontrol peserta dan materi mengurangi kebocoran sebelum rapat dimulai.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai akun pribadi.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim bahan ke grup besar."
+      },
+      "explanation": "Kontrol peserta dan materi mengurangi kebocoran sebelum rapat dimulai.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kontrol peserta dan materi mengurangi kebocoran sebelum rapat dimulai."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-09",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda menemukan rekan memakai software tanpa lisensi untuk pekerjaan kantor. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan karena gratis.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengikuti penggunaan.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Menyebarkan installer.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Menyampaikan risiko dan meminta pengadaan atau alternatif yang sah melalui kanal resmi.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menghapus semua file kerja.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena gratis.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti penggunaan.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan installer.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Kepatuhan lisensi dan keamanan perlu diselesaikan dengan alternatif yang resmi.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua file kerja."
+      },
+      "explanation": "Kepatuhan lisensi dan keamanan perlu diselesaikan dengan alternatif yang resmi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kepatuhan lisensi dan keamanan perlu diselesaikan dengan alternatif yang resmi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-10",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Data pada dashboard publik belum diperbarui dan dapat menyesatkan warga. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkan sampai ada laporan.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menyalahkan operator.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengubah langsung tanpa catatan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menutup semua akses.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menandai status, memverifikasi sumber, dan meminta pembaruan atau koreksi resmi.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan sampai ada laporan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan operator.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah langsung tanpa catatan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup semua akses.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Informasi publik perlu akurat, dan koreksi harus meninggalkan jejak."
+      },
+      "explanation": "Informasi publik perlu akurat, dan koreksi harus meninggalkan jejak.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Informasi publik perlu akurat, dan koreksi harus meninggalkan jejak."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-11",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Seorang pengguna meminta mengunduh seluruh data karena ingin memeriksa satu baris. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membatasi akses pada data dan tujuan yang diperlukan sesuai prosedur.",
+          "weight": 5
+        },
+        {
+          "id": "B",
+          "text": "Memberikan seluruh database.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Mengirim melalui chat.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menolak semua permintaan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Meminta kata sandinya.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Pembatasan data menjaga prinsip kebutuhan dan perlindungan informasi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberikan seluruh database.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim melalui chat.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak semua permintaan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta kata sandinya."
+      },
+      "explanation": "Pembatasan data menjaga prinsip kebutuhan dan perlindungan informasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pembatasan data menjaga prinsip kebutuhan dan perlindungan informasi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-12",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Setelah terjadi salah kirim dokumen, tindakan pertama yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghapus bukti salah kirim.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menilai penerima, meminta penghapusan bila mungkin, melapor, dan mengikuti prosedur insiden.",
+          "weight": 5
+        },
+        {
+          "id": "C",
+          "text": "Menyalahkan penerima.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Mengirim lebih banyak dokumen.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan agar tidak ramai.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus bukti salah kirim.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Respons insiden yang cepat membatasi dampak dan memungkinkan penanganan resmi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan penerima.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim lebih banyak dokumen.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan agar tidak ramai."
+      },
+      "explanation": "Respons insiden yang cepat membatasi dampak dan memungkinkan penanganan resmi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Respons insiden yang cepat membatasi dampak dan memungkinkan penanganan resmi."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-13",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Anda perlu mereset password akun dinas dan sistem meminta verifikasi identitas. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta rekan mengirim OTP.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menonaktifkan autentikasi.",
+          "weight": 2
+        },
+        {
+          "id": "C",
+          "text": "Mengikuti prosedur reset resmi dan tidak membagikan kode verifikasi.",
+          "weight": 5
+        },
+        {
+          "id": "D",
+          "text": "Menggunakan password yang sama di semua akun.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menulis kode di grup.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta rekan mengirim OTP.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menonaktifkan autentikasi.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Reset resmi dan perlindungan kode menjaga keamanan kredensial.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menggunakan password yang sama di semua akun.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menulis kode di grup."
+      },
+      "explanation": "Reset resmi dan perlindungan kode menjaga keamanan kredensial.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Reset resmi dan perlindungan kode menjaga keamanan kredensial."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-14",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dashboard informasi publik menampilkan data yang belum diverifikasi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membiarkannya karena sudah tampil.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Menghapus sumber data.",
+          "weight": 3
+        },
+        {
+          "id": "C",
+          "text": "Mengubah angka agar terlihat baik.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Memberi label status, memeriksa sumber, dan meminta koreksi sebelum data dipakai.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan tangkapan layar.",
+          "weight": 1
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkannya karena sudah tampil.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus sumber data.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah angka agar terlihat baik.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Informasi publik harus diverifikasi dan koreksi dilakukan melalui jejak yang jelas.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan tangkapan layar."
+      },
+      "explanation": "Informasi publik harus diverifikasi dan koreksi dilakukan melalui jejak yang jelas.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Informasi publik harus diverifikasi dan koreksi dilakukan melalui jejak yang jelas."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D037-DG-15",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Tanda tangan digital pada dokumen gagal diverifikasi. Sikap Anda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggap tanda tangan tetap sah.",
+          "weight": 1
+        },
+        {
+          "id": "B",
+          "text": "Mengirim tanpa catatan.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menempelkan gambar tanda tangan.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Meminta password penanda tangan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memeriksa sertifikat atau kanal verifikasi resmi sebelum memproses dokumen.",
+          "weight": 5
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap tanda tangan tetap sah.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim tanpa catatan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menempelkan gambar tanda tangan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta password penanda tangan.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Verifikasi autentikasi lebih aman daripada mengganti tanda tangan secara informal."
+      },
+      "explanation": "Verifikasi autentikasi lebih aman daripada mengganti tanda tangan secara informal.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Verifikasi autentikasi lebih aman daripada mengganti tanda tangan secara informal."
+      ],
+      "source": "curriculum/day-037/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": []
+    }
+  ]
+}

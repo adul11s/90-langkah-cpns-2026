@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-070",
+  "day": 70,
+  "version": 1,
+  "title": "Administrasi pimpinan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-068",
+    "day-069"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skb-administrasi-pimpinan"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 15
+  },
+  "objectives": [
+    "Siapkan bahan rapat dan jejak keputusan untuk tindak lanjut"
+  ],
+  "sources": [
+    {
+      "id": "kepmenpanrb-674-2026",
+      "title": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD TA 2026",
+      "locator": "Lampiran I huruf F (SKD) & huruf G (SKB CAT BKN: 90 menit, 80/100 soal, benar=5/salah=0), Lampiran II (Ambang Batas)",
+      "status": "VERIFIED",
+      "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "local-day-070",
+      "title": "Materi latihan asli Hari 70 — Administrasi pimpinan",
+      "locator": "curriculum/day-070/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa fungsi disposisi pimpinan pada surat masuk?",
+      "answer": "Memberi arahan tertulis tindak lanjut kepada unit atau staf terkait."
+    },
+    {
+      "prompt": "Apa saja isi ringkasan eksekutif (executive summary) yang baik?",
+      "answer": "Inti masalah, data kunci, opsi kebijakan, dan rekomendasi tindakan secara singkat."
+    },
+    {
+      "prompt": "Apa langkah pertama jika dua jadwal rapat pimpinan bentrok?",
+      "answer": "Mengecek urgensi keduanya, mengonfirmasi prioritas ke pimpinan, lalu mengoordinasikan penjadwalan ulang atau perwakilan."
+    },
+    {
+      "prompt": "Apa tiga hal wajib dalam notula rapat pimpinan?",
+      "answer": "Keputusan rapat, penanggung jawab (PIC), dan tenggat waktu tindak lanjut."
+    },
+    {
+      "prompt": "Bagaimana alur pengelolaan surat masuk yang tertib?",
+      "answer": "Pencatatan agenda, klasifikasi urgensi, pemberian lembar disposisi, lalu penyampaian ke pimpinan."
+    },
+    {
+      "prompt": "Kapan bahan rapat pimpinan sebaiknya disiapkan?",
+      "answer": "Minimal H-1 sebelum rapat agar pimpinan sempat membaca ringkasannya."
+    },
+    {
+      "prompt": "Mengapa tindak lanjut disposisi perlu dipantau berkala?",
+      "answer": "Agar arahan pimpinan benar-benar dilaksanakan tepat waktu dan tidak berhenti di atas kertas."
+    },
+    {
+      "prompt": "Apa risiko menyerahkan laporan 60 halaman mentah tanpa ringkasan kepada pimpinan?",
+      "answer": "Pimpinan kesulitan menangkap inti persoalan dan rekomendasi dalam waktu terbatas."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

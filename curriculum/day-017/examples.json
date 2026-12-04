@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-017",
+  "day": 17,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Suku berikutnya dari 7, 13, 19, 25, ... adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "31"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "33"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "explanation": "Selisih berurutan tetap 6; suku berikutnya 25 + (6) = 31.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Selisih berurutan tetap 6; suku berikutnya 25 + (6) = 31."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D017-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Suku berikutnya dari 54, 47, 40, 33, ... adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "26"
+        },
+        {
+          "id": "C",
+          "text": "28"
+        },
+        {
+          "id": "D",
+          "text": "66"
+        }
+      ],
+      "explanation": "Selisih berurutan tetap -7; suku berikutnya 33 + (-7) = 26.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Selisih berurutan tetap -7; suku berikutnya 33 + (-7) = 26."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D017-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Suku berikutnya dari 12, 21, 30, 39, ... adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "46"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "78"
+        }
+      ],
+      "explanation": "Selisih berurutan tetap 9; suku berikutnya 39 + (9) = 48.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Selisih berurutan tetap 9; suku berikutnya 39 + (9) = 48."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D017-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Suku berikutnya dari 31, 27, 23, 19, ... adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "13"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "38"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "explanation": "Selisih berurutan tetap -4; suku berikutnya 19 + (-4) = 15.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Selisih berurutan tetap -4; suku berikutnya 19 + (-4) = 15."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D017-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D017-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Numerik",
+      "topic": "Deret aritmetika dan pola",
+      "competencyId": "tiu-deret",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 75,
+      "question": "Suku berikutnya dari 5, 16, 27, 38, ... adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "49"
+        },
+        {
+          "id": "B",
+          "text": "47"
+        },
+        {
+          "id": "C",
+          "text": "51"
+        },
+        {
+          "id": "D",
+          "text": "76"
+        }
+      ],
+      "explanation": "Selisih berurutan tetap 11; suku berikutnya 38 + (11) = 49.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Selisih berurutan tetap 11; suku berikutnya 38 + (11) = 49."
+      ],
+      "source": "curriculum/day-017/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-017/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A",
+      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
+      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
+      "similarQuestionId": "D017-GD-05"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-056",
+  "day": 56,
+  "version": 2,
+  "title": "TWK cepat dengan sumber",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-049",
+    "day-055"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-uud",
+    "twk-lembaga"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Pilih rujukan sesuai jenis fakta yang lupa"
+  ],
+  "sources": [
+    {
+      "id": "local-day-056",
+      "title": "Materi latihan asli Hari 56",
+      "locator": "curriculum/day-056/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Pancasila — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa pancasila pada konteks soal."
+    },
+    {
+      "prompt": "UUD — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa uud pada konteks soal."
+    },
+    {
+      "prompt": "Lembaga negara — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa lembaga negara pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

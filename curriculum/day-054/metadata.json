@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-054",
+  "day": 54,
+  "version": 2,
+  "title": "Review pola kesalahan",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-053"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-review"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Bedakan salah konsep, salah baca, dan tebakan benar"
+  ],
+  "sources": [
+    {
+      "id": "local-day-054",
+      "title": "Materi latihan asli Hari 54",
+      "locator": "curriculum/day-054/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Analisis kesalahan — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa analisis kesalahan pada konteks soal."
+    },
+    {
+      "prompt": "Confidence — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa confidence pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    },
+    {
+      "prompt": "Apa evaluasi hari ini?",
+      "answer": "Lima kartu remedial prioritas: setiap kartu memuat sebab yang teramati dan soal latihan pengganti."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

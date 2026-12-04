@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-009",
+  "day": 9,
+  "version": 2,
+  "title": "Sejarah pergerakan nasional",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-006"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "twk-sejarah"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Susun garis waktu empat peristiwa pergerakan nasional dengan penunjuk sumber pada setiap kartu.",
+    "Berikan dua alasan urutan berdasarkan tanggal atau rentang peristiwa.",
+    "Jelaskan satu hubungan antarperistiwa dengan menunjukkan bukti dari sumber."
+  ],
+  "sources": [
+    {
+      "id": "local-day-009",
+      "title": "Materi latihan asli Hari 9",
+      "locator": "curriculum/day-009/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    },
+    {
+      "id": "day009-r1-yogyakarta-sejarah",
+      "title": "Yogyakarta dalam Lintasan Sejarah",
+      "locator": "Bagian B, PDF halaman 3",
+      "status": "VERIFIED",
+      "url": "https://repositori.kemdikbud.go.id/1112/1/Yogyakarta_dalam_Lintansan_Sejarah.pdf#page=3",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "day009-r2-arsip-muhammadiyah",
+      "title": "Statuten Reglement dan Extract der Besluit dari Perhimpoenan Moehamadijah Jogjakarta",
+      "locator": "Deskripsi katalog sebelum Metadata",
+      "status": "VERIFIED",
+      "url": "https://khazanah.muhammadiyah.or.id/collections/statuten-reglement-dan-extract-der-besluit-dari-perhimpoenan-moehamadijah-jogjakarta",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "day009-r3-ki-hajar-dewantara",
+      "title": "Ki Hajar Dewantara",
+      "locator": "Bagian Abstract, Repositori Kementerian Kebudayaan",
+      "status": "VERIFIED",
+      "url": "https://repositori.kemenbud.go.id/id/eprint/3250/",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "day009-r4-panduan-museum-sumpah-pemuda",
+      "title": "Buku Panduan Museum Sumpah Pemuda (2009)",
+      "locator": "Bab 3, halaman cetak 12–14; PDF halaman 27–29",
+      "status": "VERIFIED",
+      "url": "https://repositori.kemendikdasmen.go.id/29565/1/BUKU%20PANDUAN%20MUSEUM%20SUMPAH%20PEMUDA%202009.pdf#page=28",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "day009-r5-museum-sumpah-pemuda",
+      "title": "Sejarah Sumpah Pemuda",
+      "locator": "Paragraf pembuka, persiapan, dan transkripsi Putusan Kongres Pemuda-Pemuda Indonesia",
+      "status": "VERIFIED",
+      "url": "https://muspada.kemenbud.go.id/sejarah-sumpah-pemuda/",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "day009-r6-panduan-kliping",
+      "title": "Buku Panduan Museum Sumpah Pemuda (2009), reproduksi kliping",
+      "locator": "Lampiran, halaman cetak 27; PDF halaman 42",
+      "status": "VERIFIED",
+      "url": "https://repositori.kemendikdasmen.go.id/29565/1/BUKU%20PANDUAN%20MUSEUM%20SUMPAH%20PEMUDA%202009.pdf#page=42",
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "day009-r7-pedoman-hari-ibu-2017",
+      "title": "Pedoman Peringatan Hari Ibu ke-89 Tahun 2017",
+      "locator": "Lampiran 5, halaman cetak 19; PDF halaman 29",
+      "status": "VERIFIED",
+      "url": "https://www.kemenpppa.go.id/show-pdf/dokumen/detail/panduan-phi-ke-89-tahun-2017#page=29",
+      "verifiedOn": "2026-12-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa empat unsur kartu garis waktu?",
+      "answer": "Tindakan, pelaku, tanggal atau rentang, dan penunjuk sumber."
+    },
+    {
+      "prompt": "Apa perbedaan lokasi pendirian dan kongres pertama Budi Utomo?",
+      "answer": "Pendirian di Jakarta dan kongres pertama di Yogyakarta."
+    },
+    {
+      "prompt": "Kapan Muhammadiyah berdiri dan kapan badan hukumnya disahkan?",
+      "answer": "Berdiri 18 November 1912 dan memperoleh pengesahan badan hukum 22 Agustus 1914."
+    },
+    {
+      "prompt": "Apa kaitan pendirian Taman Siswa dengan pendidikan menurut R3?",
+      "answer": "Pendirian Taman Siswa merupakan bagian dari upaya Ki Hajar Dewantara menyelenggarakan pendidikan nasional."
+    },
+    {
+      "prompt": "Tanggal mana yang dipakai untuk mengurutkan acara berdasarkan pembukaan?",
+      "answer": "Tanggal mulai dari rentang acara."
+    },
+    {
+      "prompt": "Apa tiga pokok putusan Kongres Pemuda II?",
+      "answer": "Tanah Indonesia, bangsa Indonesia, dan bahasa persatuan Indonesia."
+    },
+    {
+      "prompt": "Apa bukti pemuatan putusan di Persatoean Indonesia?",
+      "answer": "Keterangan kliping R6 pada hlm. cetak 27 mencatat pemuatan 12 November 1928."
+    },
+    {
+      "prompt": "Apa dua kepanjangan PPPI menurut konteks kedua kongres pada 1928?",
+      "answer": "Perhimpunan Pelajar-Pelajar Indonesia pada narasi persiapan Kongres Pemuda II dan Perikatan Perkoempoelan Perempoean Indonesia pada hasil Kongres Perempuan I."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

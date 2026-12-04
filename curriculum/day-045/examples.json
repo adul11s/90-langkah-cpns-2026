@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-045",
+  "day": 45,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D045-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout lanjutan",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 hari"
+        },
+        {
+          "id": "B",
+          "text": "2 hari"
+        },
+        {
+          "id": "C",
+          "text": "6 hari"
+        },
+        {
+          "id": "D",
+          "text": "16 hari"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci A pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci A pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-045/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-045/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D045-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D045-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout lanjutan",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "49"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci B pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci B pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-045/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-045/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D045-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D045-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout lanjutan",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Sinonim 'EFEKTIF' adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lambat"
+        },
+        {
+          "id": "B",
+          "text": "Mahal"
+        },
+        {
+          "id": "C",
+          "text": "Tepat guna"
+        },
+        {
+          "id": "D",
+          "text": "Rumit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci C pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Efektif berarti tepat guna / mencapai hasil. Kunci C pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-045/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-045/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D045-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D045-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout lanjutan",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bahasa"
+        },
+        {
+          "id": "B",
+          "text": "Pajak"
+        },
+        {
+          "id": "C",
+          "text": "Pemilu"
+        },
+        {
+          "id": "D",
+          "text": "Bela negara"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci D pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci D pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-045/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-045/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D045-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D045-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Tryout lanjutan",
+      "competencyId": "skd-strategi",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Diskon 25% dari Rp200.000 adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp50.000"
+        },
+        {
+          "id": "B",
+          "text": "Rp40.000"
+        },
+        {
+          "id": "C",
+          "text": "Rp25.000"
+        },
+        {
+          "id": "D",
+          "text": "Rp75.000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "25% × 200.000 = Rp50.000. Kunci A pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "25% × 200.000 = Rp50.000. Kunci A pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-045/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-045/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D045-GD-05"
+    }
+  ]
+}

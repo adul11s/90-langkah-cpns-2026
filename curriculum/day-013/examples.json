@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-013",
+  "day": 13,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-EX-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Semboyan Bhinneka Tunggal Ika berasal dari kitab...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negarakertagama"
+        },
+        {
+          "id": "B",
+          "text": "Sutasoma"
+        },
+        {
+          "id": "C",
+          "text": "Arjunawiwaha"
+        },
+        {
+          "id": "D",
+          "text": "Pararaton"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kitab Sutasoma ditulis Mpu Tantular.",
+      "hints": [
+        "Cari pilihan yang menjaga persatuan sekaligus menghormati kebutuhan warga, bukan sekadar pilihan yang terdengar umum."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena sutasoma."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Tandai kata 'kitab', lalu cari judul karya yang berpasangan dengan semboyan Bhinneka Tunggal Ika.",
+      "commonTrap": "Memilih judul yang terasa akrab tanpa mengaitkannya dengan semboyan yang disebut.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-EX-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Sikap yang mencerminkan Bhinneka Tunggal Ika di tempat kerja adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bergaul hanya dengan sedaerah"
+        },
+        {
+          "id": "B",
+          "text": "Menghormati perbedaan pendapat dan latar belakang"
+        },
+        {
+          "id": "C",
+          "text": "Menyeragamkan tradisi"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari kerja lintas divisi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menghormati keberagaman menjaga persatuan.",
+      "hints": [
+        "Cari pilihan yang menjaga persatuan sekaligus menghormati kebutuhan warga, bukan sekadar pilihan yang terdengar umum."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena menghormati perbedaan pendapat dan latar belakang."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Cari sikap yang memungkinkan rekan berbeda latar belakang tetap bertukar pendapat dan bekerja bersama.",
+      "commonTrap": "Menyamakan kerja sama dengan keharusan semua rekan mengikuti tradisi yang sama.",
+      "similarQuestionId": "D013-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-EX-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Akses layanan publik inklusif berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya untuk KTP lokal"
+        },
+        {
+          "id": "B",
+          "text": "Setara bagi semua warga termasuk penyandang disabilitas"
+        },
+        {
+          "id": "C",
+          "text": "Mengutamakan pejabat"
+        },
+        {
+          "id": "D",
+          "text": "Berbayar lebih"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pelayanan publik wajib nondiskriminatif.",
+      "hints": [
+        "Cari pilihan yang menjaga persatuan sekaligus menghormati kebutuhan warga, bukan sekadar pilihan yang terdengar umum."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena setara bagi semua warga termasuk penyandang disabilitas."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Periksa siapa yang bisa menggunakan layanan dan apakah ada opsi yang menutup akses berdasarkan status pengguna.",
+      "commonTrap": "Mengira layanan inklusif tercapai cukup dengan membuka loket, meski sebagian pengguna belum dapat menjangkaunya.",
+      "similarQuestionId": "D013-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-EX-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Penulis Kitab Sutasoma adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mpu Prapanca"
+        },
+        {
+          "id": "B",
+          "text": "Mpu Tantular"
+        },
+        {
+          "id": "C",
+          "text": "Mpu Sedah"
+        },
+        {
+          "id": "D",
+          "text": "Mpu Panuluh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mpu Tantular adalah pujangga Majapahit.",
+      "hints": [
+        "Cari pilihan yang menjaga persatuan sekaligus menghormati kebutuhan warga, bukan sekadar pilihan yang terdengar umum."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena mpu tantular."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mulai dari judul Sutasoma dan ingat pasangan judul–pengarangnya sebelum membandingkan keempat nama.",
+      "commonTrap": "Menebak dari gelar 'Mpu' yang muncul pada semua opsi, padahal yang diuji adalah pengarang karya tertentu.",
+      "similarQuestionId": "D013-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-EX-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Jika terjadi perbedaan budaya di tim, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksakan budaya mayoritas"
+        },
+        {
+          "id": "B",
+          "text": "Dialog terbuka mencari titik temu"
+        },
+        {
+          "id": "C",
+          "text": "Membubarkan tim"
+        },
+        {
+          "id": "D",
+          "text": "Mendiamkan masalah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dialog terbuka menjaga persatuan.",
+      "hints": [
+        "Cari pilihan yang menjaga persatuan sekaligus menghormati kebutuhan warga, bukan sekadar pilihan yang terdengar umum."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena dialog terbuka mencari titik temu."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pilih langkah yang memberi anggota tim ruang menjelaskan perbedaan sekaligus mencari kesepakatan kerja.",
+      "commonTrap": "Mengira mendiamkan masalah sudah menyelesaikan benturan cara kerja di tim.",
+      "similarQuestionId": "D013-GD-05"
+    }
+  ]
+}

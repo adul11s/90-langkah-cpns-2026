@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-018",
+  "day": 18,
+  "version": 2,
+  "title": "Silogisme dasar",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-001",
+    "day-006"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "tiu-logika"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Tarik simpulan yang harus mengikuti premis tanpa menambah asumsi."
+  ],
+  "sources": [
+    {
+      "id": "local-day-018",
+      "title": "Materi latihan asli Hari 18",
+      "locator": "curriculum/day-018/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Apa arti semua A adalah B?",
+      "answer": "Setiap anggota A berada dalam kelompok B; arah tidak otomatis dapat dibalik."
+    },
+    {
+      "prompt": "Apa arti sebagian A adalah B?",
+      "answer": "Ada sedikitnya satu anggota yang termasuk A dan B."
+    },
+    {
+      "prompt": "Apa arti tidak ada A yang B?",
+      "answer": "Kelompok A dan B tidak beririsan."
+    },
+    {
+      "prompt": "Apa fungsi diagram himpunan?",
+      "answer": "Menjaga arah dan irisan hubungan antar-kelompok."
+    },
+    {
+      "prompt": "Kapan simpulan valid?",
+      "answer": "Ketika simpulan harus benar pada semua keadaan yang memenuhi premis."
+    },
+    {
+      "prompt": "Apa jebakan converse?",
+      "answer": "Membalik semua A adalah B menjadi semua B adalah A tanpa dasar."
+    },
+    {
+      "prompt": "Apa itu contoh pembantah?",
+      "answer": "Keadaan yang memenuhi premis tetapi membuat simpulan gagal."
+    },
+    {
+      "prompt": "Apa risiko menambah fakta luar?",
+      "answer": "Simpulan tampak masuk akal tetapi tidak lagi mengikuti premis."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

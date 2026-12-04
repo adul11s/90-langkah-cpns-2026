@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-020",
+  "day": 20,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat berlangsung 4 hari dari Senin. Agenda umum selalu hari Senin dan audit selalu hari Kamis. Agenda SDM berada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin"
+        },
+        {
+          "id": "B",
+          "text": "Selasa atau Rabu"
+        },
+        {
+          "id": "C",
+          "text": "Kamis"
+        },
+        {
+          "id": "D",
+          "text": "Di luar jadwal"
+        }
+      ],
+      "explanation": "Setelah hari tetap Senin dan Kamis ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa atau Rabu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setelah hari tetap Senin dan Kamis ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa atau Rabu."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat berlangsung 5 hari dari Senin. Agenda umum selalu hari Senin dan audit selalu hari Jumat. Agenda SDM berada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin"
+        },
+        {
+          "id": "B",
+          "text": "Jumat"
+        },
+        {
+          "id": "C",
+          "text": "Selasa–Kamis"
+        },
+        {
+          "id": "D",
+          "text": "Di luar jadwal"
+        }
+      ],
+      "explanation": "Setelah hari tetap Senin dan Jumat ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa–Kamis.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setelah hari tetap Senin dan Jumat ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa–Kamis."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat berlangsung 6 hari dari Senin. Agenda umum selalu hari Senin dan audit selalu hari Sabtu. Agenda SDM berada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin"
+        },
+        {
+          "id": "B",
+          "text": "Sabtu"
+        },
+        {
+          "id": "C",
+          "text": "Di luar jadwal"
+        },
+        {
+          "id": "D",
+          "text": "Selasa–Jumat"
+        }
+      ],
+      "explanation": "Setelah hari tetap Senin dan Sabtu ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa–Jumat.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setelah hari tetap Senin dan Sabtu ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa–Jumat."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat berlangsung 7 hari dari Senin. Agenda umum selalu hari Senin dan audit selalu hari Minggu. Agenda SDM berada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selasa–Sabtu"
+        },
+        {
+          "id": "B",
+          "text": "Senin"
+        },
+        {
+          "id": "C",
+          "text": "Minggu"
+        },
+        {
+          "id": "D",
+          "text": "Di luar jadwal"
+        }
+      ],
+      "explanation": "Setelah hari tetap Senin dan Minggu ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa–Sabtu.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setelah hari tetap Senin dan Minggu ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa–Sabtu."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat berlangsung 3 hari dari Senin. Agenda umum selalu hari Senin dan audit selalu hari Rabu. Agenda SDM berada pada...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin"
+        },
+        {
+          "id": "B",
+          "text": "Selasa"
+        },
+        {
+          "id": "C",
+          "text": "Rabu"
+        },
+        {
+          "id": "D",
+          "text": "Di luar jadwal"
+        }
+      ],
+      "explanation": "Setelah hari tetap Senin dan Rabu ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setelah hari tetap Senin dan Rabu ditempatkan, SDM hanya dapat berada pada slot tengah: Selasa."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tiga objek memenuhi kondisi: A di atas B; C di bawah B. Urutan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "C-B-A"
+        },
+        {
+          "id": "B",
+          "text": "B-C-A"
+        },
+        {
+          "id": "C",
+          "text": "A-B-C"
+        },
+        {
+          "id": "D",
+          "text": "C-A-B"
+        }
+      ],
+      "explanation": "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah A-B-C.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah A-B-C."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tiga objek memenuhi kondisi: P sebelum Q; R sesudah Q. Urutan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "R-Q-P"
+        },
+        {
+          "id": "B",
+          "text": "B-C-A"
+        },
+        {
+          "id": "C",
+          "text": "C-A-B"
+        },
+        {
+          "id": "D",
+          "text": "P-Q-R"
+        }
+      ],
+      "explanation": "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah P-Q-R.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah P-Q-R."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tiga objek memenuhi kondisi: L di kiri M; N di kanan M. Urutan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "L-M-N"
+        },
+        {
+          "id": "B",
+          "text": "N-M-L"
+        },
+        {
+          "id": "C",
+          "text": "B-C-A"
+        },
+        {
+          "id": "D",
+          "text": "C-A-B"
+        }
+      ],
+      "explanation": "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah L-M-N.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah L-M-N."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tiga objek memenuhi kondisi: X sebelum Y; Z sebelum X. Urutan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Y-X-Z"
+        },
+        {
+          "id": "B",
+          "text": "Z-X-Y"
+        },
+        {
+          "id": "C",
+          "text": "B-C-A"
+        },
+        {
+          "id": "D",
+          "text": "C-A-B"
+        }
+      ],
+      "explanation": "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah Z-X-Y.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah Z-X-Y."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-GD-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tiga objek memenuhi kondisi: D setelah E; F setelah D. Urutan yang tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "F-D-E"
+        },
+        {
+          "id": "B",
+          "text": "B-C-A"
+        },
+        {
+          "id": "C",
+          "text": "E-D-F"
+        },
+        {
+          "id": "D",
+          "text": "C-A-B"
+        }
+      ],
+      "explanation": "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah E-D-F.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Tempatkan hubungan satu per satu; urutan yang memenuhi seluruh kondisi adalah E-D-F."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dalam antrean 30 orang, 12 berada di loket A. Sisanya berada di loket B. Jumlah di loket B adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "19"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "explanation": "Gunakan komplemen: 30 − 12 = 18 orang di loket B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan komplemen: 30 − 12 = 18 orang di loket B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dalam antrean 42 orang, 17 berada di loket A. Sisanya berada di loket B. Jumlah di loket B adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "25"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "26"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "explanation": "Gunakan komplemen: 42 − 17 = 25 orang di loket B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan komplemen: 42 − 17 = 25 orang di loket B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dalam antrean 50 orang, 21 berada di loket A. Sisanya berada di loket B. Jumlah di loket B adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "21"
+        },
+        {
+          "id": "B",
+          "text": "29"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "50"
+        }
+      ],
+      "explanation": "Gunakan komplemen: 50 − 21 = 29 orang di loket B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan komplemen: 50 − 21 = 29 orang di loket B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dalam antrean 64 orang, 28 berada di loket A. Sisanya berada di loket B. Jumlah di loket B adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "28"
+        },
+        {
+          "id": "B",
+          "text": "37"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "explanation": "Gunakan komplemen: 64 − 28 = 36 orang di loket B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan komplemen: 64 − 28 = 36 orang di loket B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Dalam antrean 75 orang, 32 berada di loket A. Sisanya berada di loket B. Jumlah di loket B adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "44"
+        },
+        {
+          "id": "C",
+          "text": "75"
+        },
+        {
+          "id": "D",
+          "text": "43"
+        }
+      ],
+      "explanation": "Gunakan komplemen: 75 − 32 = 43 orang di loket B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Gunakan komplemen: 75 − 32 = 43 orang di loket B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 21, jika A berada sebelum B, dan B sebelum C, siapa yang harus berada sebelum C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 21, rantai posisi A < B < C; karena itu A wajib berada sebelum C.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 21, rantai posisi A < B < C; karena itu A wajib berada sebelum C."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 22, jika B berada sebelum C, dan C sebelum D, siapa yang harus berada sebelum D?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "D"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 22, rantai posisi B < C < D; karena itu B wajib berada sebelum D.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 22, rantai posisi B < C < D; karena itu B wajib berada sebelum D."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 23, jika C berada sebelum D, dan D sebelum E, siapa yang harus berada sebelum E?",
+      "options": [
+        {
+          "id": "A",
+          "text": "D"
+        },
+        {
+          "id": "B",
+          "text": "E"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 23, rantai posisi C < D < E; karena itu C wajib berada sebelum E.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 23, rantai posisi C < D < E; karena itu C wajib berada sebelum E."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 24, jika D berada sebelum E, dan E sebelum A, siapa yang harus berada sebelum A?",
+      "options": [
+        {
+          "id": "A",
+          "text": "E"
+        },
+        {
+          "id": "B",
+          "text": "A"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada"
+        },
+        {
+          "id": "D",
+          "text": "D"
+        }
+      ],
+      "explanation": "Untuk kasus 24, rantai posisi D < E < A; karena itu D wajib berada sebelum A.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 24, rantai posisi D < E < A; karena itu D wajib berada sebelum A."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-IN-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 25, jika E berada sebelum A, dan A sebelum B, siapa yang harus berada sebelum B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "E"
+        },
+        {
+          "id": "B",
+          "text": "A"
+        },
+        {
+          "id": "C",
+          "text": "B"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 25, rantai posisi E < A < B; karena itu E wajib berada sebelum B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 25, rantai posisi E < A < B; karena itu E wajib berada sebelum B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 26, jika A berada sebelum B, dan B sebelum C, siapa yang harus berada sebelum C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B"
+        },
+        {
+          "id": "B",
+          "text": "A"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 26, rantai posisi A < B < C; karena itu A wajib berada sebelum C.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 26, rantai posisi A < B < C; karena itu A wajib berada sebelum C."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 27, jika B berada sebelum C, dan C sebelum D, siapa yang harus berada sebelum D?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C"
+        },
+        {
+          "id": "B",
+          "text": "D"
+        },
+        {
+          "id": "C",
+          "text": "B"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 27, rantai posisi B < C < D; karena itu B wajib berada sebelum D.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 27, rantai posisi B < C < D; karena itu B wajib berada sebelum D."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 28, jika C berada sebelum D, dan D sebelum E, siapa yang harus berada sebelum E?",
+      "options": [
+        {
+          "id": "A",
+          "text": "D"
+        },
+        {
+          "id": "B",
+          "text": "E"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada"
+        },
+        {
+          "id": "D",
+          "text": "C"
+        }
+      ],
+      "explanation": "Untuk kasus 28, rantai posisi C < D < E; karena itu C wajib berada sebelum E.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 28, rantai posisi C < D < E; karena itu C wajib berada sebelum E."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 29, jika D berada sebelum E, dan E sebelum A, siapa yang harus berada sebelum A?",
+      "options": [
+        {
+          "id": "A",
+          "text": "D"
+        },
+        {
+          "id": "B",
+          "text": "E"
+        },
+        {
+          "id": "C",
+          "text": "A"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 29, rantai posisi D < E < A; karena itu D wajib berada sebelum A.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 29, rantai posisi D < E < A; karena itu D wajib berada sebelum A."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 30, jika E berada sebelum A, dan A sebelum B, siapa yang harus berada sebelum B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "E"
+        },
+        {
+          "id": "C",
+          "text": "B"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 30, rantai posisi E < A < B; karena itu E wajib berada sebelum B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 30, rantai posisi E < A < B; karena itu E wajib berada sebelum B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-06",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 31, jika A berada sebelum B, dan B sebelum C, siapa yang harus berada sebelum C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B"
+        },
+        {
+          "id": "B",
+          "text": "C"
+        },
+        {
+          "id": "C",
+          "text": "A"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 31, rantai posisi A < B < C; karena itu A wajib berada sebelum C.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 31, rantai posisi A < B < C; karena itu A wajib berada sebelum C."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-07",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 32, jika B berada sebelum C, dan C sebelum D, siapa yang harus berada sebelum D?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C"
+        },
+        {
+          "id": "B",
+          "text": "D"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada"
+        },
+        {
+          "id": "D",
+          "text": "B"
+        }
+      ],
+      "explanation": "Untuk kasus 32, rantai posisi B < C < D; karena itu B wajib berada sebelum D.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 32, rantai posisi B < C < D; karena itu B wajib berada sebelum D."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "D"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-08",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 33, jika C berada sebelum D, dan D sebelum E, siapa yang harus berada sebelum E?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C"
+        },
+        {
+          "id": "B",
+          "text": "D"
+        },
+        {
+          "id": "C",
+          "text": "E"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 33, rantai posisi C < D < E; karena itu C wajib berada sebelum E.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 33, rantai posisi C < D < E; karena itu C wajib berada sebelum E."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "A"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-09",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 34, jika D berada sebelum E, dan E sebelum A, siapa yang harus berada sebelum A?",
+      "options": [
+        {
+          "id": "A",
+          "text": "E"
+        },
+        {
+          "id": "B",
+          "text": "D"
+        },
+        {
+          "id": "C",
+          "text": "A"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 34, rantai posisi D < E < A; karena itu D wajib berada sebelum A.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 34, rantai posisi D < E < A; karena itu D wajib berada sebelum A."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "B"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D020-DG-10",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Analitis",
+      "topic": "Penalaran analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pada urutan kasus 35, jika E berada sebelum A, dan A sebelum B, siapa yang harus berada sebelum B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "E"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada"
+        }
+      ],
+      "explanation": "Untuk kasus 35, rantai posisi E < A < B; karena itu E wajib berada sebelum B.",
+      "hints": [
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
+      ],
+      "solutionSteps": [
+        "Pisahkan informasi penting dari pengecoh.",
+        "Untuk kasus 35, rantai posisi E < A < B; karena itu E wajib berada sebelum B."
+      ],
+      "source": "curriculum/day-020/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-020/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "correctOptionId": "C"
+    }
+  ]
+}

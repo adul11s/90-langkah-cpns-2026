@@ -1,0 +1,1451 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-013",
+  "day": 13,
+  "guided": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Lambang negara Garuda Pancasila mencengkeram pita bertuliskan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tut Wuri Handayani"
+        },
+        {
+          "id": "B",
+          "text": "Bhinneka Tunggal Ika"
+        },
+        {
+          "id": "C",
+          "text": "Pancasila"
+        },
+        {
+          "id": "D",
+          "text": "Merdeka"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika.",
+      "hints": [
+        "Perhatikan teks yang menjadi identitas pada lambang negara."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena bhinneka tunggal ika."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Toleransi antarumat beragama di kantor diwujudkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi kesempatan rekan beribadah sesuai waktunya"
+        },
+        {
+          "id": "B",
+          "text": "Melarang doa"
+        },
+        {
+          "id": "C",
+          "text": "Menyeragamkan ibadah"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan hari besar"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Menghormati hak beribadah adalah wujud toleransi.",
+      "hints": [
+        "Cari tindakan yang memberi ruang bagi hak orang lain tanpa memaksakan kebiasaan pribadi."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi A paling tepat karena memberi kesempatan rekan beribadah sesuai waktunya."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Menghormati hak beribadah adalah wujud toleransi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Fasilitas jalur landai (ram) di kantor layanan bertujuan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiasan"
+        },
+        {
+          "id": "B",
+          "text": "Memudahkan akses pengguna kursi roda dan lansia"
+        },
+        {
+          "id": "C",
+          "text": "Parkir motor"
+        },
+        {
+          "id": "D",
+          "text": "Menambah biaya"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ram mendukung aksesibilitas kelompok rentan.",
+      "hints": [
+        "Tanyakan siapa yang mungkin terhambat oleh kondisi fisik bangunan."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena memudahkan akses pengguna kursi roda dan lansia."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Ram mendukung aksesibilitas kelompok rentan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Prinsip nondiskriminasi dalam pelayanan berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak membedakan layanan berdasarkan suku, agama, ras, atau status"
+        },
+        {
+          "id": "B",
+          "text": "Melayani yang kaya dulu"
+        },
+        {
+          "id": "C",
+          "text": "Melayani keluarga dulu"
+        },
+        {
+          "id": "D",
+          "text": "Menolak pendatang"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Semua warga berhak atas layanan setara.",
+      "hints": [
+        "Uji apakah layanan tetap sama tanpa dipengaruhi identitas atau status pemohon."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi A paling tepat karena tidak membedakan layanan berdasarkan suku, agama, ras, atau status."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Semua warga berhak atas layanan setara.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Keberagaman suku dan bahasa di Indonesia merupakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penghambat persatuan"
+        },
+        {
+          "id": "B",
+          "text": "Kekayaan bangsa yang harus dirawat"
+        },
+        {
+          "id": "C",
+          "text": "Masalah yang harus dihapus"
+        },
+        {
+          "id": "D",
+          "text": "Hal yang dihindari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keberagaman adalah modal sosial dan kekayaan bangsa.",
+      "hints": [
+        "Bedakan keberagaman sebagai fakta sosial dari anggapan bahwa semua orang harus seragam."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena kekayaan bangsa yang harus dirawat."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Keberagaman adalah modal sosial dan kekayaan bangsa.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-06",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Semboyan Bhinneka Tunggal Ika berasal dari kitab...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negarakertagama"
+        },
+        {
+          "id": "B",
+          "text": "Sutasoma"
+        },
+        {
+          "id": "C",
+          "text": "Arjunawiwaha"
+        },
+        {
+          "id": "D",
+          "text": "Pararaton"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kitab Sutasoma ditulis Mpu Tantular. Fokus variasi ini adalah memeriksa [latihan terbimbing] semboyan bhinneka tunggal ika berasal dari kitab sebelum menetapkan jawaban.",
+      "hints": [
+        "Hubungkan semboyan dengan sumber sejarahnya sebelum memilih jawaban."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Kitab Sutasoma ditulis Mpu Tantular. Fokus variasi ini adalah memeriksa [latihan terbimbing] semboyan bhinneka tunggal ika berasal dari kitab sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Kitab Sutasoma ditulis Mpu Tantular.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Sikap yang mencerminkan Bhinneka Tunggal Ika di tempat kerja adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bergaul hanya dengan sedaerah"
+        },
+        {
+          "id": "B",
+          "text": "Menghormati perbedaan pendapat dan latar belakang"
+        },
+        {
+          "id": "C",
+          "text": "Menyeragamkan tradisi"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari kerja lintas divisi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menghormati keberagaman menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan terbimbing] sikap yang mencerminkan bhinneka tunggal ika di tempat kerja adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Pilih perilaku yang mengakui perbedaan dan tetap memungkinkan kerja bersama."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Menghormati keberagaman menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan terbimbing] sikap yang mencerminkan bhinneka tunggal ika di tempat kerja adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Menghormati keberagaman menjaga persatuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Akses layanan publik inklusif berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya untuk KTP lokal"
+        },
+        {
+          "id": "B",
+          "text": "Setara bagi semua warga termasuk penyandang disabilitas"
+        },
+        {
+          "id": "C",
+          "text": "Mengutamakan pejabat"
+        },
+        {
+          "id": "D",
+          "text": "Berbayar lebih"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pelayanan publik wajib nondiskriminatif. Fokus variasi ini adalah memeriksa [latihan terbimbing] akses layanan publik inklusif berarti sebelum menetapkan jawaban.",
+      "hints": [
+        "Cari pilihan yang menghilangkan hambatan, bukan yang menambah syarat bagi kelompok tertentu."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Pelayanan publik wajib nondiskriminatif. Fokus variasi ini adalah memeriksa [latihan terbimbing] akses layanan publik inklusif berarti sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pelayanan publik wajib nondiskriminatif.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Penulis Kitab Sutasoma adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mpu Prapanca"
+        },
+        {
+          "id": "B",
+          "text": "Mpu Tantular"
+        },
+        {
+          "id": "C",
+          "text": "Mpu Sedah"
+        },
+        {
+          "id": "D",
+          "text": "Mpu Panuluh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mpu Tantular adalah pujangga Majapahit. Fokus variasi ini adalah memeriksa [latihan terbimbing] penulis kitab sutasoma adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Bedakan nama pujangga dari judul karya yang ditanyakan."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Mpu Tantular adalah pujangga Majapahit. Fokus variasi ini adalah memeriksa [latihan terbimbing] penulis kitab sutasoma adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mpu Tantular adalah pujangga Majapahit.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-GD-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Jika terjadi perbedaan budaya di tim, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksakan budaya mayoritas"
+        },
+        {
+          "id": "B",
+          "text": "Dialog terbuka mencari titik temu"
+        },
+        {
+          "id": "C",
+          "text": "Membubarkan tim"
+        },
+        {
+          "id": "D",
+          "text": "Mendiamkan masalah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dialog terbuka menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan terbimbing] jika terjadi perbedaan budaya di tim, langkah terbaik adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Cari proses penyelesaian yang membuka dialog dan mencari kebutuhan bersama."
+      ],
+      "solutionSteps": [
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Dialog terbuka menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan terbimbing] jika terjadi perbedaan budaya di tim, langkah terbaik adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Dialog terbuka menjaga persatuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    }
+  ],
+  "independent": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-01",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Lambang negara Garuda Pancasila mencengkeram pita bertuliskan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tut Wuri Handayani"
+        },
+        {
+          "id": "B",
+          "text": "Bhinneka Tunggal Ika"
+        },
+        {
+          "id": "C",
+          "text": "Pancasila"
+        },
+        {
+          "id": "D",
+          "text": "Merdeka"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika. Fokus variasi ini adalah memeriksa [latihan terbimbing] lambang negara garuda pancasila mencengkeram pita bertuliskan sebelum menetapkan jawaban.",
+      "hints": [
+        "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika. Fokus variasi ini adalah memeriksa [latihan terbimbing] lambang negara garuda pancasila mencengkeram pita bertuliskan sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-02",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Toleransi antarumat beragama di kantor diwujudkan dengan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi kesempatan rekan beribadah sesuai waktunya"
+        },
+        {
+          "id": "B",
+          "text": "Melarang doa"
+        },
+        {
+          "id": "C",
+          "text": "Menyeragamkan ibadah"
+        },
+        {
+          "id": "D",
+          "text": "Mengabaikan hari besar"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Menghormati hak beribadah adalah wujud toleransi. Fokus variasi ini adalah memeriksa [latihan terbimbing] toleransi antarumat beragama di kantor diwujudkan dengan sebelum menetapkan jawaban.",
+      "hints": [
+        "Menghormati hak beribadah adalah wujud toleransi."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Menghormati hak beribadah adalah wujud toleransi. Fokus variasi ini adalah memeriksa [latihan terbimbing] toleransi antarumat beragama di kantor diwujudkan dengan sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Menghormati hak beribadah adalah wujud toleransi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-03",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Fasilitas jalur landai (ram) di kantor layanan bertujuan untuk...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiasan"
+        },
+        {
+          "id": "B",
+          "text": "Memudahkan akses pengguna kursi roda dan lansia"
+        },
+        {
+          "id": "C",
+          "text": "Parkir motor"
+        },
+        {
+          "id": "D",
+          "text": "Menambah biaya"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ram mendukung aksesibilitas kelompok rentan. Fokus variasi ini adalah memeriksa [latihan terbimbing] fasilitas jalur landai (ram) di kantor layanan bertujuan untuk sebelum menetapkan jawaban.",
+      "hints": [
+        "Ram mendukung aksesibilitas kelompok rentan."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Ram mendukung aksesibilitas kelompok rentan. Fokus variasi ini adalah memeriksa [latihan terbimbing] fasilitas jalur landai (ram) di kantor layanan bertujuan untuk sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Ram mendukung aksesibilitas kelompok rentan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-04",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Prinsip nondiskriminasi dalam pelayanan berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak membedakan layanan berdasarkan suku, agama, ras, atau status"
+        },
+        {
+          "id": "B",
+          "text": "Melayani yang kaya dulu"
+        },
+        {
+          "id": "C",
+          "text": "Melayani keluarga dulu"
+        },
+        {
+          "id": "D",
+          "text": "Menolak pendatang"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Semua warga berhak atas layanan setara. Fokus variasi ini adalah memeriksa [latihan terbimbing] prinsip nondiskriminasi dalam pelayanan berarti sebelum menetapkan jawaban.",
+      "hints": [
+        "Semua warga berhak atas layanan setara."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Semua warga berhak atas layanan setara. Fokus variasi ini adalah memeriksa [latihan terbimbing] prinsip nondiskriminasi dalam pelayanan berarti sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Semua warga berhak atas layanan setara.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-05",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Terbimbing] Keberagaman suku dan bahasa di Indonesia merupakan...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Penghambat persatuan"
+        },
+        {
+          "id": "B",
+          "text": "Kekayaan bangsa yang harus dirawat"
+        },
+        {
+          "id": "C",
+          "text": "Masalah yang harus dihapus"
+        },
+        {
+          "id": "D",
+          "text": "Hal yang dihindari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Keberagaman adalah modal sosial dan kekayaan bangsa. Fokus variasi ini adalah memeriksa [latihan terbimbing] keberagaman suku dan bahasa di indonesia merupakan sebelum menetapkan jawaban.",
+      "hints": [
+        "Keberagaman adalah modal sosial dan kekayaan bangsa."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Keberagaman adalah modal sosial dan kekayaan bangsa. Fokus variasi ini adalah memeriksa [latihan terbimbing] keberagaman suku dan bahasa di indonesia merupakan sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Keberagaman adalah modal sosial dan kekayaan bangsa.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-06",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Semboyan Bhinneka Tunggal Ika berasal dari kitab...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negarakertagama"
+        },
+        {
+          "id": "B",
+          "text": "Sutasoma"
+        },
+        {
+          "id": "C",
+          "text": "Arjunawiwaha"
+        },
+        {
+          "id": "D",
+          "text": "Pararaton"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kitab Sutasoma ditulis Mpu Tantular. Fokus variasi ini adalah memeriksa [latihan mandiri] semboyan bhinneka tunggal ika berasal dari kitab sebelum menetapkan jawaban.",
+      "hints": [
+        "Kitab Sutasoma ditulis Mpu Tantular."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Kitab Sutasoma ditulis Mpu Tantular. Fokus variasi ini adalah memeriksa [latihan mandiri] semboyan bhinneka tunggal ika berasal dari kitab sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Kitab Sutasoma ditulis Mpu Tantular.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Sikap yang mencerminkan Bhinneka Tunggal Ika di tempat kerja adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bergaul hanya dengan sedaerah"
+        },
+        {
+          "id": "B",
+          "text": "Menghormati perbedaan pendapat dan latar belakang"
+        },
+        {
+          "id": "C",
+          "text": "Menyeragamkan tradisi"
+        },
+        {
+          "id": "D",
+          "text": "Menghindari kerja lintas divisi"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Menghormati keberagaman menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan mandiri] sikap yang mencerminkan bhinneka tunggal ika di tempat kerja adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Menghormati keberagaman menjaga persatuan."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Menghormati keberagaman menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan mandiri] sikap yang mencerminkan bhinneka tunggal ika di tempat kerja adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Menghormati keberagaman menjaga persatuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Akses layanan publik inklusif berarti...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya untuk KTP lokal"
+        },
+        {
+          "id": "B",
+          "text": "Setara bagi semua warga termasuk penyandang disabilitas"
+        },
+        {
+          "id": "C",
+          "text": "Mengutamakan pejabat"
+        },
+        {
+          "id": "D",
+          "text": "Berbayar lebih"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pelayanan publik wajib nondiskriminatif. Fokus variasi ini adalah memeriksa [latihan mandiri] akses layanan publik inklusif berarti sebelum menetapkan jawaban.",
+      "hints": [
+        "Pelayanan publik wajib nondiskriminatif."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Pelayanan publik wajib nondiskriminatif. Fokus variasi ini adalah memeriksa [latihan mandiri] akses layanan publik inklusif berarti sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pelayanan publik wajib nondiskriminatif.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Penulis Kitab Sutasoma adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mpu Prapanca"
+        },
+        {
+          "id": "B",
+          "text": "Mpu Tantular"
+        },
+        {
+          "id": "C",
+          "text": "Mpu Sedah"
+        },
+        {
+          "id": "D",
+          "text": "Mpu Panuluh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Mpu Tantular adalah pujangga Majapahit. Fokus variasi ini adalah memeriksa [latihan mandiri] penulis kitab sutasoma adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Mpu Tantular adalah pujangga Majapahit."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Mpu Tantular adalah pujangga Majapahit. Fokus variasi ini adalah memeriksa [latihan mandiri] penulis kitab sutasoma adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mpu Tantular adalah pujangga Majapahit.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-IN-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "[Latihan Mandiri] Jika terjadi perbedaan budaya di tim, langkah terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memaksakan budaya mayoritas"
+        },
+        {
+          "id": "B",
+          "text": "Dialog terbuka mencari titik temu"
+        },
+        {
+          "id": "C",
+          "text": "Membubarkan tim"
+        },
+        {
+          "id": "D",
+          "text": "Mendiamkan masalah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dialog terbuka menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan mandiri] jika terjadi perbedaan budaya di tim, langkah terbaik adalah sebelum menetapkan jawaban.",
+      "hints": [
+        "Dialog terbuka menjaga persatuan."
+      ],
+      "solutionSteps": [
+        "Tentukan prinsip Bhinneka atau akses setara yang relevan dengan pertanyaan.",
+        "Dialog terbuka menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan mandiri] jika terjadi perbedaan budaya di tim, langkah terbaik adalah sebelum menetapkan jawaban."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Dialog terbuka menjaga persatuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    }
+  ],
+  "diagnostic": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-01",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Hambatan akses digital",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Warga lansia datang ke loket dan kesulitan memakai aplikasi antrean. Respons paling inklusif adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta warga pulang dan kembali setelah bisa memakai aplikasi"
+        },
+        {
+          "id": "B",
+          "text": "Membantu melalui jalur bantuan atau antrean alternatif sesuai prosedur"
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh warga meminta bantuan orang lain tanpa memberi informasi"
+        },
+        {
+          "id": "D",
+          "text": "Melewati semua pemeriksaan agar urusan cepat selesai"
+        }
+      ],
+      "explanation": "Memberi bantuan atau alternatif yang tetap mengikuti prosedur.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena membantu melalui jalur bantuan atau antrean alternatif sesuai prosedur, sehingga hambatan berkurang tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menutup akses bagi warga yang mengalami hambatan digital.",
+        "B": "Memberi bantuan atau alternatif yang tetap mengikuti prosedur.",
+        "C": "Memindahkan tanggung jawab tanpa memastikan warga mendapat akses.",
+        "D": "Berisiko melanggar pemeriksaan dan membuat layanan tidak adil."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-02",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Komunikasi aksesibel",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon tuli tidak memahami penjelasan lisan petugas. Tindakan terbaik adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengulang penjelasan dengan suara lebih keras"
+        },
+        {
+          "id": "B",
+          "text": "Meminta pemohon mencari pendamping sendiri"
+        },
+        {
+          "id": "C",
+          "text": "Menggunakan tulisan atau media komunikasi yang disepakati dan memastikan pemahaman"
+        },
+        {
+          "id": "D",
+          "text": "Mendahulukan pemohon lain agar antrean bergerak"
+        }
+      ],
+      "explanation": "Media tertulis atau alternatif yang disepakati membantu komunikasi setara.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi C karena menggunakan tulisan atau media komunikasi yang disepakati dan memastikan pemahaman, sehingga hambatan berkurang tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Menghormati hak beribadah adalah wujud toleransi.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01",
+      "optionScores": {
+        "A": 2,
+        "B": 2,
+        "C": 5,
+        "D": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Volume lebih keras tidak otomatis mengatasi hambatan komunikasi.",
+        "B": "Pemohon tidak seharusnya dibebani menyediakan akses sendiri.",
+        "C": "Media tertulis atau alternatif yang disepakati membantu komunikasi setara.",
+        "D": "Mengabaikan kebutuhan akses dan berpotensi mendiskriminasi."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-03",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Akses fisik",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Pintu utama kantor bertangga dan pengguna kursi roda datang untuk mengurus layanan. Respons petugas adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meminta pengguna menunggu sampai ada orang yang mengangkat kursi roda"
+        },
+        {
+          "id": "B",
+          "text": "Menawarkan layanan di lokasi yang aksesibel atau jalur landai sesuai prosedur"
+        },
+        {
+          "id": "C",
+          "text": "Menyatakan gedung tidak dapat melayani pengguna kursi roda"
+        },
+        {
+          "id": "D",
+          "text": "Meminta pengguna mengurus semuanya secara daring"
+        }
+      ],
+      "explanation": "Memindahkan titik layanan ke area aksesibel mengurangi hambatan tanpa menghapus prosedur.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menawarkan layanan di lokasi yang aksesibel atau jalur landai sesuai prosedur, sehingga hambatan berkurang tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Ram mendukung aksesibilitas kelompok rentan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Mengangkat pengguna bukan solusi akses yang aman dan bermartabat.",
+        "B": "Memindahkan titik layanan ke area aksesibel mengurangi hambatan tanpa menghapus prosedur.",
+        "C": "Menolak layanan karena kondisi bangunan adalah diskriminatif.",
+        "D": "Tidak semua pengguna memiliki akses atau kemampuan menggunakan layanan daring."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-04",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Akses bahasa",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Pemohon memahami bahasa Indonesia secara terbatas dan salah mengisi formulir. Petugas sebaiknya...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menolak formulir karena kesalahan adalah tanggung jawab pemohon"
+        },
+        {
+          "id": "B",
+          "text": "Mengisi semua jawaban untuk pemohon tanpa konfirmasi"
+        },
+        {
+          "id": "C",
+          "text": "Menjelaskan dengan bahasa sederhana atau bantuan penerjemahan, lalu meminta konfirmasi pemohon"
+        },
+        {
+          "id": "D",
+          "text": "Meminta pemohon menunggu sampai petugas lain bersedia"
+        }
+      ],
+      "explanation": "Bahasa sederhana dan konfirmasi menjaga akses sekaligus akurasi data.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi C karena menjelaskan dengan bahasa sederhana atau bantuan penerjemahan, lalu meminta konfirmasi pemohon, sehingga hambatan berkurang tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Semua warga berhak atas layanan setara.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Penolakan memperbesar hambatan bahasa yang seharusnya dapat dibantu.",
+        "B": "Mengisi tanpa konfirmasi dapat mengubah kehendak pemohon.",
+        "C": "Bahasa sederhana dan konfirmasi menjaga akses sekaligus akurasi data.",
+        "D": "Menunda tanpa rencana bantuan tidak menyelesaikan hambatan."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Akomodasi keyakinan",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 60,
+      "question": "Jadwal layanan bertepatan dengan waktu ibadah sebagian warga. Kebijakan yang paling inklusif adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menganggap waktu ibadah sebagai urusan pribadi dan mengabaikannya"
+        },
+        {
+          "id": "B",
+          "text": "Menutup layanan sepanjang hari agar semua pihak sama-sama tidak dilayani"
+        },
+        {
+          "id": "C",
+          "text": "Menata jeda atau pilihan waktu layanan dengan informasi yang jelas tanpa membedakan agama"
+        },
+        {
+          "id": "D",
+          "text": "Memberi prioritas hanya kepada pemohon dari kelompok mayoritas"
+        }
+      ],
+      "explanation": "Penataan waktu yang transparan menghormati keyakinan tanpa diskriminasi.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi C karena menata jeda atau pilihan waktu layanan dengan informasi yang jelas tanpa membedakan agama, sehingga hambatan berkurang tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Keberagaman adalah modal sosial dan kekayaan bangsa.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01",
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Mengabaikan kebutuhan yang dapat diprediksi membuat akses tidak setara.",
+        "B": "Menutup layanan bukan akomodasi yang proporsional.",
+        "C": "Penataan waktu yang transparan menghormati keyakinan tanpa diskriminasi.",
+        "D": "Prioritas berdasarkan mayoritas bertentangan dengan nondiskriminasi."
+      }
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-06",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Materi informasi hanya memakai istilah teknis yang tidak dipahami sebagian warga. Perbaikan yang mencerminkan Bhinneka adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mempertahankan istilah teknis agar semua warga menyesuaikan"
+        },
+        {
+          "id": "B",
+          "text": "Menyediakan bahasa sederhana dan contoh yang dekat dengan kebutuhan pengguna"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus informasi agar tidak ada yang bingung"
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan warga yang tidak memahami istilah"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bahasa yang lebih sederhana membantu kelompok berbeda memperoleh informasi yang sama tanpa mengurangi substansi.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menyediakan bahasa sederhana dan contoh yang dekat dengan kebutuhan pengguna enak diterapkan tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Kitab Sutasoma ditulis Mpu Tantular.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-07",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dalam rapat, pendapat pegawai dari daerah berbeda selalu dipotong. Sikap yang sesuai Bhinneka Tunggal Ika adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi giliran bicara dan menilai gagasan berdasarkan isi"
+        },
+        {
+          "id": "B",
+          "text": "Membiarkan pemimpin kelompok mayoritas berbicara terus"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus pendapat yang berbeda agar rapat cepat"
+        },
+        {
+          "id": "D",
+          "text": "Meminta pegawai tersebut mengikuti logat mayoritas"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Persatuan tidak meniadakan perbedaan; kesempatan bicara dan penilaian yang adil menjaga partisipasi.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi A karena memberi giliran bicara dan menilai gagasan berdasarkan isi enak diterapkan tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Menghormati keberagaman menjaga persatuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-08",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Petugas melihat pemohon memakai pakaian adat dan langsung menganggap dokumennya tidak lengkap. Tindakan yang benar adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memeriksa dokumen dengan standar yang sama dan tidak membuat asumsi dari penampilan"
+        },
+        {
+          "id": "B",
+          "text": "Meminta pemohon mengganti pakaian sebelum dilayani"
+        },
+        {
+          "id": "C",
+          "text": "Mendahulukan pemohon yang penampilannya dianggap biasa"
+        },
+        {
+          "id": "D",
+          "text": "Mengalihkan pemohon ke loket lain tanpa alasan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pelayanan yang adil berfokus pada persyaratan yang relevan, bukan stereotip tentang identitas budaya.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi A karena memeriksa dokumen dengan standar yang sama dan tidak membuat asumsi dari penampilan enak diterapkan tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Pelayanan publik wajib nondiskriminatif.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-09",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Formulir hanya tersedia secara daring, sedangkan sebagian warga tidak memiliki koneksi internet. Perbaikan paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mempertahankan kanal daring saja agar petugas tidak bertambah"
+        },
+        {
+          "id": "B",
+          "text": "Menyediakan kanal luring atau bantuan pengisian dengan persyaratan yang sama"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus persyaratan bagi warga yang datang langsung"
+        },
+        {
+          "id": "D",
+          "text": "Meminta warga menyewa perangkat sendiri"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Kanal alternatif mengurangi hambatan digital tanpa mengubah standar persyaratan layanan.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menyediakan kanal luring atau bantuan pengisian dengan persyaratan yang sama enak diterapkan tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Mpu Tantular adalah pujangga Majapahit.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D013-DG-10",
+      "version": 1,
+      "category": "TWK",
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 60,
+      "question": "Dua kelompok warga mengusulkan cara berbeda untuk menyampaikan informasi layanan. Langkah awal yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memilih cara kelompok yang jumlahnya lebih banyak tanpa mendengar alasan"
+        },
+        {
+          "id": "B",
+          "text": "Menggali kebutuhan kedua kelompok dan mencari format yang dapat diakses bersama"
+        },
+        {
+          "id": "C",
+          "text": "Menolak kedua usulan agar tidak ada perbedaan"
+        },
+        {
+          "id": "D",
+          "text": "Meminta kelompok kecil mengikuti format kelompok besar"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Dialog berbasis kebutuhan membantu menemukan titik temu tanpa menghapus perbedaan pengguna.",
+      "solutionSteps": [
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menggali kebutuhan kedua kelompok dan mencari format yang dapat diakses bersama enak diterapkan tanpa menghapus persyaratan yang adil."
+      ],
+      "source": "curriculum/day-013/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "quickMethod": "Dialog terbuka menjaga persatuan.",
+      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
+      "similarQuestionId": "D013-GD-01"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cpns/attempt.schema.json",
+  "title": "CPNS Attempt",
+  "type": "object",
+  "required": ["schemaVersion", "attemptId", "examId", "startedAt", "completedAt", "answers"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0" },
+    "attemptId": { "type": "string", "minLength": 1 },
+    "examId": { "type": "string", "minLength": 1 },
+    "startedAt": { "type": "string", "format": "date-time" },
+    "completedAt": { "type": "string", "format": "date-time" },
+    "answers": { "type": "array" }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day-046",
+  "day": 46,
+  "version": 2,
+  "title": "Simulasi CAT awal",
+  "status": "VALIDATED",
+  "prerequisites": [
+    "day-045"
+  ],
+  "durationMinutes": 120,
+  "competencies": [
+    "skd-cat",
+    "skd-strategi"
+  ],
+  "questionCounts": {
+    "examples": 5,
+    "guided": 10,
+    "independent": 10,
+    "diagnostic": 10
+  },
+  "objectives": [
+    "Biasakan navigasi, penanda ragu, dan pola dua putaran"
+  ],
+  "sources": [
+    {
+      "id": "local-day-046",
+      "title": "Materi latihan asli Hari 46",
+      "locator": "curriculum/day-046/lesson.md",
+      "status": "UNVERIFIED",
+      "url": null,
+      "verifiedOn": null
+    }
+  ],
+  "flashcards": [
+    {
+      "prompt": "Simulasi CAT — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa simulasi cat pada konteks soal."
+    },
+    {
+      "prompt": "Navigasi — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa navigasi pada konteks soal."
+    },
+    {
+      "prompt": "Timer — konsep inti",
+      "answer": "Pahami definisi, fungsi, batasan, dan cara memeriksa timer pada konteks soal."
+    },
+    {
+      "prompt": "Apa langkah pertama?",
+      "answer": "Baca permintaan akhir dan pisahkan fakta dari asumsi."
+    },
+    {
+      "prompt": "Apa yang harus dicatat?",
+      "answer": "Aturan, bukti, dampak, dan cara pengecekan."
+    },
+    {
+      "prompt": "Bagaimana remedial?",
+      "answer": "Klasifikasikan kesalahan lalu kerjakan soal transfer baru."
+    },
+    {
+      "prompt": "Apa status aturan resmi?",
+      "answer": "Cocokkan dengan sumber resmi yang berlaku sebelum dipakai."
+    },
+    {
+      "prompt": "Apa bukti penguasaan?",
+      "answer": "Jawaban, langkah, alasan, dan pemeriksaan yang dapat ditelusuri."
+    }
+  ],
+  "reviewOffsetsDays": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ]
+}

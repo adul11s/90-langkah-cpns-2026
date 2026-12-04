@@ -1,0 +1,263 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-034",
+  "day": 34,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks 3 × 3 memiliki aturan baris: tiap sel bertambah 2 dari kiri ke kanan, dan aturan kolom: tiap sel bertambah 5 dari atas ke bawah. Jika sel kiri atas bernilai 3, maka nilai sel baris kedua kolom ketiga adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Dari baris: sel kiri baris kedua adalah 3 + 5 = 8, lalu 8 + 2 + 2 = 12. Dari kolom: sel atas kolom ketiga adalah 3 + 2 + 2 = 7, lalu 7 + 5 = 12. Kedua arah menghasilkan 12, sehingga aturan konsisten.",
+      "hints": [
+        "Hitung sel yang ditanya dari dua arah: lewat barisnya dan lewat kolomnya."
+      ],
+      "solutionSteps": [
+        "Tandai aturannya: R+2 untuk tiap langkah ke kanan dan K+5 untuk tiap langkah ke bawah.",
+        "Dari baris: sel kiri baris kedua 3 + 5 = 8, lalu 8 + 2 = 10 dan 10 + 2 = 12.",
+        "Dari kolom: sel atas kolom ketiga 3 + 2 + 2 = 7, lalu 7 + 5 = 12. Kedua arah sama, sehingga jawabannya 12, yaitu opsi C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Hitung dari dua arah; hasil yang sama membuktikan aturan konsisten.",
+      "commonTrap": "Hanya mengikuti satu arah sehingga kesalahan aturan tidak ketahuan.",
+      "similarQuestionId": "D034-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Pola bentuk ganda",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi tiap bentuk bertambah 1, sedangkan jumlah titik di dalamnya berkurang 1. Bentuk awal memiliki 3 sisi dan 5 titik. Bentuk keempat pada deret itu memiliki...",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 sisi dan 4 titik"
+        },
+        {
+          "id": "B",
+          "text": "6 sisi dan 3 titik"
+        },
+        {
+          "id": "C",
+          "text": "6 sisi dan 2 titik"
+        },
+        {
+          "id": "D",
+          "text": "7 sisi dan 1 titik"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sisi: 3, 4, 5, 6 sehingga bentuk keempat memiliki 6 sisi. Titik: 5, 4, 3, 2 sehingga bentuk keempat memiliki 2 titik.",
+      "hints": [
+        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
+      ],
+      "solutionSteps": [
+        "Catat sisi: 3, 4, 5, 6 — bentuk keempat memiliki 6 sisi.",
+        "Catat titik: 5, 4, 3, 2 — bentuk keempat memiliki 2 titik.",
+        "Gabungkan: 6 sisi dan 2 titik, sehingga jawabannya C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Satu baris catatan per ciri, lalu cari nilai pada posisi yang ditanya.",
+      "commonTrap": "Melacak satu ciri saja sehingga memilih 6 sisi dan 3 titik yang salah pada ciri kedua.",
+      "similarQuestionId": "D034-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Batasan aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah deret bentuk memakai aturan 'jumlah sisi bertambah 1' pada bentuk segi tiga, segi empat, dan segi lima. Setelah segi lima, bentuk berikutnya yang paling tepat mengikuti aturan lanjutan adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Segi enam, karena aturan bertambah 1 tetap berlaku"
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran, karena jumlah sisi tidak lagi terbatas"
+        },
+        {
+          "id": "C",
+          "text": "Segi tiga kembali, karena pola berulang setelah lima bentuk"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada bentuk berikutnya, karena aturan berhenti pada segi lima"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Aturan bertambah 1 sisi masih menghasilkan objek yang sah, yaitu segi enam, sehingga lanjutannya adalah segi enam — bukan berhenti atau berulang tanpa dasar.",
+      "hints": [
+        "Tanyakan apakah hasil lanjutan aturan masih objek yang sah sebelum memutuskan aturannya berhenti."
+      ],
+      "solutionSteps": [
+        "Uji aturan: 3, 4, 5 → lanjutan 6 menghasilkan segi enam yang masih objek sah.",
+        "Karena aturan belum kehilangan objek sahnya, ia tetap berlaku, sehingga jawabannya A."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Lanjutkan aturan selama hasilnya masih objek yang sah; berhenti hanya bila gugur.",
+      "commonTrap": "Menganggap aturan berhenti pada angka lima tanpa menguji apakah lanjutannya masih sah.",
+      "similarQuestionId": "D034-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Matriks aturan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 75,
+      "question": "Sebuah matriks memiliki aturan kolom: tiap sel bertambah 3 dari atas ke bawah. Sel baris pertama kolom kedua bernilai 12. Jika aturan barisnya adalah 'bertambah 4 dari kiri ke kanan', maka sel baris ketiga kolom pertama bernilai...",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "14"
+        },
+        {
+          "id": "D",
+          "text": "17"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sel baris pertama kolom pertama adalah 12 − 4 = 8. Selanjutnya kolom bertambah 3 dua langkah dari baris pertama ke baris ketiga: 8 + 3 = 11 dan 11 + 3 = 14, sehingga sel baris ketiga kolom pertama bernilai 14.",
+      "hints": [
+        "Cari nilai awal kolom pertama dari sel yang diketahui, baru terapkan aturan kolomnya."
+      ],
+      "solutionSteps": [
+        "Dari sel baris 1 kolom 2 = 12 dan aturan baris +4, diperoleh sel baris 1 kolom 1 = 12 − 4 = 8.",
+        "Terapkan aturan kolom +3 dua kali: 8 + 3 = 11 dan 11 + 3 = 14.",
+        "Yang ditanya sel baris ketiga kolom pertama, sehingga jawabannya 14, yaitu opsi C."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Turunkan nilai diketahui ke kolom yang ditanya lewat aturan baris, baru ikuti aturan kolomnya.",
+      "commonTrap": "Menggunakan sel yang diketahui tanpa mengubahnya ke kolom yang ditanya lebih dahulu.",
+      "similarQuestionId": "D034-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D034-EX-05",
+      "version": 1,
+      "category": "TKP",
+      "subcategory": "Penjelasan jebakan",
+      "topic": "Kuis pola dan batasan",
+      "competencyId": "tiu-analitis",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda menemukan aturan yang tampak cocok pada tiga bentuk pertama tetapi gugur pada bentuk keempat. Penjelasan jebakan yang paling tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyebut bahwa bentuk keempat adalah soal yang keliru"
+        },
+        {
+          "id": "B",
+          "text": "Menyebut aturan yang tampak cocok pada tiga bentuk awal, titik di mana ia gugur pada bentuk keempat, lalu aturan benar yang menggantikannya"
+        },
+        {
+          "id": "C",
+          "text": "Menyebut hanya aturan pengganti tanpa menjelaskan asal kesalahannya"
+        },
+        {
+          "id": "D",
+          "text": "Menyebut bahwa polanya memang tidak bisa ditebak"
+        },
+        {
+          "id": "E",
+          "text": "Menyebut seluruh aturan yang pernah dicoba selama pengerjaan"
+        }
+      ],
+      "explanation": "B memuat tiga bagian wajib: aturan yang tampak benar, titik gugurnya, dan aturan pengganti — sehingga penjelasannya lengkap.",
+      "solutionSteps": [
+        "Periksa syarat penjelasan jebakan: aturan awal, titik gugur, dan aturan pengganti.",
+        "Opsi B memenuhi ketiganya sehingga jawabannya B; opsi lain hanya menyebut satu bagian."
+      ],
+      "source": "curriculum/day-034/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-034/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Menyalahkan soal tidak menjelaskan pola maupun perbaikannya.",
+        "B": "Tiga bagian lengkap menjelaskan mengapa kesalahan terjadi dan apa yang benar.",
+        "C": "Aturan pengganti tanpa asal kesalahan membuat pelajaran tidak terulang.",
+        "D": "Klaim tidak bisa ditebak mengabaikan aturan yang sebenarnya ada.",
+        "E": "Daftar semua percobaan membingungkan dan tidak menunjukkan titik gugur."
+      },
+      "hints": [
+        "Penjelasan jebakan harus menunjukkan titik gugur, bukan hanya jawaban akhirnya."
+      ],
+      "quickMethod": "Sebutkan aturan awal → titik gugur → aturan pengganti, tiga kalimat berurutan.",
+      "commonTrap": "Menyebut hanya aturan pengganti sehingga penyebab kesalahan tidak teridentifikasi.",
+      "similarQuestionId": "D034-GD-05"
+    }
+  ]
+}

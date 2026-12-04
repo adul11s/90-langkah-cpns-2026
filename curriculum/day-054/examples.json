@@ -1,0 +1,242 @@
+{
+  "schemaVersion": "1.0",
+  "lessonId": "day-054",
+  "day": 54,
+  "questions": [
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-EX-01",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salah konsep urutan operasi"
+        },
+        {
+          "id": "B",
+          "text": "Kurang waktu"
+        },
+        {
+          "id": "C",
+          "text": "Salah baca soal cerita"
+        },
+        {
+          "id": "D",
+          "text": "Tidak tahu angka"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci A pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Pembagian harus didahulukan sebelum pengurangan. Kunci A pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D054-GD-01"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-EX-02",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghafal soal"
+        },
+        {
+          "id": "B",
+          "text": "Latihan kecepatan dengan timer"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi latihan"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ikut tryout"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci B pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Drill berbatas waktu meningkatkan kecepatan. Kunci B pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D054-GD-02"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-EX-03",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hanya melihat skor akhir"
+        },
+        {
+          "id": "B",
+          "text": "Melupakan soal salah"
+        },
+        {
+          "id": "C",
+          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus riwayat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci C pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci C pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D054-GD-03"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-EX-04",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fokus di hitung saja"
+        },
+        {
+          "id": "B",
+          "text": "Menghindari soal verbal"
+        },
+        {
+          "id": "C",
+          "text": "Menebak saja"
+        },
+        {
+          "id": "D",
+          "text": "Membaca KBBI dan latihan kosakata rutin"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci D pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Latihan kosakata memperkaya perbendaharaan kata. Kunci D pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D054-GD-04"
+    },
+    {
+      "schemaVersion": "1.0",
+      "id": "D054-EX-05",
+      "version": 1,
+      "category": "TIU",
+      "subcategory": "Evaluasi",
+      "topic": "Review pola kesalahan",
+      "competencyId": "skd-review",
+      "difficulty": 1,
+      "estimatedTimeSeconds": 60,
+      "question": "Contoh 5: Review H+1 dan H+3 bertujuan agar...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Konsep berpindah ke memori jangka panjang"
+        },
+        {
+          "id": "B",
+          "text": "Nilai langsung 500 tanpa latihan"
+        },
+        {
+          "id": "C",
+          "text": "Lupa lebih cepat"
+        },
+        {
+          "id": "D",
+          "text": "Menambah hafalan"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Spaced repetition memperkuat retensi. Kunci A pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "hints": [
+        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+      ],
+      "solutionSteps": [
+        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
+        "Spaced repetition memperkuat retensi. Kunci A pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+      ],
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-054/lesson.md",
+      "status": "DRAFT",
+      "media": [],
+      "quickMethod": "Tandai aturan dan data utama, lalu cek semua batasan sebelum memilih.",
+      "commonTrap": "Memilih opsi yang terdengar benar tanpa mengecek semua syarat.",
+      "similarQuestionId": "D054-GD-05"
+    }
+  ]
+}
