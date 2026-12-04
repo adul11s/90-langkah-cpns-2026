@@ -101,6 +101,45 @@ describe("generate-tryout-sets", () => {
     expect(set.questions.length).toBe(110);
     expect(result.sets.every((s: { blueprint: unknown }) => s.blueprint !== undefined)).toBe(true);
   });
+
+  it("set level murni dibangun per bucket difficulty (level 1 muncul bila konten cukup)", async () => {
+    const dir4 = join(tmp, "curriculum-buckets");
+    mkdirSync(dir4, { recursive: true });
+    // diff1: TWK 60, TIU 70, TKP 45 → 1 set level 1 murni
+    dayPackage(dir4, 1, { twk: 60, tiu: 70, tkp: 45 }, "L1", 1);
+    // diff3: TWK 30, TIU 35, TKP 45 → 1 set level 3 murni
+    dayPackage(dir4, 2, { twk: 30, tiu: 35, tkp: 45 }, "L3", 3);
+    const { buildTryoutSets } = await importGen();
+    const result = buildTryoutSets({ curriculumDir: dir4, outDir: join(tmp, "tryouts-buckets") });
+    const levels = result.sets.map((s: { level: number }) => s.level).sort();
+    expect(levels).toEqual([1, 3]);
+    for (const set of result.sets as Array<{ level: number; questions: Array<{ difficulty: number; category: string }> }>) {
+      for (const q of set.questions) {
+        expect(q.difficulty).toBe(set.level);
+      }
+    }
+    // validator lulus pada hasilnya
+    const { validateTryoutSets } = await importVal();
+    expect(validateTryoutSets({ tryoutsDir: join(tmp, "tryouts-buckets") }).ok).toBe(true);
+  });
+
+  it("generator mempertahankan set editorial (DRAFT) yang sudah ada di folder", async () => {
+    const { buildTryoutSets } = await importGen();
+    const out2 = join(tmp, "tryouts-merge");
+    buildTryoutSets({ curriculumDir: curriculum, outDir: out2 });
+    // set editorial DRAFT buatan manusia
+    mkdirSync(join(out2, "sets"), { recursive: true });
+    const editorial = {
+      schemaVersion: "1.0", setId: "tryout-skd-l4-s01", title: "Tryout SKD Level 4 Set 01",
+      examType: "tryout-skd", level: 4, status: "DRAFT", version: 1, sourceIds: [],
+      blueprint: { TWK: 30, TIU: 35, TKP: 45 }, questionCount: 0, questions: [],
+    };
+    writeFileSync(join(out2, "sets", "tryout-skd-l4-s01.json"), JSON.stringify(editorial));
+    const result = buildTryoutSets({ curriculumDir: curriculum, outDir: out2 });
+    const ids = result.manifest.sets.map((s: { setId: string }) => s.setId);
+    expect(ids).toContain("tryout-skd-l4-s01");
+    expect(result.manifest.sets.find((s: { setId: string }) => s.setId === "tryout-skd-l4-s01").status).toBe("DRAFT");
+  });
 });
 
 describe("validate-tryout-sets", () => {

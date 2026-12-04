@@ -88,7 +88,14 @@ export default function ReviewList() {
           {items.map((item, i) => (
             <li key={`${item.attemptId}-${item.questionId}-${i}`}>
               <p>
-                <strong>Hari {item.day}</strong> · {item.category} · {item.competencyId} · {item.outcome}
+                {item.day !== null ? (
+                  <strong>Hari {item.day}</strong>
+                ) : (
+                  <strong>
+                    Tryout {item.examMode} · {item.setId} (level {item.tryoutLevel})
+                  </strong>
+                )}{" "}
+                · {item.category} · {item.competencyId} · {item.outcome}
               </p>
               <p>{item.question}</p>
               <p>
@@ -101,7 +108,11 @@ export default function ReviewList() {
               </p>
               {item.explanation && <p className="explanation">{item.explanation}</p>}
               <p>
-                <Link href={`/latihan/${item.day}`}>Ulangi latihan hari {item.day}</Link>
+                {item.day !== null ? (
+                  <Link href={`/latihan/${item.day}`}>Ulangi latihan hari {item.day}</Link>
+                ) : (
+                  <Link href="/tryout">Ulangi tryout</Link>
+                )}
               </p>
             </li>
           ))}

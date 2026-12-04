@@ -43,10 +43,24 @@ describe("domain/review: analisis offline", () => {
   it("mengumpulkan soal salah dan kosong dengan penjelasan (TKP parsial ikut)", () => {
     const items: ReviewItem[] = analyzeAttempt(attempt);
     expect(items.map((item) => item.questionId).sort()).toEqual(["q1", "q2", "q4"]);
+    expect(items.every((item) => item.day === 1)).toBe(true);
     const q1 = items.find((item) => item.questionId === "q1");
     expect(q1?.explanation).toBe("penjelasan q1");
     expect(q1?.selectedOptionId).toBe("B");
     expect(q1?.correctOptionId).toBe("A");
+  });
+
+  it("review tryout (day null) tidak memakai Hari 0", () => {
+    const tryoutAttempt: AttemptV1 = {
+      ...attempt,
+      attemptId: "tr-x", day: null, examType: "tryout-skd", examMode: "mini",
+      tryoutId: "tr-x", tryoutLevel: 2, setId: "tryout-skd-l2-s01",
+    };
+    const items: ReviewItem[] = analyzeAttempt(tryoutAttempt);
+    expect(items.length).toBeGreaterThan(0);
+    expect(items.every((item) => item.day === null)).toBe(true);
+    expect(items.every((item) => item.setId === "tryout-skd-l2-s01")).toBe(true);
+    expect(items.every((item) => item.examMode === "mini")).toBe(true);
   });
 
   it("menghitung kompetensi lemah dari attempt (terlemah dulu)", () => {

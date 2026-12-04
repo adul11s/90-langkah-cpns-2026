@@ -2,11 +2,11 @@
 data/local/
 exports/
 
-# Docs dan file markdown selain README
+# Docs dan file markdown selain README; materi lesson.md tetap dilacak
 docs/
 *.md
 !README.md
-!migration.md
+!lesson.md
 
 # Python
 __pycache__/

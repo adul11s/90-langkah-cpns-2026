@@ -4,7 +4,13 @@ import type { AttemptV1 } from "@/types/attempt";
 export type ReviewItem = {
   questionId: string;
   attemptId: string;
-  day: number;
+  /** Hari belajar 1–90; `null` untuk attempt tryout. */
+  day: number | null;
+  /** Field tryout untuk item lintas-hari. */
+  tryoutId?: string;
+  tryoutLevel?: 1 | 2 | 3 | 4 | 5;
+  setId?: string;
+  examMode?: string;
   category: string;
   competencyId: string;
   question: string;
@@ -43,7 +49,11 @@ export function analyzeAttempt(attempt: AttemptV1): ReviewItem[] {
     items.push({
       questionId: String(answer.questionId ?? answer.id ?? ""),
       attemptId: attempt.attemptId,
-      day: attempt.day ?? 0,
+      day: attempt.day,
+      tryoutId: attempt.tryoutId,
+      tryoutLevel: attempt.tryoutLevel,
+      setId: attempt.setId,
+      examMode: attempt.examMode,
       category: String(answer.category ?? ""),
       competencyId: String(answer.competencyId ?? ""),
       question: answerText(answer),
