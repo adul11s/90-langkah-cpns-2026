@@ -84,9 +84,19 @@ export class FileStorageAdapter {
   }
 
   async reset(): Promise<void> {
+    const confirmed = async (kind: string) => {
+      const res = await fetch(ROUTE, {
+        method: "DELETE",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ kind, confirm: true }),
+      });
+      if (!res.ok) {
+        throw new Error(`Gagal mengosongkan koleksi ${kind} (HTTP ${res.status}).`);
+      }
+    };
     await Promise.all([
-      this.deleteCollection("attempt"),
-      this.deleteCollection("exam-draft"),
+      confirmed("attempt"),
+      confirmed("exam-draft"),
       this.writeKind("profile", null),
       this.writeKind("progress", null),
     ]);
@@ -116,17 +126,6 @@ export class FileStorageAdapter {
     }
     const body = (await res.json()) as { removed?: boolean };
     return body.removed ?? false;
-  }
-
-  private async deleteCollection(kind: string): Promise<void> {
-    const res = await fetch(ROUTE, {
-      method: "DELETE",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ kind }),
-    });
-    if (!res.ok) {
-      throw new Error(`Gagal mengosongkan koleksi ${kind} (HTTP ${res.status}).`);
-    }
   }
 }
 

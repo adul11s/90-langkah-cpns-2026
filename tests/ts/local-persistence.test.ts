@@ -164,7 +164,29 @@ describe("P1: mode filesystem menyimpan seluruh state", () => {
       }));
     expect((await del({ kind: "nope" })).status).toBe(400);
     expect((await del({})).status).toBe(400);
-    expect((await del({ kind: "attempt", id: "a1" })).status).toBe(200);
+    expect((await del({ kind: "exam-draft", id: "day-001-guided" })).status).toBe(200);
+  });
+
+  it("route DELETE attempt terlindungi: per-id ditolak, koleksi butuh confirm eksplisit", async () => {
+    const route = await importRoute();
+    const { writeRecord } = await import(pathToFileURL(join(ROOT, "src", "server", "file-storage.ts")).href);
+    await writeRecord("attempt", "a1", attempt("a1"));
+    const del = (body: unknown) =>
+      route.DELETE(new Request("http://localhost/api/local/state", {
+        method: "DELETE",
+        body: JSON.stringify(body),
+        headers: { "content-type": "application/json" },
+      }));
+    // per-id attempt: ditolak (attempt immutable, tidak ada kebutuhan penghapusan per-id)
+    expect((await del({ kind: "attempt", id: "a1" })).status).toBe(403);
+    // koleksi attempt tanpa confirm: ditolak
+    expect((await del({ kind: "attempt" })).status).toBe(403);
+    // koleksi attempt dengan confirm: diizinkan (reset eksplisit)
+    const res = await del({ kind: "attempt", confirm: true });
+    expect(res.status).toBe(200);
+    expect(existsSync(join(dataDir, "attempts", "a1.json"))).toBe(false);
+    // draft tidak butuh confirm (bukan record immutable)
+    expect((await del({ kind: "exam-draft", id: "day-001-guided" })).status).toBe(200);
   });
 });
 

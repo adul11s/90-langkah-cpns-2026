@@ -1,8 +1,8 @@
 # CPNS Learning Center
 
-Aplikasi pembelajaran CPNS lokal dan offline. Kurikulum 90 hari terindeks dengan status paket `VALIDATED` (per `curriculum/manifest.json`); status global manifest tetap `DRAFT` dan konfigurasi jadwal/scoring masih menunggu verifikasi sumber resmi.
+Aplikasi pembelajaran CPNS. **Entry point utama kini aplikasi Next.js** (Tahap 7 `migration.md`); jalur Python dipertahankan sementara untuk rollback hingga penghapusannya (Tahap 8, disetujui). Kurikulum 90 hari terindeks dengan status paket `VALIDATED` (per `curriculum/manifest.json`); status global manifest tetap `DRAFT` dan konfigurasi jadwal/scoring masih menunggu verifikasi sumber resmi.
 
-## Next.js (jalur baru)
+## Next.js (entry point utama)
 
 Implementasi Next.js + React + TypeScript sesuai `migration.md`. Progres, profil, attempt, dan draft disimpan di perangkat: `localStorage` (mode web) atau `data/local/` (mode lokal).
 

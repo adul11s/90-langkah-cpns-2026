@@ -116,7 +116,12 @@ export async function POST(request: Request): Promise<Response> {
   }
 }
 
-/** DELETE { kind, id? } — id kosong menghapus seluruh koleksi (reset). */
+/**
+ * DELETE { kind, id? } — penghapusan record.
+ * Draft: per-id atau koleksi, bebas (bukan record immutable).
+ * Attempt: per-id ditolak (immutable); koleksi hanya dengan `confirm: true`
+ * (reset eksplisit pengguna di /pengaturan).
+ */
 export async function DELETE(request: Request): Promise<Response> {
   if (getMode() === "browser") return notFound();
 
@@ -132,11 +137,20 @@ export async function DELETE(request: Request): Promise<Response> {
   }
   const kind = (body as { kind: unknown }).kind;
   const id = (body as { id?: unknown }).id;
+  const confirmed = (body as { confirm?: unknown }).confirm === true;
   if (typeof kind !== "string" || !COLLECTION_KINDS.has(kind)) {
     return Response.json({ error: `Koleksi tidak dikenal: ${String(kind)}` }, { status: 400 });
   }
   if (id !== undefined && id !== null && typeof id !== "string") {
     return Response.json({ error: "id harus berupa string." }, { status: 400 });
+  }
+
+  // Attempt immutable: tidak ada penghapusan per-id; koleksi (reset) wajib confirm.
+  if (kind === "attempt" && (typeof id === "string" || !confirmed)) {
+    return Response.json(
+      { error: "Penghapusan attempt hanya melalui reset dengan confirm eksplisit." },
+      { status: 403 }
+    );
   }
 
   try {
