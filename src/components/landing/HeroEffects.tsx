@@ -129,8 +129,14 @@ export default function HeroEffects() {
           </div>
           <div className="hero-illustration" aria-hidden="true">
             <div className="hero-illustration__halo" />
-            <div className="hero-illustration__shield"><BrandBadge compact /></div>
-            <div className="hero-illustration__steps"><i /><i /><i /></div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="hero-illustration__logo"
+              src="/logo-pejuang-cpns.png"
+              alt=""
+              width={400}
+              height={400}
+            />
           </div>
           <div className="hero-badge hero-badge--bottom">
             <strong>CAT</strong>

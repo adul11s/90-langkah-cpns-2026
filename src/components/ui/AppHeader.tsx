@@ -24,10 +24,8 @@ export default function AppHeader() {
         <Link className="brand-link" href="/" aria-label="CPNS Learning Center">
           <span className="brand-mark">
             <span className="brand-mark__shield" aria-hidden="true">
-              <svg viewBox="0 0 64 64" fill="none">
-                <path d="M32 4 10 13v17c0 14.5 9.4 26.2 22 30 12.6-3.8 22-15.5 22-30V13L32 4Z" fill="#0f172a" stroke="#10b981" strokeWidth="2.5" strokeLinejoin="round" />
-                <path d="M18 44h7v-6h7v-6h7v12H18Z" fill="#fbbf24" />
-              </svg>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo-pejuang-cpns.png" alt="" width={44} height={44} />
             </span>
             <span className="brand-mark__text">
               <span>CPNS Learning</span>

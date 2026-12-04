@@ -657,3 +657,12 @@ button.submit:hover:not(:disabled) { filter: brightness(1.06); }
   transition: color 160ms ease;
 }
 .site-footer__credit a:hover { color: var(--gold-400); text-decoration: underline; }
+
+/* Logo badge Pejuang CPNS 2026 (ganti shield-rocket & tangga; animasi tetap) */
+.brand-mark__shield img { width: 100%; height: 100%; object-fit: contain; }
+.hero-illustration__logo {
+  position: relative; z-index: 2;
+  width: min(100%, 22rem); height: auto;
+  filter: drop-shadow(0 1.5rem 2rem rgba(16, 185, 129, 0.24));
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
