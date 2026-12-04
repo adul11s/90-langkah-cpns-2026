@@ -7,6 +7,7 @@ import { useApp } from "@/state/AppProvider";import { saveDraftAnswer } from "@/
 import {
   tryoutPublicQuestions, finishTryoutAttempt,
 } from "@/domain/tryout";
+import { formatTimer } from "@/lib/time";
 import type { AttemptV1 } from "@/types/attempt";
 
 const MAX_INDEX = 5000;
@@ -112,7 +113,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
         <span className="tryout-timer" aria-label="Sisa waktu">
           {remainingSeconds === null
             ? "—"
-            : `${String(Math.floor(remainingSeconds / 60)).padStart(2, "0")}:${String(remainingSeconds % 60).padStart(2, "0")}`}
+            : formatTimer(remainingSeconds)}
         </span>
       </header>
 

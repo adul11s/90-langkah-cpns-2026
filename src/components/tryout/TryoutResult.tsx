@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useApp } from "@/state/AppProvider";
 import { analyzeAttempt, weakCompetencies } from "@/domain/review";
+import { formatTimer } from "@/lib/time";
 import type { AttemptV1 } from "@/types/attempt";
 
 function fmtPercent(earned: number, maximum: number): string {
@@ -88,7 +89,7 @@ export default function TryoutResult({ tryoutId }: { tryoutId: string }) {
 
       <section aria-label="Waktu">
         <p>
-          Durasi {Math.floor(duration / 60)} menit {duration % 60} detik · rata-rata {avgSeconds} detik/soal · ragu{" "}
+          Durasi {formatTimer(duration)} · rata-rata {avgSeconds} detik/soal · ragu{" "}
           {flaggedCount} · kosong {blankCount}.
         </p>
       </section>

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useApp } from "@/state/AppProvider";
 import { randomId } from "@/lib/ids";
+import { formatTimer } from "@/lib/time";
 import {
   PRACTICE_MODES, startDraft, saveDraftAnswer, finishAttempt, draftToPublic,
   isExpired, nextAttemptNumber, type PracticeMode,
@@ -187,7 +188,7 @@ export default function PracticeRunner({ day }: { day: number }) {
       <section className="runner" aria-label={`Latihan ${draft.mode}`}>
         <p>
           Mode <strong>{draft.mode}</strong> · {answered}/{draft.questionIds.length} terjawab
-          {remaining !== null && <> · sisa waktu {remaining} dtk</>}
+          {remaining !== null && <> · sisa waktu {formatTimer(remaining)}</>}
         </p>
         <p className="question">
           <strong>{current.id}</strong> · {current.category} · {current.question}
