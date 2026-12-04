@@ -17,7 +17,7 @@ node scripts/browser_smoke_next.mjs   # smoke browser (perlu Chrome)
 
 Halaman: `/` landing, `/mulai` onboarding, `/dashboard`, `/hari/[day]`, `/latihan/[day]`, `/review`, `/pengaturan`, `/tryout` (mini 30 soal/30 menit & real 110 soal/100 menit dari set canonical `curriculum/tryouts/` — katalog hanya menampilkan set `VALIDATED`). Scoring TS memiliki fixture paritas terhadap `core/scoring.py` (`scripts/scoring-parity.json`). Perintah tryout: `npm run generate-tryouts` (dari soal VALIDATED harian) dan `npm run validate-tryouts` (gate blueprint/unik/kunci/pembahasan).
 
-Deploy Vercel: hubungkan repo, tanpa env var wajib — mode persistence default `browser`; `data/local/` dan `exports/` tidak masuk repo sehingga tidak ter-deploy.
+Deploy Vercel: **sudah live di https://90-langkah-cpns-2026.vercel.app** (deploy CLI, target production, smoke penuh LULUS). Perubahan berikutnya: push ke `main` → deploy ulang via `npx vercel --prod --yes` (project sudah di-link), atau hubungkan GitHub di dashboard Vercel untuk auto-deploy.
 
 ## Test
 
