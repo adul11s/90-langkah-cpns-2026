@@ -22,6 +22,7 @@ function readJson(path) {
 
 function collectValidatedSkd(curriculumDir) {
   const pool = { TWK: [], TIU: [], TKP: [] };
+  const seenIds = new Set();
   const dir = join(curriculumDir);
   if (!existsSync(dir)) return pool;
   for (const name of readdirSync(dir).sort()) {
@@ -37,10 +38,12 @@ function collectValidatedSkd(curriculumDir) {
     for (const mode of ["guided", "independent", "diagnostic"]) {
       for (const q of practice[mode] ?? []) {
         if (!READY.has(q.status) || !CATEGORIES.includes(q.category)) continue;
+        if (seenIds.has(q.id)) continue; // ID harus unik; duplikat sumber diabaikan (first wins)
         if (q.category === "TKP") {
           if (!q.optionScores || q.options.some((o) => !(o.id in q.optionScores))) continue;
         } else if (!q.correctOptionId) continue;
         if (typeof q.explanation !== "string" || q.explanation.trim() === "") continue;
+        seenIds.add(q.id);
         pool[q.category].push(q);
       }
     }
@@ -73,29 +76,30 @@ function chunkToBlueprint(questions, size) {
  * Bangun set tryout. Snapshot soal diberi `sourceQuestionId` provenance;
  * snapshot tidak berubah ketika konten harian berubah versi.
  */
+/**
+ * Bangun set tryout. Skema: set murni per bucket difficulty (level = bucket),
+ * lalu set campuran dari sisa soal. Snapshot diberi `sourceQuestionId`.
+ * Set editorial di folder (mis. DRAFT level 4–5) dipertahankan.
+ */
 export function buildTryoutSets({ curriculumDir, outDir }) {
   const pool = collectValidatedSkd(curriculumDir);
-  const chunks = {
-    TWK: chunkToBlueprint(pool.TWK, BLUEPRINT.TWK),
-    TIU: chunkToBlueprint(pool.TIU, BLUEPRINT.TIU),
-    TKP: chunkToBlueprint(pool.TKP, BLUEPRINT.TKP),
+
+  const takeChunk = (category, difficulty, size) => {
+    const bucket = pool[category].filter((q) => q.difficulty === difficulty);
+    if (bucket.length < size) return null;
+    const chunk = bucket.slice(0, size);
+    const ids = new Set(chunk.map((q) => q.id));
+    pool[category] = pool[category].filter((q) => !ids.has(q.id));
+    return chunk;
   };
-  const setCount = Math.min(...CATEGORIES.map((c) => chunks[c].length));
 
   const sets = [];
   const seqByLevel = new Map();
-  for (let index = 0; index < setCount; index += 1) {
-    const questions = [];
-    for (const category of CATEGORIES) {
-      for (const source of chunks[category][index]) {
-        questions.push({ ...source, sourceQuestionId: source.id });
-      }
-    }
-    const level = modeDifficulty(questions);
+  const pushSet = (level, questions) => {
     const seq = (seqByLevel.get(level) ?? 0) + 1;
     seqByLevel.set(level, seq);
     const setId = `tryout-skd-l${level}-s${String(seq).padStart(2, "0")}`;
-    const set = {
+    sets.push({
       schemaVersion: "1.0",
       setId,
       title: `Tryout SKD Level ${level} Set ${String(seq).padStart(2, "0")}`,
@@ -106,9 +110,59 @@ export function buildTryoutSets({ curriculumDir, outDir }) {
       sourceIds: ["curriculum-harian-validasi"],
       blueprint: { ...BLUEPRINT },
       questionCount: questions.length,
-      questions,
-    };
-    sets.push(set);
+      questions: questions.map((source) => ({ ...source, sourceQuestionId: source.id })),
+    });
+  };
+
+  // Set murni per difficulty: hanya level yang ketiga kategorinya cukup.
+  for (let difficulty = 5; difficulty >= 1; difficulty -= 1) {
+    let pureSets = Infinity;
+    for (const category of CATEGORIES) {
+      const available = pool[category].filter((q) => q.difficulty === difficulty).length;
+      pureSets = Math.min(pureSets, Math.floor(available / BLUEPRINT[category]));
+    }
+    for (let i = 0; i < pureSets; i += 1) {
+      const questions = [];
+      for (const category of CATEGORIES) {
+        const chunk = takeChunk(category, difficulty, BLUEPRINT[category]);
+        if (chunk === null) break;
+        questions.push(...chunk);
+      }
+      if (questions.length === 110) pushSet(difficulty, questions);
+    }
+  }
+
+  // Set campuran dari sisa soal (urut difficulty desc, id asc).
+  const mixedChunks = {
+    TWK: chunkToBlueprint(pool.TWK, BLUEPRINT.TWK),
+    TIU: chunkToBlueprint(pool.TIU, BLUEPRINT.TIU),
+    TKP: chunkToBlueprint(pool.TKP, BLUEPRINT.TKP),
+  };
+  const mixedCount = Math.min(...CATEGORIES.map((c) => mixedChunks[c].length));
+  for (let index = 0; index < mixedCount; index += 1) {
+    const questions = [];
+    for (const category of CATEGORIES) {
+      questions.push(...mixedChunks[category][index]);
+    }
+    pushSet(modeDifficulty(questions), questions);
+  }
+
+  // Set editorial DRAFT (buatan manusia, mis. level 4–5) dipertahankan.
+  // Set VALIDATED lama yang tidak diregenerasi adalah snapshot basi konten
+  // harian dan sengaja tidak dibawa (regenerable).
+  const generatedIds = new Set(sets.map((s) => s.setId));
+  const existingDir = join(outDir, "sets");
+  if (existsSync(existingDir)) {
+    for (const name of readdirSync(existingDir).sort()) {
+      if (!name.endsWith(".json")) continue;
+      try {
+        const existing = readJson(join(existingDir, name));
+        if (existing.status !== "DRAFT" || generatedIds.has(existing.setId)) continue;
+        sets.push(existing);
+      } catch {
+        // File rusak dibiarkan; validator akan melaporkan.
+      }
+    }
   }
 
   mkdirSync(join(outDir, "sets"), { recursive: true });
@@ -118,16 +172,18 @@ export function buildTryoutSets({ curriculumDir, outDir }) {
   const manifest = {
     schemaVersion: "1.0",
     examType: "tryout-skd",
-    sets: sets.map((set) => ({
-      setId: set.setId,
-      title: set.title,
-      level: set.level,
-      status: set.status,
-      version: set.version,
-      blueprint: set.blueprint,
-      questionCount: set.questionCount,
-      file: `sets/${set.setId}.json`,
-    })),
+    sets: sets
+      .sort((a, b) => a.level - b.level || a.setId.localeCompare(b.setId))
+      .map((set) => ({
+        setId: set.setId,
+        title: set.title,
+        level: set.level,
+        status: set.status,
+        version: set.version,
+        blueprint: set.blueprint,
+        questionCount: set.questionCount,
+        file: `sets/${set.setId}.json`,
+      })),
   };
   writeFileSync(join(outDir, "manifest.json"), JSON.stringify(manifest));
   return { sets, manifest };

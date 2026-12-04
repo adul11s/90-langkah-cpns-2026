@@ -160,18 +160,24 @@ describe("validate-tryout-sets", () => {
     expect(bad.errors.join("\n")).toMatch(/blueprint|110/i);
   });
 
-  it("menolak ID duplikat lintas set dan soal DRAFT di set VALIDATED", async () => {
+  it("tidak menghasilkan ID duplikat lintas set meski konten sumber ber-ID sama", async () => {
     const dir3 = join(tmp, "curriculum-dup");
     mkdirSync(dir3, { recursive: true });
-    // Dua hari dengan soal ID sama, status VALIDATED → generator menghasilkan duplikat? Generator memakai chunk per kategori; soal sama muncul dua kali → validator harus menolak.
+    // Dua hari dengan soal ID sama → generator hanya memakai kemunculan pertama.
     dayPackage(dir3, 1, { twk: 30, tiu: 35, tkp: 45 }, "DUP", 1);
     dayPackage(dir3, 2, { twk: 30, tiu: 35, tkp: 45 }, "DUP", 1);
     const { buildTryoutSets } = await importGen();
     const out3 = join(tmp, "tryouts-dup");
     buildTryoutSets({ curriculumDir: dir3, outDir: out3 });
+    const ids = new Set();
+    for (const file of readdirSync(join(out3, "sets"))) {
+      const set = JSON.parse(readFileSync(join(out3, "sets", file), "utf8"));
+      for (const q of set.questions) {
+        expect(ids.has(q.id)).toBe(false);
+        ids.add(q.id);
+      }
+    }
     const { validateTryoutSets } = await importVal();
-    const result = validateTryoutSets({ tryoutsDir: out3 });
-    expect(result.ok).toBe(false);
-    expect(result.errors.join("\n")).toMatch(/duplikat/i);
+    expect(validateTryoutSets({ tryoutsDir: out3 }).ok).toBe(true);
   });
 });

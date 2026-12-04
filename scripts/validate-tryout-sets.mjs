@@ -48,6 +48,18 @@ export function validateTryoutSets({ tryoutsDir }) {
     }
     const label = set.setId ?? file;
 
+    if (set.status === "DRAFT") {
+      // Set editorial DRAFT boleh parsial — hanya struktur dasar yang diperiksa;
+      // blueprint/gate penuh berlaku saat set dinaikkan menjadi VALIDATED.
+      if (!Array.isArray(set.questions)) {
+        errors.push(`${label}: set DRAFT harus memiliki questions[]`);
+      }
+      if (set.questions?.length > 0 && (set.blueprint?.TWK !== BLUEPRINT.TWK || set.blueprint?.TIU !== BLUEPRINT.TIU || set.blueprint?.TKP !== BLUEPRINT.TKP)) {
+        errors.push(`${label}: blueprint bukan 30/35/45`);
+      }
+      continue;
+    }
+
     if (set.blueprint.TWK !== BLUEPRINT.TWK || set.blueprint.TIU !== BLUEPRINT.TIU || set.blueprint.TKP !== BLUEPRINT.TKP) {
       errors.push(`${label}: blueprint bukan 30/35/45`);
     }
