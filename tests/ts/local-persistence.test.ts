@@ -178,11 +178,6 @@ describe("P1: folder koleksi dilindungi dari symlink", () => {
     restoreFetch();
   });
 
-  async function importAdapterAndRoute() {
-    const { FileStorageAdapter } = await importAdapter();
-    return { adapter: new FileStorageAdapter() };
-  }
-
   function symlinkCollection(folder: string, targetDir: string): void {
     mkdirSync(targetDir, { recursive: true });
     mkdirSync(dataDir, { recursive: true });

@@ -19,9 +19,7 @@ afterAll(() => {
   rmSync(tmp, { recursive: true, force: true });
 });
 
-const now = "2026-12-04T00:00:00.000Z";
 const meta = { schemaVersion: "1.0", day: 1, version: 1, status: "VALIDATED" };
-
 function dayPackage(dir: string, day: number, counts: { twk: number; tiu: number; tkp: number }, prefix: string, difficulty: number): void {
   const dirName = `day-${String(day).padStart(3, "0")}`;
   mkdirSync(join(dir, dirName), { recursive: true });
