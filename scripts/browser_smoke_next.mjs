@@ -102,11 +102,14 @@ try {
   await call("Page.enable");
   await call("Emulation.setDeviceMetricsOverride", { width: 1200, height: 900, deviceScaleFactor: 1, mobile: false });
 
-  // 1. Landing memuat tiga fase dari roadmap.
+  // 1. Landing memuat tiga fase dari roadmap dan mini kuis dari kurikulum.
   await call("Page.navigate", { url: `${origin}/` });
   await waitFor("document.readyState==='complete'");
   await waitFor(`document.body.innerText.includes("Fase 1") && document.body.innerText.includes("Pendalaman")`);
-  console.log("landing OK");
+  await waitFor(`!!document.querySelector(".mini-quiz__options")`);
+  await evaluate(`document.querySelector(".mini-quiz__options button").click()`);
+  await waitFor(`(document.querySelector(".mini-quiz__answer")?.textContent ?? "").length > 0`);
+  console.log("landing + mini kuis OK");
 
   // 2. Onboarding: isi form, submit, diarahkan ke /dashboard.
   await call("Page.navigate", { url: `${origin}/mulai` });

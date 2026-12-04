@@ -1,6 +1,6 @@
 # CPNS Learning Center
 
-Aplikasi pembelajaran CPNS lokal dan offline. Alur belajar dasar tersedia; pengisian kurikulum P3 masih berlangsung.
+Aplikasi pembelajaran CPNS lokal dan offline. Kurikulum 90 hari terindeks dengan status paket `VALIDATED` (per `curriculum/manifest.json`); status global manifest tetap `DRAFT` dan konfigurasi jadwal/scoring masih menunggu verifikasi sumber resmi.
 
 ## Next.js (jalur baru)
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## Status dan batasan
 
-Server, dashboard, perpustakaan, pembaca materi Hari 1–7 dan 61–65, evaluasi harian, diagnostik, scoring, ekspor, review, absensi, analisis, dan backup tersedia. Paket Hari 3–7 dan 61–65 berstatus `DRAFT`: materi dan latihannya bisa dipelajari, tetapi review semantik soal belum final. Hari 8–60 dan 66–90 belum terindeks sebagai materi siap belajar. Tryout CAT penuh menunggu bank soal khusus yang cukup dan telah divalidasi.
+Sumber status resmi konten adalah `curriculum/manifest.json`: seluruh 90 paket hari terindeks berstatus `VALIDATED`, sedangkan status global manifest tetap `DRAFT`. Tryout CAT penuh masih menunggu bank soal khusus yang cukup dan telah divalidasi.
 
 Konfigurasi jadwal dan scoring di `config/` masih `UNVERIFIED`; jangan digunakan sebagai aturan resmi.
 

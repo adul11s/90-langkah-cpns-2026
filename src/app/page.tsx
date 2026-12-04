@@ -4,6 +4,7 @@ import BrandMark from "@/components/landing/BrandMark";
 import HeroEffects from "@/components/landing/HeroEffects";
 import LandingPhases from "@/components/landing/LandingPhases";
 import LandingCta from "@/components/landing/LandingCta";
+import MiniQuiz from "@/components/landing/MiniQuiz";
 import MobileMenu from "@/components/landing/MobileMenu";
 import Reveal from "@/components/landing/Reveal";
 import SkdPillars from "@/components/landing/SkdPillars";
@@ -21,6 +22,7 @@ export default function Home() {
           <nav className="desktop-nav" aria-label="Navigasi utama">
             <a href="#beranda">Beranda</a>
             <a href="#peta-belajar">Peta 90 Hari</a>
+            <a href="#mini-kuis">Mini Kuis</a>
             <a href="#materi-skd">Materi SKD</a>
           </nav>
           <Link className="header-cta" href="/mulai">Mulai Belajar <span aria-hidden="true">→</span></Link>
@@ -42,6 +44,7 @@ export default function Home() {
 
         <LandingPhases days={roadmap.days} />
         <SkdPillars />
+        <MiniQuiz />
 
         <section className="final-cta">
           <div className="section-shell">

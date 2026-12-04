@@ -181,3 +181,51 @@ button { font: inherit; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Mini kuis landing */
+.mini-quiz {
+  padding: 4rem 0;
+}
+
+.mini-quiz__question {
+  font-size: 1.15rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.mini-quiz__options {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  max-width: 44rem;
+}
+
+.mini-quiz__option {
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-radius: 0.6rem;
+  border: 1px solid var(--border, #dbe2ee);
+  background: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  font: inherit;
+}
+
+.mini-quiz__option--chosen {
+  border-color: var(--accent, #1d4ed8);
+}
+
+.mini-quiz__option--key {
+  border-color: var(--ok, #15803d);
+  background: rgba(21, 128, 61, 0.08);
+}
+
+.mini-quiz__answer {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.mini-quiz__note {
+  color: var(--ink-soft, #4a5568);
+  font-size: 0.85rem;
+}
