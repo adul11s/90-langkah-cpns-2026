@@ -16,6 +16,7 @@ export default function MarkLessonDone({ day }: { day: number }) {
   return (
     <button
       type="button"
+      className="btn btn--primary"
       onClick={() => {
         dispatch({ type: "MARK_DAY_COMPLETED", day, now: new Date().toISOString() });
       }}

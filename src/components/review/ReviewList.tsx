@@ -49,7 +49,7 @@ export default function ReviewList() {
   return (
     <div>
       <section aria-label="Kompetensi lemah">
-        <h2>Kompetensi terlemah</h2>
+        <h2 className="page-title" style={{ fontSize: "1.25rem" }}>Kompetensi terlemah</h2>
         {weak.length === 0 ? (
           <p>Semua jawaban pada attempt terakhir tepat.</p>
         ) : (

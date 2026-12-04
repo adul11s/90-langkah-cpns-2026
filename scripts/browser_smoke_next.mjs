@@ -138,7 +138,7 @@ try {
 
   // 4. Materi hari 1 memuat konten dan tombol tandai selesai.
   await call("Page.navigate", { url: `${origin}/hari/1` });
-  await waitFor(`document.readyState==='complete' && document.body.innerText.includes("Tujuan hari ini")`);
+  await waitFor(`document.readyState==='complete' && document.body.innerText.includes("Tujuan belajar hari ini")`);
   await waitFor(`document.body.innerText.includes("Diagnostik")`);
   const hariInvalid = await fetch(`${origin}/hari/999`);
   assert.equal(hariInvalid.status, 404, "hari 999 harus not-found");

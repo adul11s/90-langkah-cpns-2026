@@ -59,21 +59,21 @@ export default function MulaiForm() {
     <form onSubmit={onSubmit} noValidate>
       <div className="field">
         <label htmlFor="username">Nama pengguna</label>
-        <input id="username" name="username" type="text" required minLength={2} maxLength={40} />
+        <input className="input" id="username" name="username" type="text" required minLength={2} maxLength={40}  />
       </div>
       <div className="field">
         <label htmlFor="targetScore">Target nilai SKD (0–550)</label>
-        <input id="targetScore" name="targetScore" type="number" min={0} max={550} step={1} required />
+        <input className="input" id="targetScore" name="targetScore" type="number" min={0} max={550} step={1} required  />
       </div>
       <div className="field">
         <label htmlFor="targetMinistry">Target kementerian / instansi</label>
-        <input id="targetMinistry" name="targetMinistry" type="text" required minLength={2} maxLength={120} />
+        <input className="input" id="targetMinistry" name="targetMinistry" type="text" required minLength={2} maxLength={120}  />
       </div>
       <div className="field">
         <label htmlFor="targetPosition">
           Target posisi/formasi (opsional — kosongkan bila belum ditentukan)
         </label>
-        <input id="targetPosition" name="targetPosition" type="text" maxLength={120} />
+        <input className="input" id="targetPosition" name="targetPosition" type="text" maxLength={120}  />
       </div>
       {errors.map((error) => (
         <p key={error.field} role="alert" className="field-error">
@@ -85,7 +85,7 @@ export default function MulaiForm() {
           {storageError}
         </p>
       )}
-      <button type="submit" disabled={busy}>
+      <button type="submit" className="btn btn--primary" disabled={busy}>
         {busy ? "Menyimpan…" : "Simpan profil dan mulai"}
       </button>
       <p className="hint">

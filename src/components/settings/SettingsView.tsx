@@ -95,21 +95,21 @@ export default function SettingsView() {
         <form onSubmit={onProfileSubmit}>
           <div className="field">
             <label htmlFor="username">Nama pengguna</label>
-            <input id="username" name="username" defaultValue={state.profile.username} minLength={2} maxLength={40} required />
+            <input className="input" id="username" name="username" defaultValue={state.profile.username} minLength={2} maxLength={40} required  />
           </div>
           <div className="field">
             <label htmlFor="targetScore">Target nilai</label>
-            <input id="targetScore" name="targetScore" type="number" min={0} max={550} defaultValue={state.profile.targetScore} required />
+            <input className="input" id="targetScore" name="targetScore" type="number" min={0} max={550} defaultValue={state.profile.targetScore} required  />
           </div>
           <div className="field">
             <label htmlFor="targetMinistry">Target kementerian</label>
-            <input id="targetMinistry" name="targetMinistry" defaultValue={state.profile.targetMinistry} minLength={2} maxLength={120} required />
+            <input className="input" id="targetMinistry" name="targetMinistry" defaultValue={state.profile.targetMinistry} minLength={2} maxLength={120} required  />
           </div>
           <div className="field">
             <label htmlFor="targetPosition">Target posisi (opsional)</label>
-            <input id="targetPosition" name="targetPosition" defaultValue={state.profile.targetPosition ?? ""} maxLength={120} />
+            <input className="input" id="targetPosition" name="targetPosition" defaultValue={state.profile.targetPosition ?? ""} maxLength={120}  />
           </div>
-          <button type="submit">Simpan perubahan</button>
+          <button type="submit" className="btn btn--primary">Simpan perubahan</button>
         </form>
       </section>
 
@@ -119,12 +119,12 @@ export default function SettingsView() {
           Ekspor berisi profil, progres, draft, dan attempt Anda. Simpan file
           tersebut — menghapus storage browser menghapus progres tanpa backup.
         </p>
-        <button type="button" onClick={onExport}>
+        <button type="button" className="btn btn--ghost" onClick={onExport}>
           Export backup JSON
         </button>
         <div className="field">
           <label htmlFor="import-file">Import backup JSON (merge idempotent)</label>
-          <input id="import-file" type="file" accept="application/json" onChange={onImportFile} />
+          <input className="input" id="import-file" type="file" accept="application/json" onChange={onImportFile}  />
         </div>
         {report !== null && (
           <p role="status">
@@ -143,15 +143,15 @@ export default function SettingsView() {
           Data yang terhapus tidak dapat dipulihkan tanpa backup.
         </p>
         {!confirmReset ? (
-          <button type="button" onClick={() => setConfirmReset(true)}>
+          <button type="button" className="btn btn--danger" onClick={() => setConfirmReset(true)}>
             Reset data…
           </button>
         ) : (
           <p className="cta-row">
-            <button type="button" onClick={onReset}>
+            <button type="button" className="btn btn--danger" onClick={onReset}>
               Ya, hapus semua data lokal
             </button>
-            <button type="button" onClick={() => setConfirmReset(false)}>
+            <button type="button" className="btn btn--ghost" onClick={() => setConfirmReset(false)}>
               Batal
             </button>
           </p>

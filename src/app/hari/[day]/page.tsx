@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import AppHeader from "@/components/ui/AppHeader";
 import { MarkdownView } from "@/components/lessons/Markdown";
 import MarkLessonDone from "@/components/lessons/MarkLessonDone";
 import { loadContentIndex } from "@/content/loader";
@@ -49,46 +50,66 @@ export default async function HariPage({ params }: { params: Promise<{ day: stri
   if (bundle === null) {
     notFound();
   }
+  const prevDay = parsed > 1 ? parsed - 1 : null;
+  const nextDay = parsed < 90 ? parsed + 1 : null;
   return (
-    <main>
-      <p>
-        <Link href="/dashboard">← Dashboard</Link>
-      </p>
-      <header className="lesson-header">
-        <p className="hero-kicker">
-          Hari {bundle.day} · {entry.status}
-          {entry.status === "DRAFT" ? " (materi menunggu review semantik)" : ""}
+    <>
+      <AppHeader />
+      <main className="app-main">
+        <p>
+          <Link href="/dashboard">← Dashboard</Link>
         </p>
-        <h1>{bundle.metadata.title}</h1>
-        <p>Tujuan hari ini:</p>
-        <ul>
-          {bundle.metadata.objectives.map((objective, i) => (
-            <li key={i}>{objective}</li>
-          ))}
-        </ul>
-      </header>
-      <section aria-label="Sumber materi">
-        <h2>Sumber</h2>
-        <ul>
+        <header className="lesson-hero">
+          <p className="hero-kicker">
+            Hari {bundle.day} · <span data-status={entry.status}>{entry.status}</span>
+            {entry.status === "DRAFT" ? " — materi menunggu review semantik" : ""}
+          </p>
+          <h1>{bundle.metadata.title}</h1>
+          <p>Tujuan belajar hari ini:</p>
+          <ul>
+            {bundle.metadata.objectives.map((objective, i) => (
+              <li key={i}>{objective}</li>
+            ))}
+          </ul>
+        </header>
+
+        <section className="card" aria-label="Sumber materi">
+          <h2>Sumber materi</h2>
           {bundle.metadata.sources.map((source) => (
-            <li key={source.id}>
-              {source.title} — {source.locator}.{" "}
-              <span data-status={source.status}>{source.status}</span>
-            </li>
+            <div className="source-card" key={source.id}>
+              <strong>{source.title}</strong>
+              <span className="locator">{source.locator}</span>
+              <span>
+                <span className={`badge badge--${source.status === "VERIFIED" ? "verified" : "unverified"}`} data-status={source.status}>
+                  {source.status}
+                </span>
+              </span>
+            </div>
           ))}
-        </ul>
-      </section>
-      <section aria-label="Materi">
-        <MarkdownView markdown={bundle.lessonMarkdown} />
-      </section>
-      <section className="lesson-footer" aria-label="Selesai belajar">
-        <MarkLessonDone day={parsed} />
-        <p className="cta-row">
-          <Link className="cta" href={`/latihan/${parsed}`}>
-            Kerjakan latihan hari ini
-          </Link>
-        </p>
-      </section>
-    </main>
+        </section>
+
+        <section className="lesson-card" aria-label="Materi" style={{ marginTop: "1rem" }}>
+          <MarkdownView markdown={bundle.lessonMarkdown} />
+        </section>
+
+        <footer className="lesson-footer" aria-label="Selesai belajar">
+          <MarkLessonDone day={parsed} />
+          <p className="cta-row">
+            <Link className="cta-gradient" href={`/latihan/${parsed}`}>
+              Kerjakan latihan hari ini <span aria-hidden="true">→</span>
+            </Link>
+          </p>
+        </footer>
+
+        <nav className="lesson-nav" aria-label="Navigasi hari">
+          {prevDay !== null ? (
+            <Link className="btn btn--ghost" href={`/hari/${prevDay}`}>← Hari {prevDay}</Link>
+          ) : <span />}
+          {nextDay !== null ? (
+            <Link className="btn btn--ghost" href={`/hari/${nextDay}`}>Hari {nextDay} →</Link>
+          ) : <span />}
+        </nav>
+      </main>
+    </>
   );
 }

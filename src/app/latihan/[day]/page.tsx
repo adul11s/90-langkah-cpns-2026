@@ -1,3 +1,4 @@
+import AppHeader from "@/components/ui/AppHeader";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { loadContentIndex } from "@/content/loader";
@@ -20,7 +21,9 @@ export default async function LatihanPage({ params }: { params: Promise<{ day: s
     notFound();
   }
   return (
-    <main>
+    <>
+      <AppHeader />
+      <main className="app-main">
       <p>
         <Link href={`/hari/${parsed}`}>← Materi hari {parsed}</Link>
       </p>
@@ -28,5 +31,6 @@ export default async function LatihanPage({ params }: { params: Promise<{ day: s
       <p>{entry.title}</p>
       <PracticeRunner day={parsed} />
     </main>
+    </>
   );
 }

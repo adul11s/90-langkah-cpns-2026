@@ -108,13 +108,13 @@ export default function TryoutCatalog() {
                 Blueprint {entry.blueprint.TWK} TWK · {entry.blueprint.TIU} TIU · {entry.blueprint.TKP} TKP ·{" "}
                 {entry.questionCount} soal
               </p>
-              <button type="button" onClick={() => start(entry)} disabled={busy}>
+              <button type="button" className="btn btn--primary" onClick={() => start(entry)} disabled={busy}>
                 Mulai {mode}
               </button>
             </li>
           ))}
         </ul>
-        <button type="button" onClick={() => start(null)} disabled={busy}>
+        <button type="button" className="btn btn--ghost" onClick={() => start(null)} disabled={busy}>
           Acak set (seed baru)
         </button>
       </section>
