@@ -34,6 +34,7 @@ const ALLOWED_SECTIONS = new Set(["profile", "progress", "reader"]);
 const KINDS = new Set(["profile", "progress", "reader", "attempt", "exam-draft"]);
 const SECTION_KINDS = new Set(["profile", "progress", "reader"]);
 const COLLECTION_KINDS = new Set(["attempt", "exam-draft"]);
+const LOOPBACK_HOSTNAMES = new Set(["localhost", "127.0.0.1", "::1"]);
 
 function notFound(): Response {
   return Response.json(
@@ -45,8 +46,53 @@ function notFound(): Response {
   );
 }
 
-export async function GET(): Promise<Response> {
+function forbidden(): Response {
+  return Response.json(
+    { error: "Route local hanya menerima request dari loopback dengan origin yang dipercaya." },
+    { status: 403, headers: { "cache-control": "no-store" } },
+  );
+}
+
+function normalizedHost(value: string): string | null {
+  try {
+    const url = new URL(`http://${value}`);
+    const hostname = url.hostname.replace(/^\[|\]$/g, "").toLowerCase();
+    return `${hostname}:${url.port || "80"}`;
+  } catch {
+    return null;
+  }
+}
+
+function isLoopbackHost(value: string | null): boolean {
+  if (value === null) return false;
+  try {
+    const hostname = new URL(`http://${value}`).hostname.replace(/^\[|\]$/g, "").toLowerCase();
+    return LOOPBACK_HOSTNAMES.has(hostname);
+  } catch {
+    return false;
+  }
+}
+
+function isTrustedLocalRequest(request: Request): boolean {
+  // Next/Node supplies Host in production. URL fallback keeps direct route tests deterministic.
+  const host = request.headers.get("host") ?? new URL(request.url).host;
+  if (!isLoopbackHost(host)) return false;
+
+  const origin = request.headers.get("origin");
+  if (origin === null) return true; // CLI/local tooling tanpa Origin tetap didukung.
+  try {
+    const originUrl = new URL(origin);
+    return originUrl.protocol === "http:"
+      && isLoopbackHost(originUrl.host)
+      && normalizedHost(originUrl.host) === normalizedHost(host);
+  } catch {
+    return false;
+  }
+}
+
+export async function GET(request: Request): Promise<Response> {
   if (getMode() === "browser") return notFound();
+  if (!isTrustedLocalRequest(request)) return forbidden();
   const storage = await getStorage();
 
   const sections: Record<string, unknown> = {};
@@ -62,6 +108,7 @@ export async function GET(): Promise<Response> {
 
 export async function POST(request: Request): Promise<Response> {
   if (getMode() === "browser") return notFound();
+  if (!isTrustedLocalRequest(request)) return forbidden();
 
   let body: unknown;
   try {
@@ -124,6 +171,7 @@ export async function POST(request: Request): Promise<Response> {
  */
 export async function DELETE(request: Request): Promise<Response> {
   if (getMode() === "browser") return notFound();
+  if (!isTrustedLocalRequest(request)) return forbidden();
 
   let body: unknown;
   try {

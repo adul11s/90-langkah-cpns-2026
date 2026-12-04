@@ -1,58 +1,103 @@
 # CPNS Learning Center
 
-Aplikasi pembelajaran CPNS. **Entry point utama kini aplikasi Next.js** — runtime Python telah dihapus pada Tahap 8 `migration.md` dengan persetujuan pengguna; rollback tersedia via git history. Kurikulum 90 hari terindeks dengan status paket `VALIDATED` (per `curriculum/manifest.json`); status global manifest tetap `DRAFT` dan konfigurasi jadwal/scoring masih menunggu verifikasi sumber resmi.
+Aplikasi belajar CPNS 90 hari berbasis Next.js, React, dan TypeScript. Project ini dirancang **offline-first**: setiap pengguna memiliki progress sendiri tanpa akun atau database.
 
-## Next.js (entry point utama)
+**Demo publik:** [90 Langkah CPNS 2026](https://90-langkah-cpns-2026.vercel.app/)
 
-Implementasi Next.js + React + TypeScript sesuai `migration.md`. Progres, profil, attempt, dan draft disimpan di perangkat: `localStorage` (mode web) atau `data/local/` (mode lokal).
+**Dokumentasi arsitektur:** [ARCHITECTURE.md](./ARCHITECTURE.md)
+
+## Kenapa project ini menarik?
+
+- Kurikulum belajar 90 hari dengan materi, latihan, review, dan tryout SKD.
+- Scoring TypeScript memiliki fixture parity terhadap implementasi Python sebelumnya.
+- Progress browser disimpan per pengguna di `localStorage`, tanpa server-side user data.
+- Mode lokal menyimpan data ke filesystem repo untuk penggunaan pribadi/offline.
+- Export/import JSON tervalidasi untuk backup dan pemulihan progress.
+- Attempt bersifat append-only agar hasil historis tidak tertimpa.
+- Test suite mencakup scoring, persistence, import/export, migration, dan filesystem safety.
+
+## Arsitektur singkat
+
+```text
+Landing → Onboarding → Dashboard → Materi / Latihan / Tryout / Review
+                              ↓
+                    React Context + Reducer
+                              ↓
+                    PersistenceAdapter
+                    ┌─────────┴─────────┐
+             Browser/Vercel        Laptop lokal
+             localStorage          /api/local/state
+                                  → data/local/
+```
+
+Pada deployment Vercel, data hanya berada di browser pengguna. Pada mode laptop, route filesystem hanya diaktifkan saat mode `filesystem`, server dibind ke `127.0.0.1`, dan request non-loopback atau origin asing ditolak.
+
+## Fitur utama
+
+- Landing page dengan peta tiga fase belajar.
+- Onboarding username, target nilai, kementerian, dan posisi.
+- Dashboard progress hari 1–90.
+- Materi harian dari `curriculum/`.
+- Latihan `guided`, `independent`, dan `diagnostic`.
+- Tryout SKD mini dan real dari set canonical berstatus `VALIDATED`.
+- Timer, autosave draft, scoring, hasil, dan review kelemahan.
+- Export/import backup JSON dan reset data dengan konfirmasi.
+
+## Menjalankan project
 
 ```bash
 npm install
-npm run dev:web     # mode browser/Vercel — localStorage
-npm run dev:local   # mode laptop — data/local/
-npm run generate-content && node scripts/validate-content.mjs
-npm run typecheck && npm run lint && npm test && npm run build
-node scripts/browser_smoke_next.mjs   # smoke browser (perlu Chrome)
+npm run dev:web       # simulasi Vercel: localStorage
+npm run dev:local     # laptop: filesystem, bind 127.0.0.1
+npm run build
+npm run start:local   # jalankan build lokal di 127.0.0.1
 ```
 
-Halaman: `/` landing, `/mulai` onboarding, `/dashboard`, `/hari/[day]`, `/latihan/[day]`, `/review`, `/pengaturan`, `/tryout` (mini 30 soal/30 menit & real 110 soal/100 menit dari set canonical `curriculum/tryouts/` — katalog hanya menampilkan set `VALIDATED`). Scoring TS memiliki fixture paritas terhadap `core/scoring.py` (`scripts/scoring-parity.json`). Perintah tryout: `npm run generate-tryouts` (dari soal VALIDATED harian) dan `npm run validate-tryouts` (gate blueprint/unik/kunci/pembahasan).
+Buka `http://localhost:3000` setelah server berjalan.
 
-Deploy Vercel: **sudah live di [90 Langkah CPNS 2026](https://90-langkah-cpns-2026.vercel.app/)** (deploy CLI, target production, smoke penuh LULUS). Perubahan berikutnya: push ke `main` → deploy ulang via `npx vercel --prod --yes` (project sudah di-link), atau hubungkan GitHub di dashboard Vercel untuk auto-deploy.
-
-## Test
+## Testing dan validasi
 
 ```bash
-npm run typecheck && npm run lint && npm test && npm run build
-```
-
-## Status dan batasan
-
-Sumber status resmi konten adalah `curriculum/manifest.json`: seluruh 90 paket hari terindeks berstatus `VALIDATED`, sedangkan status global manifest tetap `DRAFT`. Set tryout level 4–5 menunggu produksi konten; generator menambah set otomatis saat konten VALIDATED bertambah.
-
-Konfigurasi jadwal dan scoring di `config/` masih `UNVERIFIED`; jangan digunakan sebagai aturan resmi.
-
-## Verifikasi
-
-```bash
+npm run typecheck
+npm run lint
+npm test
+npm run build
 node scripts/validate-content.mjs
 npm run validate-tryouts
+```
+
+Smoke browser membutuhkan Chrome:
+
+```bash
 node scripts/browser_smoke_next.mjs
 ```
 
-Smoke browser menjalankan Chrome headless. Jalankan dengan `CPNS_CHROME=/path/ke/chrome` bila letak Chrome berbeda.
+## Data, backup, dan recovery
 
-## Catatan Git
+Mode browser menyimpan satu snapshot versioned pada key `cpns.state.v1`. Jika format berubah, registry migration memproses schema lama secara berurutan dan menolak schema masa depan yang belum dipahami.
 
-File `.gitignore` mengabaikan `docs/` dan semua file `.md` selain `README.md`, serta `data/local/`, `exports/`, `public/content/`, dan `src/content/generated/`. Hanya `README.md` yang dilacak Git di antara file markdown.
+Import backup memeriksa schema, manifest, ukuran file, duplikasi, ID, dan struktur setiap record sebelum merge. Jika persistence gagal, UI tidak menganggap import berhasil. Untuk penggunaan lokal, atomicity dijamin per file; penyimpanan beberapa file belum menjadi satu transaksi multi-file. Gunakan export backup sebelum reset atau perubahan besar.
 
-## Catatan Git
+## Status konten
 
-File `.gitignore` mengabaikan `docs/` dan semua file `.md` selain `README.md` (materi `lesson.md` tetap dilacak), serta `data/local/`, `exports/`, `public/content/`, `src/content/generated/`, dan folder kerja `.superpowers/`.
+Sumber status konten adalah `curriculum/manifest.json`. Paket hari yang tersedia berstatus `VALIDATED`, sedangkan status global manifest dan konfigurasi jadwal/scoring tetap mengikuti label verifikasi di repository. Konfigurasi `UNVERIFIED` tidak boleh dianggap sebagai aturan resmi seleksi.
 
-## Credit
+## Struktur penting
+
+```text
+src/app/                  routing Next.js
+src/components/           UI React
+src/domain/               scoring, progress, tryout, review
+src/state/                reducer, adapter, migration, persistence
+src/server/               filesystem storage lokal
+curriculum/               materi dan bank soal
+tests/ts/                 automated tests Vitest
+```
+
+## Kredit
 
 Dibuat dan dikelola oleh Abdullah Romli Mubarrok.
 
 - Email: [abdullahromli11@gmail.com](mailto:abdullahromli11@gmail.com)
 - GitHub: [github.com/adul11s](https://github.com/adul11s/)
-- LinkedIn: [linkedin.com/in/abdullah-romli-mubarrok](https://www.linkedin.com/in/abdullah-romli-mubarrok/)
+- LinkedIn: [linkedin.com/in/abdullah-romli-mubarrok](https://linkedin.com/in/abdullah-romli-mubarrok/)

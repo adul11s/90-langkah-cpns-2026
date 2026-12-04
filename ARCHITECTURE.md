@@ -36,7 +36,7 @@ AppProvider + reducer
 └──────────────────────────────────────────┘
 ```
 
-Komponen UI tidak membaca `localStorage` atau filesystem secara langsung. `AppProvider` memilih adapter berdasarkan `NEXT_PUBLIC_CPNS_PERSISTENCE_MODE`; default aman adalah browser.
+Komponen UI tidak membaca `localStorage` atau filesystem secara langsung. `AppProvider` memilih adapter berdasarkan `NEXT_PUBLIC_CPNS_PERSISTENCE_MODE`; default aman adalah browser. Mode lokal dibind ke `127.0.0.1`; route juga memvalidasi Host loopback dan Origin same-origin sebelum menyentuh filesystem.
 
 ## Storage adapter
 
@@ -94,6 +94,7 @@ Failure handling utama:
 - quota error: promise `save` gagal dan UI tidak melakukan commit state baru;
 - filesystem write: file ditulis melalui temporary file lalu `rename` secara atomic per file;
 - path traversal/symlink: ID, section, dan direktori divalidasi di adapter lokal;
+- local API exposure: Host non-loopback dan Origin asing ditolak dengan `403`;
 - attempt duplicate: record lama dipertahankan;
 - reset: memerlukan aksi eksplisit pengguna.
 

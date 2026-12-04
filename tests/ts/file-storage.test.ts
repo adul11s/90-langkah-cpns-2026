@@ -93,6 +93,33 @@ describe("route /api/local/state: guard mode", () => {
     expect(existsSync(dataDir)).toBe(false);
   });
 
+  it("menolak request filesystem dari Host non-loopback", async () => {
+    process.env.NEXT_PUBLIC_CPNS_PERSISTENCE_MODE = "filesystem";
+    const route = await import(pathToFileURL(join(ROOT, "src", "app", "api", "local", "state", "route.ts")).href);
+
+    const response = await route.GET(new Request("http://localhost/api/local/state", {
+      headers: { host: "192.168.1.20:3000" },
+    }));
+    expect(response.status).toBe(403);
+    expect(existsSync(dataDir)).toBe(false);
+  });
+
+  it("menolak request filesystem dengan Origin asing", async () => {
+    process.env.NEXT_PUBLIC_CPNS_PERSISTENCE_MODE = "filesystem";
+    const route = await import(pathToFileURL(join(ROOT, "src", "app", "api", "local", "state", "route.ts")).href);
+
+    const response = await route.POST(new Request("http://localhost/api/local/state", {
+      method: "POST",
+      body: JSON.stringify({ kind: "profile", data: { profileId: "p1" } }),
+      headers: {
+        "content-type": "application/json",
+        origin: "https://evil.example",
+      },
+    }));
+    expect(response.status).toBe(403);
+    expect(existsSync(dataDir)).toBe(false);
+  });
+
   it("menyimpan dan mengembalikan state saat mode filesystem", async () => {
     process.env.NEXT_PUBLIC_CPNS_PERSISTENCE_MODE = "filesystem";
     const route = await import(pathToFileURL(join(ROOT, "src", "app", "api", "local", "state", "route.ts")).href);
