@@ -165,6 +165,51 @@ try {
   await waitFor(`document.body.innerText.includes("Uji Smoke")`);
   console.log("data rusak tidak merusak aplikasi OK");
 
+  // 8. Tryout mini: katalog → runner → draft bertahan refresh → jawab semua → submit → hasil.
+  await call("Page.navigate", { url: `${origin}/tryout` });
+  await waitFor(`document.body.innerText.includes("Mini — 30 soal")`);
+  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.startsWith("Mulai mini")).click()`);
+  await waitFor(`location.pathname.startsWith('/tryout/tr-') && !!document.querySelector(".status-grid")`);
+  // refresh → draft tryout bertahan
+  const runnerPath = await evaluate(`location.pathname`);
+  await call("Page.navigate", { url: `${origin}${runnerPath}` });
+  await waitFor(`!!document.querySelector(".status-grid")`);
+  await waitFor(`!document.body.innerText.includes("penjelasan")`);
+  // jawab semua soal; tandai satu ragu — navigasi via status grid (deterministik)
+  const answeredAfterLoop = await evaluate(`
+    (async () => {
+      for (let i = 0; i < 60; i += 1) {
+        const cells = [...document.querySelectorAll(".status-grid .status-cell")];
+        const answered = cells.filter((c) => c.classList.contains("answered"));
+        if (answered.length === cells.length) break;
+        const blankTarget = cells.find((c) => !c.classList.contains("answered") && !c.classList.contains("current"));
+        const option = document.querySelector(".options button");
+        if (option) option.click();
+        if (i === 1) {
+          const flag = [...document.querySelectorAll("button")].find(b => b.textContent.trim() === "Ragu-ragu");
+          if (flag) flag.click();
+        }
+        await new Promise((r) => setTimeout(r, 45));
+        if (blankTarget) {
+          blankTarget.click();
+          await new Promise((r) => setTimeout(r, 45));
+        }
+      }
+      return [...document.querySelectorAll(".status-grid .status-cell.answered")].length;
+    })()
+  `);
+  console.log("answered after loop:", answeredAfterLoop);
+  await waitFor(`document.body.innerText.includes("terjawab 30/30") || [...document.querySelectorAll(".status-grid .status-cell.answered")].length === 30`);
+  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.trim()==="Kumpulkan").click()`);
+  await waitFor(`document.body.innerText.includes("ragu 1")`);
+  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.includes("Ya, kumpulkan")).click()`);
+  await waitFor(`location.pathname.endsWith('/hasil')`);
+  await waitFor(`document.body.innerText.includes("Skor") && document.body.innerText.includes("UNVERIFIED")`);
+  const hasilPath = await evaluate(`location.pathname`);
+  await call("Page.navigate", { url: `${origin}${hasilPath}` });
+  await waitFor(`document.body.innerText.includes("Skor")`);
+  console.log("tryout mini OK");
+
   assert.deepEqual(errors, [], "Tidak ada exception runtime di console: " + errors.join("; "));
   console.log("SMOKE NEXT.JS LULUS");
 } finally {
