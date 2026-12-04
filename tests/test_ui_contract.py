@@ -17,7 +17,7 @@ class UIContractTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         source = server.ROOT
-        for directory in ("config", "curriculum", "app", "assets"):
+        for directory in ("config", "curriculum", "legacy-app", "assets"):
             if (source / directory).exists():
                 shutil.copytree(source / directory, self.root / directory)
         shutil.copyfile(source / "index.html", self.root / "index.html")

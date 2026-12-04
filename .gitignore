@@ -11,3 +11,17 @@ docs/
 # Python
 __pycache__/
 *.pyc
+
+# Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+
+# Artefak konten hasil generate
+public/content/
+src/content/generated/
+
+# Scratch kerja migrasi
+.superpowers/
+node_modules

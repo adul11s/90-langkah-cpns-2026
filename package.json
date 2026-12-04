@@ -1,0 +1,37 @@
+{
+  "name": "cpns-learning-center",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CPNS Learning Center — Next.js implementation (migrasi dari server Python).",
+  "scripts": {
+    "prebuild": "node scripts/generate-content.mjs",
+    "pretest": "node scripts/generate-content.mjs",
+    "prelint": "node scripts/generate-content.mjs",
+    "pretypecheck": "node scripts/generate-content.mjs",
+    "dev:web": "cross-env NEXT_PUBLIC_CPNS_PERSISTENCE_MODE=browser next dev",
+    "dev:local": "cross-env NEXT_PUBLIC_CPNS_PERSISTENCE_MODE=filesystem next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate-content": "node scripts/generate-content.mjs",
+    "validate-content": "node scripts/validate-content.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cross-env": "^10",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.0",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}

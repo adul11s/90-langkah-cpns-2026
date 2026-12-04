@@ -107,6 +107,16 @@ class LocalHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
+    def translate_path(self, path):
+        # Migrasi Next.js: direktori aplikasi lama dipindah ke legacy-app/.
+        # URL /app/... tetap disajikan dari legacy-app/ agar fallback HTML
+        # tidak perlu diubah.
+        translated = super().translate_path(path)
+        legacy_prefix = str(ROOT / "app")
+        if translated == legacy_prefix or translated.startswith(legacy_prefix + os.sep):
+            translated = str(ROOT / "legacy-app") + translated[len(legacy_prefix):]
+        return translated
+
     def log_message(self, format, *args):  # noqa: A002 - matches stdlib hook
         print(f"{self.address_string()} - {format % args}")
 
@@ -272,7 +282,7 @@ class LocalHandler(SimpleHTTPRequestHandler):
         relative = target.relative_to(ROOT)
         public = str(relative) in {"index.html", "curriculum/roadmap.json", "curriculum/manifest.json",
                                   "curriculum/extension.md", "references/source-index.json"} or (
-            relative.parts[:1] in {("assets",), ("app",)} and target.suffix in {".js", ".css", ".svg"}
+            relative.parts[:1] in {("assets",), ("app",), ("legacy-app",)} and target.suffix in {".js", ".css", ".svg"}
         )
         if not self.is_local_request() or not public or target.resolve() != ROOT.resolve() / relative or not target.is_file():
             self.send_error(404)
