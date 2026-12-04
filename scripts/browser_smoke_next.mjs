@@ -168,7 +168,7 @@ try {
   // 8. Tryout mini: katalog → runner → draft bertahan refresh → jawab semua → submit → hasil.
   await call("Page.navigate", { url: `${origin}/tryout` });
   await waitFor(`document.body.innerText.includes("Mini — 30 soal")`);
-  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.startsWith("Mulai mini")).click()`);
+  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.includes("Mulai mini")).click()`);
   await waitFor(`location.pathname.startsWith('/tryout/tr-') && !!document.querySelector(".status-grid")`);
   // refresh → draft tryout bertahan
   const runnerPath = await evaluate(`location.pathname`);
