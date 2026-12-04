@@ -3,7 +3,7 @@
  * ke public/content/. Browser tidak pernah membaca filesystem kurikulum
  * pada runtime.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -114,6 +114,20 @@ export function buildContent({ curriculumDir, outDir }) {
   mkdirSync(generatedDir, { recursive: true });
   writeFileSync(join(generatedDir, "roadmap.generated.json"), JSON.stringify(roadmap), "utf8");
   writeFileSync(join(generatedDir, "index.generated.json"), JSON.stringify(index), "utf8");
+
+  // Copy set tryout ke public/content/tryouts bila sudah digenerasi.
+  const tryoutsSource = resolve(dirname(curriculumDir), "curriculum", "tryouts");
+  if (existsSync(join(tryoutsSource, "manifest.json"))) {
+    const targetDir = join(outDir, "tryouts");
+    mkdirSync(join(targetDir, "sets"), { recursive: true });
+    writeFileSync(join(targetDir, "manifest.json"), readFileSync(join(tryoutsSource, "manifest.json"), "utf8"));
+    const setsSource = join(tryoutsSource, "sets");
+    for (const file of readdirSync(setsSource)) {
+      if (file.endsWith(".json")) {
+        writeFileSync(join(targetDir, "sets", file), readFileSync(join(setsSource, file), "utf8"));
+      }
+    }
+  }
 
   return { dayBundles, index };
 }

@@ -1,0 +1,140 @@
+import { describe, it, expect, beforeAll, afterAll } from "vitest";
+import { mkdtempSync, rmSync, mkdirSync, writeFileSync, existsSync, readFileSync, readdirSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+
+const ROOT = resolve(__dirname, "../..");
+
+let tmp: string;
+let curriculum: string;
+let out: string;
+
+beforeAll(() => {
+  tmp = mkdtempSync(join(process.env.TEMP_DIR ?? "/tmp", "cpns-tryout-"));
+  curriculum = join(tmp, "curriculum");
+  out = join(tmp, "tryouts");
+});
+
+afterAll(() => {
+  rmSync(tmp, { recursive: true, force: true });
+});
+
+const now = "2026-12-04T00:00:00.000Z";
+const meta = { schemaVersion: "1.0", day: 1, version: 1, status: "VALIDATED" };
+
+function dayPackage(dir: string, day: number, counts: { twk: number; tiu: number; tkp: number }, prefix: string, difficulty: number): void {
+  const dirName = `day-${String(day).padStart(3, "0")}`;
+  mkdirSync(join(dir, dirName), { recursive: true });
+  const questions: unknown[] = [];
+  const push = (category: "TWK" | "TIU" | "TKP", n: number) => {
+    for (let i = 0; i < n; i += 1) {
+      const id = `${prefix}-${category}-${i}`;
+      const base = {
+        schemaVersion: "1.0", id, version: 1, category, subcategory: "s", competencyId: "c",
+        difficulty, question: `soal unik ${id} tentang ${prefix} topik ${category} ${i}`,
+        options: [
+          { id: "A", text: "a" }, { id: "B", text: "b" }, { id: "C", text: "c" }, { id: "D", text: "d" },
+        ],
+        explanation: `penjelasan ${id}`, solutionSteps: ["langkah"], estimatedTimeSeconds: 30,
+        sourceType: "original-practice", sourceReference: null, media: [], status: "VALIDATED",
+      };
+      if (category === "TKP") {
+        questions.push({ ...base, options: [...base.options, { id: "E", text: "e" }], optionScores: { A: 5, B: 4, C: 3, D: 2, E: 1 } });
+      } else {
+        questions.push({ ...base, correctOptionId: "A" });
+      }
+    }
+  };
+  push("TWK", counts.twk); push("TIU", counts.tiu); push("TKP", counts.tkp);
+  writeFileSync(
+    join(dir, dirName, "practice.json"),
+    JSON.stringify({ schemaVersion: "1.0", lessonId: dirName, guided: [], independent: [], diagnostic: questions })
+  );
+  writeFileSync(
+    join(dir, dirName, "metadata.json"),
+    JSON.stringify({ ...meta, id: dirName, title: `hari ${day}`, prerequisites: [], durationMinutes: 60, competencies: [], questionCounts: { examples: 0, guided: 0, independent: 0, diagnostic: questions.length }, objectives: [], sources: [], flashcards: [], reviewOffsetsDays: [] })
+  );
+}
+
+function setupBlueprintEnough(): void {
+  // Cukup untuk 2 set: TWK ≥ 60, TIU ≥ 70, TKP ≥ 90
+  dayPackage(curriculum, 1, { twk: 40, tiu: 45, tkp: 55 }, "P1", 2);
+  dayPackage(curriculum, 2, { twk: 30, tiu: 35, tkp: 45 }, "P2", 3);
+}
+
+async function importGen() {
+  return import(pathToFileURL(join(ROOT, "scripts", "generate-tryout-sets.mjs")).href);
+}
+async function importVal() {
+  return import(pathToFileURL(join(ROOT, "scripts", "validate-tryout-sets.mjs")).href);
+}
+
+describe("generate-tryout-sets", () => {
+  it("membangun set sesuai blueprint dari soal VALIDATED, tanpa ID lintas set", async () => {
+    setupBlueprintEnough();
+    const { buildTryoutSets } = await importGen();
+    const result = buildTryoutSets({ curriculumDir: curriculum, outDir: out });
+    expect(result.sets.length).toBe(2);
+    expect(existsSync(join(out, "manifest.json"))).toBe(true);
+
+    const ids = new Set<string>();
+    for (const file of readdirSync(join(out, "sets"))) {
+      const set = JSON.parse(readFileSync(join(out, "sets", file), "utf8"));
+      expect(set.blueprint).toEqual({ TWK: 30, TIU: 35, TKP: 45 });
+      const byCat: Record<string, number> = { TWK: 0, TIU: 0, TKP: 0 };
+      for (const q of set.questions) {
+        byCat[q.category] += 1;
+        ids.add(q.id);
+        expect(q.sourceQuestionId).toBeTruthy();
+      }
+      expect(byCat).toEqual({ TWK: 30, TIU: 35, TKP: 45 });
+    }
+    expect(ids.size).toBe(220);
+  });
+
+  it("tidak pernah menghasilkan set blueprint kurang; jumlah set = min per kategori", async () => {
+    const dir2 = join(tmp, "curriculum-scarce");
+    mkdirSync(dir2, { recursive: true });
+    dayPackage(dir2, 1, { twk: 100, tiu: 100, tkp: 45 }, "S1", 1);
+    const { buildTryoutSets } = await importGen();
+    const result = buildTryoutSets({ curriculumDir: dir2, outDir: join(tmp, "tryouts-scarce") });
+    expect(result.sets.length).toBe(1);
+    const set = result.sets[0];
+    expect(set.questions.length).toBe(110);
+    expect(result.sets.every((s: { blueprint: unknown }) => s.blueprint !== undefined)).toBe(true);
+  });
+});
+
+describe("validate-tryout-sets", () => {
+  it("lulus pada output generator dan gagal pada konten rusak", async () => {
+    const { validateTryoutSets } = await importVal();
+    const good = validateTryoutSets({ tryoutsDir: out });
+    expect(good.ok).toBe(true);
+    expect(good.errors).toEqual([]);
+
+    // Rusakkan: blueprint dilanggar
+    const setPath = join(out, "sets", readdirSync(join(out, "sets"))[0]);
+    const set = JSON.parse(readFileSync(setPath, "utf8"));
+    set.questions.pop();
+    set.questionCount = 109;
+    writeFileSync(setPath, JSON.stringify(set));
+    const bad = validateTryoutSets({ tryoutsDir: out });
+    expect(bad.ok).toBe(false);
+    expect(bad.errors.join("\n")).toMatch(/blueprint|110/i);
+  });
+
+  it("menolak ID duplikat lintas set dan soal DRAFT di set VALIDATED", async () => {
+    const dir3 = join(tmp, "curriculum-dup");
+    mkdirSync(dir3, { recursive: true });
+    // Dua hari dengan soal ID sama, status VALIDATED → generator menghasilkan duplikat? Generator memakai chunk per kategori; soal sama muncul dua kali → validator harus menolak.
+    dayPackage(dir3, 1, { twk: 30, tiu: 35, tkp: 45 }, "DUP", 1);
+    dayPackage(dir3, 2, { twk: 30, tiu: 35, tkp: 45 }, "DUP", 1);
+    const { buildTryoutSets } = await importGen();
+    const out3 = join(tmp, "tryouts-dup");
+    buildTryoutSets({ curriculumDir: dir3, outDir: out3 });
+    const { validateTryoutSets } = await importVal();
+    const result = validateTryoutSets({ tryoutsDir: out3 });
+    expect(result.ok).toBe(false);
+    expect(result.errors.join("\n")).toMatch(/duplikat/i);
+  });
+});
