@@ -1,6 +1,6 @@
 # CPNS Learning Center
 
-Aplikasi pembelajaran CPNS. **Entry point utama kini aplikasi Next.js** (Tahap 7 `migration.md`); jalur Python dipertahankan sementara untuk rollback hingga penghapusannya (Tahap 8, disetujui). Kurikulum 90 hari terindeks dengan status paket `VALIDATED` (per `curriculum/manifest.json`); status global manifest tetap `DRAFT` dan konfigurasi jadwal/scoring masih menunggu verifikasi sumber resmi.
+Aplikasi pembelajaran CPNS. **Entry point utama kini aplikasi Next.js** — runtime Python telah dihapus pada Tahap 8 `migration.md` dengan persetujuan pengguna; rollback tersedia via git history. Kurikulum 90 hari terindeks dengan status paket `VALIDATED` (per `curriculum/manifest.json`); status global manifest tetap `DRAFT` dan konfigurasi jadwal/scoring masih menunggu verifikasi sumber resmi.
 
 ## Next.js (entry point utama)
 
@@ -19,49 +19,31 @@ Halaman: `/` landing, `/mulai` onboarding, `/dashboard`, `/hari/[day]`, `/latiha
 
 Deploy Vercel: hubungkan repo, tanpa env var wajib — mode persistence default `browser`; `data/local/` dan `exports/` tidak masuk repo sehingga tidak ter-deploy.
 
-## Menjalankan (jalur Python lama)
-
-Pastikan Python 3 tersedia, lalu jalankan:
-
-```bash
-python3 server.py
-```
-
-Buka [http://127.0.0.1:8765](http://127.0.0.1:8765). Tekan `Ctrl+C` untuk menghentikan server.
-
-Konfigurasi opsional:
-
-```bash
-CPNS_HOST=127.0.0.1 CPNS_PORT=8765 python3 server.py
-```
-
 ## Test
 
 ```bash
-python3 -m unittest discover -s tests -v
+npm run typecheck && npm run lint && npm test && npm run build
 ```
 
 ## Status dan batasan
 
-Sumber status resmi konten adalah `curriculum/manifest.json`: seluruh 90 paket hari terindeks berstatus `VALIDATED`, sedangkan status global manifest tetap `DRAFT`. Tryout CAT penuh masih menunggu bank soal khusus yang cukup dan telah divalidasi.
+Sumber status resmi konten adalah `curriculum/manifest.json`: seluruh 90 paket hari terindeks berstatus `VALIDATED`, sedangkan status global manifest tetap `DRAFT`. Set tryout level 4–5 menunggu produksi konten; generator menambah set otomatis saat konten VALIDATED bertambah.
 
 Konfigurasi jadwal dan scoring di `config/` masih `UNVERIFIED`; jangan digunakan sebagai aturan resmi.
 
 ## Verifikasi
 
 ```bash
-python3 scripts/validate_content.py
-python3 -m unittest discover -s tests -v
-node scripts/browser_smoke.mjs
+node scripts/validate-content.mjs
+npm run validate-tryouts
+node scripts/browser_smoke_next.mjs
 ```
 
-Smoke browser menjalankan Chrome headless dengan data peserta sementara. Jalankan dengan `CPNS_CHROME=/path/ke/chrome` bila letak Chrome berbeda.
-
-Hasil peserta tersimpan dalam `data/local/`, laporan dalam `exports/`. Kedua folder diabaikan oleh Git. Gunakan menu Laporan & backup untuk mengekspor dan memeriksa arsip sebelum restore.
+Smoke browser menjalankan Chrome headless. Jalankan dengan `CPNS_CHROME=/path/ke/chrome` bila letak Chrome berbeda.
 
 ## Catatan Git
 
-File `.gitignore` mengabaikan `docs/` dan semua file `.md` selain `README.md`, serta `data/local/`, `exports/`, dan artefak Python (`__pycache__/`, `*.pyc`). Hanya `README.md` yang dilacak Git di antara file markdown.
+File `.gitignore` mengabaikan `docs/` dan semua file `.md` selain `README.md`, serta `data/local/`, `exports/`, `public/content/`, dan `src/content/generated/`. Hanya `README.md` yang dilacak Git di antara file markdown.
 
 ## API penyimpanan lokal
 
