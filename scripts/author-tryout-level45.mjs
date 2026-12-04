@@ -13,7 +13,7 @@
  * - TKP: bank skenario layanan/integritas/dedikasi/kerja sama/inklusi dengan
  *   opsi berbobot menurun 5..1.
  */
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -31,7 +31,7 @@ const TWK_L4 = [
   ["Ketika hukum membebani warga miskin namun melindungi pemilik modal besar, prinsip yang dilanggar adalah", "keadilan sosial bagi seluruh rakyat Indonesia", "ketuhanan semata", "persatuan wilayah", "kesatuan bahasa", "bhinneka tunggal ika"],
   ["Pengamalan sila ketiga dalam kehidupan kampus paling tepat melalui", "kerja sama organisasi lintas etnis", "toleransi ibadah", "sholat bersama", "voting ketua", "beasiswa"],
   ["Menjaga wilayah perbatasan dan membantu warga sesuai hukum merupakan ungkapan", "jiwa bela negara yang tulus", "nasionalisme sempit", "chauvinisme", "primordialisme", "etnosentrisme"],
-  ["UUD NRI 1945 menegaskan kedaulatan berada di tangan rakyat pada pasal", "1 ayat (1)", "27 ayat (2)", "31 ayat (1)", "28J", "33 ayat (1)"],
+  ["UUD NRI 1945 menegaskan kedaulatan berada di tangan rakyat pada pasal", "1 ayat (2)", "1 ayat (1)", "27 ayat (2)", "28J", "33 ayat (1)"],
   ["Kasus: warga menolak rencana pabrik karena khawatir lingkungan. Langkah pertama yang sesuai demokrasi Pancasila adalah", "musyawarah mempertemukan data dampak dan kebutuhan warga", "menunjuk warga penolak", "memaksakan perizinan", "mengabaikan protes", "mengadili pabrik tanpa bukti"],
   ["Sikap yang mencerminkan gotong royong dalam penanggulangan bencana adalah", "warga dan pemerintah berbagi peran sesuai kemampuan", "menunggu bantuan asing", "hanya aparat bekerja", "memunguti bantuan", "menutup akses relawan"],
   ["Kewarganegaraan ganda tidak diakui UUD karena prinsip", "kesatuan hukum dan loyalitas negara", "kesetaraan gender", "ekonomi kerakyatan", "pendidikan nasional", "hak asasi"],
@@ -43,14 +43,14 @@ const TWK_L4 = [
   ["Bhinneka Tunggal Ika artinya", "berbeda-beda tetapi tetap satu jua", "sama sekali tidak berbeda", "bersatu dengan paksa", "satu hanya untuk mayoritas", "berbeda untuk berpisah"],
   ["Keteladanan pemimpin yang mendukung ketuhanan dan moral adalah", "melaksanakan kebijakan tanpa gratifikasi", "membangun gedung ibadah pribadi", "berpura-pura saleh di depan publik", "memaksa pegawai beribadah", "menyalurkan dana ke kerabat"],
   ["Semangat bela negara bukan hanya militer tetapi juga", "menegakkan hukum dan mengabdi kepada warga", "membenci negara lain", "menghindari SOP", "menolak bekerja", "menyebarkan berita bohong"],
-  ["Ketika peraturan baru bertentangan dengan Pancasila, langkah konstitusionalnya adalah", "uji materi ke Mahkamah Konstitusi", "tetap dilaksanakan", "diganti dengan adat", "menunggu adanya protes", "diubah oleh eksekutif sendiri"],
+  ["Jika Undang-Undang baru diduga bertentangan dengan Pancasila dan UUD NRI 1945, langkah konstitusionalnya adalah", "mengajukan uji materi ke Mahkamah Konstitusi", "tetap melaksanakannya tanpa kajian", "menggantinya dengan adat", "menunggu adanya protes", "mengubahnya sendiri di tingkat eksekutif"],
   ["Toleransi beribadah yang sehat adalah", "menghormati ibadah agama lain tanpa mencampurnya", "ikut beribadah agama lain", "melarang ibadah dekat rumah", "mengubah ritual agama", "menyamakan semua agama"],
   ["Keputusan penuh musyawarah yang mengabaikan minoritas rentan melanggar", "keadilan dan kemanusiaan", "kedaulatan wilayah", "kesatuan bahasa", "belajar wajib", "pajak daerah"],
   ["Contoh pengamalan sila kelima dalam lingkungan kantor adalah", "promosi berdasar kinerja dan kebutuhan layanan", "promosi senioritas mutlak", "promosi terdekat", "promosi oleh ucapan", "promosi melalui dana"],
-  ["Kewajiban warga negara menurut UUD antara lain", "hukum dan pertahanan negara", "memilih partai tertentu", "membayar yang melampaui asetnya", "bekerja di instansi", "menjadi anggota organisasi"],
+  ["Kewajiban warga negara menurut UUD antara lain", "menaati hukum dan ikut serta dalam pertahanan serta keamanan negara", "memilih partai tertentu", "membayar kewajiban yang melampaui asetnya", "bekerja di instansi pemerintah", "menjadi anggota organisasi tertentu"],
   ["Nasionalisme yang sehat ditunjukkan oleh", "bangga memakai produk lokal dengan tetap terbuka pada standar dunia", "menolak semua produk asing", "membenci wisatawan", "menyembunyikan kerja sama", "menutup diri dari perjanjian"],
   ["Kasus: fatwa keagamaan berbenturan dengan aturan negara. Pancasila memandu melalui", "musyawarah menempatkan keduanya pada nilai keadilan dan ketuhanan", "memihak fatwa sepenuhnya", "memihak aturan tanpa dialog", "melarang diskusi", "membiarkan konflik"],
-  ["Kemerdekaan kolonial masih melekat pada pembangunan jika", "ketergantungan pangan dikurangi dengan program swasembada", "meminjam semakin besar", "melepas lahan untuk asing", "mengimpor semuanya", "menghentikan inovasi"],
+  ["Kemandirian nasional dalam pembangunan tercermin ketika", "ketergantungan pangan dikurangi dengan program yang berkelanjutan", "meminjam semakin besar", "melepas lahan untuk asing", "mengimpor semuanya", "menghentikan inovasi"],
   ["Hakikat toleransi dalam sila pertama adalah", "kebebasan beragama dengan penghormatan antarpemeluk", "sama-rata semua agama", "negara berbasis agama tunggal", "agama urusan pribadi tanpa batas sosial", "ibadah bersama di tempat ibadah"],
   ["Undang-Undang melindungi hak cipta karya warga karena", "keadilan menghargai karya dan kerja", "ketuhanan murni", "persatuan wilayah", "belajar mandiri", "bhinneka tunggal ika"],
 ];
@@ -67,7 +67,7 @@ const TWK_L5 = [
   ["Ketika norma agama dan hukum negara sama-sama mengatur keluarga, hubungan yang benar adalah", "negara memayungi ranah sipil sementara nilai agama menghidupi moral warga", "negara menggantikan agama", "agama menggantikan hukum", "keduanya saling meniadakan", "hukum menyerah pada opini"],
   ["Kasus: aparat menghadapi massa yang membakar kantor. Tindakan sesuai bela negara dan kemanusiaan adalah", "mengamankan warga dan aset dengan tindakan proporsional", "membalas massa", "meninggalkan pos", "menembak tanpa peringatan", "menutup mata"],
   ["Ketika putusan pengadilan diabaikan pejabat, yang terancam adalah", "kedaulatan hukum dan keadilan sosial", "persatuan bahasa", "bhinneka tunggal ika", "ketuhanan semata", "belajar nasional"],
-  ["Kasus: bantuan COVID dialihkan ke kerabat pejabat. Sila yang paling dilanggar adalah", "kemanusiaan yang adil dan beradab", "persatuan wilayah", "belajar nasional", "bahasa persatuan", "musyawarah"],
+  ["Kasus: bantuan COVID dialihkan ke kerabat pejabat. Nilai Pancasila yang paling jelas dilanggar adalah", "keadilan sosial bagi seluruh rakyat Indonesia", "persatuan wilayah", "belajar nasional", "bahasa persatuan", "musyawarah"],
   ["Ketika pendatang menguasai pasar tradisional dan warga lokal marah, kebijakan yang sesuai Bhinneka adalah", "fasilitasi keduanya dengan aturan pasar yang adil", "mengusir pendatang", "membiarkan pasar menutup", "memindahkan pendatang", "memberi monopoli lokal"],
   ["Amandemen hak asasi tidak menghapus kewajiban warga. Hubungan keduanya adalah", "hak dan kewajiban berimbang dalam ketertiban sosial", "hak menang mutlak", "kewajiban menang mutlak", "kewajiban hanya bagi pejabat", "hak hanya bagi warga kaya"],
   ["Kasus: warga perbatasan menonton media negara tetangga. Penguatan kesadaran warga paling tepat melalui", "pendidikan kewarganegaraan dan layanan informasi publik yang tepat", "memblokir sinyal", "melarang menonton", "menuduh warga berkhianat", "menutup perbatasan"],
@@ -78,12 +78,12 @@ const TWK_L5 = [
   ["Ketika berbagi air antara dua desa memicu konflik, keadilan sosial menuntut", "pembagian berbasis kebutuhan dengan musyawarah dan data", "pembagian wilayah paksa", "menjual air mahal", "menunggu musim", "menuduh desa lain"],
   ["Ketika negara menghadapi infiltrasi ideologi asing lewat internet, pertahanan ideologi yang tepat adalah", "penguatan literasi digital dan keteladanan nilai", "penutupan akses", "hukuman penonton", "propaganda balik", "penambahan sensor berita umum"],
   ["Ketika pembangunan terkonsentrasi di ibu kota, sila kelima menuntut", "pemerataan pembangunan antarwilayah", "pemindahan seluruh warga", "pembangunan gedung ikon", "penambahan tarif tol", "penghentian proyek"],
-  ["Kasus: pejabat memilih investasi yang merugikan warga tetapi menguntungkan kerabat. Sila yang dilanggar paling penuh adalah", "keadilan sosial dan integritas kemanusiaan", "persatuan wilayah", "belajar nasional", "bahasa persatuan", "musyawarah"],
+  ["Kasus: pejabat memilih investasi yang merugikan warga tetapi menguntungkan kerabat. Sila yang paling langsung dilanggar adalah", "keadilan sosial bagi seluruh rakyat Indonesia", "persatuan wilayah", "belajar nasional", "bahasa persatuan", "musyawarah"],
   ["Ketika warga menuntut pemilu yang jujur, nilai yang menopangnya adalah", "kedaulatan rakyat dan keadilan", "persatuan bahasa", "belajar nasional", "bhinneka tunggal ika", "musyawarah"],
   ["Kasus: sekolah membedakan pelayanan berdasarkan agama. Kebijakan yang benar adalah", "pelayanan setara dengan penghormatan kebutuhan ibadah masing-masing", "pelayanan khusus satu agama", "larangan beribadah", "penggabungan ibadah", "penambahan tarif"],
   ["Ketika negara menghadapi bencana nasional, semangat bela negara non-militer paling nyata melalui", "koordinasi relawan, transparansi bantuan, dan ketertiban warga", "menutup wilayah", "menumpuk bantuan", "menyalahkan korban", "menunggu tentara"],
   ["Ketika sumber daya alat kelengkapan negara memihak eksekutif, pemulihan kelembagaan yang tepat adalah", "memperkuat fungsi pengawasan dan transparansi", "mengganti nama lembaga", "menambah jabatan", "menutup lembaga", "membalikkan komposisi"],
-  ["Kasus: adat menolak sekolah perempuan. Negara menindak dengan", "pemaksaan sekolah wajib dengan dialog dan pendampingan adat", "menutup adat", "mengabaikan warga", "memberi izin khusus", "menuduh adat kuno"],
+  ["Kasus: adat menolak sekolah perempuan. Negara sebaiknya", "memastikan hak pendidikan melalui dialog, pendampingan, dan penegakan aturan", "menutup adat", "mengabaikan warga", "memberi izin khusus untuk meniadakan sekolah", "menuduh adat kuno"],
   ["Ketika dua negara tetangga menuntut wilayah yang sama, bela negara sesuai hukum internasional adalah", "negosiasi dan forum hukum sambil mempertahankan kedaulatan", "menyerang dulu", "menyerahkan wilayah", "menutup perbatasan", "memblokir dagang"],
   ["Ketika kebijakan ekonomi menaikkan ketimpangan, Pancasila menuntut", "penyesuaian kebijakan dengan distribusi yang lebih adil", "penambahan subsidi konsumsi", "penambahan pajak rendah", "penundaan data", "penurunan gaji minimum"],
 ];
@@ -223,7 +223,16 @@ function tiuBank(level) {
     ));
   }
   // 8 logika/silogisme unik; setiap item memiliki kesimpulan yang dapat diuji.
-  const logika = [
+  const logika = level === 5 ? [
+    ["Semua auditor yang teliti memeriksa bukti. Raka auditor yang teliti. Kesimpulannya", "Raka memeriksa bukti", "Raka mengabaikan bukti", "Raka bukan auditor", "Semua pemeriksa adalah auditor", "Tidak dapat disimpulkan"],
+    ["Jika arsip digital tervalidasi maka statusnya aktif. Status arsip Y tidak aktif. Kesimpulannya", "Arsip Y tidak tervalidasi", "Arsip Y tervalidasi", "Arsip Y pasti terhapus", "Semua arsip tidak aktif", "Tidak dapat disimpulkan"],
+    ["Sebagian analis mengikuti pelatihan. Semua peserta pelatihan mengisi evaluasi. Dapat disimpulkan", "Sebagian analis mengisi evaluasi", "Semua analis mengikuti pelatihan", "Tidak ada analis mengisi evaluasi", "Evaluasi hanya untuk instruktur", "Tidak dapat disimpulkan"],
+    ["Tidak ada laporan tanpa sumber yang dapat diaudit. Laporan Z dapat diaudit. Kesimpulannya", "Laporan Z memiliki sumber", "Laporan Z tidak memiliki sumber", "Semua sumber dapat diaudit", "Laporan Z pasti benar", "Tidak dapat disimpulkan"],
+    ["Semua koordinator yang ditugaskan menerima mandat tertulis. Sari koordinator yang ditugaskan. Kesimpulannya", "Sari menerima mandat tertulis", "Sari menolak mandat", "Sari bukan koordinator", "Semua penerima mandat koordinator", "Tidak dapat disimpulkan"],
+    ["Jika pengawasan aktif maka temuan dicatat. Tidak ada temuan yang dicatat. Kesimpulannya", "Pengawasan tidak aktif", "Pengawasan aktif", "Temuan pasti tidak ada", "Catatan pasti hilang", "Tidak dapat disimpulkan"],
+    ["Semua keputusan yang sah memiliki dasar kewenangan. Keputusan K sah. Kesimpulannya", "Keputusan K memiliki dasar kewenangan", "Keputusan K tidak sah", "Semua dasar kewenangan keputusan K", "Keputusan K tidak perlu dicatat", "Tidak dapat disimpulkan"],
+    ["Sebagian dokumen dipindai. Semua dokumen yang dipindai diberi indeks. Kesimpulannya", "Sebagian dokumen diberi indeks", "Semua dokumen dipindai", "Tidak ada dokumen berindeks", "Indeks hanya untuk dokumen lama", "Tidak dapat disimpulkan"],
+  ] : [
     ["Semua pegawai disiplin datang lebih awal. Rina pegawai disiplin. Kesimpulannya", "Rina datang lebih awal", "Rina datang terlambat", "Rina bukan pegawai", "Semua yang datang awal pegawai", "Tidak dapat disimpulkan"],
     ["Jika layanan cepat maka warga puas. Warga tidak puas. Kesimpulannya", "Layanan tidak cepat", "Layanan cepat", "Warga salah puas", "Tidak dapat disimpulkan", "Warga bukan warga"],
     ["Sebagian petugas ramah. Semua ramah mendapat apresiasi. Dapat disimpulkan", "Sebagian petugas mendapat apresiasi", "Semua petugas ramah", "Petugas tidak ramah tidak mendapat apresiasi", "Apresiasi hanya untuk ramah", "Tidak dapat disimpulkan"],
@@ -336,11 +345,24 @@ function buildSet(level) {
 
 export function authorDraftSets() {
   const outDir = join(REPO_ROOT, "curriculum", "tryouts", "sets");
+  const forceRefresh = process.argv.includes("--refresh");
   mkdirSync(outDir, { recursive: true });
   const written = [];
   for (const level of [4, 5]) {
+    const existingPath = join(outDir, `tryout-skd-l${level}-s01.json`);
+    if (existsSync(existingPath)) {
+      try {
+        const existing = JSON.parse(readFileSync(existingPath, "utf8"));
+        if (existing.status === "VALIDATED" && !forceRefresh) {
+          written.push(existing.setId);
+          continue;
+        }
+      } catch {
+        // Tulis ulang bila snapshot lama rusak; validator akan memeriksa hasilnya.
+      }
+    }
     const set = buildSet(level);
-    writeFileSync(join(outDir, `${set.setId}.json`), JSON.stringify(set, null, 1), "utf8");
+    writeFileSync(existingPath, JSON.stringify(set, null, 1), "utf8");
     written.push(set.setId);
   }
   return written;

@@ -86,6 +86,10 @@ export function validateTryoutSets({ tryoutsDir }) {
       if (new Set(optionIds).size !== optionIds.length || optionIds.length < 2) {
         errors.push(`${label}: opsi tidak valid pada ${q.id}`);
       }
+      const optionTexts = q.options.map((o) => String(o.text ?? "").trim().toLowerCase());
+      if (optionTexts.some((text, index) => text === "" || optionTexts.indexOf(text) !== index)) {
+        errors.push(`${label}: teks opsi duplikat/kosong pada ${q.id}`);
+      }
       if (q.category === "TKP") {
         if (!q.optionScores || optionIds.some((id) => !(id in q.optionScores)) ||
             !Object.values(q.optionScores).every((w) => Number.isInteger(w) && w >= 1 && w <= 5)) {

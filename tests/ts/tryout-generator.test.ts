@@ -175,6 +175,15 @@ describe("validate-tryout-sets", () => {
     const bad = validateTryoutSets({ tryoutsDir: out });
     expect(bad.ok).toBe(false);
     expect(bad.errors.join("\n")).toMatch(/blueprint|110/i);
+
+    // Rusakkan opsi: dua pilihan memiliki teks yang sama.
+    const optionSet = JSON.parse(readFileSync(setPath, "utf8"));
+    optionSet.questions = optionSet.questions ?? [];
+    optionSet.questions[0].options[1].text = optionSet.questions[0].options[0].text;
+    writeFileSync(setPath, JSON.stringify(optionSet));
+    const duplicateOption = validateTryoutSets({ tryoutsDir: out });
+    expect(duplicateOption.ok).toBe(false);
+    expect(duplicateOption.errors.join("\n")).toMatch(/opsi|option/i);
   });
 
   it("tidak menghasilkan ID duplikat lintas set meski konten sumber ber-ID sama", async () => {
