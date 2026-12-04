@@ -5,7 +5,12 @@ import type { NextConfig } from "next";
  * CSP: aplikasi tidak memakai resource eksternal; 'unsafe-inline' untuk
  * script/style diperlukan oleh payload RSC inline Next.js. Penguatan lanjutan
  * (nonce via middleware) dapat mengganti 'unsafe-inline' bila diperlukan.
+ *
+ * 'unsafe-eval' HANYA aktif di mode development (React dev tooling butuh eval);
+ * produksi tidak pernah memakainya.
  */
+const isDev = process.env.NODE_ENV === "development";
+
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
@@ -18,7 +23,7 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline'",
+      `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: blob:",
       "font-src 'self' data:",

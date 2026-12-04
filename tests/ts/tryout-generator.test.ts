@@ -140,6 +140,23 @@ describe("generate-tryout-sets", () => {
     expect(ids).toContain("tryout-skd-l4-s01");
     expect(result.manifest.sets.find((s: { setId: string }) => s.setId === "tryout-skd-l4-s01").status).toBe("DRAFT");
   });
+
+  it("generator mempertahankan snapshot VALIDATED yang ditandai editorial", async () => {
+    const out3 = join(tmp, "tryouts-editorial-validated");
+    const { buildTryoutSets } = await importGen();
+    buildTryoutSets({ curriculumDir: curriculum, outDir: out3 });
+    const editorial = {
+      schemaVersion: "1.0", setId: "tryout-skd-l1-s02", title: "Editorial Set 02",
+      examType: "tryout-skd", level: 1, status: "VALIDATED", version: 1,
+      sourceIds: ["editorial-bank-l1-s02"], blueprint: { TWK: 30, TIU: 35, TKP: 45 },
+      questionCount: 0, questions: [],
+    };
+    writeFileSync(join(out3, "sets", "tryout-skd-l1-s02.json"), JSON.stringify(editorial));
+    const result = buildTryoutSets({ curriculumDir: curriculum, outDir: out3 });
+    const preserved = result.manifest.sets.find((s: { setId: string }) => s.setId === "tryout-skd-l1-s02");
+    expect(preserved?.status).toBe("VALIDATED");
+    expect(preserved?.level).toBe(1);
+  });
 });
 
 describe("validate-tryout-sets", () => {

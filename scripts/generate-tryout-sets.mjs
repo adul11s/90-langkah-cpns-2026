@@ -79,7 +79,7 @@ function chunkToBlueprint(questions, size) {
 /**
  * Bangun set tryout. Skema: set murni per bucket difficulty (level = bucket),
  * lalu set campuran dari sisa soal. Snapshot diberi `sourceQuestionId`.
- * Set editorial di folder (mis. DRAFT level 4–5) dipertahankan.
+ * Set editorial di folder (DRAFT maupun snapshot VALIDATED) dipertahankan.
  */
 export function buildTryoutSets({ curriculumDir, outDir }) {
   const pool = collectValidatedSkd(curriculumDir);
@@ -147,9 +147,9 @@ export function buildTryoutSets({ curriculumDir, outDir }) {
     pushSet(modeDifficulty(questions), questions);
   }
 
-  // Set editorial DRAFT (buatan manusia, mis. level 4–5) dipertahankan.
-  // Set VALIDATED lama yang tidak diregenerasi adalah snapshot basi konten
-  // harian dan sengaja tidak dibawa (regenerable).
+  // Set editorial buatan manusia dipertahankan, termasuk snapshot VALIDATED
+  // yang sourceIds-nya diawali editorial-bank. Set VALIDATED hasil generator
+  // harian tetap regenerable agar tidak menjadi snapshot basi.
   const generatedIds = new Set(sets.map((s) => s.setId));
   const existingDir = join(outDir, "sets");
   if (existsSync(existingDir)) {
@@ -157,7 +157,11 @@ export function buildTryoutSets({ curriculumDir, outDir }) {
       if (!name.endsWith(".json")) continue;
       try {
         const existing = readJson(join(existingDir, name));
-        if (existing.status !== "DRAFT" || generatedIds.has(existing.setId)) continue;
+        const isEditorial = Array.isArray(existing.sourceIds) && existing.sourceIds.some(
+          (sourceId) => typeof sourceId === "string" && sourceId.startsWith("editorial-bank")
+        );
+        if (!isEditorial && existing.status !== "DRAFT") continue;
+        if (generatedIds.has(existing.setId)) continue;
         sets.push(existing);
       } catch {
         // File rusak dibiarkan; validator akan melaporkan.

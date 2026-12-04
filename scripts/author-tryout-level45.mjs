@@ -28,9 +28,9 @@ const TWK_L4 = [
   ["Bila dua adat berbeda menuntut ritus berbeda di satu desa, sikap yang paling sesuai dengan Bhinneka Tunggal Ika adalah", "mengakomodasi ritus berdampingan dengan kesepakatan warga", "melarang ritus minoritas", "menyalahkan pendatang", "memindahkan warga minoritas", "membiarkan konflik memanas"],
   ["Pancasila sebagai ideologi terbuka berarti", "nilai dasarnya tetap, penerapannya berkembang sesuai zaman", "semua nilainya boleh diganti", "tidak perlu dijabarkan", "hanya berlaku untuk pemerintah", "mengikuti ideologi asing"],
   ["Sumpah pemuda 1928 mempersatukan pemuda karena", "kesadaran satu nusa, satu bangsa, satu bahasa", "perintah penjajah", "keuntungan ekonomi", "persaingan antar daerah", "keinginan memisahkan diri"],
-  ["Ketika hukum membebanki warga miskin namun melindungi pemilik modal besar, prinsip yang dilanggar adalah", "keadilan sosial bagi seluruh rakyat Indonesia", "ketuhanan semata", "persatuan wilayah", "kesatuan bahasa", "bhinneka tunggal ika"],
+  ["Ketika hukum membebani warga miskin namun melindungi pemilik modal besar, prinsip yang dilanggar adalah", "keadilan sosial bagi seluruh rakyat Indonesia", "ketuhanan semata", "persatuan wilayah", "kesatuan bahasa", "bhinneka tunggal ika"],
   ["Pengamalan sila ketiga dalam kehidupan kampus paling tepat melalui", "kerja sama organisasi lintas etnis", "toleransi ibadah", "sholat bersama", "voting ketua", "beasiswa"],
-  ["Belu tetangga Timor Leste tetangga wajib hukum menyelamatkan orang terakhir adalah ungkapan", "jiwa bela negara yang tulus", "nasionalisme sempit", "chauvinisme", "primordialisme", "etnosentrisme"],
+  ["Menjaga wilayah perbatasan dan membantu warga sesuai hukum merupakan ungkapan", "jiwa bela negara yang tulus", "nasionalisme sempit", "chauvinisme", "primordialisme", "etnosentrisme"],
   ["UUD NRI 1945 menegaskan kedaulatan berada di tangan rakyat pada pasal", "1 ayat (1)", "27 ayat (2)", "31 ayat (1)", "28J", "33 ayat (1)"],
   ["Kasus: warga menolak rencana pabrik karena khawatir lingkungan. Langkah pertama yang sesuai demokrasi Pancasila adalah", "musyawarah mempertemukan data dampak dan kebutuhan warga", "menunjuk warga penolak", "memaksakan perizinan", "mengabaikan protes", "mengadili pabrik tanpa bukti"],
   ["Sikap yang mencerminkan gotong royong dalam penanggulangan bencana adalah", "warga dan pemerintah berbagi peran sesuai kemampuan", "menunggu bantuan asing", "hanya aparat bekerja", "memunguti bantuan", "menutup akses relawan"],
@@ -42,11 +42,11 @@ const TWK_L4 = [
   ["Sila kedua menuntut sikap", "menolong korban bencana tanpa memandang suku", "menutup nasib sesama", "mengabaikan beda keyakinan", "memihak kerabat", "menjual bantuan"],
   ["Bhinneka Tunggal Ika artinya", "berbeda-beda tetapi tetap satu jua", "sama sekali tidak berbeda", "bersatu dengan paksa", "satu hanya untuk mayoritas", "berbeda untuk berpisah"],
   ["Keteladanan pemimpin yang mendukung ketuhanan dan moral adalah", "melaksanakan kebijakan tanpa gratifikasi", "membangun gedung ibadah pribadi", "berpura-pura saleh di depan publik", "memaksa pegawai beribadah", "menyalurkan dana ke kerabat"],
-  ["Semangat bela negara bukan hanya militer tetapi juga", "menegakkan hukum dan mengabdi warga", "membenci negara lain", "menghindari SOTP", "menolak bekerja", "menyebarkan berita bohong"],
+  ["Semangat bela negara bukan hanya militer tetapi juga", "menegakkan hukum dan mengabdi kepada warga", "membenci negara lain", "menghindari SOP", "menolak bekerja", "menyebarkan berita bohong"],
   ["Ketika peraturan baru bertentangan dengan Pancasila, langkah konstitusionalnya adalah", "uji materi ke Mahkamah Konstitusi", "tetap dilaksanakan", "diganti dengan adat", "menunggu adanya protes", "diubah oleh eksekutif sendiri"],
   ["Toleransi beribadah yang sehat adalah", "menghormati ibadah agama lain tanpa mencampurnya", "ikut beribadah agama lain", "melarang ibadah dekat rumah", "mengubah ritual agama", "menyamakan semua agama"],
   ["Keputusan penuh musyawarah yang mengabaikan minoritas rentan melanggar", "keadilan dan kemanusiaan", "kedaulatan wilayah", "kesatuan bahasa", "belajar wajib", "pajak daerah"],
-  ["Contoh pengamalan sila kelima dalam kantoran adalah", "promosi berdasar kinerja dan kebutuhan layanan", "promosi senioritas mutlak", "promosi terdekat", "promosi oleh ucapan", "promosi melalui dana"],
+  ["Contoh pengamalan sila kelima dalam lingkungan kantor adalah", "promosi berdasar kinerja dan kebutuhan layanan", "promosi senioritas mutlak", "promosi terdekat", "promosi oleh ucapan", "promosi melalui dana"],
   ["Kewajiban warga negara menurut UUD antara lain", "hukum dan pertahanan negara", "memilih partai tertentu", "membayar yang melampaui asetnya", "bekerja di instansi", "menjadi anggota organisasi"],
   ["Nasionalisme yang sehat ditunjukkan oleh", "bangga memakai produk lokal dengan tetap terbuka pada standar dunia", "menolak semua produk asing", "membenci wisatawan", "menyembunyikan kerja sama", "menutup diri dari perjanjian"],
   ["Kasus: fatwa keagamaan berbenturan dengan aturan negara. Pancasila memandu melalui", "musyawarah menempatkan keduanya pada nilai keadilan dan ketuhanan", "memihak fatwa sepenuhnya", "memihak aturan tanpa dialog", "melarang diskusi", "membiarkan konflik"],
@@ -57,15 +57,15 @@ const TWK_L4 = [
 
 const TWK_L5 = [
   ["Ketika amandemen mengubah struktur lembaga negara tetapi tidak menyentuh Pembukaan, hal ini menegaskan", "Pembukaan sebagai kaidah fundamental yang tak tersentuh", "Pembukaan bisa diubah setiap zaman", "amandemen tidak sah", "lembaga negara tak terikat konstitusi", "hak warga berkurang"],
-  ["Kasus kompleks: proyek strategis melibatkan tanah adat, kebutuhan energi, dan resiko ekologi. Kerangka Pancasila yang benar adalah", "memadukan keadilan sosial, ketahanan nasional, dan kearifan lokal melalui proses partisipatif", "memilih investor", "mengadili proyek", "mengikut keinginan adat sepenuhnya", "mengesampingkan ekologi"],
+  ["Kasus kompleks: proyek strategis melibatkan tanah adat, kebutuhan energi, dan risiko ekologi. Kerangka Pancasila yang benar adalah", "memadukan keadilan sosial, ketahanan nasional, dan kearifan lokal melalui proses partisipatif", "memilih investor", "mengadili proyek", "mengikuti keinginan adat sepenuhnya", "mengesampingkan ekologi"],
   ["Ketika kepentingan regional menuntut otonomi luas, pemersatunya adalah", "otonomi dalam kerangka NKRI dengan pembagian wewenang yang adil", "federalisme paksa", "sentralisasi total", "pemisahan wilayah", "penundaan otonomi"],
   ["Manajemen risiko konflik SARA yang sesuai Bhinneka adalah", "deteksi dini, dialog lintas kelompok, dan penegakan hukum setara", "menyalurkan konflik", "menutup forum diskusi", "memihak mayoritas", "mengangkat isu politiknya"],
   ["Kebebasan pers di hadapan kasus ujaran kebencian etnis dibatasi oleh", "hak martabat kelompok dan ketertiban umum", "kepentingan pengiklan", "selera redaksi", "permintaan tokoh", "tekanan modal"],
   ["Kasus: warga miskin menolak relokasi karena mata pencaharian terancam. Keadilan sosial menuntut", "skema relokasi dengan proteksi penghidupan dan partisipasi warga", "relokasi paksa", "pengabaian perizinan", "kompensasi simbolis", "penundaan tanpa solusi"],
   ["Bila tata kelola korupsi menyeret lembaga negara, pemulihan kepercayaan warga paling berlandaskan", "penegakan hukum setara dan transparansi anggaran", "pidato moral", "perombakan personel saja", "penambahan birokrasi", "pembentukan komite baru"],
   ["Ideologi Pancasila dalam era digital diuji oleh", "disinformasi yang memecah belah bangsa", "penggunaan media sosial semata", "perkembangan teknologi", "globalisasi ekonomi", "perubahan mode berpakaian"],
-  ["Ketika norma agama dan hukum negara sama-sama mengatur keluarga, hubungan yang benar adalah", "negara memayungi sivil sementara nilai agama menghidupi moral warga", "negara menggantikan agama", "agama menggantikan hukum", "keduanya saling meniadakan", "hukum menyerah pada opini"],
-  ["Kasus: aparat menghadapi massa yang membakar kantor. Tindakan sesuai bela negara dan kemanusiaan adalah", "mengamankan warga dan aset dengan pembagian proporsionalitas", "membalas massa", "meniggalkan pos", "menembak tanpa peringatan", "menutup mata"],
+  ["Ketika norma agama dan hukum negara sama-sama mengatur keluarga, hubungan yang benar adalah", "negara memayungi ranah sipil sementara nilai agama menghidupi moral warga", "negara menggantikan agama", "agama menggantikan hukum", "keduanya saling meniadakan", "hukum menyerah pada opini"],
+  ["Kasus: aparat menghadapi massa yang membakar kantor. Tindakan sesuai bela negara dan kemanusiaan adalah", "mengamankan warga dan aset dengan tindakan proporsional", "membalas massa", "meninggalkan pos", "menembak tanpa peringatan", "menutup mata"],
   ["Ketika putusan pengadilan diabaikan pejabat, yang terancam adalah", "kedaulatan hukum dan keadilan sosial", "persatuan bahasa", "bhinneka tunggal ika", "ketuhanan semata", "belajar nasional"],
   ["Kasus: bantuan COVID dialihkan ke kerabat pejabat. Sila yang paling dilanggar adalah", "kemanusiaan yang adil dan beradab", "persatuan wilayah", "belajar nasional", "bahasa persatuan", "musyawarah"],
   ["Ketika pendatang menguasai pasar tradisional dan warga lokal marah, kebijakan yang sesuai Bhinneka adalah", "fasilitasi keduanya dengan aturan pasar yang adil", "mengusir pendatang", "membiarkan pasar menutup", "memindahkan pendatang", "memberi monopoli lokal"],
@@ -73,7 +73,7 @@ const TWK_L5 = [
   ["Kasus: warga perbatasan menonton media negara tetangga. Penguatan kesadaran warga paling tepat melalui", "pendidikan kewarganegaraan dan layanan informasi publik yang tepat", "memblokir sinyal", "melarang menonton", "menuduh warga berkhianat", "menutup perbatasan"],
   ["Ketika tuntutan keadilan gender bertentangan dengan adat lokal tertentu, Pancasila mengarahkan", "dialog yang menempatkan martabat manusia dan keadilan sebagai rujukan", "menyerahkan pada adat sepenuhnya", "menghapus adat", "menyerahkan pada agama semata", "membiarkan konflik"],
   ["Kasus: bencana melanda dua etnis yang sedang berebut lahan. Upaya yang paling tepat adalah", "penanganan bencana bersama dengan musyawarah lahan pasca-bencana", "menyalurkan bantuan per etnis", "menunggu bencana mereda", "memisahkan pengungsian", "mengadili salah satu"],
-  ["Penerapan nilai sila keempat dalam pembuat kebijakan nasional berarti", "pemetaan stakeholder, pendengaran publik, dan keputusan bersama", "voting mayoritas paksa", "keputusan eksekutif sendiri", "jajak pendapat daring", "dekrit"],
+  ["Penerapan nilai sila keempat dalam pembuatan kebijakan nasional berarti", "pemetaan stakeholder, pendengaran publik, dan keputusan bersama", "voting mayoritas paksa", "keputusan eksekutif sendiri", "jajak pendapat daring", "dekrit"],
   ["Kasus: generasi muda melirik ideologi alternatif. Jawaban Pancasila paling tepat adalah", "internalisasi nilai melalui teladan dan partisipasi nyata", "larangan membahas ideologi", "hukuman bagi penikmat ideologi", "penutupan forum kampus", "propaganda satu arah"],
   ["Ketika berbagi air antara dua desa memicu konflik, keadilan sosial menuntut", "pembagian berbasis kebutuhan dengan musyawarah dan data", "pembagian wilayah paksa", "menjual air mahal", "menunggu musim", "menuduh desa lain"],
   ["Ketika negara menghadapi infiltrasi ideologi asing lewat internet, pertahanan ideologi yang tepat adalah", "penguatan literasi digital dan keteladanan nilai", "penutupan akses", "hukuman penonton", "propaganda balik", "penambahan sensor berita umum"],
@@ -222,34 +222,42 @@ function tiuBank(level) {
       `Selisih tetap ${d}; ${e} + ${d} = ${jawab}.`
     ));
   }
-  // 8 logika/sil logisme varian
+  // 8 logika/silogisme unik; setiap item memiliki kesimpulan yang dapat diuji.
   const logika = [
-    ["Semua pegawai disiplin datang lebih awal. Rina datang lebih awal. Kesimpulannya", "Rina pegawai disiplin", "Rina pegawai yang tidak disiplin", "Rina bukan pegawai", "Semua yang datang awal bukan pegawai", "Tidak dapat disimpulkan"],
+    ["Semua pegawai disiplin datang lebih awal. Rina pegawai disiplin. Kesimpulannya", "Rina datang lebih awal", "Rina datang terlambat", "Rina bukan pegawai", "Semua yang datang awal pegawai", "Tidak dapat disimpulkan"],
     ["Jika layanan cepat maka warga puas. Warga tidak puas. Kesimpulannya", "Layanan tidak cepat", "Layanan cepat", "Warga salah puas", "Tidak dapat disimpulkan", "Warga bukan warga"],
     ["Sebagian petugas ramah. Semua ramah mendapat apresiasi. Dapat disimpulkan", "Sebagian petugas mendapat apresiasi", "Semua petugas ramah", "Petugas tidak ramah tidak mendapat apresiasi", "Apresiasi hanya untuk ramah", "Tidak dapat disimpulkan"],
     ["Tidak ada layanan yang lambat diberi bintang. Layanan X diberi bintang. Kesimpulannya", "Layanan X tidak lambat", "Layanan X lambat", "Semua layanan diberi bintang", "Bintang hanya untuk cepat", "Tidak dapat disimpulkan"],
+    ["Semua peserta terdaftar menerima kartu. Dita peserta terdaftar. Kesimpulannya", "Dita menerima kartu", "Dita tidak terdaftar", "Semua penerima kartu peserta", "Dita menerima dua kartu", "Tidak dapat disimpulkan"],
+    ["Jika alarm aktif maka lampu merah menyala. Lampu merah tidak menyala. Kesimpulannya", "Alarm tidak aktif", "Alarm aktif", "Lampu pasti rusak", "Alarm tidak memiliki listrik", "Tidak dapat disimpulkan"],
+    ["Semua buku referensi berindeks. Buku X adalah buku referensi. Kesimpulannya", "Buku X berindeks", "Buku X bukan referensi", "Semua buku berindeks", "Indeks hanya untuk buku X", "Tidak dapat disimpulkan"],
+    ["Sebagian petugas mengikuti pelatihan. Semua peserta pelatihan mengisi evaluasi. Kesimpulannya", "Sebagian petugas mengisi evaluasi", "Semua petugas ikut pelatihan", "Tidak ada petugas mengisi evaluasi", "Evaluasi hanya untuk atasan", "Tidak dapat disimpulkan"],
   ];
-  for (let i = 0; i < 8; i += 1) {
-    const item = logika[i % logika.length];
-    out.push(mk(item[0], item[1], [item[2], item[3], item[4], item[5]], "Mengikuti pola silogisme pada pernyataan."));
+  for (const item of logika) {
+    out.push(mk(item[0], item[1], [item[2], item[3], item[4], item[5]], `Kesimpulan sah mengikuti pola pernyataan: ${item[1]}.`));
   }
   // 5 rasio perbandingan
   for (let i = 0; i < 5; i += 1) {
     const a = (level === 4 ? 3 : 2) + i;
     const b = (level === 4 ? 5 : 3) + i;
     const c = (level === 4 ? 60 : 90) + i * (level === 4 ? 10 : 15);
-    const jawab = Math.round((c * a) / b);
+    const jawab = c * a;
     out.push(mk(
       `Perbandingan gaji A : B = ${a} : ${b}. Jika total gaji keduanya Rp${c * (a + b)}, gaji A adalah`,
       `Rp${jawab * (a + b) / (a + b) * 1}`.replace(/\.\d+/, ""),
-      [`Rp${Math.round((c * b) / (a + b))}`, `Rp${jawab + (level === 4 ? 11 : 17)}`, `Rp${jawab - (level === 4 ? 13 : 9)}`, `Rp${jawab}`],
-      `Bagian A = (${a}/(${a}+${b})) × total.`
+      [`Rp${c * b}`, `Rp${jawab + (level === 4 ? 11 : 17)}`, `Rp${jawab - (level === 4 ? 13 : 9)}`, `Rp${jawab + (level === 4 ? 25 : 31)}`],
+      `Satu bagian bernilai Rp${c}; gaji A = ${a} × Rp${c} = Rp${jawab}.`
     ));
   }
   return out;
 }
 
 // ===== Rakit set =====
+function rotateOptions(correct, distractors, shift) {
+  const values = [correct, ...distractors];
+  return values.map((_, index) => values[(index + shift) % values.length]);
+}
+
 function buildSet(level) {
   const twk = level === 4 ? TWK_L4 : TWK_L5;
   const tiu = tiuBank(level);
@@ -261,14 +269,16 @@ function buildSet(level) {
   const mkId = (cat, i) => `TRY-L${level}-${cat}-${String(i + 1).padStart(2, "0")}`;
 
   twk.slice(0, BLUEPRINT.TWK).forEach((item, i) => {
+    const optionTexts = rotateOptions(item[1], [item[2], item[3], item[4]], i % 4);
+    const correctOptionId = "ABCD"[optionTexts.indexOf(item[1])];
     questions.push({
       schemaVersion: "1.0", id: mkId("TWK", i), version: 1, category: "TWK",
       subcategory: "Wawasan kebangsaan", competencyId: "twk-konstitusi", difficulty: level,
       question: item[0],
-      options: item.slice(1, 5).map((text, j) => ({ id: "ABCD"[j], text })),
-      correctOptionId: "A",
-      explanation: `Kunci A — ${item[1]}.`,
-      solutionSteps: ["Baca stimulus, terapkan nilai sila/aturan yang relevan."],
+      options: optionTexts.map((text, j) => ({ id: "ABCD"[j], text })),
+      correctOptionId,
+      explanation: `Kunci ${correctOptionId} — ${item[1]}.`,
+      solutionSteps: [`Pilihan ${correctOptionId} paling sesuai dengan prinsip yang ditanyakan: ${item[1]}.`],
       estimatedTimeSeconds: level === 4 ? 90 : 105, sourceType: "draft-editorial",
       sourceReference: null, media: [], status: "DRAFT",
     });
@@ -277,29 +287,33 @@ function buildSet(level) {
   tiu.slice(0, BLUEPRINT.TIU).forEach((item, i) => {
     const text = item.correct;
     const others = item.others.filter((o) => o !== text).slice(0, 3);
+    const optionTexts = rotateOptions(text, others, i % 4);
+    const correctOptionId = "ABCD"[optionTexts.indexOf(text)];
     questions.push({
       schemaVersion: "1.0", id: mkId("TIU", i), version: 1, category: "TIU",
       subcategory: "Numerik", competencyId: "tiu-hitung", difficulty: level,
       question: item.q,
-      options: [text, ...others].slice(0, 4).map((t, j) => ({ id: "ABCD"[j], text: t })),
-      correctOptionId: "A",
-      explanation: item.explanation,
-      solutionSteps: ["Hitung langkah sesuai penjelasan."],
+      options: optionTexts.map((t, j) => ({ id: "ABCD"[j], text: t })),
+      correctOptionId,
+      explanation: `Kunci ${correctOptionId} — ${item.explanation}`,
+      solutionSteps: [item.explanation],
       estimatedTimeSeconds: level === 4 ? 75 : 90, sourceType: "draft-editorial",
       sourceReference: null, media: [], status: "DRAFT",
     });
   });
 
   tkp.slice(0, BLUEPRINT.TKP).forEach((item, i) => {
-    const scores = { A: 5, B: 4, C: 3, D: 2, E: 1 };
+    const optionTexts = rotateOptions(item[1], [item[2], item[3], item[4], item[5]], i % 5);
+    const bestOptionId = "ABCDE"[optionTexts.indexOf(item[1])];
+    const optionScores = Object.fromEntries(optionTexts.map((_, optionIndex) => ["ABCDE"[optionIndex], 5 - optionIndex]));
     questions.push({
       schemaVersion: "1.0", id: mkId("TKP", i), version: 1, category: "TKP",
       subcategory: "Layanan publik", competencyId: "tkp-layanan", difficulty: level,
       question: `${item[0]} Apa tindakan Anda?`,
-      options: item.slice(1, 6).map((text, j) => ({ id: "ABCDE"[j], text })),
-      optionScores: scores,
-      explanation: "Opsi dengan bobot tertinggi menyeimbangkan layanan, prosedur, dan tindak lanjut.",
-      solutionSteps: ["Pilih tindakan yang paling menyelesaikan akar masalah."],
+      options: optionTexts.map((text, j) => ({ id: "ABCDE"[j], text })),
+      optionScores,
+      explanation: `Opsi ${bestOptionId} paling kuat karena ${item[1].toLowerCase()} Tindakan itu langsung merespons situasi, tetap sesuai prosedur, dan menjaga tindak lanjut.`,
+      solutionSteps: [`Bandingkan setiap opsi dengan kebutuhan pada skenario: ${item[1]}`],
       estimatedTimeSeconds: level === 4 ? 75 : 90, sourceType: "draft-editorial",
       sourceReference: null, media: [], status: "DRAFT",
     });
