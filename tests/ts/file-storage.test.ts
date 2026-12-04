@@ -85,7 +85,7 @@ describe("route /api/local/state: guard mode", () => {
     const postRes = await route.POST(
       new Request("http://localhost/api/local/state", {
         method: "POST",
-        body: JSON.stringify({ section: "profile", data: { a: 1 } }),
+        body: JSON.stringify({ kind: "profile", data: { a: 1 } }),
         headers: { "content-type": "application/json" },
       })
     );
@@ -100,7 +100,7 @@ describe("route /api/local/state: guard mode", () => {
     const postRes = await route.POST(
       new Request("http://localhost/api/local/state", {
         method: "POST",
-        body: JSON.stringify({ section: "profile", data: { profileId: "p9" } }),
+        body: JSON.stringify({ kind: "profile", data: { profileId: "p9" } }),
         headers: { "content-type": "application/json" },
       })
     );
@@ -112,6 +112,31 @@ describe("route /api/local/state: guard mode", () => {
     expect(body.sections.profile).toEqual({ profileId: "p9" });
   });
 
+  it("menyimpan attempt immutable: ID sama tidak ditimpa", async () => {
+    process.env.NEXT_PUBLIC_CPNS_PERSISTENCE_MODE = "filesystem";
+    const route = await import(pathToFileURL(join(ROOT, "src", "app", "api", "local", "state", "route.ts")).href);
+
+    const post = (data: unknown) =>
+      route.POST(
+        new Request("http://localhost/api/local/state", {
+          method: "POST",
+          body: JSON.stringify({ kind: "attempt", id: "att-1", data }),
+          headers: { "content-type": "application/json" },
+        })
+      );
+
+    const first = await post({ attemptId: "att-1", totalPoints: 1 });
+    expect(first.status).toBe(200);
+    expect(JSON.parse(await first.text()).stored).toBe(true);
+
+    const second = await post({ attemptId: "att-1", totalPoints: 999 });
+    expect(JSON.parse(await second.text()).stored).toBe(false);
+
+    const getRes = await route.GET(new Request("http://localhost/api/local/state"));
+    const body = JSON.parse(await getRes.text());
+    expect(body.attempts["att-1"].totalPoints).toBe(1);
+  });
+
   it("menolak body POST yang tidak valid (400)", async () => {
     process.env.NEXT_PUBLIC_CPNS_PERSISTENCE_MODE = "filesystem";
     const route = await import(pathToFileURL(join(ROOT, "src", "app", "api", "local", "state", "route.ts")).href);
@@ -119,7 +144,7 @@ describe("route /api/local/state: guard mode", () => {
     const res = await route.POST(
       new Request("http://localhost/api/local/state", {
         method: "POST",
-        body: JSON.stringify({ section: "../etc/passwd", data: {} }),
+        body: JSON.stringify({ kind: "attempt", id: "../../etc/passwd", data: {} }),
         headers: { "content-type": "application/json" },
       })
     );

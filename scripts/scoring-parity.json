@@ -1,0 +1,434 @@
+{
+  "answers": [
+    {
+      "id": "TWK-1",
+      "category": "TWK",
+      "question": "soal TWK-1",
+      "options": [
+        {
+          "id": "A",
+          "text": "a"
+        },
+        {
+          "id": "B",
+          "text": "b"
+        },
+        {
+          "id": "C",
+          "text": "c"
+        },
+        {
+          "id": "D",
+          "text": "d"
+        }
+      ],
+      "correctOptionId": "A",
+      "selectedOptionId": "A"
+    },
+    {
+      "id": "TWK-2",
+      "category": "TWK",
+      "question": "soal TWK-2",
+      "options": [
+        {
+          "id": "A",
+          "text": "a"
+        },
+        {
+          "id": "B",
+          "text": "b"
+        },
+        {
+          "id": "C",
+          "text": "c"
+        },
+        {
+          "id": "D",
+          "text": "d"
+        }
+      ],
+      "correctOptionId": "B",
+      "selectedOptionId": "C"
+    },
+    {
+      "id": "TIU-1",
+      "category": "TIU",
+      "question": "soal TIU-1",
+      "options": [
+        {
+          "id": "A",
+          "text": "a"
+        },
+        {
+          "id": "B",
+          "text": "b"
+        },
+        {
+          "id": "C",
+          "text": "c"
+        },
+        {
+          "id": "D",
+          "text": "d"
+        }
+      ],
+      "correctOptionId": "C",
+      "selectedOptionId": null
+    },
+    {
+      "id": "TIU-2",
+      "category": "TIU",
+      "question": "soal TIU-2",
+      "options": [
+        {
+          "id": "A",
+          "text": "a"
+        },
+        {
+          "id": "B",
+          "text": "b"
+        },
+        {
+          "id": "C",
+          "text": "c"
+        },
+        {
+          "id": "D",
+          "text": "d"
+        }
+      ],
+      "correctOptionId": "D",
+      "selectedOptionId": "D"
+    },
+    {
+      "id": "TKP-1",
+      "category": "TKP",
+      "question": "soal TKP-1",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "D"
+        }
+      ],
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3
+      },
+      "selectedOptionId": "B"
+    },
+    {
+      "id": "TKP-2",
+      "category": "TKP",
+      "question": "soal TKP-2",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "text": "D"
+        }
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "selectedOptionId": null
+    }
+  ],
+  "config": {
+    "schemaVersion": "1.0",
+    "status": "VERIFIED",
+    "skd": {
+      "counts": {
+        "TWK": 2,
+        "TIU": 2,
+        "TKP": 2
+      },
+      "objectivePoints": {
+        "correct": 5,
+        "wrong": 0,
+        "blank": 0
+      },
+      "tkpPoints": {
+        "minimum": 1,
+        "maximum": 5,
+        "blank": 0
+      },
+      "thresholds": {
+        "TWK": 5,
+        "TIU": 3,
+        "TKP": 0
+      }
+    },
+    "status_note": "fixture"
+  },
+  "expected": {
+    "schemaVersion": "1.0",
+    "scoringConfigSnapshot": {
+      "schemaVersion": "1.0",
+      "status": "VERIFIED",
+      "skd": {
+        "counts": {
+          "TWK": 2,
+          "TIU": 2,
+          "TKP": 2
+        },
+        "objectivePoints": {
+          "correct": 5,
+          "wrong": 0,
+          "blank": 0
+        },
+        "tkpPoints": {
+          "minimum": 1,
+          "maximum": 5,
+          "blank": 0
+        },
+        "thresholds": {
+          "TWK": 5,
+          "TIU": 3,
+          "TKP": 0
+        }
+      },
+      "status_note": "fixture"
+    },
+    "summary": {
+      "totalPoints": 15,
+      "maximumPoints": 30,
+      "objective": {
+        "correct": 2,
+        "wrong": 1,
+        "blank": 1
+      },
+      "tkpPoints": 5,
+      "thresholdStatus": "PASS"
+    },
+    "categoryScores": {
+      "TWK": {
+        "questionCount": 2,
+        "earnedPoints": 5,
+        "maximumPoints": 10,
+        "thresholdStatus": "PASS"
+      },
+      "TIU": {
+        "questionCount": 2,
+        "earnedPoints": 5,
+        "maximumPoints": 10,
+        "thresholdStatus": "PASS"
+      },
+      "TKP": {
+        "questionCount": 2,
+        "earnedPoints": 5,
+        "maximumPoints": 10,
+        "thresholdStatus": "PASS"
+      }
+    },
+    "answers": [
+      {
+        "id": "TWK-1",
+        "category": "TWK",
+        "question": "soal TWK-1",
+        "options": [
+          {
+            "id": "A",
+            "text": "a"
+          },
+          {
+            "id": "B",
+            "text": "b"
+          },
+          {
+            "id": "C",
+            "text": "c"
+          },
+          {
+            "id": "D",
+            "text": "d"
+          }
+        ],
+        "correctOptionId": "A",
+        "selectedOptionId": "A",
+        "outcome": "correct",
+        "earnedPoints": 5,
+        "maximumPoints": 5
+      },
+      {
+        "id": "TWK-2",
+        "category": "TWK",
+        "question": "soal TWK-2",
+        "options": [
+          {
+            "id": "A",
+            "text": "a"
+          },
+          {
+            "id": "B",
+            "text": "b"
+          },
+          {
+            "id": "C",
+            "text": "c"
+          },
+          {
+            "id": "D",
+            "text": "d"
+          }
+        ],
+        "correctOptionId": "B",
+        "selectedOptionId": "C",
+        "outcome": "wrong",
+        "earnedPoints": 0,
+        "maximumPoints": 5
+      },
+      {
+        "id": "TIU-1",
+        "category": "TIU",
+        "question": "soal TIU-1",
+        "options": [
+          {
+            "id": "A",
+            "text": "a"
+          },
+          {
+            "id": "B",
+            "text": "b"
+          },
+          {
+            "id": "C",
+            "text": "c"
+          },
+          {
+            "id": "D",
+            "text": "d"
+          }
+        ],
+        "correctOptionId": "C",
+        "selectedOptionId": null,
+        "outcome": "blank",
+        "earnedPoints": 0,
+        "maximumPoints": 5
+      },
+      {
+        "id": "TIU-2",
+        "category": "TIU",
+        "question": "soal TIU-2",
+        "options": [
+          {
+            "id": "A",
+            "text": "a"
+          },
+          {
+            "id": "B",
+            "text": "b"
+          },
+          {
+            "id": "C",
+            "text": "c"
+          },
+          {
+            "id": "D",
+            "text": "d"
+          }
+        ],
+        "correctOptionId": "D",
+        "selectedOptionId": "D",
+        "outcome": "correct",
+        "earnedPoints": 5,
+        "maximumPoints": 5
+      },
+      {
+        "id": "TKP-1",
+        "category": "TKP",
+        "question": "soal TKP-1",
+        "options": [
+          {
+            "id": "A",
+            "text": "A"
+          },
+          {
+            "id": "B",
+            "text": "B"
+          },
+          {
+            "id": "C",
+            "text": "C"
+          },
+          {
+            "id": "D",
+            "text": "D"
+          }
+        ],
+        "optionScores": {
+          "A": 1,
+          "B": 5,
+          "C": 2,
+          "D": 3
+        },
+        "selectedOptionId": "B",
+        "bestOptionId": "B",
+        "outcome": "weighted",
+        "earnedPoints": 5,
+        "maximumPoints": 5
+      },
+      {
+        "id": "TKP-2",
+        "category": "TKP",
+        "question": "soal TKP-2",
+        "options": [
+          {
+            "id": "A",
+            "text": "A"
+          },
+          {
+            "id": "B",
+            "text": "B"
+          },
+          {
+            "id": "C",
+            "text": "C"
+          },
+          {
+            "id": "D",
+            "text": "D"
+          }
+        ],
+        "optionScores": {
+          "A": 5,
+          "B": 2,
+          "C": 3,
+          "D": 4
+        },
+        "selectedOptionId": null,
+        "bestOptionId": "A",
+        "outcome": "blank",
+        "earnedPoints": 0,
+        "maximumPoints": 5
+      }
+    ]
+  }
+}

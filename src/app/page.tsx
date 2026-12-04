@@ -1,25 +1,62 @@
+import Link from "next/link";
 import { loadRoadmap } from "@/content/loader";
+import BrandMark from "@/components/landing/BrandMark";
+import HeroEffects from "@/components/landing/HeroEffects";
 import LandingPhases from "@/components/landing/LandingPhases";
+import Reveal from "@/components/landing/Reveal";
+import SkdPillars from "@/components/landing/SkdPillars";
 
 export default function Home() {
   const roadmap = loadRoadmap();
+
   return (
-    <main>
-      <section className="hero">
-        <p className="hero-kicker">Program 90 hari</p>
-        <h1>Belajar SKD CPNS secara terstruktur, satu hari satu sesi.</h1>
-        <p>
-          Materi, latihan, dan analisis kelemahan untuk TWK, TIU, dan TKP.
-          Progres belajar Anda tersimpan di perangkat ini.
-        </p>
-        <p>
-          <a href="/mulai">Mulai langkah pertama</a>
-        </p>
-      </section>
-      <section aria-labelledby="fase-heading">
-        <h2 id="fase-heading">Tiga fase belajar</h2>
+    <>
+      <header className="site-header">
+        <div className="site-header__inner">
+          <Link className="brand-link" href="#beranda" aria-label="90 Langkah Lolos CPNS 2026">
+            <BrandMark />
+          </Link>
+          <nav className="desktop-nav" aria-label="Navigasi utama">
+            <a href="#beranda">Beranda</a>
+            <a href="#peta-belajar">Peta 90 Hari</a>
+            <a href="#materi-skd">Materi SKD</a>
+          </nav>
+          <Link className="header-cta" href="/mulai">Mulai Belajar <span aria-hidden="true">→</span></Link>
+        </div>
+      </header>
+
+      <main>
+        <HeroEffects />
+
+        <section className="stats-section" aria-label="Ringkasan program">
+          <div className="section-shell stats-grid">
+            <Reveal className="stat-card"><strong>{roadmap.days.length}</strong><span>Hari terstruktur</span><small>Kurikulum harian anti-bingung</small></Reveal>
+            <Reveal className="stat-card"><strong>3</strong><span>Pilar utama SKD</span><small>TWK, TIU, dan TKP</small></Reveal>
+            <Reveal className="stat-card"><strong>Offline</strong><span>Progress pribadi</span><small>Tersimpan di perangkatmu</small></Reveal>
+            <Reveal className="stat-card stat-card--gold"><strong>100%</strong><span>Fokus & konsisten</span><small>Kunci latihan berkelanjutan</small></Reveal>
+          </div>
+        </section>
+
         <LandingPhases days={roadmap.days} />
-      </section>
-    </main>
+        <SkdPillars />
+
+        <section className="final-cta">
+          <div className="section-shell">
+            <Reveal>
+              <h2>Siap Memulai Langkah Pertamamu Hari Ini?</h2>
+              <p>Isi target belajarmu, lalu lanjutkan progres 90 hari sesuai ritmemu sendiri.</p>
+              <Link className="button button--light" href="/mulai">Mulai Program 90 Hari <span aria-hidden="true">→</span></Link>
+            </Reveal>
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer">
+        <div className="section-shell site-footer__inner">
+          <div><strong>90 Langkah Lolos</strong><span>•</span><span>Persiapan cerdas menuju ASN</span></div>
+          <small>© 2026 90 Langkah Lolos CPNS</small>
+        </div>
+      </footer>
+    </>
   );
 }
