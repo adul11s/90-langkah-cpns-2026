@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach } from "vitest";
-import { mkdtempSync, rmSync, existsSync } from "node:fs";
+import { mkdtempSync, rmSync, existsSync, mkdirSync, symlinkSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -116,6 +116,17 @@ describe("P1: mode filesystem menyimpan seluruh state", () => {
     expect(existsSync(join(dataDir, "exam-drafts", "day-001-guided.json"))).toBe(false);
   });
 
+  it("save() TIDAK menghapus attempt yang hilang dari state lokal (attempt append-only)", async () => {
+    const { FileStorageAdapter } = await importAdapter();
+    const adapter = new FileStorageAdapter();
+    await adapter.save({ profile, progress, attempts: [attempt("a1")], drafts: [] });
+    // State baru tanpa attempt a1 (misal hasil load di tab lain) tidak boleh menghapus a1.
+    await adapter.save({ profile, progress, attempts: [], drafts: [] });
+    expect(existsSync(join(dataDir, "attempts", "a1.json"))).toBe(true);
+    const loaded = await adapter.load();
+    expect(loaded.attempts.map((a: { attemptId: string }) => a.attemptId)).toEqual(["a1"]);
+  });
+
   it("reset() membersihkan attempts dan drafts di filesystem", async () => {
     const { FileStorageAdapter } = await importAdapter();
     const adapter = new FileStorageAdapter();
@@ -154,5 +165,60 @@ describe("P1: mode filesystem menyimpan seluruh state", () => {
     expect((await del({ kind: "nope" })).status).toBe(400);
     expect((await del({})).status).toBe(400);
     expect((await del({ kind: "attempt", id: "a1" })).status).toBe(200);
+  });
+});
+
+describe("P1: folder koleksi dilindungi dari symlink", () => {
+  let restoreFetch: () => void;
+
+  beforeEach(async () => {
+    restoreFetch = await stubFetch();
+  });
+  afterEach(() => {
+    restoreFetch();
+  });
+
+  async function importAdapterAndRoute() {
+    const { FileStorageAdapter } = await importAdapter();
+    return { adapter: new FileStorageAdapter() };
+  }
+
+  function symlinkCollection(folder: string, targetDir: string): void {
+    mkdirSync(targetDir, { recursive: true });
+    mkdirSync(dataDir, { recursive: true });
+    symlinkSync(targetDir, join(dataDir, folder));
+  }
+
+  it("readCollection menolak folder attempts yang berupa symlink", async () => {
+    symlinkCollection("attempts", join(tmp, "evil-attempts"));
+    const storage = await import(pathToFileURL(join(ROOT, "src", "server", "file-storage.ts")).href);
+    expect(() => storage.readCollection("attempt")).toThrow(/symlink/i);
+  });
+
+  it("deleteCollection menolak folder koleksi yang berupa symlink", async () => {
+    symlinkCollection("exam-drafts", join(tmp, "evil-drafts"));
+    const storage = await import(pathToFileURL(join(ROOT, "src", "server", "file-storage.ts")).href);
+    expect(() => storage.deleteCollection("exam-draft")).toThrow(/symlink/i);
+  });
+
+  it("writeRecord menolak menulis ke folder koleksi yang berupa symlink", async () => {
+    symlinkCollection("attempts", join(tmp, "evil-attempts"));
+    const storage = await import(pathToFileURL(join(ROOT, "src", "server", "file-storage.ts")).href);
+    await expect(storage.writeRecord("attempt", "a1", attempt("a1"))).rejects.toThrow(/symlink/i);
+  });
+
+  it("deleteRecord menolak folder koleksi yang berupa symlink", async () => {
+    symlinkCollection("attempts", join(tmp, "evil-attempts"));
+    const storage = await import(pathToFileURL(join(ROOT, "src", "server", "file-storage.ts")).href);
+    expect(() => storage.deleteRecord("attempt", "a1")).toThrow(/symlink/i);
+  });
+
+  it("deleteRecord menolak data dir yang berupa symlink", async () => {
+    // Seluruh data/local disimbolinkan ke folder jahat.
+    rmSync(dataDir, { recursive: true, force: true });
+    mkdirSync(join(tmp, "evil-root"), { recursive: true });
+    symlinkSync(join(tmp, "evil-root"), dataDir);
+    const storage = await import(pathToFileURL(join(ROOT, "src", "server", "file-storage.ts")).href);
+    expect(() => storage.deleteRecord("attempt", "a1")).toThrow(/symlink/i);
   });
 });

@@ -54,14 +54,8 @@ export class FileStorageAdapter {
       throw new Error(`Route /api/local/state tidak tersedia (HTTP ${res.status}).`);
     }
     const remote = (await res.json()) as { attempts: Record<string, unknown>; drafts: Record<string, unknown> };
-    const remoteAttemptIds = Object.keys(remote.attempts ?? {});
-    const localAttemptIds = new Set(state.attempts.map((a) => a.attemptId));
-    const removedAttempts = await Promise.all(
-      remoteAttemptIds
-        .filter((id) => !localAttemptIds.has(id))
-        .map((id) => this.deleteRecord("attempt", id)),
-    );
-
+    // Attempt append-only: tidak pernah dihapus otomatis saat sinkronisasi.
+    // Hanya draft yang disinkronkan dua arah (draft bukan record immutable).
     const remoteDraftIds = Object.keys(remote.drafts ?? {});
     const localDraftIds = new Set(state.drafts.map((d) => d.examId));
     const removedDrafts = await Promise.all(
@@ -74,7 +68,7 @@ export class FileStorageAdapter {
       ...state.attempts.map((attempt) => this.writeKind("attempt", attempt, attempt.attemptId)),
       ...state.drafts.map((draft) => this.writeKind("exam-draft", draft, draft.examId)),
     ]);
-    void [removedAttempts, removedDrafts, written];
+    void [removedDrafts, written];
   }
 
   async addAttempt(attempt: AttemptV1): Promise<boolean> {

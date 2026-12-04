@@ -55,12 +55,30 @@ function rejectSymlink(path: string): void {
   }
 }
 
+/** Tolak bila folder data (root atau subfolder) berupa symlink atau bukan direktori. */
+function rejectSymlinkDir(dir: string): void {
+  let st;
+  try {
+    st = lstatSync(/*turbopackIgnore: true*/ dir);
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") return;
+    throw err;
+  }
+  if (st.isSymbolicLink()) {
+    throw new Error(`Direktori adalah symlink, ditolak: ${dir}`);
+  }
+  if (!st.isDirectory()) {
+    throw new Error(`Bukan direktori: ${dir}`);
+  }
+}
+
 export async function writeSection(section: string, data: unknown): Promise<void> {
   const payload = JSON.stringify(data, null, 2);
   if (Buffer.byteLength(payload, "utf8") > MAX_PAYLOAD_BYTES) {
     throw new Error(`Payload section "${section}" terlalu besar (batas ${MAX_PAYLOAD_BYTES} byte)`);
   }
   const path = sectionPath(section);
+  rejectSymlinkDir(dataDir());
   mkdirSync(/*turbopackIgnore: true*/dataDir(), { recursive: true });
   // Tolak symlink pada target maupun file sementara (aturan setara core/storage.py).
   rejectSymlink(path);
@@ -76,6 +94,8 @@ export async function writeSection(section: string, data: unknown): Promise<void
 export function readCollection(kind: string): Record<string, unknown> {
   const folder = collectionFolder(kind);
   const dir = join(/*turbopackIgnore: true*/dataDir(), folder);
+  rejectSymlinkDir(dataDir());
+  rejectSymlinkDir(dir);
   if (!existsSync(/*turbopackIgnore: true*/dir)) return {};
   const out: Record<string, unknown> = {};
   for (const name of readdirSync(/*turbopackIgnore: true*/dir)) {
@@ -106,6 +126,8 @@ export function deleteRecord(kind: string, id: string): boolean {
     throw new Error(`ID record tidak valid: ${id}`);
   }
   const path = join(/*turbopackIgnore: true*/dataDir(), folder, `${id}.json`);
+  rejectSymlinkDir(dataDir());
+  rejectSymlinkDir(join(/*turbopackIgnore: true*/dataDir(), folder));
   if (!existsSync(/*turbopackIgnore: true*/path)) return false;
   rejectSymlink(path);
   rmSync(/*turbopackIgnore: true*/path);
@@ -116,6 +138,8 @@ export function deleteRecord(kind: string, id: string): boolean {
 export function deleteCollection(kind: string): number {
   const folder = collectionFolder(kind);
   const dir = join(/*turbopackIgnore: true*/dataDir(), folder);
+  rejectSymlinkDir(dataDir());
+  rejectSymlinkDir(dir);
   if (!existsSync(/*turbopackIgnore: true*/dir)) return 0;
   let removed = 0;
   for (const name of readdirSync(/*turbopackIgnore: true*/dir)) {
@@ -142,6 +166,8 @@ export async function writeRecord(kind: string, id: string, data: unknown): Prom
     throw new Error(`Payload record "${id}" terlalu besar (batas ${MAX_PAYLOAD_BYTES} byte)`);
   }
   const dir = join(/*turbopackIgnore: true*/dataDir(), folder);
+  rejectSymlinkDir(dataDir());
+  rejectSymlinkDir(dir);
   mkdirSync(/*turbopackIgnore: true*/dir, { recursive: true });
   const path = join(/*turbopackIgnore: true*/dir, `${id}.json`);
   if (kind === "attempt" && existsSync(/*turbopackIgnore: true*/path)) {
