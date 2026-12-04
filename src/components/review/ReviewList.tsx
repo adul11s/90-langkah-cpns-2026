@@ -4,10 +4,9 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useApp } from "@/state/AppProvider";
 import { analyzeAttempt, weakCompetencies, type ReviewItem } from "@/domain/review";
-import { loadRoadmap, loadContentIndex } from "@/content/loader";
+import { loadRoadmap } from "@/content/loader";
 
 const roadmap = loadRoadmap();
-const index = loadContentIndex();
 
 const competencyDays = new Map<string, number[]>();
 for (const day of roadmap.days) {

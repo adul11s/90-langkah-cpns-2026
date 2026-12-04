@@ -9,7 +9,6 @@ import {
   isExpired, nextAttemptNumber, type PracticeMode,
 } from "@/domain/exam";
 import type { DayContentBundle } from "@/content/types";
-import type { DraftV1 } from "@/types/exam";
 import type { AttemptV1 } from "@/types/attempt";
 
 function ModePicker({
@@ -43,9 +42,8 @@ export default function PracticeRunner({ day }: { day: number }) {
   const [bundle, setBundle] = useState<DayContentBundle | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
-  const [draft, setDraft] = useState<DraftV1 | null>(null);
   const [result, setResult] = useState<AttemptV1 | null>(null);
-  const [submittedExamId, setSubmittedExamId] = useState<string | null>(null);
+  const [nowTick, setNowTick] = useState<number | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -62,20 +60,18 @@ export default function PracticeRunner({ day }: { day: number }) {
     };
   }, [day]);
 
-  // Pulihkan draft aktif dari storage lokal saat hydrate.
+  // Timer sekali per detik untuk countdown (client interaktif).
   useEffect(() => {
-    if (bundle === null || draft !== null) return;
-    const examId = `day-${String(day).padStart(3, "0")}-`;
-    const active = state.drafts.find((item) => item.examId.startsWith(examId));
-    if (active !== undefined && state.profile !== null && !isExpired(active, new Date().toISOString())) {
-      setDraft(active);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state.hydrated, bundle]);
+    const interval = setInterval(() => setNowTick(Date.now()), 1000);
+    return () => clearInterval(interval);
+  }, []);
+
+  const examPrefix = `day-${String(day).padStart(3, "0")}-`;
+  // Draft dari satu sumber kebenaran: context state (ter-hydrate dari storage).
+  const draft = state.drafts.find((item) => item.examId.startsWith(examPrefix)) ?? null;
 
   const persistDraft = useCallback(
-    (next: DraftV1) => {
-      setDraft(next);
+    (next: Awaited<ReturnType<typeof startDraft>>) => {
       dispatch({ type: "UPSERT_DRAFT", draft: next });
       saveDraft(next).catch((err: unknown) => {
         setError(err instanceof Error ? err.message : "Gagal menyimpan draft.");
@@ -93,7 +89,6 @@ export default function PracticeRunner({ day }: { day: number }) {
       const next = startDraft(bundle, mode, now, attemptId, attemptId);
       persistDraft(next);
       setResult(null);
-      setSubmittedExamId(null);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Gagal memulai latihan.");
     } finally {
@@ -130,9 +125,7 @@ export default function PracticeRunner({ day }: { day: number }) {
       await deleteDraft(draft.examId);
       dispatch({ type: "ADD_ATTEMPT", attempt });
       dispatch({ type: "DELETE_DRAFT", examId: draft.examId });
-      setDraft(null);
       setResult(attempt);
-      setSubmittedExamId(draft.examId);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Gagal menyimpan attempt.");
     } finally {
@@ -179,29 +172,29 @@ export default function PracticeRunner({ day }: { day: number }) {
       </section>
     );
   }
-  if (draft !== null && draft.examId === `day-${String(day).padStart(3, "0")}-${draft.mode}`) {
+  if (draft !== null && draft.examId.startsWith(examPrefix)) {
     const pub = draftToPublic(draft);
     const questions = pub.questions;
     const current = questions.find((q) => q.id === draft.currentQuestionId) ?? questions[0];
-    const currentHints = draft.mode === "guided" ? ((current.hints as string[] | undefined) ?? []) : [];
     const selected = draft.answers[current.id]?.selectedOptionId ?? null;
     const answered = draft.questionIds.filter((id) => draft.answers[id]?.selectedOptionId != null).length;
+    const remaining =
+      draft.deadlineAt !== null && draft.deadlineAt !== undefined
+        ? Math.max(0, Math.ceil((new Date(draft.deadlineAt).getTime() - (nowTick ?? 0)) / 1000))
+        : null;
+    const expired = isExpired(draft, new Date().toISOString());
     return (
       <section className="runner" aria-label={`Latihan ${draft.mode}`}>
         <p>
           Mode <strong>{draft.mode}</strong> · {answered}/{draft.questionIds.length} terjawab
-          {draft.durationSeconds !== null && (
-            <>
-              {" "}· sisa waktu {Math.max(0, Math.ceil((new Date(draft.deadlineAt ?? "").getTime() - Date.now()) / 1000))} dtk
-            </>
-          )}
+          {remaining !== null && <> · sisa waktu {remaining} dtk</>}
         </p>
         <p className="question">
           <strong>{current.id}</strong> · {current.category} · {current.question}
         </p>
-        {draft.mode === "guided" && currentHints.length > 0 && (
+        {draft.mode === "guided" && Array.isArray(current.hints) && current.hints.length > 0 && (
           <ul className="hints">
-            {currentHints.map((hint, i) => (
+            {(current.hints as string[]).map((hint, i) => (
               <li key={i}>{hint}</li>
             ))}
           </ul>
@@ -226,8 +219,13 @@ export default function PracticeRunner({ day }: { day: number }) {
             onClick={() => {
               const idx = draft.questionIds.indexOf(current.id);
               if (idx > 0) {
-                const prevId = draft.questionIds[idx - 1];
-                setDraft(saveDraftAnswer(draft, { questionId: current.id, currentQuestionId: prevId, now: new Date().toISOString() }));
+                persistDraft(
+                  saveDraftAnswer(draft, {
+                    questionId: current.id,
+                    currentQuestionId: draft.questionIds[idx - 1],
+                    now: new Date().toISOString(),
+                  }),
+                );
               }
             }}
             disabled={busy || draft.questionIds.indexOf(current.id) === 0}
@@ -239,8 +237,13 @@ export default function PracticeRunner({ day }: { day: number }) {
             onClick={() => {
               const idx = draft.questionIds.indexOf(current.id);
               if (idx < draft.questionIds.length - 1) {
-                const nextId = draft.questionIds[idx + 1];
-                setDraft(saveDraftAnswer(draft, { questionId: current.id, currentQuestionId: nextId, now: new Date().toISOString() }));
+                persistDraft(
+                  saveDraftAnswer(draft, {
+                    questionId: current.id,
+                    currentQuestionId: draft.questionIds[idx + 1],
+                    now: new Date().toISOString(),
+                  }),
+                );
               }
             }}
             disabled={busy || draft.questionIds.indexOf(current.id) === draft.questionIds.length - 1}
@@ -248,7 +251,7 @@ export default function PracticeRunner({ day }: { day: number }) {
             Berikutnya →
           </button>
           <button type="button" className="submit" onClick={submit} disabled={busy}>
-            {isExpired(draft, new Date().toISOString()) ? "Waktu habis — kumpulkan" : "Kumpulkan jawaban"}
+            {expired ? "Waktu habis — kumpulkan" : "Kumpulkan jawaban"}
           </button>
         </p>
         <p className="hint">Jawaban disimpan otomatis di perangkat ini; refresh tidak menghapus pekerjaan.</p>
