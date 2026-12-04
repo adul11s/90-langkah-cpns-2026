@@ -4,13 +4,15 @@
  * menampilkan label status (mis. UNVERIFIED/DRAFT) apa adanya.
  */
 
-export type ContentStatus = "DRAFT" | "VALIDATED" | "UNVERIFIED";
+export type LessonStatus = "DRAFT" | "VALIDATED" | "PUBLISHED";
+export type QuestionStatus = "PLANNED" | "DRAFT" | "VALIDATED" | "PUBLISHED";
+export type QuestionCategory = "TWK" | "TIU" | "TKP" | "SKB";
 
 export type SourceRef = {
   id: string;
   title: string;
   locator: string;
-  status: ContentStatus | "VERIFIED";
+  status: "VERIFIED" | "UNVERIFIED";
   url: string | null;
   verifiedOn: string | null;
 };
@@ -32,7 +34,7 @@ export type ManifestLesson = {
   id: string;
   day: number;
   version: number;
-  status: ContentStatus;
+  status: LessonStatus;
   title: string;
   prerequisites: string[];
   durationMinutes: number;
@@ -49,7 +51,7 @@ export type ManifestLesson = {
 
 export type Manifest = {
   schemaVersion: string;
-  status: ContentStatus;
+  status: LessonStatus;
   defaultStartDate: string;
   totalDays: number;
   timezone: string;
@@ -63,7 +65,7 @@ export type DayMetadata = {
   day: number;
   version: number;
   title: string;
-  status: ContentStatus;
+  status: LessonStatus;
   prerequisites: string[];
   durationMinutes: number;
   competencies: string[];
@@ -84,7 +86,7 @@ export type PracticeQuestion = {
   schemaVersion: string;
   id: string;
   version: number;
-  category: "TWK" | "TIU" | "TKP";
+  category: QuestionCategory;
   subcategory: string;
   topic?: string;
   competencyId: string;
@@ -97,7 +99,7 @@ export type PracticeQuestion = {
   sourceType: string;
   sourceReference: string | null;
   media: unknown[];
-  status: ContentStatus;
+  status: QuestionStatus;
   /** Kunci jawaban; UI latihan tidak menampilkannya sebelum submit. */
   correctOptionId?: string;
   /** Bobot TKP 1–5; soal objektif TKA/TIU tidak memilikinya. */
@@ -132,7 +134,7 @@ export type RoadmapDay = {
   activities: unknown[];
   evaluation: unknown;
   target: string;
-  status: ContentStatus;
+  status: LessonStatus;
 };
 
 export type Roadmap = {
@@ -156,7 +158,7 @@ export type ContentIndexEntry = {
   id: string;
   day: number;
   title: string;
-  status: ContentStatus;
+  status: LessonStatus;
 };
 
 export type ContentIndex = {
