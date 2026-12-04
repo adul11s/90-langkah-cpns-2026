@@ -4,7 +4,8 @@ import type { PracticeQuestion } from "@/content/types";
 export type DraftV1 = {
   draftId: string;
   examId: string;
-  day: number;
+  /** Hari belajar 1–90; `null` untuk tryout lintas-hari (wajib dengan field tryout). */
+  day: number | null;
   mode: string;
   examType: string;
   examVersion: number;
@@ -20,4 +21,9 @@ export type DraftV1 = {
   scoringConfigSnapshot: Record<string, unknown>;
   seed: string;
   expiresAt?: string;
+  /** Field tryout (spec 2026-12-04-tryout-design.md). */
+  tryoutId?: string;
+  tryoutLevel?: 1 | 2 | 3 | 4 | 5;
+  setId?: string;
+  questionOrder?: string[];
 };

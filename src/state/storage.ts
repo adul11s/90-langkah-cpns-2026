@@ -104,7 +104,9 @@ export function parseAttempt(raw: unknown, diag: ParseDiagnostics = { rejected: 
     typeof raw.attemptId === "string" && /^[A-Za-z0-9._-]{1,64}$/.test(raw.attemptId) &&
     typeof raw.examId === "string" && raw.examId.length > 0 && raw.examId.length <= 64 &&
     safeNumber(raw.examVersion, 1, Number.MAX_SAFE_INTEGER) && Number.isInteger(raw.examVersion) &&
-    safeNumber(raw.day, 1, 90) && Number.isInteger(raw.day) &&
+    (raw.day === null
+      ? tryoutAttemptFieldsValid(raw)
+      : safeNumber(raw.day, 1, 90) && Number.isInteger(raw.day)) &&
     typeof raw.examType === "string" && raw.examType.length <= 32 &&
     typeof raw.examMode === "string" && raw.examMode.length <= 32 &&
     validTimestamp(raw.startedAt) &&
@@ -143,6 +145,26 @@ export function parseAttempts(raw: unknown, diag: ParseDiagnostics = { rejected:
   return out;
 }
 
+/** Tryout attempt: day null diizinkan hanya dengan field tryout lengkap. */
+function tryoutAttemptFieldsValid(raw: Record<string, unknown>): boolean {
+  if (typeof raw.tryoutId !== "string" || raw.tryoutId.length === 0 || raw.tryoutId.length > 64) return false;
+  if (typeof raw.setId !== "string" || raw.setId.length === 0 || raw.setId.length > 64) return false;
+  if (!Number.isInteger(raw.tryoutLevel) || (raw.tryoutLevel as number) < 1 || (raw.tryoutLevel as number) > 5) return false;
+  if (!Array.isArray(raw.questionOrder) || (raw.questionOrder as unknown[]).length === 0) return false;
+  if (!(raw.questionOrder as unknown[]).every((id) => typeof id === "string")) return false;
+  return raw.examMode === "mini" || raw.examMode === "real";
+}
+
+/** Tryout draft: day null diizinkan hanya dengan field tryout lengkap. */
+function tryoutFieldsValid(raw: Record<string, unknown>): boolean {
+  if (typeof raw.tryoutId !== "string" || raw.tryoutId.length === 0 || raw.tryoutId.length > 64) return false;
+  if (typeof raw.setId !== "string" || raw.setId.length === 0 || raw.setId.length > 64) return false;
+  if (!Number.isInteger(raw.tryoutLevel) || (raw.tryoutLevel as number) < 1 || (raw.tryoutLevel as number) > 5) return false;
+  if (!Array.isArray(raw.questionOrder) || (raw.questionOrder as unknown[]).length === 0) return false;
+  if (!(raw.questionOrder as unknown[]).every((id) => typeof id === "string")) return false;
+  return raw.mode === "mini" || raw.mode === "real";
+}
+
 export function parseDraft(raw: unknown, diag: ParseDiagnostics = { rejected: [] }): DraftV1 | null {
   if (!isPlainObject(raw)) {
     diag.rejected.push("draft");
@@ -151,7 +173,9 @@ export function parseDraft(raw: unknown, diag: ParseDiagnostics = { rejected: []
   const ok =
     typeof raw.draftId === "string" && /^[A-Za-z0-9._-]{1,64}$/.test(raw.draftId) &&
     typeof raw.examId === "string" && raw.examId.length > 0 && raw.examId.length <= 64 &&
-    safeNumber(raw.day, 1, 90) && Number.isInteger(raw.day) &&
+    (raw.day === null
+      ? tryoutFieldsValid(raw)
+      : safeNumber(raw.day, 1, 90) && Number.isInteger(raw.day)) &&
     typeof raw.mode === "string" && raw.mode.length <= 32 &&
     typeof raw.examType === "string" && raw.examType.length <= 32 &&
     safeNumber(raw.examVersion, 1, Number.MAX_SAFE_INTEGER) &&

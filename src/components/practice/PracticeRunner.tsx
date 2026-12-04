@@ -119,7 +119,7 @@ export default function PracticeRunner({ day }: { day: number }) {
       const attempt = finishAttempt(
         draft,
         now,
-        nextAttemptNumber(state.attempts, draft.day, draft.mode),
+        nextAttemptNumber(state.attempts, draft.day ?? 0, draft.mode),
       );
       await addAttempt(attempt);
       await deleteDraft(draft.examId);

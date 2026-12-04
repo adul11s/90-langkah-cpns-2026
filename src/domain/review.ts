@@ -43,7 +43,7 @@ export function analyzeAttempt(attempt: AttemptV1): ReviewItem[] {
     items.push({
       questionId: String(answer.questionId ?? answer.id ?? ""),
       attemptId: attempt.attemptId,
-      day: attempt.day,
+      day: attempt.day ?? 0,
       category: String(answer.category ?? ""),
       competencyId: String(answer.competencyId ?? ""),
       question: answerText(answer),
