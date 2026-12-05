@@ -6,6 +6,8 @@ Aplikasi belajar CPNS 90 hari berbasis Next.js, React, dan TypeScript. Project i
 
 **Dokumentasi arsitektur:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 
+**Audit sumber historis:** [references/verification/historical-skd-skb.md](./references/verification/historical-skd-skb.md)
+
 ## Kenapa project ini menarik?
 
 - Kurikulum belajar 90 hari dengan materi, latihan, review, dan tryout SKD.

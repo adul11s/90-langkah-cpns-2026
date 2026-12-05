@@ -8,6 +8,7 @@ const LINKS: Array<[string, string]> = [
   ["Dashboard", "/dashboard"],
   ["Materi", "/hari/1"],
   ["Tryout", "/tryout"],
+  ["Referensi", "/referensi"],
   ["Review", "/review"],
   ["Pengaturan", "/pengaturan"],
 ];
