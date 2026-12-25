@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { AppProvider } from "@/state/AppProvider";
 
@@ -17,6 +18,8 @@ export default function RootLayout({
     <html lang="id" data-scroll-behavior="smooth">
       <body>
         <AppProvider>{children}</AppProvider>
+        {/* Hitung kunjungan halaman; hanya di Vercel, mode lokal tetap offline. */}
+        {process.env.VERCEL === "1" && <Analytics />}
       </body>
     </html>
   );

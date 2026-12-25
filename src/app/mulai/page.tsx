@@ -8,8 +8,9 @@ export default function MulaiPage() {
       <main className="app-main">
       <h1 className="page-title">Mulai langkah pertama</h1>
       <p>
-        Buat profil belajar lokal. Data disimpan di perangkat Anda — tidak ada
-        server yang menyimpannya.
+        Buat profil belajar lokal. Data belajar disimpan di perangkat Anda — tidak
+        ada server yang menyimpannya. Di situs publik, kami hanya menghitung
+        kunjungan halaman secara anonim.
       </p>
       <MulaiForm />
     </main>
