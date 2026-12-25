@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import PlacementCard from "../practice/PlacementCard";
 import { loadRoadmap, loadContentIndex } from "@/content/loader";
 import { useApp } from "@/state/AppProvider";
 import { dashboardSummary } from "@/state/selectors";
@@ -77,6 +78,7 @@ export default function DashboardView() {
           terhapus tidak dapat dipulihkan tanpa backup.
         </p>
       )}
+      <PlacementCard attempts={state.attempts} completed={state.progress?.completedDays} />
       <section className="next-actions">
         <h3>Lanjutkan belajar</h3>
         <p>

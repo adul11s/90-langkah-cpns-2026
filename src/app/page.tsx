@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ShortHighlight from "@/components/landing/ShortHighlight";
 import { loadRoadmap } from "@/content/loader";
 import BrandMark from "@/components/landing/BrandMark";
 import HeroEffects from "@/components/landing/HeroEffects";
@@ -42,6 +43,7 @@ export default function Home() {
           </div>
         </section>
 
+        <ShortHighlight />
         <LandingPhases days={roadmap.days} />
         <SkdPillars />
         <MiniQuiz />

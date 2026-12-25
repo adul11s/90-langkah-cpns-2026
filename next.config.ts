@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 /**
  * Security headers untuk semua route (dev, produksi, dan Vercel).
- * CSP: aplikasi tidak memakai resource eksternal; 'unsafe-inline' untuk
+ * CSP: pemutar YouTube dimuat saat terlihat atau diklik. 'unsafe-inline' untuk
  * script/style diperlukan oleh payload RSC inline Next.js. Penguatan lanjutan
  * (nonce via middleware) dapat mengganti 'unsafe-inline' bila diperlukan.
  *
@@ -23,11 +23,12 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+      `script-src 'self' 'unsafe-inline' https://www.youtube.com/iframe_api https://www.youtube.com/s/player/${isDev ? " 'unsafe-eval'" : ""}`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: blob:",
       "font-src 'self' data:",
       "connect-src 'self'",
+      "frame-src https://www.youtube-nocookie.com",
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",

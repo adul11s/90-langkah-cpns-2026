@@ -47,7 +47,7 @@ export default function MulaiForm() {
     try {
       dispatch({ type: "SET_PROFILE", profile, now });
       await persist({ profile, progress: state.progress, attempts: state.attempts, drafts: state.drafts });
-      router.push("/dashboard");
+      router.push(state.profile ? "/dashboard" : "/diagnostik");
     } catch (err) {
       setStorageError(err instanceof Error ? err.message : "Gagal menyimpan profil.");
     } finally {

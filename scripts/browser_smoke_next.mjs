@@ -110,6 +110,37 @@ try {
   await evaluate(`document.querySelector(".mini-quiz__options button").click()`);
   await waitFor(`(document.querySelector(".mini-quiz__answer")?.textContent ?? "").length > 0`);
   console.log("landing + mini kuis OK");
+  await call("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "no-preference" }] });
+  await call("Page.navigate", { url: origin + "/?short-test" });
+  await waitFor('location.search === "?short-test" && !!document.querySelector(".short-highlight button")');
+  await evaluate('document.querySelector(".short-highlight button").scrollIntoView({block:"center",behavior:"instant"})');
+  await waitFor('!!document.querySelector(\'.short-highlight iframe[src*="autoplay=1"][src*="mute=1"]\')');
+  console.log("Short dimuat dengan autoplay senyap saat scroll OK");
+  await call("Page.navigate", { url: origin + "/?sound-test" });
+  await waitFor('location.search === "?sound-test" && !!document.querySelector(".short-highlight button") && scrollY===0');
+  // Simulasi penolakan autoplay pertama tanpa mengandalkan kebijakan audio mesin CI.
+  await evaluate(`window.YT = {Player: class {
+    muted=false;
+    constructor(frame,{events}) { this.events=events; window.testPlays=[]; events.onReady({target:this}); }
+    mute(){this.muted=true}
+    unMute(){this.muted=false}
+    isMuted(){return this.muted}
+    playVideo(){
+      window.testPlays.push(this.muted);
+      if(window.testPlays.length===1) this.events.onAutoplayBlocked({target:this});
+      else this.events.onStateChange({target:this,data:1});
+    }
+  }}; void 0`);
+  await delay(400);
+  for (const type of ["mousePressed","mouseReleased"]) {
+    await call("Input.dispatchMouseEvent",{type,x:5,y:320,button:"left",clickCount:1});
+  }
+  await evaluate('document.querySelector(".short-highlight button").scrollIntoView({block:"center",behavior:"instant"})');
+  await waitFor('!!document.querySelector(".sound-toggle")');
+  assert.deepEqual(await evaluate("window.testPlays"),[false,true]);
+  await evaluate('document.querySelector(".sound-toggle").click()');
+  assert.deepEqual(await evaluate("window.testPlays"),[false,true,false]);
+  console.log("Smart autoplay + fallback + unmute OK");
 
   // 2. Onboarding: isi form, submit, diarahkan ke /dashboard.
   await call("Page.navigate", { url: `${origin}/mulai` });
@@ -127,6 +158,8 @@ try {
     set("#targetMinistry", "Kemenkeu Uji");
   `);
   await evaluate(`document.querySelector('button[type=submit]').click()`);
+  await waitFor(`location.pathname==='/diagnostik' && document.body.innerText.includes("Mulai tes diagnostik")`);
+  await evaluate(`document.querySelector('.placement-panel a[href="/dashboard"]').click()`);
   await waitFor(`location.pathname==='/dashboard' && document.body.innerText.includes("Uji Smoke")`);
   console.log("onboarding → dashboard OK");
 
@@ -135,6 +168,15 @@ try {
   await waitFor(`document.readyState==='complete'`);
   await waitFor(`document.body.innerText.includes("Uji Smoke") && document.body.innerText.includes("Kemenkeu Uji")`);
   console.log("persistence localStorage OK");
+  await call("Page.navigate", {url: origin + "/diagnostik"});
+  await waitFor('!!document.querySelector(".placement-panel button")');
+  await evaluate('document.querySelector(".placement-panel button").click()');
+  await waitFor('document.querySelectorAll(".placement-grid button").length===50');
+  await evaluate('document.querySelector(".options button").click()');
+  await waitFor('document.body.innerText.includes("1/50")');
+  await call("Page.reload");
+  await waitFor('document.body.innerText.includes("1/50")');
+  console.log("diagnostik 50 soal + refresh OK");
 
   // 4. Materi hari 1 memuat konten dan tombol tandai selesai.
   await call("Page.navigate", { url: `${origin}/hari/1` });

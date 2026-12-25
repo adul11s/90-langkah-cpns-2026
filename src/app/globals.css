@@ -24,6 +24,31 @@
 }
 
 * { box-sizing: border-box; }
+.short-highlight, .placement-panel {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  margin-block: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 14px 42px #0f172a12;
+}
+.placement-panel { background: white; border: 1px solid var(--slate-200); }
+.placement-panel label { display: grid; grid-template-columns: 3rem 1fr 4rem; gap: .8rem; align-items: center; }
+.placement-panel progress { width: 100%; accent-color: var(--emerald-600); }
+.placement-panel summary { cursor: pointer; margin-block: 1rem; }
+.placement-panel a:not(.cta) { color: #046653; text-decoration: underline; }
+.placement-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(44px,1fr)); gap: .45rem; margin-block: 1rem; }
+.placement-grid button { min-height: 44px; border-radius: .6rem; border: 1px solid #94a3b8; background: white; color: var(--ink); cursor: pointer; }
+.placement-grid button[data-filled=true] { background: #065f46; color: white; }
+.placement-grid button[aria-current] { outline: 3px solid var(--gold-400); }
+.short-highlight { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-around; gap: 2rem; color: white; background: radial-gradient(circle at 85% 0%,#115e59, #0f172a 65%); }
+.short-highlight > div { flex: 1 1 19rem; max-width: 36rem; }
+.short-highlight strong { color: var(--gold-400); letter-spacing: .1em; font-size: .8rem; }
+.short-highlight h2 { color: white; font-size: clamp(1.7rem,4vw,3rem); line-height: 1.14; margin-block: 1rem; }
+.short-highlight a { color: var(--emerald-300); font-weight: 700; }
+.short-highlight iframe,.short-highlight button { width: min(100%, 15rem); aspect-ratio: 9/16; border: 1px solid #ffffff38; border-radius: 1.3rem; }
+.short-highlight button { background: linear-gradient(145deg,#0d9488,#080e1e); color: white; font-weight: bold; cursor: pointer; }
+.short-highlight button span { display: grid; place-items: center; margin: 0 auto 1rem; width: 4rem; height: 4rem; border-radius: 50%; background: var(--gold-400); color: #080e1e; transition: transform .2s; }
+.short-highlight button:hover span { transform: scale(1.1); }
+.short-highlight button.sound-toggle { aspect-ratio: auto; width: auto; padding: .65rem 1rem; margin-top: 1rem; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
