@@ -1,7 +1,6 @@
 import { describe, it, expect, beforeAll } from "vitest";
 import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { pathToFileURL } from "node:url";
 import { validateTryoutSet, catalogSets } from "@/domain/tryout";
 import type { TryoutSet } from "@/content/types";
 

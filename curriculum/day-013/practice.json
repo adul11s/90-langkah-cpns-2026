@@ -53,7 +53,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -68,15 +68,15 @@
         },
         {
           "id": "B",
-          "text": "Melarang doa"
+          "text": "Mewajibkan semua pegawai mengikuti satu doa"
         },
         {
           "id": "C",
-          "text": "Menyeragamkan ibadah"
+          "text": "Meminta rekan menunda ibadah sampai jam pulang"
         },
         {
           "id": "D",
-          "text": "Mengabaikan hari besar"
+          "text": "Mencatat ibadah rekan sebagai jam istirahat tambahan"
         }
       ],
       "correctOptionId": "A",
@@ -100,7 +100,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -111,7 +111,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Hiasan"
+          "text": "Memperindah tampilan pintu masuk kantor"
         },
         {
           "id": "B",
@@ -119,11 +119,11 @@
         },
         {
           "id": "C",
-          "text": "Parkir motor"
+          "text": "Menyediakan tempat parkir sepeda motor pegawai"
         },
         {
           "id": "D",
-          "text": "Menambah biaya"
+          "text": "Memisahkan jalur pegawai dan jalur pengunjung"
         }
       ],
       "correctOptionId": "B",
@@ -147,7 +147,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -162,15 +162,15 @@
         },
         {
           "id": "B",
-          "text": "Melayani yang kaya dulu"
+          "text": "Mendahulukan warga yang membayar pajak lebih besar"
         },
         {
           "id": "C",
-          "text": "Melayani keluarga dulu"
+          "text": "Mendahulukan warga yang tinggal paling dekat dengan kantor"
         },
         {
           "id": "D",
-          "text": "Menolak pendatang"
+          "text": "Memberi layanan sama tanpa memperhatikan kebutuhan khusus"
         }
       ],
       "correctOptionId": "A",
@@ -194,7 +194,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Penghambat persatuan"
+          "text": "Hambatan yang harus diseragamkan"
         },
         {
           "id": "B",
@@ -213,11 +213,11 @@
         },
         {
           "id": "C",
-          "text": "Masalah yang harus dihapus"
+          "text": "Urusan daerah, bukan urusan negara"
         },
         {
           "id": "D",
-          "text": "Hal yang dihindari"
+          "text": "Warisan yang cukup disimpan di museum"
         }
       ],
       "correctOptionId": "B",
@@ -288,7 +288,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -299,7 +299,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Bergaul hanya dengan sedaerah"
+          "text": "Bergaul dengan rekan yang sama asal daerahnya"
         },
         {
           "id": "B",
@@ -307,11 +307,11 @@
         },
         {
           "id": "C",
-          "text": "Menyeragamkan tradisi"
+          "text": "Meminta semua rekan memakai tradisi mayoritas"
         },
         {
           "id": "D",
-          "text": "Menghindari kerja lintas divisi"
+          "text": "Menghindari topik budaya agar tidak ada konflik"
         }
       ],
       "correctOptionId": "B",
@@ -335,7 +335,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -346,7 +346,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Hanya untuk KTP lokal"
+          "text": "Diutamakan bagi warga yang ber-KTP setempat"
         },
         {
           "id": "B",
@@ -354,11 +354,11 @@
         },
         {
           "id": "C",
-          "text": "Mengutamakan pejabat"
+          "text": "Diberikan lebih cepat kepada warga yang berjasa"
         },
         {
           "id": "D",
-          "text": "Berbayar lebih"
+          "text": "Sama bagi semua tanpa penyesuaian kebutuhan khusus"
         }
       ],
       "correctOptionId": "B",
@@ -429,7 +429,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -440,7 +440,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Memaksakan budaya mayoritas"
+          "text": "Mengikuti budaya anggota terbanyak"
         },
         {
           "id": "B",
@@ -448,11 +448,11 @@
         },
         {
           "id": "C",
-          "text": "Membubarkan tim"
+          "text": "Meminta atasan memilih satu budaya"
         },
         {
           "id": "D",
-          "text": "Mendiamkan masalah"
+          "text": "Menunggu perbedaan hilang sendiri"
         }
       ],
       "correctOptionId": "B",
@@ -525,7 +525,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -540,15 +540,15 @@
         },
         {
           "id": "B",
-          "text": "Melarang doa"
+          "text": "Mewajibkan semua pegawai mengikuti satu doa"
         },
         {
           "id": "C",
-          "text": "Menyeragamkan ibadah"
+          "text": "Meminta rekan menunda ibadah sampai jam pulang"
         },
         {
           "id": "D",
-          "text": "Mengabaikan hari besar"
+          "text": "Mencatat ibadah rekan sebagai jam istirahat tambahan"
         }
       ],
       "correctOptionId": "A",
@@ -572,7 +572,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -583,7 +583,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Hiasan"
+          "text": "Memperindah tampilan pintu masuk kantor"
         },
         {
           "id": "B",
@@ -591,11 +591,11 @@
         },
         {
           "id": "C",
-          "text": "Parkir motor"
+          "text": "Menyediakan tempat parkir sepeda motor pegawai"
         },
         {
           "id": "D",
-          "text": "Menambah biaya"
+          "text": "Memisahkan jalur pegawai dan jalur pengunjung"
         }
       ],
       "correctOptionId": "B",
@@ -619,7 +619,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -634,15 +634,15 @@
         },
         {
           "id": "B",
-          "text": "Melayani yang kaya dulu"
+          "text": "Mendahulukan warga yang membayar pajak lebih besar"
         },
         {
           "id": "C",
-          "text": "Melayani keluarga dulu"
+          "text": "Mendahulukan warga yang tinggal paling dekat dengan kantor"
         },
         {
           "id": "D",
-          "text": "Menolak pendatang"
+          "text": "Memberi layanan sama tanpa memperhatikan kebutuhan khusus"
         }
       ],
       "correctOptionId": "A",
@@ -666,7 +666,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -677,7 +677,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Penghambat persatuan"
+          "text": "Hambatan yang harus diseragamkan"
         },
         {
           "id": "B",
@@ -685,11 +685,11 @@
         },
         {
           "id": "C",
-          "text": "Masalah yang harus dihapus"
+          "text": "Urusan daerah, bukan urusan negara"
         },
         {
           "id": "D",
-          "text": "Hal yang dihindari"
+          "text": "Warisan yang cukup disimpan di museum"
         }
       ],
       "correctOptionId": "B",
@@ -760,7 +760,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -771,7 +771,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Bergaul hanya dengan sedaerah"
+          "text": "Bergaul dengan rekan yang sama asal daerahnya"
         },
         {
           "id": "B",
@@ -779,11 +779,11 @@
         },
         {
           "id": "C",
-          "text": "Menyeragamkan tradisi"
+          "text": "Meminta semua rekan memakai tradisi mayoritas"
         },
         {
           "id": "D",
-          "text": "Menghindari kerja lintas divisi"
+          "text": "Menghindari topik budaya agar tidak ada konflik"
         }
       ],
       "correctOptionId": "B",
@@ -807,7 +807,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -818,7 +818,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Hanya untuk KTP lokal"
+          "text": "Diutamakan bagi warga yang ber-KTP setempat"
         },
         {
           "id": "B",
@@ -826,11 +826,11 @@
         },
         {
           "id": "C",
-          "text": "Mengutamakan pejabat"
+          "text": "Diberikan lebih cepat kepada warga yang berjasa"
         },
         {
           "id": "D",
-          "text": "Berbayar lebih"
+          "text": "Sama bagi semua tanpa penyesuaian kebutuhan khusus"
         }
       ],
       "correctOptionId": "B",
@@ -901,7 +901,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D013-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bhinneka Tunggal Ika",
       "topic": "Bhinneka dan akses layanan",
@@ -912,7 +912,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Memaksakan budaya mayoritas"
+          "text": "Mengikuti budaya anggota terbanyak"
         },
         {
           "id": "B",
@@ -920,11 +920,11 @@
         },
         {
           "id": "C",
-          "text": "Membubarkan tim"
+          "text": "Meminta atasan memilih satu budaya"
         },
         {
           "id": "D",
-          "text": "Mendiamkan masalah"
+          "text": "Menunggu perbedaan hilang sendiri"
         }
       ],
       "correctOptionId": "B",

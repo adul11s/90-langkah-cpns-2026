@@ -314,7 +314,8 @@ function buildSet(level) {
   tkp.slice(0, BLUEPRINT.TKP).forEach((item, i) => {
     const optionTexts = rotateOptions(item[1], [item[2], item[3], item[4], item[5]], i % 5);
     const bestOptionId = "ABCDE"[optionTexts.indexOf(item[1])];
-    const optionScores = Object.fromEntries(optionTexts.map((_, optionIndex) => ["ABCDE"[optionIndex], 5 - optionIndex]));
+    // item[1..5] ditulis urut bobot 5..1; bobot mengikuti teks, bukan huruf setelah diputar.
+    const optionScores = Object.fromEntries(optionTexts.map((text, optionIndex) => ["ABCDE"[optionIndex], 6 - item.indexOf(text, 1)]));
     questions.push({
       schemaVersion: "1.0", id: mkId("TKP", i), version: 1, category: "TKP",
       subcategory: "Layanan publik", competencyId: "tkp-layanan", difficulty: level,

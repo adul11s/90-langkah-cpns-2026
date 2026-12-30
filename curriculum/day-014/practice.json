@@ -147,7 +147,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D014-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Review",
       "topic": "Review fundamental",
@@ -158,7 +158,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Federal"
+          "text": "Federal berbentuk Republik"
         },
         {
           "id": "B",
@@ -166,11 +166,11 @@
         },
         {
           "id": "C",
-          "text": "Serikat"
+          "text": "Kesatuan berbentuk Kerajaan"
         },
         {
           "id": "D",
-          "text": "Monarki"
+          "text": "Serikat berbentuk Republik"
         }
       ],
       "correctOptionId": "B",
@@ -619,7 +619,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D014-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Review",
       "topic": "Review fundamental",
@@ -630,7 +630,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Federal"
+          "text": "Federal berbentuk Republik"
         },
         {
           "id": "B",
@@ -638,11 +638,11 @@
         },
         {
           "id": "C",
-          "text": "Serikat"
+          "text": "Kesatuan berbentuk Kerajaan"
         },
         {
           "id": "D",
-          "text": "Monarki"
+          "text": "Serikat berbentuk Republik"
         }
       ],
       "correctOptionId": "B",
@@ -1091,7 +1091,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D014-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Diagnosis pola kesalahan",
       "topic": "Review fundamental",
@@ -1102,7 +1102,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Federal"
+          "text": "Federal berbentuk Republik"
         },
         {
           "id": "B",
@@ -1110,11 +1110,11 @@
         },
         {
           "id": "C",
-          "text": "Serikat"
+          "text": "Kesatuan berbentuk Kerajaan"
         },
         {
           "id": "D",
-          "text": "Monarki"
+          "text": "Serikat berbentuk Republik"
         }
       ],
       "correctOptionId": "B",

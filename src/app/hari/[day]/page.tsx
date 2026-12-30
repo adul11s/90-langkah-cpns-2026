@@ -6,6 +6,7 @@ import AppHeader from "@/components/ui/AppHeader";
 import { MarkdownView } from "@/components/lessons/Markdown";
 import MarkLessonDone from "@/components/lessons/MarkLessonDone";
 import { loadContentIndex } from "@/content/loader";
+import { isSkbDay, SKB_NOTE } from "@/domain/skb";
 import type { DayContentBundle } from "@/content/types";
 
 const index = loadContentIndex();
@@ -30,7 +31,7 @@ export function generateMetadata({ params }: { params: Promise<{ day: string }> 
     const entry = index.indexedDays.find((item) => item.day === parsed);
     return {
       title: entry
-        ? `Hari ${entry.day}: ${entry.title} — CPNS Learning Center`
+        ? `Hari ${entry.day}: ${entry.title}`
         : "Hari tidak ditemukan",
     };
   });
@@ -72,6 +73,8 @@ export default async function HariPage({ params }: { params: Promise<{ day: stri
             ))}
           </ul>
         </header>
+
+        {isSkbDay(parsed) && <p className="notice" role="note">{SKB_NOTE} Sedang mengejar SKD? <Link href="/jalur-cepat">Buka Jalur Cepat</Link>.</p>}
 
         <section className="card source-panel" aria-label="Sumber materi">
           <h2>Sumber materi</h2>

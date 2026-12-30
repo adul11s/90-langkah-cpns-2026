@@ -1,64 +1,37 @@
 # Hari 47 — Remedial numerik terarah
 
-**Prasyarat:** Hari 42, Hari 45. **Durasi:** 120 menit.
+**Prasyarat:** Hari 45. **Durasi:** 120 menit.
 
-## Tujuan dan batas materi
+## Temukan jenis kesalahanmu
+Buka **Review** dan lihat soal TIU numerik yang salah. Beri satu kode untuk setiap soal:
+- **B:** salah baca (yang ditanya selisih, dijawab jumlah).
+- **M:** salah model (menjumlahkan kecepatan saat menyusul).
+- **H:** salah hitung.
+- **W:** kehabisan waktu.
 
-Hari ini melatih kemampuan **perbaiki dua jenis kesalahan hitung yang paling sering muncul** melalui topik Numerik, Remedial berbasis hasil. Materi ini adalah latihan terarah, bukan pengganti peraturan, pedoman instansi, atau kisi-kisi resmi yang belum dicantumkan. Untuk setiap jawaban, tulis data atau fakta yang dipakai, aturan yang menghubungkannya, dan cara mengecek hasil. Tujuannya agar proses dapat ditelusuri ketika jawaban salah.
+Pilih dua kode terbanyak. Hari ini hanya memperbaiki dua hal itu.
 
-Mulai dengan membaca permintaan akhir. Apakah soal meminta hitungan, klasifikasi, format, urutan, bukti, keputusan, atau rencana tindak lanjut? Setelah itu pisahkan fakta dari asumsi. Informasi yang tidak ada di skenario tidak boleh ditambahkan hanya karena terdengar masuk akal. Jika topik berhubungan dengan regulasi atau struktur organisasi, tandai bagian yang harus dicocokkan dengan dokumen resmi terbaru.
+## Bila banyak B: tulis yang ditanya
+Sebelum menghitung, tulis satuan jawabannya: “hari lagi”, “persen”, atau “pukul berapa”. Contoh: pekerjaan 20 hari, sudah berjalan 8 hari, lalu sebagian orang pindah. Soal menanyakan *sisa* hari, bukan total.
 
-## Konsep dari nol
+## Bila banyak M: cocokkan bentuk soal
+| Ciri soal | Model |
+|---|---|
+| dua orang bekerja bersama | jumlahkan 1/waktu |
+| orang bertambah atau berkurang | orang × hari = tetap |
+| saling mendekat | jumlahkan kecepatan |
+| menyusul | kurangkan kecepatan |
+| dua kelompok berbeda ukuran | rata-rata berbobot |
 
-Topik hari ini adalah Numerik, Remedial berbasis hasil. Pahami istilah melalui fungsi dan hubungan, bukan hafalan kata. Buat peta kecil: fakta atau masukan berada di awal, proses atau aturan berada di tengah, dan hasil atau keputusan berada di akhir. Peta ini dapat berupa rumus, tabel, diagram, alur dokumen, matriks pihak, atau daftar kriteria.
+**Contoh:** A menyelesaikan tugas dalam 12 hari dan B dalam 6 hari. Bersama: 1/12 + 1/6 = 3/12 = 1/4, jadi 4 hari. Bukan (12 + 6) ÷ 2.
 
-Gunakan lima langkah tetap. (1) Tandai kata kunci dan batasan. (2) Tulis siapa atau apa yang terdampak. (3) Pilih model yang cocok: rumus, tabel, alur, checklist, atau kalimat relasi. (4) Uji setiap opsi terhadap seluruh syarat. (5) Jelaskan pilihan dan lakukan pemeriksaan ulang. Untuk soal TKP, tambahkan kewenangan, prosedur, dampak, dokumentasi, dan tindak lanjut. Untuk soal SKB, pisahkan fakta, dugaan, alternatif, indikator, dan sumber.
+**Contoh:** 10 orang mengerjakan proyek 18 hari. Setelah 6 hari, 4 orang pindah. Sisa = 10 × 12 = 120 orang-hari. Dikerjakan 6 orang: **20 hari lagi**.
 
-## Tiga contoh bertingkat
+## Bila banyak H: tambah satu pemeriksaan
+Perkirakan hasil sebelum menghitung. Setelah selesai, masukkan kembali ke soal. Untuk persamaan 3x + 7 = 31, x = 8 diperiksa dengan 24 + 7 = 31.
 
-**Contoh pertama — satu aturan.** Ambil skenario paling sederhana. Tulis hal yang diketahui, tujuan, aturan yang berlaku, dan hasil. Kerjakan satu langkah pada satu waktu. Jangan menggunakan cara cepat sebelum memahami mengapa aturan itu relevan.
+## Bila banyak W: latih pecahan dan pencoretan
+Ulangi Hari 42 dan kerjakan sepuluh soal sejenis dengan batas 60 detik.
 
-**Contoh kedua — dua batasan.** Tambahkan syarat kedua yang dapat mengubah pilihan. Buat tabel kandidat, bukti, dan alasan eliminasi. Satu kandidat yang gagal pada syarat wajib harus dicoret, bukan dipertahankan karena tampak familiar.
-
-**Contoh ketiga — transfer.** Ubah nama, angka, pihak, atau urutan cerita tetapi pertahankan struktur masalah. Prediksi metode sebelum melihat opsi. Setelah memilih, cek memakai metode kedua: substitusi, pembacaan ulang, sumber pembanding, atau checklist.
-
-Aktivitas roadmap hari ini adalah **Kerjakan ulang pola salah lalu selesaikan soal paralel**. Hasilnya harus berupa artefak yang bisa diperiksa: judul, data/premis, langkah, keputusan, dan cara memeriksa. Jika informasi belum cukup, tulis informasi apa yang kurang dan tindakan aman untuk mendapatkannya; jangan mengarang jawaban.
-
-## Jebakan dan remedial
-
-Jebakan umum adalah memilih karena kata kunci yang sama, melewatkan syarat negatif, mencampur satuan atau tingkat kewenangan, dan menarik kesimpulan dari satu contoh saja. Pada pertanyaan sumber, tanggal dan status dokumen penting. Pada pertanyaan numerik, penyebut, unit, dan pembulatan harus konsisten. Pada TKP, niat baik tidak cukup bila tindakan tidak menyelesaikan kebutuhan atau melewati prosedur.
-
-Saat salah, klasifikasikan sebagai salah baca, salah model, salah operasi, salah aturan, sumber tidak cukup, atau salah cek. Kerjakan kembali dua soal dengan pola sama tanpa kunci. Jika masih salah, ulangi konsep dari nol; jika benar, buat soal transfer dengan satu batasan tambahan. Simpan jawaban lama agar perubahan proses dapat dilihat.
-
-## Aktivitas, jadwal, dan evaluasi
-
-Kerjakan latihan terbimbing dengan petunjuk, kemudian latihan mandiri tanpa bantuan. Pada diagnostic, catat jenis kesalahan, bukan hanya skor. Evaluasi hari ini adalah **Kuis paralel dua kompetensi** dengan target **Minimal 80% tepat dan penjelasan langkah benar**. Bukti berhasil harus memuat jawaban, alasan, dan langkah perbaikan yang dapat diuji pada soal baru.
-
-| Waktu | Aktivitas | Bukti |
-|---|---|---|
-| 0–15 menit | Baca konsep dan pemanasan. | Catatan aturan inti. |
-| 15–35 menit | Bedah tiga contoh. | Tiga solusi beranotasi. |
-| 35–65 menit | Latihan terbimbing. | Sepuluh jawaban dan langkah. |
-| 65–90 menit | Latihan mandiri. | Sepuluh jawaban tanpa bantuan. |
-| 90–110 menit | Diagnostic dan klasifikasi kesalahan. | Peta remedial. |
-| 110–120 menit | Aktivitas roadmap dan checkout. | Artefak serta prioritas review. |
-
-Rubrik 0–4: satu poin untuk fakta atau aturan tepat, satu untuk model atau satuan benar, satu untuk alasan yang dapat ditelusuri, dan satu untuk pemeriksaan hasil. Untuk TKP, model diganti dengan dampak pada pengguna dan kepatuhan prosedur. Untuk SKB, satu poin tambahan dapat diberikan bila rujukan dan statusnya dicatat. Jangan menyamakan skor latihan dengan keputusan resmi.
-
-## Lembar kerja pemeriksaan mandiri
-
-Tuliskan fakta yang tersedia, aturan yang dipakai, kandidat yang diuji, alasan eliminasi, dan cara cek. Gunakan format ini pada dua soal yang salah dan satu soal baru. Alasan “paling baik” belum cukup; sebutkan bukti, dampak, prosedur, atau operasi yang membuat pilihan itu tepat. Jika topik memerlukan sumber, catat judul, tanggal, lokasi, dan status verifikasinya.
-
-Pada akhir sesi, tandai satu kebiasaan yang perlu dipertahankan dan satu yang perlu diubah. Contoh kebiasaan baik adalah membuat tabel sebelum menyimpulkan. Contoh yang perlu diubah adalah memilih jawaban karena kata kunci tanpa mengecek arah hubungan. Buat rencana review berikutnya dengan konsep, jumlah soal baru, dan bukti bahwa kesalahan tidak berulang. Materi ini tetap provisional sampai sumber resmi yang relevan diperiksa.
-
-## Lembar kerja remedial
-
-Setelah latihan pertama, pilih dua soal yang salah atau paling lambat. Tulis fakta yang tersedia, apa yang diminta, aturan atau sumber yang dipakai, langkah yang dilakukan, dan titik ketika keputusan dibuat. Jika kesalahan berasal dari salah baca, tulis ulang pertanyaan dengan kata sendiri. Jika berasal dari salah model, gambarkan tabel atau alur yang lebih sederhana. Jika berasal dari sumber, tandai klaim yang belum diverifikasi dan jangan menyajikannya sebagai aturan resmi.
-
-Kerjakan kembali kedua soal tanpa melihat kunci. Setelah itu buat satu soal transfer dengan nama, angka, atau konteks berbeda. Jawaban transfer harus diuji dengan cara kedua: substitusi, checklist, sumber pembanding, atau pembacaan ulang dari sisi penerima. Jangan menghapus jawaban lama karena perbandingan proses menunjukkan apakah remedial berhasil.
-
-Alasan yang baik menyebut bukti dan dampak, bukan hanya “ini paling tepat”. Untuk soal numerik, tulis unit dan penyebut. Untuk soal organisasi atau kebijakan, sebutkan dokumen, kewenangan, serta batas interpretasi. Untuk TKP, sebutkan kebutuhan pengguna, prosedur, risiko, dokumentasi, dan tindak lanjut. Untuk tryout, pisahkan salah konsep, salah baca, dan benar karena tebakan.
-
-Gunakan checklist sebelum checkout: apakah semua fakta berasal dari soal atau sumber yang jelas, apakah tindakan berada dalam kewenangan, apakah setiap batasan sudah diuji, apakah istilah dipakai konsisten, dan apakah hasil dapat ditindaklanjuti? Jika satu jawaban bergantung pada aturan yang berubah, simpan status sumber dan tanggal pemeriksaan. Materi latihan original tidak boleh disebut sebagai bocoran atau aturan seleksi resmi.
-
-Tutup sesi dengan satu kebiasaan yang dipertahankan dan satu kebiasaan yang diubah. Buat rencana review berikutnya berisi konsep, jumlah soal baru, batas waktu, dan bukti keberhasilan. Rencana kecil yang dapat diukur lebih berguna daripada target umum tanpa tindakan. Perubahan materi tidak mengubah attempt atau hasil belajar historis.
+## Kegiatan
+Kerjakan latihan terbimbing, lalu cocokkan modelnya dengan tabel. Pada latihan mandiri, tulis modelnya sebelum menghitung. Targetnya minimal 8 dari 10 benar.

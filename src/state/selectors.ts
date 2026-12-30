@@ -11,7 +11,7 @@ export type PhaseInfo = {
 export const PHASES: PhaseInfo[] = [
   { name: "Fundamental", startDay: 1, endDay: 30 },
   { name: "Pengembangan", startDay: 31, endDay: 60 },
-  { name: "Simulasi", startDay: 61, endDay: 90 },
+  { name: "SKB Kebijakan", startDay: 61, endDay: 90 },
 ];
 
 export function phaseForDay(day: number): PhaseInfo | null {

@@ -6,6 +6,7 @@ import { useApp } from "@/state/AppProvider";
 
 const LINKS: Array<[string, string]> = [
   ["Dashboard", "/dashboard"],
+  ["Jalur Cepat", "/jalur-cepat"],
   ["Materi", "/hari/1"],
   ["Tryout", "/tryout"],
   ["Referensi", "/referensi"],

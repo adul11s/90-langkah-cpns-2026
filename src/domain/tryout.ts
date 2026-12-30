@@ -6,6 +6,8 @@
 import type { TryoutLevel, TryoutManifest, TryoutSet, TryoutQuestion } from "@/content/types";
 import type { DraftV1 } from "@/types/exam";
 import type { AttemptV1 } from "@/types/attempt";
+import { publicOption } from "@/domain/exam";
+import { OFFICIAL_SKD, OFFICIAL_STATUS } from "@/lib/official-2026";
 import { makeRng, shuffled } from "@/domain/randomization";
 import { deadlineAt } from "@/domain/deadline";
 import { scoreQuestions, type AnswerSnapshot, type ExamConfig } from "@/domain/scoring";
@@ -50,7 +52,7 @@ export function validateTryoutSet(set: TryoutSet): string[] {
     counts[question.category as Category] = (counts[question.category as Category] ?? 0) + 1;
     if (ids.has(question.id)) errors.push(`ID soal duplikat: ${question.id}`);
     ids.add(question.id);
-    const fingerprint = question.question.trim().toLowerCase();
+    const fingerprint = question.question.trim().toLowerCase() + (question.media?.length ? JSON.stringify(question.media) : "");
     if (texts.has(fingerprint)) errors.push(`Teks soal duplikat: ${question.id}`);
     texts.add(fingerprint);
 
@@ -115,15 +117,10 @@ export function pickSetId(
 function scoringConfig(set: TryoutSet): Record<string, unknown> {
   return {
     schemaVersion: "1.0",
-    status: "UNVERIFIED",
+    status: OFFICIAL_STATUS,
     contentStatus: set.status,
     setId: set.setId,
-    skd: {
-      counts: { ...TRYOUT_BLUEPRINT_REAL },
-      objectivePoints: { correct: 5, wrong: 0, blank: 0 },
-      tkpPoints: { minimum: 1, maximum: 5, blank: 0 },
-      thresholds: { TWK: 65, TIU: 80, TKP: 166 },
-    },
+    skd: OFFICIAL_SKD,
   };
 }
 
@@ -194,14 +191,14 @@ function randomizeQuestionsPreservingSet(pool: TryoutQuestion[], seed: string): 
 
 /** Soal publik runner: tanpa kunci/bobot/pembahasan sebelum submit. */
 export function tryoutPublicQuestions(draft: DraftV1): Array<Record<string, unknown>> {
-  const keys = ["id", "version", "category", "subcategory", "topic", "competencyId", "question", "estimatedTimeSeconds"];
+  const keys = ["id", "version", "category", "subcategory", "topic", "competencyId", "question", "estimatedTimeSeconds", "media"];
   return draft.questions.map((question) => {
     const source = question as unknown as Record<string, unknown>;
     const pub: Record<string, unknown> = {};
     for (const key of keys) {
       if (key in source) pub[key] = source[key];
     }
-    pub.options = question.options.map((option) => ({ id: option.id, text: option.text }));
+    pub.options = question.options.map(publicOption);
     return pub;
   });
 }

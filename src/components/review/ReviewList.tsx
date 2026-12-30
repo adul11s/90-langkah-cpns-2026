@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useApp } from "@/state/AppProvider";
 import { analyzeAttempt, weakCompetencies, type ReviewItem } from "@/domain/review";
+import { hasFaultyTkp } from "@/domain/known-issues";
+import QuestionFigure from "@/components/ui/QuestionFigure";
 import { loadRoadmap } from "@/content/loader";
 
 const roadmap = loadRoadmap();
@@ -13,6 +15,12 @@ for (const day of roadmap.days) {
   for (const competency of day.competencies) {
     competencyDays.set(competency, [...(competencyDays.get(competency) ?? []), day.day]);
   }
+}
+
+function answerLabel(item: ReviewItem, id?: string | null): string {
+  if (!id) return "kosong";
+  const text = item.options?.find((option) => option.id === id)?.text;
+  return text ? `${id}. ${text}` : id;
 }
 
 export default function ReviewList() {
@@ -48,6 +56,7 @@ export default function ReviewList() {
 
   return (
     <div>
+      {state.attempts.some(hasFaultyTkp) && <p className="notice" role="note">Soal TKP dari beberapa tryout lama tidak disertakan karena bobot jawabannya dulu keliru.</p>}
       <section aria-label="Kompetensi lemah">
         <h2 className="page-title" style={{ fontSize: "1.25rem" }}>Kompetensi terlemah</h2>
         {weak.length === 0 ? (
@@ -98,12 +107,13 @@ export default function ReviewList() {
                 · {item.category} · {item.competencyId} · {item.outcome}
               </p>
               <p>{item.question}</p>
+              <QuestionFigure media={item.media} />
               <p>
-                Jawaban Anda: {item.selectedOptionId ?? "kosong"}
+                Jawaban Anda: {answerLabel(item, item.selectedOptionId)}
                 {item.category === "TKP" && item.bestOptionId
-                  ? ` · opsi terbaik: ${item.bestOptionId}`
+                  ? ` · opsi terbaik: ${answerLabel(item, item.bestOptionId)}`
                   : item.correctOptionId
-                    ? ` · kunci: ${item.correctOptionId}`
+                    ? ` · kunci: ${answerLabel(item, item.correctOptionId)}`
                     : ""}
               </p>
               {item.explanation && <p className="explanation">{item.explanation}</p>}

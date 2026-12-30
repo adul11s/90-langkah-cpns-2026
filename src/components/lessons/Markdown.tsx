@@ -9,6 +9,7 @@ import type { ReactNode } from "react";
 export type MarkdownBlock =
   | { type: "heading"; level: number; text: string }
   | { type: "paragraph"; text: string }
+  | { type: "quote"; lines: string[] }
   | { type: "list"; ordered: boolean; items: string[] }
   | { type: "table"; headers: string[]; rows: string[][] }
   | { type: "code"; language: string; text: string };
@@ -89,6 +90,18 @@ export function renderMarkdownBlocks(markdown: string): MarkdownBlock[] {
       blocks.push({ type: "heading", level: heading[1].length, text: heading[2].trim() });
       continue;
     }
+    if (/^>\s?/.test(line)) {
+      flushParagraph();
+      flushList();
+      const quote: string[] = [];
+      while (lineIndex < lines.length && /^>\s?/.test(lines[lineIndex])) {
+        quote.push(lines[lineIndex].replace(/^>\s?/, "").trim());
+        lineIndex += 1;
+      }
+      lineIndex -= 1;
+      blocks.push({ type: "quote", lines: quote.filter((item) => item !== "") });
+      continue;
+    }
     const unordered = /^[-*]\s+(.*)$/.exec(line.trim());
     if (unordered) {
       flushParagraph();
@@ -127,7 +140,7 @@ export function renderMarkdownBlocks(markdown: string): MarkdownBlock[] {
 /** Render inline bold, code status, code biasa, dan tautan sebagai React nodes. */
 function inline(text: string, keyBase: string): ReactNode[] {
   const nodes: ReactNode[] = [];
-  const pattern = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)/g;
+  const pattern = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^)\s]+)\)|\*([^*\s](?:[^*]*[^*\s])?)\*/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
   let tokenIndex = 0;
@@ -145,6 +158,7 @@ function inline(text: string, keyBase: string): ReactNode[] {
       const safeHref = /^(https?:\/\/|\/|#)/.test(href) ? href : null;
       nodes.push(safeHref === null ? match[3] : <a key={`${keyBase}-${tokenIndex}`} href={safeHref}>{match[3]}</a>);
     }
+    else if (match[5] !== undefined) nodes.push(<em key={`${keyBase}-${tokenIndex}`}>{match[5]}</em>);
     lastIndex = pattern.lastIndex;
     tokenIndex += 1;
   }
@@ -189,6 +203,9 @@ export function MarkdownView({ markdown }: { markdown: string }) {
               </table>
             </div>
           );
+        }
+        if (block.type === "quote") {
+          return <blockquote key={index}>{block.lines.map((item, lineIndex) => <p key={lineIndex}>{inline(item, `${index}-q-${lineIndex}`)}</p>)}</blockquote>;
         }
         if (block.type === "code") {
           return <pre className="lesson-code" data-language={block.language} key={index}><code>{block.text}</code></pre>;

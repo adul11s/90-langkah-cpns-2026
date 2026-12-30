@@ -6,1416 +6,1416 @@
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
+      "topic": "TWK berbasis bukti",
       "competencyId": "twk-uud",
-      "difficulty": 1,
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali tercantum pada...",
+      "question": "Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 1"
+          "text": "Kewajiban masyarakat memakai satu kebudayaan nasional yang seragam"
         },
         {
           "id": "B",
-          "text": "Pasal 22E UUD 1945"
+          "text": "Larangan bagi masyarakat menerima pengaruh kebudayaan dari luar"
         },
         {
           "id": "C",
-          "text": "Pasal 27"
+          "text": "Kebebasan masyarakat dalam memelihara dan mengembangkan nilai budayanya"
         },
         {
           "id": "D",
-          "text": "Pasal 31"
+          "text": "Kewenangan pemerintah menentukan budaya daerah yang boleh dikembangkan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci B pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "C",
+      "explanation": "Pasal 32 ayat (1) menjamin kebebasan masyarakat memelihara dan mengembangkan nilai budaya.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 32 ayat (1) menjamin kebebasan masyarakat memelihara dan mengembangkan nilai budaya."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci B pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pasal 32 ayat (1) menjamin kebebasan masyarakat memelihara dan mengembangkan nilai budaya."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 22E mengatur asas dan penyelenggaraan pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D035-DG-10",
+      "sourceQuestionId": "D035-DG-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Presiden memegang kekuasaan pemerintahan menurut UUD tercantum pada...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Seorang pengunjung dimaki karena logatnya. Fokus soal adalah respons petugas agar pengunjung tidak direndahkan. Tindakan mana yang paling sesuai dengan fokus itu?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 5"
+          "text": "Mengundang komunitas daerah membuat program pertukaran"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Menghentikan makian dan menyapa pengunjung dengan hormat"
         },
         {
           "id": "C",
-          "text": "Pasal 4 ayat (1)"
+          "text": "Mengatur rapat pengurus untuk memilih kepala loket"
         },
         {
           "id": "D",
-          "text": "Pasal 17"
+          "text": "Membagi anggaran pusat informasi menurut jumlah pemakai"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 4 ayat (1) UUD 1945. Kunci C pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Menghentikan makian dan tetap bersikap hormat langsung melindungi martabat pengunjung, sesuai sila II.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 4 ayat (1) UUD 1945. Kunci C pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari tindakan yang segera menjaga martabat pengunjung.",
+        "Menghentikan makian dan tetap bersikap hormat langsung melindungi martabat pengunjung, sesuai sila II."
       ],
-      "source": "curriculum/day-056/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Pasal 4 ayat (1) UUD 1945.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Cari tindakan yang segera menjaga martabat pengunjung."
+      ],
+      "reviewOf": "D003-GUIDED-08",
+      "sourceQuestionId": "D003-GUIDED-08",
+      "source": "curriculum/day-056/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-03",
-      "version": 1,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting adalah hak...",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-056/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Apa yang perlu dilakukan untuk memeriksa klaim bahwa seluruh surat kabar saat itu memuat putusan Kongres Pemuda II?",
       "options": [
         {
           "id": "A",
-          "text": "Inisiatif"
+          "text": "Hitung jarak waktu antara kongres dan satu kliping yang ada."
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Tambahkan catatan pembahasan panitia dari R5."
         },
         {
           "id": "C",
-          "text": "Menyatakan pendapat"
+          "text": "Cocokkan kota kongres dengan kota pendirian Budi Utomo."
         },
         {
           "id": "D",
-          "text": "Interpelasi"
+          "text": "Tentukan cakupan surat kabar dan cari bukti terbit tambahan."
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci D pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Keterangan satu kliping mendukung satu pemuatan. Klaim tentang seluruh surat kabar memerlukan cakupan yang jelas dan bukti tambahan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Uji seberapa luas kata “seluruh” dalam klaim tersebut."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci D pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi bukti yang sudah ada dalam R6.",
+        "Tentukan surat kabar yang masuk cakupan klaim.",
+        "Cari bukti penerbitan tambahan untuk mengecek cakupan itu."
       ],
-      "source": "curriculum/day-056/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED",
+      "reviewOf": "D009-IN-06",
+      "sourceQuestionId": "D009-IN-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu UU/kebijakan adalah hak...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Saat orientasi pegawai, fasilitator membuka acara dengan doa bersama. Peserta boleh mengikuti doa menurut keyakinannya atau hening. Sila mana yang paling langsung tercermin dari pemberian pilihan tersebut?",
       "options": [
         {
           "id": "A",
-          "text": "Angket"
+          "text": "Sila IV"
         },
         {
           "id": "B",
-          "text": "Interpelasi"
+          "text": "Sila II"
         },
         {
           "id": "C",
-          "text": "Budget"
+          "text": "Sila I"
         },
         {
           "id": "D",
-          "text": "Legislasi"
+          "text": "Sila III"
+        },
+        {
+          "id": "E",
+          "text": "Sila V"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Hak angket adalah hak penyelidikan DPR. Kunci A pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0,
+        "E": 0
+      },
+      "explanation": "Pilihan mengikuti doa menurut keyakinan atau hening menghormati keyakinan peserta, sehingga paling langsung mencerminkan sila I.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak angket adalah hak penyelidikan DPR. Kunci A pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Tentukan pilihan apa yang diberikan fasilitator.",
+        "Pilihan mengikuti doa menurut keyakinan atau hening menghormati keyakinan peserta, sehingga paling langsung mencerminkan sila I."
       ],
-      "source": "curriculum/day-056/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Hak angket adalah hak penyelidikan DPR.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-DIAGNOSTIC-02",
+      "sourceQuestionId": "D003-DIAGNOSTIC-02",
+      "source": "curriculum/day-056/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Pemerintah daerah menjalankan otonomi seluas-luasnya kecuali urusan yang menjadi urusan Pemerintah Pusat, diatur pada...",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Tidak menyalahgunakan jabatan saat krisis merupakan...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 25"
+          "text": "Kepatuhan karena sedang diawasi"
         },
         {
           "id": "B",
-          "text": "Pasal 18 UUD 1945"
+          "text": "Sikap yang hanya wajib saat krisis"
         },
         {
           "id": "C",
-          "text": "Pasal 29"
+          "text": "Integritas dalam bela negara"
         },
         {
           "id": "D",
-          "text": "Pasal 34"
+          "text": "Kebijakan pribadi setiap pejabat"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 18 mengatur pemerintahan daerah. Kunci B pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Krisis tidak membenarkan penyalahgunaan kewenangan atau fasilitas.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 18 mengatur pemerintahan daerah. Kunci B pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Krisis tidak membenarkan penyalahgunaan kewenangan atau fasilitas."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 18 mengatur pemerintahan daerah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D024-DG-06",
+      "sourceQuestionId": "D024-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali tercantum pada...",
+      "question": "Pemberitahuan berbunyi “Formulir yang sudah ditandatangani kepala unit”. Pilih kalimat lengkap jika maksudnya petugas wajib menyimpan formulir itu.",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 27"
+          "text": "Petugas wajib menyimpan formulir yang sudah ditandatangani kepala unit."
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Kepala unit wajib menandatangani formulir yang disimpan petugas."
         },
         {
           "id": "C",
-          "text": "Pasal 22E UUD 1945"
+          "text": "Formulir yang wajib ditandatangani petugas di unit."
         },
         {
           "id": "D",
-          "text": "Pasal 31"
+          "text": "Petugas wajib menyimpan semua formulir sebelum kepala unit menandatanganinya."
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci C pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "A",
+      "explanation": "Kalimat memiliki tindakan utama serta membatasi objek pada formulir yang telah ditandatangani kepala unit.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Cari tindakan utama yang perlu dinyatakan di luar bagian “yang sudah”."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci C pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Perlakukan “yang sudah ditandatangani kepala unit” sebagai keterangan bagi formulir.",
+        "Tambahkan “petugas wajib menyimpan” sebagai inti pernyataan."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 22E mengatur asas dan penyelenggaraan pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D010-DG-06",
+      "sourceQuestionId": "D010-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Presiden memegang kekuasaan pemerintahan menurut UUD tercantum pada...",
+      "estimatedTimeSeconds": 75,
+      "question": "Kebijakan keamanan informasi perlu dipatuhi karena...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 17"
+          "text": "Data publik dan layanan dapat terdampak"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Semua data kantor bersifat rahasia negara"
         },
         {
           "id": "C",
-          "text": "Pasal 5"
+          "text": "Pegawai dapat dinilai lebih disiplin"
         },
         {
           "id": "D",
-          "text": "Pasal 4 ayat (1)"
+          "text": "Perangkat kantor menjadi lebih awet"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pasal 4 ayat (1) UUD 1945. Kunci D pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Kepatuhan mengurangi risiko kebocoran, gangguan, dan kerugian publik.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 4 ayat (1) UUD 1945. Kunci D pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kepatuhan mengurangi risiko kebocoran, gangguan, dan kerugian publik."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 4 ayat (1) UUD 1945.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D024-GD-08",
+      "sourceQuestionId": "D024-GD-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting adalah hak...",
+      "question": "DPD telah mengawasi pelaksanaan sebuah UU pendidikan. Langkah yang sesuai atas hasil pengawasannya apa?",
       "options": [
         {
           "id": "A",
-          "text": "Interpelasi"
+          "text": "Menetapkan peraturan pemerintah baru"
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Menerbitkan putusan pengujian norma"
         },
         {
           "id": "C",
-          "text": "Menyatakan pendapat"
+          "text": "Menyampaikan hasil kepada DPR sebagai bahan tindak lanjut"
         },
         {
           "id": "D",
-          "text": "Inisiatif"
+          "text": "Mengubah undang-undang melalui putusan sendiri"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci A pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "C",
+      "explanation": "Pengawasan pelaksanaan UU pendidikan berada dalam lingkup ayat ini. Hasil pengawasan disampaikan kepada DPR sebagai bahan pertimbangan untuk ditindaklanjuti. Dasar tertulisnya UUD 1945 Pasal 22D ayat (3).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Perhatikan bahwa objeknya pelaksanaan UU yang sudah berlaku."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci A pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pengawasan pelaksanaan UU pendidikan berada dalam lingkup ayat ini.",
+        "Periksa UUD 1945 Pasal 22D ayat (3). Hasil pengawasan disampaikan kepada DPR sebagai bahan pertimbangan untuk ditindaklanjuti."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 22D ayat (3)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D011-IN-04",
+      "sourceQuestionId": "D011-IN-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu UU/kebijakan adalah hak...",
+      "estimatedTimeSeconds": 75,
+      "question": "Membeli barang karena koneksi daerah meski tidak memenuhi spesifikasi adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Interpelasi"
+          "text": "Nasionalisme otomatis"
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Efisiensi"
         },
         {
           "id": "C",
-          "text": "Budget"
+          "text": "Tidak tepat"
         },
         {
           "id": "D",
-          "text": "Legislasi"
+          "text": "Integrasi"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Hak angket adalah hak penyelidikan DPR. Kunci B pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Kepentingan nasional tidak membenarkan pengadaan yang mengabaikan spesifikasi dan akuntabilitas.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak angket adalah hak penyelidikan DPR. Kunci B pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kepentingan nasional tidak membenarkan pengadaan yang mengabaikan spesifikasi dan akuntabilitas."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak angket adalah hak penyelidikan DPR.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D022-GD-06",
+      "sourceQuestionId": "D022-GD-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Pemerintah daerah menjalankan otonomi seluas-luasnya kecuali urusan yang menjadi urusan Pemerintah Pusat, diatur pada...",
+      "estimatedTimeSeconds": 75,
+      "question": "Memeriksa sumber resmi sebelum meneruskan kabar 35 adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 29"
+          "text": "Pembatasan hak atas informasi"
         },
         {
           "id": "B",
-          "text": "Pasal 25"
+          "text": "Tugas khusus petugas humas"
         },
         {
           "id": "C",
-          "text": "Pasal 18 UUD 1945"
+          "text": "Penundaan yang merugikan warga"
         },
         {
           "id": "D",
-          "text": "Pasal 34"
+          "text": "Bela negara di ruang informasi"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 18 mengatur pemerintahan daerah. Kunci C pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Verifikasi sebelum berbagi pada kasus 35 membantu melindungi masyarakat dari disinformasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 18 mengatur pemerintahan daerah. Kunci C pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Verifikasi sebelum berbagi pada kasus 35 membantu melindungi masyarakat dari disinformasi."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 18 mengatur pemerintahan daerah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D024-DG-10",
+      "sourceQuestionId": "D024-DG-10"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali tercantum pada...",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menolak ajakan kekerasan berbasis identitas menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 31"
+          "text": "Ketakutan terhadap kelompok tertentu"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Penolakan atas kebebasan berkumpul"
         },
         {
           "id": "C",
-          "text": "Pasal 27"
+          "text": "Komitmen pada persatuan dan hukum"
         },
         {
           "id": "D",
-          "text": "Pasal 22E UUD 1945"
+          "text": "Keberpihakan pada kelompok sendiri"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci D pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Penolakan kekerasan menjaga keselamatan dan tatanan hukum.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci D pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Penolakan kekerasan menjaga keselamatan dan tatanan hukum."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 22E mengatur asas dan penyelenggaraan pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D024-GD-06",
+      "sourceQuestionId": "D024-GD-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Presiden memegang kekuasaan pemerintahan menurut UUD tercantum pada...",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menyebarkan identitas korban tanpa izin dapat...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 4 ayat (1)"
+          "text": "Mempercepat penyaluran bantuan bagi para korban"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Membantu keluarga menemukan korban dengan pasti"
         },
         {
           "id": "C",
-          "text": "Pasal 5"
+          "text": "Memperkuat data resmi tentang jumlah korban"
         },
         {
           "id": "D",
-          "text": "Pasal 17"
+          "text": "Merugikan privasi dan keselamatan korban"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 4 ayat (1) UUD 1945. Kunci A pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Bantuan harus tetap menghormati privasi dan martabat korban.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 4 ayat (1) UUD 1945. Kunci A pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Bantuan harus tetap menghormati privasi dan martabat korban."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 4 ayat (1) UUD 1945.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D024-IN-09",
+      "sourceQuestionId": "D024-IN-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting adalah hak...",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Jika data yang diminta tidak relevan dengan tugas, Anda harus...",
       "options": [
         {
           "id": "A",
-          "text": "Angket"
+          "text": "Mengirim semuanya agar tidak diminta berulang kali"
         },
         {
           "id": "B",
-          "text": "Interpelasi"
+          "text": "Menunda jawaban sampai peminta data lupa sendiri"
         },
         {
           "id": "C",
-          "text": "Menyatakan pendapat"
+          "text": "Menolak akses berlebih dan menawarkan data minimum yang sah"
         },
         {
           "id": "D",
-          "text": "Inisiatif"
+          "text": "Mengirim data itu setelah nama pemohonnya dihapus"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci B pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Prinsip kebutuhan dan minimisasi data menjaga privasi tanpa menghambat tugas sah.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci B pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Prinsip kebutuhan dan minimisasi data menjaga privasi tanpa menghambat tugas sah."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D023-DG-06",
+      "sourceQuestionId": "D023-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu UU/kebijakan adalah hak...",
+      "question": "Pada bagan calon hakim agung, panah pertama berangkat dari KY. Lembaga mana berada di ujung panah untuk memberi persetujuan?",
       "options": [
         {
           "id": "A",
-          "text": "Budget"
+          "text": "MPR"
         },
         {
           "id": "B",
-          "text": "Interpelasi"
+          "text": "MA"
         },
         {
           "id": "C",
-          "text": "Angket"
+          "text": "DPR"
         },
         {
           "id": "D",
-          "text": "Legislasi"
+          "text": "DPD"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Hak angket adalah hak penyelidikan DPR. Kunci C pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "KY mengawali jalur dengan usul calon hakim agung. Usul itu disampaikan kepada DPR untuk persetujuan sebelum tahap penetapan oleh Presiden. Dasar tertulisnya UUD 1945 Pasal 24A ayat (3).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Urutkan pengusulan, persetujuan, lalu penetapan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak angket adalah hak penyelidikan DPR. Kunci C pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "KY mengawali jalur dengan usul calon hakim agung.",
+        "Periksa UUD 1945 Pasal 24A ayat (3). Usul itu disampaikan kepada DPR untuk persetujuan sebelum tahap penetapan oleh Presiden."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24A ayat (3)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak angket adalah hak penyelidikan DPR.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D011-IN-08",
+      "sourceQuestionId": "D011-IN-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Pemerintah daerah menjalankan otonomi seluas-luasnya kecuali urusan yang menjadi urusan Pemerintah Pusat, diatur pada...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Klip pembuka lomba antardaerah hendak membawa pesan persatuan. Pesan mana yang paling tepat?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 34"
+          "text": "Bagilah hadiah menurut kebutuhan tiap sekolah"
         },
         {
           "id": "B",
-          "text": "Pasal 25"
+          "text": "Mintalah wakil tim membahas urutan tampil"
         },
         {
           "id": "C",
-          "text": "Pasal 29"
+          "text": "Sediakan jeda bagi peserta yang akan beribadah"
         },
         {
           "id": "D",
-          "text": "Pasal 18 UUD 1945"
+          "text": "Berbeda asal, kita ikut membangun Indonesia bersama"
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Pasal 18 mengatur pemerintahan daerah. Kunci D pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Pesan tentang membangun Indonesia bersama langsung memperkuat persatuan di tengah perbedaan asal.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 18 mengatur pemerintahan daerah. Kunci D pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari hubungan keberagaman daerah dengan kebersamaan sebagai bangsa.",
+        "Pesan tentang membangun Indonesia bersama langsung memperkuat persatuan di tengah perbedaan asal."
       ],
-      "source": "curriculum/day-056/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Pasal 18 mengatur pemerintahan daerah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Cari hubungan keberagaman daerah dengan kebersamaan sebagai bangsa."
+      ],
+      "reviewOf": "D003-GUIDED-03",
+      "sourceQuestionId": "D003-GUIDED-03",
+      "source": "curriculum/day-056/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
+      "topic": "TWK berbasis bukti",
       "competencyId": "twk-uud",
-      "difficulty": 2,
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali tercantum pada...",
+      "question": "Hak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat terdapat dalam...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 22E UUD 1945"
+          "text": "Pasal 28H ayat (1)"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Pasal 28I ayat (1)"
         },
         {
           "id": "C",
-          "text": "Pasal 27"
+          "text": "Pasal 31 ayat (1)"
         },
         {
           "id": "D",
-          "text": "Pasal 31"
+          "text": "Pasal 34 ayat (3)"
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci A pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-06.",
+      "explanation": "Pasal 28H ayat (1) memuat hak atas kesejahteraan, tempat tinggal, dan lingkungan hidup yang baik dan sehat.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 28H ayat (1) memuat hak atas kesejahteraan, tempat tinggal, dan lingkungan hidup yang baik dan sehat."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci A pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-06."
+        "Pasal 28H ayat (1) memuat hak atas kesejahteraan, tempat tinggal, dan lingkungan hidup yang baik dan sehat."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 22E mengatur asas dan penyelenggaraan pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D035-IN-02",
+      "sourceQuestionId": "D035-IN-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Dasar negara",
+      "topic": "Penerapan nilai Pancasila",
+      "competencyId": "twk-pancasila",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Presiden memegang kekuasaan pemerintahan menurut UUD tercantum pada...",
+      "question": "Dana warga cukup untuk satu perlengkapan bersama. Pilihan mana paling langsung menerapkan keadilan sosial dalam pembagian manfaat?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 1"
+          "text": "Mendahulukan usulan penyumbang terbesar"
         },
         {
           "id": "B",
-          "text": "Pasal 4 ayat (1)"
+          "text": "Memberi hak pakai hanya pada pengurus"
         },
         {
           "id": "C",
-          "text": "Pasal 5"
+          "text": "Membeli alat yang paling diminati pengurus"
         },
         {
           "id": "D",
-          "text": "Pasal 17"
+          "text": "Memakai kriteria manfaat dan kebutuhan terbuka yang berlaku bagi semua kelompok"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 4 ayat (1) UUD 1945. Kunci B pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-07.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Kriteria transparan yang berlaku untuk semua kelompok memungkinkan kebutuhan dibandingkan secara adil.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 4 ayat (1) UUD 1945. Kunci B pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-07."
+        "Perhatikan fokus pembagian manfaat dan dasar keputusan.",
+        "Kriteria transparan yang berlaku untuk semua kelompok memungkinkan kebutuhan dibandingkan secara adil."
       ],
-      "source": "curriculum/day-056/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-007/lesson.md",
       "media": [],
-      "quickMethod": "Pasal 4 ayat (1) UUD 1945.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "status": "VALIDATED",
+      "correctOptionId": "D",
+      "reviewOf": "D007-INDEPENDENT-05",
+      "sourceQuestionId": "D007-INDEPENDENT-05",
+      "source": "curriculum/day-056/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting adalah hak...",
+      "question": "Siapa yang mengajukan RUU APBN sebelum proses pembahasan bersama DPR?",
       "options": [
         {
           "id": "A",
-          "text": "Menyatakan pendapat"
+          "text": "BPK"
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Presiden"
         },
         {
           "id": "C",
-          "text": "Interpelasi"
+          "text": "DPD"
         },
         {
           "id": "D",
-          "text": "Inisiatif"
+          "text": "MPR"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci C pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-08.",
+      "correctOptionId": "B",
+      "explanation": "Soal ada pada tahap pengajuan rancangan anggaran. Ayat ini menempatkan Presiden sebagai pengusul dan DPD sebagai pemberi pertimbangan yang diperhatikan. Dasar tertulisnya UUD 1945 Pasal 23 ayat (2).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bedakan pengusul rancangan dari pemberi pertimbangan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci C pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-08."
+        "Soal ada pada tahap pengajuan rancangan anggaran.",
+        "Periksa UUD 1945 Pasal 23 ayat (2). Ayat ini menempatkan Presiden sebagai pengusul dan DPD sebagai pemberi pertimbangan yang diperhatikan."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 23 ayat (2)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D011-IN-05",
+      "sourceQuestionId": "D011-IN-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-09",
-      "version": 1,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-056/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu UU/kebijakan adalah hak...",
+      "estimatedTimeSeconds": 90,
+      "question": "Kalimat mana yang membandingkan peran pendidikan pada Muhammadiyah dan Taman Siswa secara tepat?",
       "options": [
         {
           "id": "A",
-          "text": "Legislasi"
+          "text": "Muhammadiyah memakai sekolah sebagai salah satu sarana memajukan dan menyebarkan ajaran Islam, sementara pendirian Taman Siswa terkait pendidikan nasional."
         },
         {
           "id": "B",
-          "text": "Interpelasi"
+          "text": "Kedua sumber menyatakan bahwa tujuan pendirian kedua lembaga adalah memperoleh pengesahan badan hukum."
         },
         {
           "id": "C",
-          "text": "Budget"
+          "text": "Kedua rujukan menyebut penyebaran ajaran Islam sebagai tujuan pendirian Taman Siswa."
         },
         {
           "id": "D",
-          "text": "Angket"
+          "text": "R2 menjelaskan bahwa sekolah Muhammadiyah didirikan sebagai hasil pendirian Taman Siswa."
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Hak angket adalah hak penyelidikan DPR. Kunci D pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-09.",
+      "correctOptionId": "A",
+      "explanation": "R2 menjelaskan peran sekolah di Muhammadiyah. R3 mengaitkan pendirian Taman Siswa dengan upaya pendidikan nasional.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Ambil tujuan dari masing-masing sumber sebelum mencari bidang yang sama."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak angket adalah hak penyelidikan DPR. Kunci D pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-09."
+        "Tandai fungsi sekolah dalam deskripsi R2.",
+        "Tandai tujuan pendirian Taman Siswa pada R3.",
+        "Padukan keduanya lewat bidang pendidikan sambil mempertahankan tujuan masing-masing."
       ],
-      "source": "curriculum/day-056/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Hak angket adalah hak penyelidikan DPR.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED",
+      "reviewOf": "D009-IN-03",
+      "sourceQuestionId": "D009-IN-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Pemerintah daerah menjalankan otonomi seluas-luasnya kecuali urusan yang menjadi urusan Pemerintah Pusat, diatur pada...",
+      "estimatedTimeSeconds": 75,
+      "question": "Musyawarah untuk mufakat menuntut peserta...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 18 UUD 1945"
+          "text": "Mengikuti pendapat yang paling banyak pendukungnya sejak awal"
         },
         {
           "id": "B",
-          "text": "Pasal 25"
+          "text": "Menyimpan keberatan agar rapat dapat selesai lebih cepat"
         },
         {
           "id": "C",
-          "text": "Pasal 29"
+          "text": "Mempertahankan usulannya sampai peserta lain menyetujuinya"
         },
         {
           "id": "D",
-          "text": "Pasal 34"
+          "text": "Mendengar alasan dan mencari keputusan yang dapat dipertanggungjawabkan"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 18 mengatur pemerintahan daerah. Kunci A pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-10.",
+      "explanation": "Musyawarah membutuhkan pertukaran alasan dan tanggung jawab atas keputusan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 18 mengatur pemerintahan daerah. Kunci A pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-IN-10."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Musyawarah membutuhkan pertukaran alasan dan tanggung jawab atas keputusan."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 18 mengatur pemerintahan daerah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D022-IN-09",
+      "sourceQuestionId": "D022-IN-09"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali tercantum pada...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Rapat kelompok tani menghasilkan skema biaya perawatan saluran sesuai luas lahan yang dilayani. Untuk menilai aspek sila IV, bukti mana yang paling relevan?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 1"
+          "text": "Besaran biaya mengikuti luas lahan yang dilayani"
         },
         {
           "id": "B",
-          "text": "Pasal 22E UUD 1945"
+          "text": "Rapat usai sebelum jadwal ibadah"
         },
         {
           "id": "C",
-          "text": "Pasal 27"
+          "text": "Pekerja diperlakukan dengan sopan saat menyampaikan keluhan"
         },
         {
           "id": "D",
-          "text": "Pasal 31"
+          "text": "Wakil petani membahas alasan dari setiap usulan biaya sebelum sepakat"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci B pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Pembahasan oleh wakil dan pertimbangan alasan sebelum sepakat menunjukkan proses sila IV. Dasar besaran biaya lebih dekat dengan keadilan pembagian beban.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci B pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-01."
+        "Pisahkan prosedur menentukan biaya dari skema biaya yang dihasilkan.",
+        "Pembahasan oleh wakil dan pertimbangan alasan sebelum sepakat menunjukkan proses sila IV. Dasar besaran biaya lebih dekat dengan keadilan pembagian beban."
       ],
-      "source": "curriculum/day-056/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Pasal 22E mengatur asas dan penyelenggaraan pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-07",
+      "sourceQuestionId": "D003-INDEPENDENT-07",
+      "source": "curriculum/day-056/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Presiden memegang kekuasaan pemerintahan menurut UUD tercantum pada...",
+      "question": "Kalimat “kedaulatan berada di tangan rakyat” hendak dilengkapi. Bagaimana kedaulatan itu dilaksanakan?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 5"
+          "text": "Menurut UUD"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Menurut keputusan BPK"
         },
         {
           "id": "C",
-          "text": "Pasal 4 ayat (1)"
+          "text": "Menurut kebijakan setiap provinsi"
         },
         {
           "id": "D",
-          "text": "Pasal 17"
+          "text": "Menurut putusan MA saja"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 4 ayat (1) UUD 1945. Kunci C pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-02.",
+      "correctOptionId": "A",
+      "explanation": "Pemegang kedaulatan sudah disebut dalam soal. Bagian lanjutan ayat ini mengaitkan pelaksanaannya dengan UUD. Dasar tertulisnya UUD 1945 Pasal 1 ayat (2).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Baca lanjutan rumusan setelah pemegang kedaulatan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 4 ayat (1) UUD 1945. Kunci C pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-02."
+        "Pemegang kedaulatan sudah disebut dalam soal.",
+        "Periksa UUD 1945 Pasal 1 ayat (2). Bagian lanjutan ayat ini mengaitkan pelaksanaannya dengan UUD."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 1 ayat (2)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 4 ayat (1) UUD 1945.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D011-GD-09",
+      "sourceQuestionId": "D011-GD-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
+      "topic": "TWK berbasis bukti",
       "competencyId": "twk-uud",
-      "difficulty": 1,
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting adalah hak...",
+      "question": "Jaminan kemerdekaan tiap-tiap penduduk untuk memeluk agama dan beribadat menurut agamanya terdapat dalam...",
       "options": [
         {
           "id": "A",
-          "text": "Inisiatif"
+          "text": "Pasal 28I ayat (1)"
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Pasal 30 ayat (1)"
         },
         {
           "id": "C",
-          "text": "Menyatakan pendapat"
+          "text": "Pasal 29 ayat (2)"
         },
         {
           "id": "D",
-          "text": "Interpelasi"
+          "text": "Pasal 31 ayat (2)"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci D pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-03.",
+      "correctOptionId": "C",
+      "explanation": "Pasal 29 ayat (2) menjamin kemerdekaan penduduk untuk memeluk agama dan beribadat.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 29 ayat (2) menjamin kemerdekaan penduduk untuk memeluk agama dan beribadat."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci D pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-03."
+        "Pasal 29 ayat (2) menjamin kemerdekaan penduduk untuk memeluk agama dan beribadat."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D035-GD-06",
+      "sourceQuestionId": "D035-GD-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu UU/kebijakan adalah hak...",
+      "question": "Perbaiki “Jadual pemeriksaan perangkat tersedia di papan informasi.”",
       "options": [
         {
           "id": "A",
-          "text": "Angket"
+          "text": "Jadual pemeriksaan perangkat tersedia di papan informasi."
         },
         {
           "id": "B",
-          "text": "Interpelasi"
+          "text": "Jadual periksa perangkat tersedia di papan informasi."
         },
         {
           "id": "C",
-          "text": "Budget"
+          "text": "Jadwal perbaikan perangkat tersedia di papan informasi."
         },
         {
           "id": "D",
-          "text": "Legislasi"
+          "text": "Jadwal pemeriksaan perangkat tersedia di papan informasi."
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Hak angket adalah hak penyelidikan DPR. Kunci A pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-04.",
+      "correctOptionId": "D",
+      "explanation": "“Jadwal” adalah bentuk baku yang dipakai di sini dan kegiatan tetap berupa pemeriksaan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Lihat ejaan kata yang menyatakan pembagian waktu."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak angket adalah hak penyelidikan DPR. Kunci A pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-04."
+        "Temukan bentuk “jadual”.",
+        "Gunakan “jadwal” dan pertahankan kegiatan yang dijadwalkan, yaitu pemeriksaan."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak angket adalah hak penyelidikan DPR.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D010-GD-05",
+      "sourceQuestionId": "D010-GD-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Pemerintah daerah menjalankan otonomi seluas-luasnya kecuali urusan yang menjadi urusan Pemerintah Pusat, diatur pada...",
+      "question": "Sunting “Pemohon harus naik ke atas menuju lantai tiga” dengan tetap menyebut lantai tujuan.",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 25"
+          "text": "Pemohon harus naik ke lantai tiga."
         },
         {
           "id": "B",
-          "text": "Pasal 18 UUD 1945"
+          "text": "Pemohon harus menuju lantai atas."
         },
         {
           "id": "C",
-          "text": "Pasal 29"
+          "text": "Pemohon dapat naik ke lantai tiga."
         },
         {
           "id": "D",
-          "text": "Pasal 34"
+          "text": "Pemohon harus turun ke lantai tiga."
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 18 mengatur pemerintahan daerah. Kunci B pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-05.",
+      "correctOptionId": "A",
+      "explanation": "Suntingan menghapus pengulangan arah sambil menjaga kewajiban dan tujuan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Cari bagian yang sudah terkandung dalam arti “naik”."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 18 mengatur pemerintahan daerah. Kunci B pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-05."
+        "Hapus “ke atas” karena gerak ke atas sudah tersirat.",
+        "Pertahankan “harus” dan tujuan “lantai tiga”."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 18 mengatur pemerintahan daerah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D010-GD-02",
+      "sourceQuestionId": "D010-GD-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
-      "difficulty": 2,
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali tercantum pada...",
+      "question": "Seorang peserta menulis “memiliki provinsi, berarti berbentuk serikat”. Apa koreksi yang didukung dasar tertulis?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 27"
+          "text": "Provinsi adalah pembagian daerah dalam NKRI"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Provinsi membentuk negara-negara berdaulat"
         },
         {
           "id": "C",
-          "text": "Pasal 22E UUD 1945"
+          "text": "Pembagian provinsi menghapus bentuk republik"
         },
         {
           "id": "D",
-          "text": "Pasal 31"
+          "text": "Provinsi mengganti kedudukan Pemerintah Pusat"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci C pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-06.",
+      "correctOptionId": "A",
+      "explanation": "Pernyataan peserta menyimpulkan bentuk negara dari keberadaan provinsi. Ayat ini justru meletakkan provinsi sebagai pembagian daerah dalam NKRI. Dasar tertulisnya UUD 1945 Pasal 18 ayat (1).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Baca hubungan NKRI dengan provinsi dalam kalimat pembuka ayat."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 22E mengatur asas dan penyelenggaraan pemilu. Kunci C pada soal ini adalah Pasal 22E UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-06."
+        "Pernyataan peserta menyimpulkan bentuk negara dari keberadaan provinsi.",
+        "Periksa UUD 1945 Pasal 18 ayat (1). Ayat ini justru meletakkan provinsi sebagai pembagian daerah dalam NKRI."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 18 ayat (1)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 22E mengatur asas dan penyelenggaraan pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "reviewOf": "D011-GD-01",
+      "sourceQuestionId": "D011-GD-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
       "competencyId": "twk-uud",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Presiden memegang kekuasaan pemerintahan menurut UUD tercantum pada...",
+      "difficulty": 1,
+      "question": "Menurut Pasal 20 ayat (1), siapa pemegang kekuasaan membentuk undang-undang?",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 17"
+          "text": "DPR"
         },
         {
           "id": "B",
-          "text": "Pasal 1"
+          "text": "Presiden"
         },
         {
           "id": "C",
-          "text": "Pasal 5"
+          "text": "MPR"
         },
         {
           "id": "D",
-          "text": "Pasal 4 ayat (1)"
+          "text": "DPD"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pasal 4 ayat (1) UUD 1945. Kunci D pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-07.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Pasal 20 ayat (1) menempatkan kekuasaan membentuk undang-undang pada DPR.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 4 ayat (1) UUD 1945. Kunci D pada soal ini adalah Pasal 4 ayat (1); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-07."
+        "Tandai kata pemegang kekuasaan.",
+        "Cocokkan subjek ayat (1)."
       ],
-      "source": "curriculum/day-056/lesson.md",
+      "estimatedTimeSeconds": 50,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 20 ayat (1) (https://jdih.dpr.go.id/index/uu1945)",
       "media": [],
-      "quickMethod": "Pasal 4 ayat (1) UUD 1945.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Cari subjek sebelum kata ‘memegang’."
+      ],
+      "reviewOf": "D006-GUIDED-02",
+      "sourceQuestionId": "D006-GUIDED-02",
+      "source": "curriculum/day-056/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting adalah hak...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menjaga fasilitas umum karena dipakai seluruh warga menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "Interpelasi"
+          "text": "Kepatuhan karena ada petugas pengawas"
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Kepedulian terhadap barang milik sendiri"
         },
         {
           "id": "C",
-          "text": "Menyatakan pendapat"
+          "text": "Tanggung jawab terhadap kepentingan bersama"
         },
         {
           "id": "D",
-          "text": "Inisiatif"
+          "text": "Keinginan memperoleh penghargaan warga"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci A pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-08.",
+      "explanation": "Fasilitas publik harus dijaga sebagai milik dan kepentingan bersama.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak interpelasi adalah hak meminta keterangan kepada pemerintah. Kunci A pada soal ini adalah Interpelasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-08."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Fasilitas publik harus dijaga sebagai milik dan kepentingan bersama."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D022-GD-10",
+      "sourceQuestionId": "D022-GD-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu UU/kebijakan adalah hak...",
+      "estimatedTimeSeconds": 75,
+      "question": "Mengakui kesalahan kerja kepada atasan menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "Interpelasi"
+          "text": "Kelemahan otomatis"
         },
         {
           "id": "B",
-          "text": "Angket"
+          "text": "Ketidakmampuan"
         },
         {
           "id": "C",
-          "text": "Budget"
+          "text": "Akuntabilitas"
         },
         {
           "id": "D",
-          "text": "Legislasi"
+          "text": "Pembangkangan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Hak angket adalah hak penyelidikan DPR. Kunci B pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-09.",
+      "explanation": "Pengakuan disertai rencana koreksi membantu organisasi memperbaiki masalah.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Hak angket adalah hak penyelidikan DPR. Kunci B pada soal ini adalah Angket; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-09."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pengakuan disertai rencana koreksi membantu organisasi memperbaiki masalah."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Hak angket adalah hak penyelidikan DPR.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D023-GD-10",
+      "sourceQuestionId": "D023-GD-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D056-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "UUD 1945",
-      "topic": "TWK cepat dengan sumber",
-      "competencyId": "twk-uud",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Pemerintah daerah menjalankan otonomi seluas-luasnya kecuali urusan yang menjadi urusan Pemerintah Pusat, diatur pada...",
+      "estimatedTimeSeconds": 75,
+      "question": "Memilih vendor karena teman tanpa evaluasi objektif merupakan...",
       "options": [
         {
           "id": "A",
-          "text": "Pasal 29"
+          "text": "Meritokrasi"
         },
         {
           "id": "B",
-          "text": "Pasal 25"
+          "text": "Efisiensi"
         },
         {
           "id": "C",
-          "text": "Pasal 18 UUD 1945"
+          "text": "Kompetisi sehat"
         },
         {
           "id": "D",
-          "text": "Pasal 34"
+          "text": "Favoritisme"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 18 mengatur pemerintahan daerah. Kunci C pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-10.",
+      "explanation": "Keputusan harus mengikuti kriteria yang dapat diuji, bukan kedekatan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 18 mengatur pemerintahan daerah. Kunci C pada soal ini adalah Pasal 18 UUD 1945; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D056-DG-10."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keputusan harus mengikuti kriteria yang dapat diuji, bukan kedekatan."
       ],
       "source": "curriculum/day-056/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-056/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 18 mengatur pemerintahan daerah.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D056-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D023-IN-05",
+      "sourceQuestionId": "D023-IN-05"
     }
   ]
 }

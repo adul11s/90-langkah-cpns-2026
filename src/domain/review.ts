@@ -1,4 +1,6 @@
 /** Review offline: dari attempt lokal ke daftar kelemahan + rekomendasi. */
+import type { QuestionOption } from "@/content/types";
+import { hasFaultyTkp } from "@/domain/known-issues";
 import type { AttemptV1 } from "@/types/attempt";
 
 export type ReviewItem = {
@@ -14,6 +16,8 @@ export type ReviewItem = {
   category: string;
   competencyId: string;
   question: string;
+  media?: unknown;
+  options?: QuestionOption[];
   selectedOptionId?: string | null;
   correctOptionId?: string;
   bestOptionId?: string;
@@ -36,9 +40,11 @@ function answerText(answer: Record<string, unknown>): string {
 
 export function analyzeAttempt(attempt: AttemptV1): ReviewItem[] {
   const items: ReviewItem[] = [];
+  const faulty = hasFaultyTkp(attempt);
   for (const answer of attempt.answers) {
     const outcome = String(answer.outcome);
     const isTkp = answer.category === "TKP";
+    if (isTkp && faulty) continue;
     const wrong =
       outcome === "wrong" ||
       outcome === "blank" ||
@@ -57,6 +63,8 @@ export function analyzeAttempt(attempt: AttemptV1): ReviewItem[] {
       category: String(answer.category ?? ""),
       competencyId: String(answer.competencyId ?? ""),
       question: answerText(answer),
+      media: answer.media,
+      options: answer.options as QuestionOption[] | undefined,
       selectedOptionId: (answer.selectedOptionId as string | null) ?? null,
       correctOptionId: answer.correctOptionId as string | undefined,
       bestOptionId: answer.bestOptionId as string | undefined,
@@ -72,6 +80,7 @@ export function weakCompetencies(attempts: AttemptV1[]): WeakCompetency[] {
   const groups = new Map<string, { earned: number; maximum: number }>();
   for (const attempt of attempts) {
     for (const answer of attempt.answers) {
+      if (answer.category === "TKP" && hasFaultyTkp(attempt)) continue;
       const competency = answer.competencyId;
       if (typeof competency !== "string" || competency === "") continue;
       const earned = typeof answer.earnedPoints === "number" ? answer.earnedPoints : null;

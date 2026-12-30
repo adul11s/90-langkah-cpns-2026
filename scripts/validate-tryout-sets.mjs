@@ -70,7 +70,8 @@ export function validateTryoutSets({ tryoutsDir }) {
       counts[q.category] = (counts[q.category] ?? 0) + 1;
       if (ids.has(q.id)) errors.push(`${label}: ID soal duplikat ${q.id}`);
       ids.add(q.id);
-      const fingerprint = q.question.trim().toLowerCase();
+      // Soal figural memakai kalimat yang sama; pembedanya gambar.
+      const fingerprint = q.question.trim().toLowerCase() + (q.media?.length ? JSON.stringify(q.media) : "");
       if (texts.has(fingerprint)) errors.push(`${label}: teks soal duplikat ${q.id}`);
       texts.add(fingerprint);
       if (idsAcrossSets.has(q.id)) {
@@ -94,12 +95,20 @@ export function validateTryoutSets({ tryoutsDir }) {
         if (!q.optionScores || optionIds.some((id) => !(id in q.optionScores)) ||
             !Object.values(q.optionScores).every((w) => Number.isInteger(w) && w >= 1 && w <= 5)) {
           errors.push(`${label}: bobot TKP tidak valid pada ${q.id}`);
+        } else {
+          // Opsi yang disebut terbaik di pembahasan harus benar-benar berbobot tertinggi.
+          const named = /^Opsi ([A-E]) paling kuat/.exec(q.explanation ?? "");
+          if (named && q.optionScores[named[1]] !== 5) errors.push(`${label}: bobot TKP bertentangan dengan pembahasan pada ${q.id}`);
+          if (!Object.values(q.optionScores).includes(5)) errors.push(`${label}: tidak ada opsi berbobot 5 pada ${q.id}`);
         }
       } else if (!q.correctOptionId || !optionIds.includes(q.correctOptionId)) {
         errors.push(`${label}: kunci jawaban tidak valid pada ${q.id}`);
       }
       if (typeof q.explanation !== "string" || q.explanation.trim() === "") {
         errors.push(`${label}: pembahasan kosong pada ${q.id}`);
+      }
+      if (/undefined|\bNaN\b/.test(JSON.stringify([q.question, q.options, q.explanation]))) {
+        errors.push(`${label}: teks rusak (undefined/NaN) pada ${q.id}`);
       }
       if (!Number.isInteger(q.difficulty) || q.difficulty < 1 || q.difficulty > 5) {
         errors.push(`${label}: difficulty tidak valid pada ${q.id}`);

@@ -50,7 +50,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -61,11 +61,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Menganggap bangsa sendiri selalu benar"
+          "text": "Menganggap bangsa sendiri selalu lebih benar"
         },
         {
           "id": "B",
-          "text": "Menolak kritik"
+          "text": "Menolak semua kritik terhadap bangsa sendiri"
         },
         {
           "id": "C",
@@ -73,7 +73,7 @@
         },
         {
           "id": "D",
-          "text": "Menutup hubungan internasional"
+          "text": "Menutup hubungan dengan bangsa lain"
         }
       ],
       "explanation": "Chauvinisme merendahkan bangsa lain; nasionalisme yang sehat tetap terbuka dan bermartabat.",
@@ -94,7 +94,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -105,15 +105,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Bahasa daerah dilarang"
+          "text": "Bahasa daerah dipakai menggantikan bahasa negara"
         },
         {
           "id": "B",
-          "text": "Semua dokumen hanya dialek lokal"
+          "text": "Dokumen resmi ditulis dalam bahasa daerah masing-masing"
         },
         {
           "id": "C",
-          "text": "Bahasa daerah mengganti bahasa negara"
+          "text": "Bahasa daerah hanya boleh dipakai di lingkungan keluarga"
         },
         {
           "id": "D",
@@ -138,7 +138,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -153,15 +153,15 @@
         },
         {
           "id": "B",
-          "text": "Memaksakan tradisi mayoritas"
+          "text": "Mengikutinya walaupun bertentangan dengan keyakinan"
         },
         {
           "id": "C",
-          "text": "Mengolok tradisi"
+          "text": "Memintanya menyesuaikan diri dengan tradisi mayoritas"
         },
         {
           "id": "D",
-          "text": "Menghindari semua dialog"
+          "text": "Menghindari pembicaraan tentang tradisi selamanya"
         }
       ],
       "explanation": "Penghormatan dan batas aturan menjaga keberagaman tetap produktif.",
@@ -182,7 +182,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -193,7 +193,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Seremonial"
+          "text": "Kepatuhan karena takut dikenai denda"
         },
         {
           "id": "B",
@@ -201,11 +201,11 @@
         },
         {
           "id": "C",
-          "text": "Kepentingan kelompok"
+          "text": "Kebiasaan yang hanya berlaku saat bertugas"
         },
         {
           "id": "D",
-          "text": "Kebebasan tanpa batas"
+          "text": "Upaya menjaga nama baik pribadi"
         }
       ],
       "explanation": "Kepatuhan pada aturan umum menunjukkan tanggung jawab kewargaan.",
@@ -270,7 +270,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -281,15 +281,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Membedakan pangkat"
+          "text": "Menunjukkan perbedaan pangkat antarpegawai"
         },
         {
           "id": "B",
-          "text": "Menguji fisik"
+          "text": "Melatih ketahanan fisik seluruh peserta upacara"
         },
         {
           "id": "C",
-          "text": "Menghapus budaya lokal"
+          "text": "Memenuhi daftar hadir kegiatan resmi kantor"
         },
         {
           "id": "D",
@@ -314,7 +314,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -329,15 +329,15 @@
         },
         {
           "id": "B",
-          "text": "Dominasi mayoritas"
+          "text": "Keunggulan kelompok mayoritas"
         },
         {
           "id": "C",
-          "text": "Pembiaran"
+          "text": "Pembiaran atas perbedaan"
         },
         {
           "id": "D",
-          "text": "Pemisahan"
+          "text": "Pemisahan demi ketenangan"
         }
       ],
       "explanation": "Dialog mencari titik temu tanpa menghapus identitas pihak yang berbeda.",
@@ -358,7 +358,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -369,7 +369,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Anti-nasionalisme otomatis"
+          "text": "Tanda kurangnya rasa nasionalisme"
         },
         {
           "id": "B",
@@ -377,11 +377,11 @@
         },
         {
           "id": "C",
-          "text": "Pengkhianatan"
+          "text": "Upaya menjatuhkan wibawa negara"
         },
         {
           "id": "D",
-          "text": "Disinformasi pasti"
+          "text": "Hak yang hanya dimiliki para ahli"
         }
       ],
       "explanation": "Kritik berbukti membantu perbaikan dan tidak otomatis bertentangan dengan nasionalisme.",
@@ -402,7 +402,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -413,11 +413,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Kepemilikan pribadi"
+          "text": "Kepatuhan karena ada petugas pengawas"
         },
         {
           "id": "B",
-          "text": "Eksklusivitas"
+          "text": "Kepedulian terhadap barang milik sendiri"
         },
         {
           "id": "C",
@@ -425,7 +425,7 @@
         },
         {
           "id": "D",
-          "text": "Apatisme"
+          "text": "Keinginan memperoleh penghargaan warga"
         }
       ],
       "explanation": "Fasilitas publik harus dijaga sebagai milik dan kepentingan bersama.",
@@ -448,7 +448,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -459,15 +459,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Membagikan semua pesan viral"
+          "text": "Meneruskan pesan yang sudah dibagikan oleh banyak orang"
         },
         {
           "id": "B",
-          "text": "Menyerang kelompok berbeda"
+          "text": "Menutup semua kolom komentar agar tidak ada perbedaan"
         },
         {
           "id": "C",
-          "text": "Menutup diskusi"
+          "text": "Membalas ujaran kebencian supaya pelakunya merasa jera"
         },
         {
           "id": "D",
@@ -492,7 +492,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -507,15 +507,15 @@
         },
         {
           "id": "B",
-          "text": "Tanpa batas"
+          "text": "Dilakukan tanpa memperhitungkan keselamatan"
         },
         {
           "id": "C",
-          "text": "Mengabaikan prosedur"
+          "text": "Diumumkan agar dapat ditiru oleh orang lain"
         },
         {
           "id": "D",
-          "text": "Mengutamakan atasan"
+          "text": "Menunggu perintah dari atasan langsung"
         }
       ],
       "explanation": "Pengorbanan kebangsaan tetap dibatasi hukum dan penghormatan hak.",
@@ -536,7 +536,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -547,7 +547,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Menghapus otonomi"
+          "text": "Menghapus kewenangan otonomi pemerintah daerah"
         },
         {
           "id": "B",
@@ -555,11 +555,11 @@
         },
         {
           "id": "C",
-          "text": "Menyeragamkan budaya"
+          "text": "Menyeragamkan budaya semua wilayah Indonesia"
         },
         {
           "id": "D",
-          "text": "Memusatkan semua keputusan"
+          "text": "Memusatkan semua keputusan di wilayah terkaya"
         }
       ],
       "explanation": "Kerja sama memperkuat hubungan tanpa harus menghapus kekhasan daerah.",
@@ -580,7 +580,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -591,11 +591,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Meningkatkan integrasi"
+          "text": "Meningkatkan pengenalan simbol negara"
         },
         {
           "id": "B",
-          "text": "Menunjukkan patriotisme"
+          "text": "Memperluas pemakaian produk nasional"
         },
         {
           "id": "C",
@@ -603,7 +603,7 @@
         },
         {
           "id": "D",
-          "text": "Memperluas layanan"
+          "text": "Menunjukkan kecintaan pada negara"
         }
       ],
       "explanation": "Simbol negara harus digunakan secara patut, bukan untuk kepentingan pribadi sembarangan.",
@@ -624,7 +624,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -635,15 +635,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Memaksakan ibadah"
+          "text": "Memintanya mengikuti kebiasaan ibadah kelompok mayoritas"
         },
         {
           "id": "B",
-          "text": "Menghapus perbedaan"
+          "text": "Memberinya tugas yang tidak berhubungan dengan rekan lain"
         },
         {
           "id": "C",
-          "text": "Memilih berdasarkan agama"
+          "text": "Mengurangi tugasnya karena ia mempunyai kebutuhan berbeda"
         },
         {
           "id": "D",
@@ -668,7 +668,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -683,15 +683,15 @@
         },
         {
           "id": "B",
-          "text": "Mencari popularitas"
+          "text": "Memakai atribut nasional setiap hari kerja"
         },
         {
           "id": "C",
-          "text": "Mengutamakan kelompok sendiri"
+          "text": "Mendahulukan warga dari daerah asal sendiri"
         },
         {
           "id": "D",
-          "text": "Melewati prosedur"
+          "text": "Mempercepat layanan dengan melewati prosedur"
         }
       ],
       "explanation": "Pengabdian publik yang berintegritas adalah wujud patriotisme profesional.",
@@ -712,7 +712,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -723,7 +723,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Menghafal nama saja"
+          "text": "Menghafal tanggal lahir setiap pahlawan"
         },
         {
           "id": "B",
@@ -731,11 +731,11 @@
         },
         {
           "id": "C",
-          "text": "Menyebar mitos"
+          "text": "Memasang foto pahlawan di ruang kerja"
         },
         {
           "id": "D",
-          "text": "Menghindari tanggung jawab"
+          "text": "Mengunjungi makam pahlawan tiap tahun"
         }
       ],
       "explanation": "Nilai perjuangan diterjemahkan menjadi kerja jujur dan bermanfaat.",
@@ -800,7 +800,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -811,15 +811,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Memaksakan suara terbanyak"
+          "text": "Mengikuti pendapat yang paling banyak pendukungnya sejak awal"
         },
         {
           "id": "B",
-          "text": "Diam tanpa memahami"
+          "text": "Menyimpan keberatan agar rapat dapat selesai lebih cepat"
         },
         {
           "id": "C",
-          "text": "Menyembunyikan data"
+          "text": "Mempertahankan usulannya sampai peserta lain menyetujuinya"
         },
         {
           "id": "D",
@@ -844,7 +844,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -859,15 +859,15 @@
         },
         {
           "id": "B",
-          "text": "Pemisahan negara"
+          "text": "Pemberian hak merdeka kepada masyarakat adat"
         },
         {
           "id": "C",
-          "text": "Penolakan hukum nasional"
+          "text": "Pengecualian adat dari semua hukum nasional"
         },
         {
           "id": "D",
-          "text": "Dominasi adat"
+          "text": "Penggantian hukum nasional dengan hukum adat"
         }
       ],
       "explanation": "Keragaman diakui sepanjang berada dalam kerangka hukum dan negara kesatuan.",
@@ -890,7 +890,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -901,7 +901,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Sensor pribadi"
+          "text": "Pembatasan hak berpendapat"
         },
         {
           "id": "B",
@@ -909,11 +909,11 @@
         },
         {
           "id": "C",
-          "text": "Pembungkaman otomatis"
+          "text": "Pembalasan terhadap penyebarnya"
         },
         {
           "id": "D",
-          "text": "Penyebaran ulang"
+          "text": "Penyebaran ulang secara terbatas"
         }
       ],
       "explanation": "Pelaporan berbukti melalui kanal resmi lebih bertanggung jawab daripada memperluas konten.",
@@ -934,7 +934,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -945,11 +945,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Favoritisme"
+          "text": "Kewajiban kelompok mayoritas"
         },
         {
           "id": "B",
-          "text": "Chauvinisme"
+          "text": "Kepentingan nama baik relawan"
         },
         {
           "id": "C",
@@ -957,7 +957,7 @@
         },
         {
           "id": "D",
-          "text": "Persaingan"
+          "text": "Persaingan antarorganisasi sosial"
         }
       ],
       "explanation": "Bantuan yang nondiskriminatif menyatukan warga dalam kepedulian kemanusiaan.",
@@ -978,7 +978,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -989,15 +989,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Transparansi"
+          "text": "Pemeriksaan oleh lembaga pengawas"
         },
         {
           "id": "B",
-          "text": "Koordinasi"
+          "text": "Pertanyaan warga tentang isi laporan"
         },
         {
           "id": "C",
-          "text": "Efisiensi"
+          "text": "Kerja sama dengan instansi lainnya"
         },
         {
           "id": "D",
@@ -1066,7 +1066,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -1077,7 +1077,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Menerima semua"
+          "text": "Menerima semuanya karena budaya asing lebih maju dan modern"
         },
         {
           "id": "B",
@@ -1085,11 +1085,11 @@
         },
         {
           "id": "C",
-          "text": "Menolak semua"
+          "text": "Menolak semuanya agar budaya bangsa tetap murni dan terjaga"
         },
         {
           "id": "D",
-          "text": "Mengganti budaya lokal"
+          "text": "Mengganti budaya daerah yang tidak lagi diminati kaum muda"
         }
       ],
       "explanation": "Keterbukaan yang kritis menjaga identitas sekaligus menerima hal yang bermanfaat.",
@@ -1198,7 +1198,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -1213,15 +1213,15 @@
         },
         {
           "id": "B",
-          "text": "Apatisme"
+          "text": "Pembatasan kebebasan berpendapat di media"
         },
         {
           "id": "C",
-          "text": "Anti-kritik"
+          "text": "Sikap tidak peduli terhadap kabar terbaru"
         },
         {
           "id": "D",
-          "text": "Pembatasan dialog"
+          "text": "Penolakan terhadap semua kritik masyarakat"
         }
       ],
       "explanation": "Tidak menyebarkan hoaks melindungi persatuan dan hak kelompok yang disasar.",
@@ -1242,7 +1242,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -1253,7 +1253,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Keuntungan pejabat"
+          "text": "Keuntungan jangka pendek bagi pemerintah yang menjabat"
         },
         {
           "id": "B",
@@ -1261,11 +1261,11 @@
         },
         {
           "id": "C",
-          "text": "Keuntungan satu kelompok"
+          "text": "Manfaat terbesar bagi daerah yang penduduknya terbanyak"
         },
         {
           "id": "D",
-          "text": "Popularitas sesaat"
+          "text": "Dukungan mayoritas warga pada saat keputusan dibuat"
         }
       ],
       "explanation": "Kepentingan nasional melampaui kepentingan pribadi atau kelompok sempit.",
@@ -1286,7 +1286,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D022-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
       "topic": "Nasionalisme dalam praktik",
@@ -1297,15 +1297,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Egoisme"
+          "text": "Kepatuhan mutlak kepada atasan"
         },
         {
           "id": "B",
-          "text": "Chauvinisme"
+          "text": "Kebanggaan terhadap kantor sendiri"
         },
         {
           "id": "C",
-          "text": "Apatisme"
+          "text": "Kepedulian demi penilaian kinerja"
         },
         {
           "id": "D",

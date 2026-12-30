@@ -6,1416 +6,1702 @@
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Nilai 15% × 200 adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 4,
+      "question": "Semua analis bersikap logis. Sebagian pelamar bersikap logis. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "Semua pelamar adalah analis"
         },
         {
           "id": "B",
-          "text": "30"
+          "text": "Semua yang logis adalah analis"
         },
         {
           "id": "C",
-          "text": "25"
+          "text": "Sebagian pelamar bukan analis"
         },
         {
           "id": "D",
-          "text": "35"
+          "text": "Sebagian pelamar adalah analis"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Sifat logis dapat dimiliki siapa pun, jadi hubungan pelamar dan analis tidak dapat dipastikan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Sifat logis dapat dimiliki siapa pun, jadi hubungan pelamar dan analis tidak dapat dipastikan."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "0,15 × 200 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 4,
+      "question": "Jika sistem diperbarui, maka loket daring ditutup. Jika loket daring ditutup, maka pemohon datang langsung. Ternyata tidak benar bahwa pemohon datang langsung. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "Loket daring ditutup, tetapi tidak sistem diperbarui"
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "Tidak benar bahwa sistem diperbarui"
         },
         {
           "id": "C",
-          "text": "7"
+          "text": "Benar bahwa sistem diperbarui"
         },
         {
           "id": "D",
-          "text": "8"
+          "text": "Benar bahwa loket daring ditutup"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Akibat terakhir tidak terjadi, sehingga seluruh rantai sebelumnya juga tidak terjadi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Akibat terakhir tidak terjadi, sehingga seluruh rantai sebelumnya juga tidak terjadi."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "2x = 14 → x = 7.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
+      "competencyId": "tiu-figural",
+      "difficulty": 4,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "36"
+          "text": "segitiga kosong, putaran 90°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "42"
+          "text": "segitiga kosong, putaran 270°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "54"
+          "text": "segitiga hitam, putaran 90°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "48"
+          "text": "segitiga kosong, putaran 180°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 4
+          }
+        },
+        {
+          "id": "E",
+          "text": "segitiga kosong, putaran 90°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 3
+          }
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: segitiga kosong, putaran 90°, 4 titik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: segitiga kosong, putaran 90°, 4 titik."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Kali 2 → 48.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 2,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: 1/3 dari 90 adalah...",
+      "subcategory": "Analitis",
+      "topic": "Analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 4,
+      "question": "Bagas, Wulan, Maya, Rani, dan Yoga mendapat giliran wawancara. Diketahui: ada tepat 1 orang di antara Rani dan Bagas; Rani tepat sebelum Maya; ada tepat 1 orang di antara Yoga dan Rani; ada tepat 2 orang di antara Yoga dan Maya. Siapa yang menempati giliran ke-5?",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "Rani"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "Maya"
         },
         {
           "id": "C",
-          "text": "20"
+          "text": "Wulan"
         },
         {
           "id": "D",
-          "text": "45"
+          "text": "Yoga"
+        },
+        {
+          "id": "E",
+          "text": "Bagas"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Satu-satunya urutan yang memenuhi semua petunjuk: Yoga – Wulan – Rani – Maya – Bagas. Jadi giliran ke-5 ditempati Bagas.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Satu-satunya urutan yang memenuhi semua petunjuk: Yoga – Wulan – Rani – Maya – Bagas. Jadi giliran ke-5 ditempati Bagas."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Buat kotak 1–5, isi petunjuk yang paling pasti lebih dulu."
+      ],
+      "estimatedTimeSeconds": 100,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "90 ÷ 3 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "subcategory": "Analitis",
+      "topic": "Analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 4,
+      "question": "Putri, Hendra, Fajar, Maya, dan Bagas mengantre di loket. Diketahui: Bagas berada sebelum Maya; Putri tidak menempati posisi pertama maupun terakhir; ada tepat 1 orang di antara Bagas dan Maya; Hendra tepat sebelum Maya; Putri berada sebelum Fajar. Siapa yang menempati antrean ke-4?",
       "options": [
         {
           "id": "A",
-          "text": "1/2"
+          "text": "Putri"
         },
         {
           "id": "B",
-          "text": "3/4"
+          "text": "Maya"
         },
         {
           "id": "C",
-          "text": "2/3"
+          "text": "Bagas"
         },
         {
           "id": "D",
-          "text": "4/5"
+          "text": "Fajar"
+        },
+        {
+          "id": "E",
+          "text": "Hendra"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Satu-satunya urutan yang memenuhi semua petunjuk: Bagas – Hendra – Maya – Putri – Fajar. Jadi antrean ke-4 ditempati Putri.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Satu-satunya urutan yang memenuhi semua petunjuk: Bagas – Hendra – Maya – Putri – Fajar. Jadi antrean ke-4 ditempati Putri."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Buat kotak 1–5, isi petunjuk yang paling pasti lebih dulu."
+      ],
+      "estimatedTimeSeconds": 100,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "75/100 = 3/4.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Nilai 15% × 200 adalah...",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 4,
+      "question": "Hasil dari 75% × 480 + 62,5% × 680 − 48 ÷ 3 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "801"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "779"
         },
         {
           "id": "C",
-          "text": "30"
+          "text": "769"
         },
         {
           "id": "D",
-          "text": "35"
+          "text": "245,67"
+        },
+        {
+          "id": "E",
+          "text": "737"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Ubah ke pecahan: 75% = 3/4 dan 62,5% = 5/8. Nilainya 360 dan 425. Pembagian didahulukan: 48 ÷ 3 = 16. Jadi 360 + 425 − 16 = 769.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Ubah ke pecahan: 75% = 3/4 dan 62,5% = 5/8. Nilainya 360 dan 425. Pembagian didahulukan: 48 ÷ 3 = 16. Jadi 360 + 425 − 16 = 769."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "0,15 × 200 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
+      "competencyId": "tiu-figural",
+      "difficulty": 4,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "siku hitam, putaran 0°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "bendera hitam, putaran 270°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "bendera hitam, putaran 90°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "7"
+          "text": "bendera hitam, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera hitam, putaran 0°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 4
+          }
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 2. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera hitam, putaran 0°, 4 titik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 2. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera hitam, putaran 0°, 4 titik."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "2x = 14 → x = 7.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 2
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-laju",
+      "difficulty": 4,
+      "question": "Jika bekerja sendiri, Laras menyelesaikan rekap dalam 8 hari, Rizal menyelesaikan rekap dalam 24 hari, Fajar menyelesaikan rekap dalam 12 hari. Jika bekerja bersama, rekap selesai dalam ...",
       "options": [
         {
           "id": "A",
-          "text": "48"
+          "text": "14,67 hari"
         },
         {
           "id": "B",
-          "text": "42"
+          "text": "6 hari"
         },
         {
           "id": "C",
-          "text": "36"
+          "text": "5 hari"
         },
         {
           "id": "D",
-          "text": "54"
+          "text": "4 hari"
+        },
+        {
+          "id": "E",
+          "text": "3 hari"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Laju per hari dijumlahkan: 1/8 + 1/24 + 1/12 = 1/4. Waktunya 4 hari.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Laju per hari dijumlahkan: 1/8 + 1/24 + 1/12 = 1/4. Waktunya 4 hari."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Kali 2 → 48.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: 1/3 dari 90 adalah...",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-rasio",
+      "difficulty": 4,
+      "question": "30 kg beras seharga Rp13.000/kg dicampur 10 kg beras seharga Rp20.000/kg. Harga campuran per kg adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "Rp13.000"
         },
         {
           "id": "B",
-          "text": "30"
+          "text": "Rp16.500"
         },
         {
           "id": "C",
-          "text": "25"
+          "text": "Rp14.250"
         },
         {
           "id": "D",
-          "text": "45"
+          "text": "Rp14.750"
+        },
+        {
+          "id": "E",
+          "text": "Rp15.250"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Total harga Rp590.000 dibagi 40 kg = Rp14.750 per kg.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Total harga Rp590.000 dibagi 40 kg = Rp14.750 per kg."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "90 ÷ 3 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 4,
+      "question": "Hasil dari 12,5% × 320 + 87,5% × 360 − 102 ÷ 6 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "1/2"
+          "text": "372"
         },
         {
           "id": "B",
-          "text": "2/3"
+          "text": "348"
         },
         {
           "id": "C",
-          "text": "3/4"
+          "text": "42,17"
         },
         {
           "id": "D",
-          "text": "4/5"
+          "text": "253"
+        },
+        {
+          "id": "E",
+          "text": "338"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Ubah ke pecahan: 12,5% = 1/8 dan 87,5% = 7/8. Nilainya 40 dan 315. Pembagian didahulukan: 102 ÷ 6 = 17. Jadi 40 + 315 − 17 = 338.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Ubah ke pecahan: 12,5% = 1/8 dan 87,5% = 7/8. Nilainya 40 dan 315. Pembagian didahulukan: 102 ÷ 6 = 17. Jadi 40 + 315 − 17 = 338."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "75/100 = 3/4.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Nilai 15% × 200 adalah...",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
+      "competencyId": "tiu-figural",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "panah abu-abu, putaran 90°, 2 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 1,
+            "n": 2
+          }
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "panah abu-abu, putaran 90°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "35"
+          "text": "panah abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "30"
+          "text": "panah abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah kosong, putaran 90°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 0,
+            "n": 3
+          }
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "0,15 × 200 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: panah abu-abu, putaran 90°, 3 titik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "0,15 × 200 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: panah abu-abu, putaran 90°, 3 titik."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "0,15 × 200 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
+      "difficulty": 4,
+      "question": "Bilangan berikutnya dari deret 2, 56, 4, 50, 8, 44, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "7"
+          "text": "16"
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "18"
         },
         {
           "id": "C",
-          "text": "5"
+          "text": "21"
         },
         {
           "id": "D",
-          "text": "8"
+          "text": "98"
+        },
+        {
+          "id": "E",
+          "text": "13"
         }
       ],
       "correctOptionId": "A",
-      "explanation": "2x = 14 → x = 7. Kunci A pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Dua deret berselang: posisi ganjil ×2, posisi genap −6. Suku berikutnya 16.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "2x = 14 → x = 7. Kunci A pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Dua deret berselang: posisi ganjil ×2, posisi genap −6. Suku berikutnya 16."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "2x = 14 → x = 7.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 4,
+      "question": "P = kecepatan (km/jam) mobil yang menempuh 160 km dalam 2 jam. Q = 1/4 dari 160. R = nilai x bila 3x + 19 = 112. Urutan yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "36"
+          "text": "R > Q > P"
         },
         {
           "id": "B",
-          "text": "48"
+          "text": "P > R > Q"
         },
         {
           "id": "C",
-          "text": "42"
+          "text": "P > Q > R"
         },
         {
           "id": "D",
-          "text": "54"
+          "text": "Q > P > R"
+        },
+        {
+          "id": "E",
+          "text": "R > P > Q"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Kali 2 → 48. Kunci B pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "C",
+      "explanation": "P = 80, Q = 40, R = 31. Jadi P > Q > R.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kali 2 → 48. Kunci B pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "P = 80, Q = 40, R = 31. Jadi P > Q > R."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Kali 2 → 48.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: 1/3 dari 90 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data orang per hari: perpustakaan A dari 60 menjadi 80, perpustakaan B dari 65 menjadi 75, perpustakaan C dari 70 menjadi 95. Dari data itu disimpulkan bahwa langkah membuka layanan malam membuat jumlah pengunjung naik. Fakta baru yang paling MENGUATKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "Perpustakaan serupa yang tidak membuka layanan malam juga mencatat angka naik"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "Perpustakaan serupa yang tidak membuka layanan malam mencatat angka tetap"
         },
         {
           "id": "C",
-          "text": "30"
+          "text": "Data perpustakaan B dicatat dua hari lebih lambat"
         },
         {
           "id": "D",
-          "text": "45"
+          "text": "Kepala perpustakaan A menyukai langkah tersebut"
+        },
+        {
+          "id": "E",
+          "text": "Cara mencatat jumlah pengunjung berubah pada bulan yang sama"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "90 ÷ 3 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Kelompok pembanding yang tidak berubah menunjukkan bahwa langkah itulah pembedanya.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "90 ÷ 3 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Kelompok pembanding yang tidak berubah menunjukkan bahwa langkah itulah pembedanya."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "90 ÷ 3 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "subcategory": "Analitis",
+      "topic": "Analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 4,
+      "question": "Dimas, Galih, Arif, Fajar, dan Putri mendapat giliran wawancara. Diketahui: Dimas berada sebelum Fajar; Fajar tepat sebelum Galih; ada tepat 1 orang di antara Dimas dan Fajar; Fajar berada sebelum Arif. Siapa yang menempati giliran ke-3?",
       "options": [
         {
           "id": "A",
-          "text": "1/2"
+          "text": "Galih"
         },
         {
           "id": "B",
-          "text": "2/3"
+          "text": "Fajar"
         },
         {
           "id": "C",
-          "text": "4/5"
+          "text": "Dimas"
         },
         {
           "id": "D",
-          "text": "3/4"
+          "text": "Putri"
+        },
+        {
+          "id": "E",
+          "text": "Arif"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "75/100 = 3/4. Kunci D pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Satu-satunya urutan yang memenuhi semua petunjuk: Dimas – Putri – Fajar – Galih – Arif. Jadi giliran ke-3 ditempati Fajar.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "75/100 = 3/4. Kunci D pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Satu-satunya urutan yang memenuhi semua petunjuk: Dimas – Putri – Fajar – Galih – Arif. Jadi giliran ke-3 ditempati Fajar."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Buat kotak 1–5, isi petunjuk yang paling pasti lebih dulu."
+      ],
+      "estimatedTimeSeconds": 100,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "75/100 = 3/4.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Nilai 15% × 200 adalah...",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
+      "difficulty": 4,
+      "question": "Bilangan berikutnya dari deret 6, 17, 39, 83, 171, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "344"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "182"
         },
         {
           "id": "C",
-          "text": "20"
+          "text": "352"
         },
         {
           "id": "D",
-          "text": "35"
+          "text": "347"
+        },
+        {
+          "id": "E",
+          "text": "349"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "0,15 × 200 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Setiap suku dikali 2 lalu ditambah 5. Suku berikutnya 347.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "0,15 × 200 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-06."
+        "Setiap suku dikali 2 lalu ditambah 5. Suku berikutnya 347."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "0,15 × 200 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-laju",
+      "difficulty": 4,
+      "question": "Pekerjaan direncanakan selesai oleh 6 orang dalam 22 hari. Setelah 15 hari, 3 orang pindah tugas. Sisa pekerjaan selesai dalam ... lagi",
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "29 hari"
         },
         {
           "id": "B",
-          "text": "7"
+          "text": "7 hari"
         },
         {
           "id": "C",
-          "text": "6"
+          "text": "12 hari"
         },
         {
           "id": "D",
-          "text": "8"
+          "text": "16 hari"
+        },
+        {
+          "id": "E",
+          "text": "14 hari"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "2x = 14 → x = 7. Kunci B pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-07.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Total 132 orang-hari; 15 hari pertama memakai 90. Sisa 42 dikerjakan 3 orang: 14 hari lagi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "2x = 14 → x = 7. Kunci B pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-07."
+        "Total 132 orang-hari; 15 hari pertama memakai 90. Sisa 42 dikerjakan 3 orang: 14 hari lagi."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "2x = 14 → x = 7.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 4,
+      "question": "P = rata-rata dari 51, 54, dan 60. Q = kecepatan (km/jam) mobil yang menempuh 140 km dalam 2 jam. R = nilai x bila 4x + 18 = 162. Urutan yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "36"
+          "text": "Q > R > P"
         },
         {
           "id": "B",
-          "text": "42"
+          "text": "R > Q > P"
         },
         {
           "id": "C",
-          "text": "48"
+          "text": "P > Q > R"
         },
         {
           "id": "D",
-          "text": "54"
+          "text": "Q > P > R"
+        },
+        {
+          "id": "E",
+          "text": "P > R > Q"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Kali 2 → 48. Kunci C pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "P = 55, Q = 70, R = 36. Jadi Q > P > R.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kali 2 → 48. Kunci C pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-08."
+        "P = 55, Q = 70, R = 36. Jadi Q > P > R."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Kali 2 → 48.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: 1/3 dari 90 adalah...",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 4,
+      "question": "P = rata-rata dari 37, 45, dan 56. Q = 20% dari 140. R = rata-rata dari 37, 44, dan 54. Urutan yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "R > Q > P"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "P > R > Q"
         },
         {
           "id": "C",
-          "text": "45"
+          "text": "R > P > Q"
         },
         {
           "id": "D",
-          "text": "30"
+          "text": "Q > P > R"
+        },
+        {
+          "id": "E",
+          "text": "Q > R > P"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "90 ÷ 3 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-09.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "P = 46, Q = 28, R = 45. Jadi P > R > Q.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "90 ÷ 3 = 30. Kunci D pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-09."
+        "P = 46, Q = 28, R = 45. Jadi P > R > Q."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "90 ÷ 3 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
+      "difficulty": 4,
+      "question": "Bilangan berikutnya dari deret 7, 25, 79, 241, 727, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "3/4"
+          "text": "2.182"
         },
         {
           "id": "B",
-          "text": "2/3"
+          "text": "2.185"
         },
         {
           "id": "C",
-          "text": "1/2"
+          "text": "2.187"
         },
         {
           "id": "D",
-          "text": "4/5"
+          "text": "745"
+        },
+        {
+          "id": "E",
+          "text": "2.190"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "75/100 = 3/4. Kunci A pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-10.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Setiap suku dikali 3 lalu ditambah 4. Suku berikutnya 2.185.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "75/100 = 3/4. Kunci A pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-IN-10."
+        "Setiap suku dikali 3 lalu ditambah 4. Suku berikutnya 2.185."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "75/100 = 3/4.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Nilai 15% × 200 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Dua museum memiliki lama kunjungan awal yang sama, yaitu 130 menit, dan jam bukanya sama. Hanya museum A yang memberi tur berpemandu. Sebulan kemudian museum A mencatat 140, sedangkan museum B tetap 130. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "Langkah memberi tur berpemandu tidak berkaitan dengan perubahan"
         },
         {
           "id": "B",
-          "text": "30"
+          "text": "Lama kunjungan selalu naik setiap bulan"
         },
         {
           "id": "C",
-          "text": "25"
+          "text": "Perubahan di museum A disebabkan karena jam bukanya sama"
         },
         {
           "id": "D",
-          "text": "35"
+          "text": "Perubahan di museum A berkaitan dengan langkah memberi tur berpemandu"
+        },
+        {
+          "id": "E",
+          "text": "Lama kunjungan di museum B segera ikut naik"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Keduanya mirip kecuali satu hal: museum A memberi tur berpemandu. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "0,15 × 200 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-01."
+        "Keduanya mirip kecuali satu hal: museum A memberi tur berpemandu. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "0,15 × 200 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
+      "competencyId": "tiu-figural",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "bendera abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "bendera abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "7"
+          "text": "siku abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "8"
+          "text": "bendera abu-abu, putaran 270°, 2 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 2
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: bendera abu-abu, putaran 270°, 3 titik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "2x = 14 → x = 7. Kunci C pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-02."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: bendera abu-abu, putaran 270°, 3 titik."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "2x = 14 → x = 7.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
+      "difficulty": 4,
+      "question": "Bilangan berikutnya dari deret 6, 12, 30, 84, 246, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "36"
+          "text": "734"
         },
         {
           "id": "B",
-          "text": "42"
+          "text": "252"
         },
         {
           "id": "C",
-          "text": "54"
+          "text": "729"
         },
         {
           "id": "D",
-          "text": "48"
+          "text": "737"
+        },
+        {
+          "id": "E",
+          "text": "732"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setiap suku dikali 3 lalu dikurangi 6. Suku berikutnya 732.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kali 2 → 48. Kunci D pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-03."
+        "Setiap suku dikali 3 lalu dikurangi 6. Suku berikutnya 732."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Kali 2 → 48.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: 1/3 dari 90 adalah...",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 4,
+      "question": "Hasil dari 12,5% × 160 + 60% × 560 − 52 ÷ 2 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "152"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "382"
         },
         {
           "id": "C",
-          "text": "20"
+          "text": "340"
         },
         {
           "id": "D",
-          "text": "45"
+          "text": "304"
+        },
+        {
+          "id": "E",
+          "text": "330"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Ubah ke pecahan: 12,5% = 1/8 dan 60% = 3/5. Nilainya 20 dan 336. Pembagian didahulukan: 52 ÷ 2 = 26. Jadi 20 + 336 − 26 = 330.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "90 ÷ 3 = 30. Kunci A pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-04."
+        "Ubah ke pecahan: 12,5% = 1/8 dan 60% = 3/5. Nilainya 20 dan 336. Pembagian didahulukan: 52 ÷ 2 = 26. Jadi 20 + 336 − 26 = 330."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "90 ÷ 3 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 4,
+      "question": "Semua perancang bersikap kreatif. Sebagian pelamar tidak bersikap kreatif. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "1/2"
+          "text": "Semua pelamar bukan perancang"
         },
         {
           "id": "B",
-          "text": "3/4"
+          "text": "Sebagian perancang tidak bersikap kreatif"
         },
         {
           "id": "C",
-          "text": "2/3"
+          "text": "Sebagian pelamar bukan perancang"
         },
         {
           "id": "D",
-          "text": "4/5"
+          "text": "Sebagian pelamar adalah perancang"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-05.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Yang tidak kreatif mustahil perancang, karena semua perancang pasti kreatif.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "75/100 = 3/4. Kunci B pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-05."
+        "Yang tidak kreatif mustahil perancang, karena semua perancang pasti kreatif."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "75/100 = 3/4.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Nilai 15% × 200 adalah...",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 4,
+      "question": "P = 45% dari 180. Q = rata-rata dari 34, 43, dan 55. R = rata-rata dari 44, 51, dan 61. Urutan yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "R > P > Q"
         },
         {
           "id": "B",
-          "text": "25"
+          "text": "Q > R > P"
         },
         {
           "id": "C",
-          "text": "30"
+          "text": "P > R > Q"
         },
         {
           "id": "D",
-          "text": "35"
+          "text": "R > Q > P"
+        },
+        {
+          "id": "E",
+          "text": "P > Q > R"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "P = 81, Q = 44, R = 52. Jadi P > R > Q.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "0,15 × 200 = 30. Kunci C pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-06."
+        "P = 81, Q = 44, R = 52. Jadi P > R > Q."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "0,15 × 200 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Jika x + y = 10 dan x − y = 4, nilai x adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 4,
+      "question": "Jika jalan utama ditutup, maka bus memakai rute timur. Jika bus memakai rute timur, maka halte barat sepi. Ternyata tidak benar bahwa halte barat sepi. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "Tidak benar bahwa jalan utama ditutup"
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "Benar bahwa bus memakai rute timur"
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "Bus memakai rute timur, tetapi tidak jalan utama ditutup"
         },
         {
           "id": "D",
-          "text": "7"
+          "text": "Benar bahwa jalan utama ditutup"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-07.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Akibat terakhir tidak terjadi, sehingga seluruh rantai sebelumnya juga tidak terjadi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "2x = 14 → x = 7. Kunci D pada soal ini adalah 7; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-07."
+        "Akibat terakhir tidak terjadi, sehingga seluruh rantai sebelumnya juga tidak terjadi."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "2x = 14 → x = 7.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Lanjutkan deret: 3, 6, 12, 24, ...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Dua kampung memiliki laporan pencurian awal yang sama, yaitu 60 kasus per bulan, dan luas wilayahnya sama. Hanya kampung A yang menyalakan lampu jalan tambahan. Sebulan kemudian kampung A mencatat 45, sedangkan kampung B tetap 60. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "48"
+          "text": "Langkah menyalakan lampu jalan tambahan tidak berkaitan dengan perubahan"
         },
         {
           "id": "B",
-          "text": "42"
+          "text": "Perubahan di kampung A disebabkan karena luas wilayahnya sama"
         },
         {
           "id": "C",
-          "text": "36"
+          "text": "Perubahan di kampung A berkaitan dengan langkah menyalakan lampu jalan tambahan"
         },
         {
           "id": "D",
-          "text": "54"
+          "text": "Laporan pencurian selalu turun setiap bulan"
+        },
+        {
+          "id": "E",
+          "text": "Laporan pencurian di kampung B segera ikut turun"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Keduanya mirip kecuali satu hal: kampung A menyalakan lampu jalan tambahan. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kali 2 → 48. Kunci A pada soal ini adalah 48; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-08."
+        "Keduanya mirip kecuali satu hal: kampung A menyalakan lampu jalan tambahan. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Kali 2 → 48.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: 1/3 dari 90 adalah...",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-laju",
+      "difficulty": 4,
+      "question": "Jika bekerja sendiri, Maya menyelesaikan rekap dalam 18 hari, Nadia menyelesaikan rekap dalam 36 hari, Fajar menyelesaikan rekap dalam 12 hari. Jika bekerja bersama, rekap selesai dalam ...",
       "options": [
         {
           "id": "A",
-          "text": "20"
+          "text": "5 hari"
         },
         {
           "id": "B",
-          "text": "30"
+          "text": "22 hari"
         },
         {
           "id": "C",
-          "text": "25"
+          "text": "8 hari"
         },
         {
           "id": "D",
-          "text": "45"
+          "text": "6 hari"
+        },
+        {
+          "id": "E",
+          "text": "7 hari"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-09.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Laju per hari dijumlahkan: 1/18 + 1/36 + 1/12 = 1/6. Waktunya 6 hari.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "90 ÷ 3 = 30. Kunci B pada soal ini adalah 30; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-09."
+        "Laju per hari dijumlahkan: 1/18 + 1/36 + 1/12 = 1/6. Waktunya 6 hari."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "90 ÷ 3 = 30.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D057-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Kecepatan",
-      "topic": "TIU paket batas waktu",
-      "competencyId": "tiu-kecepatan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Berapa 0,75 dalam bentuk pecahan paling sederhana?",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 4,
+      "question": "Hasil dari 60% × 360 + 62,5% × 120 − 140 ÷ 5 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "1/2"
+          "text": "151"
         },
         {
           "id": "B",
-          "text": "2/3"
+          "text": "273"
         },
         {
           "id": "C",
-          "text": "3/4"
+          "text": "319"
         },
         {
           "id": "D",
-          "text": "4/5"
+          "text": "263"
+        },
+        {
+          "id": "E",
+          "text": "30,2"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-10.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Ubah ke pecahan: 60% = 3/5 dan 62,5% = 5/8. Nilainya 216 dan 75. Pembagian didahulukan: 140 ÷ 5 = 28. Jadi 216 + 75 − 28 = 263.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "75/100 = 3/4. Kunci C pada soal ini adalah 3/4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D057-DG-10."
+        "Ubah ke pecahan: 60% = 3/5 dan 62,5% = 5/8. Nilainya 216 dan 75. Pembagian didahulukan: 140 ÷ 5 = 28. Jadi 216 + 75 − 28 = 263."
       ],
-      "source": "curriculum/day-057/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-057/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "75/100 = 3/4.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D057-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-057/lesson.md"
     }
   ]
 }

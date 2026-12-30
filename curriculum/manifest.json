@@ -590,16 +590,16 @@
     {
       "id": "day-019",
       "day": 19,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
-      "title": "Analogi dan padanan",
+      "title": "Penalaran induktif",
       "prerequisites": [
         "day-006",
         "day-010"
       ],
       "durationMinutes": 120,
       "competencies": [
-        "tiu-verbal"
+        "tiu-induktif"
       ],
       "questionCounts": {
         "examples": 5,
@@ -650,7 +650,7 @@
     {
       "id": "day-021",
       "day": 21,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Figural dasar",
       "prerequisites": [
@@ -680,7 +680,7 @@
     {
       "id": "day-022",
       "day": 22,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Nasionalisme dalam praktik",
       "prerequisites": [
@@ -710,7 +710,7 @@
     {
       "id": "day-023",
       "day": 23,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Integritas dan konflik kepentingan",
       "prerequisites": [
@@ -740,7 +740,7 @@
     {
       "id": "day-024",
       "day": 24,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Bela negara dan literasi informasi",
       "prerequisites": [
@@ -770,7 +770,7 @@
     {
       "id": "day-025",
       "day": 25,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Layanan publik berbasis kebutuhan",
       "prerequisites": [
@@ -801,7 +801,7 @@
     {
       "id": "day-026",
       "day": 26,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Dasar kebijakan publik",
       "prerequisites": [
@@ -831,7 +831,7 @@
     {
       "id": "day-027",
       "day": 27,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Aritmetika sosial",
       "prerequisites": [
@@ -861,7 +861,7 @@
     {
       "id": "day-028",
       "day": 28,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Jarak, waktu, dan kecepatan",
       "prerequisites": [
@@ -891,7 +891,7 @@
     {
       "id": "day-029",
       "day": 29,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Jejaring kerja dan profesionalisme",
       "prerequisites": [
@@ -1276,7 +1276,7 @@
     {
       "id": "day-041",
       "day": 41,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Struktur kementerian dan unit kerja",
       "prerequisites": [
@@ -1306,7 +1306,7 @@
     {
       "id": "day-042",
       "day": 42,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Kecepatan numerik",
       "prerequisites": [
@@ -1338,7 +1338,7 @@
     {
       "id": "day-043",
       "day": 43,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "TWK dan tafsir kasus",
       "prerequisites": [
@@ -1370,7 +1370,7 @@
     {
       "id": "day-044",
       "day": 44,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "SKB pendidikan pengantar",
       "prerequisites": [
@@ -1400,7 +1400,7 @@
     {
       "id": "day-045",
       "day": 45,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Tryout lanjutan",
       "prerequisites": [
@@ -1437,7 +1437,7 @@
     {
       "id": "day-046",
       "day": 46,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Simulasi CAT awal",
       "prerequisites": [
@@ -1467,7 +1467,7 @@
     {
       "id": "day-047",
       "day": 47,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Remedial numerik terarah",
       "prerequisites": [
@@ -1497,7 +1497,7 @@
     {
       "id": "day-048",
       "day": 48,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Remedial verbal dan logika",
       "prerequisites": [
@@ -1506,8 +1506,9 @@
       ],
       "durationMinutes": 120,
       "competencies": [
-        "tiu-verbal",
-        "tiu-logika"
+        "tiu-logika",
+        "tiu-induktif",
+        "tiu-analitis"
       ],
       "questionCounts": {
         "examples": 5,
@@ -1528,7 +1529,7 @@
     {
       "id": "day-049",
       "day": 49,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Remedial TWK",
       "prerequisites": [
@@ -1558,7 +1559,7 @@
     {
       "id": "day-050",
       "day": 50,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Remedial TKP",
       "prerequisites": [
@@ -1588,7 +1589,7 @@
     {
       "id": "day-051",
       "day": 51,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Tryout SKD terukur",
       "prerequisites": [
@@ -1622,7 +1623,7 @@
     {
       "id": "day-052",
       "day": 52,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Tinjau strategi waktu",
       "prerequisites": [
@@ -1651,7 +1652,7 @@
     {
       "id": "day-053",
       "day": 53,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "SKD paket soal baru",
       "prerequisites": [
@@ -1681,7 +1682,7 @@
     {
       "id": "day-054",
       "day": 54,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Review pola kesalahan",
       "prerequisites": [
@@ -1710,7 +1711,7 @@
     {
       "id": "day-055",
       "day": 55,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Tryout SKD sebelum penyesuaian kalender",
       "prerequisites": [
@@ -1742,7 +1743,7 @@
     {
       "id": "day-056",
       "day": 56,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "TWK cepat dengan sumber",
       "prerequisites": [
@@ -1773,7 +1774,7 @@
     {
       "id": "day-057",
       "day": 57,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "TIU paket batas waktu",
       "prerequisites": [
@@ -1804,7 +1805,7 @@
     {
       "id": "day-058",
       "day": 58,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "TKP paket respons prioritas",
       "prerequisites": [
@@ -1836,7 +1837,7 @@
     {
       "id": "day-059",
       "day": 59,
-      "version": 2,
+      "version": 3,
       "status": "VALIDATED",
       "title": "Simulasi akhir fase SKD",
       "prerequisites": [

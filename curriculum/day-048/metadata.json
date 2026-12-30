@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "id": "day-048",
   "day": 48,
-  "version": 2,
+  "version": 3,
   "title": "Remedial verbal dan logika",
   "status": "VALIDATED",
   "prerequisites": [
@@ -11,8 +11,9 @@
   ],
   "durationMinutes": 120,
   "competencies": [
-    "tiu-verbal",
-    "tiu-logika"
+    "tiu-logika",
+    "tiu-induktif",
+    "tiu-analitis"
   ],
   "questionCounts": {
     "examples": 5,

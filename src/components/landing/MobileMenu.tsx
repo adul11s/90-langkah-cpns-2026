@@ -7,6 +7,7 @@ const LINKS = [
   ["Beranda", "#beranda"],
   ["Peta 90 Hari", "#peta-belajar"],
   ["Materi SKD", "#materi-skd"],
+  ["Jalur Cepat SKD", "/jalur-cepat"],
 ] as const;
 
 export default function MobileMenu() {

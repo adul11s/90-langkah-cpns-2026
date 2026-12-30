@@ -51,47 +51,133 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi tiap bentuk berkurang 1, sedangkan jumlah garis di dalamnya bertambah 2. Bentuk awal memiliki 7 sisi dan 2 garis. Bentuk kelima pada deret itu memiliki...",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "3 sisi dan 10 garis"
+          "text": "siku hitam, putaran 270°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "4 sisi dan 8 garis"
+          "text": "siku abu-abu, putaran 270°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "3 sisi dan 8 garis"
+          "text": "siku abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "4 sisi dan 10 garis"
+          "text": "siku abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku kosong, putaran 270°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 3
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sisi: 7, 6, 5, 4, 3 sehingga bentuk kelima memiliki 3 sisi. Garis: 2, 4, 6, 8, 10 sehingga bentuk kelima memiliki 10 garis.",
-      "hints": [
-        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: siku abu-abu, putaran 270°, 3 titik.",
       "solutionSteps": [
-        "Catat sisi: 7, 6, 5, 4, 3 — bentuk kelima memiliki 3 sisi.",
-        "Catat garis: 2, 4, 6, 8, 10 — bentuk kelima memiliki 10 garis.",
-        "Gabungkan: 3 sisi dan 10 garis, sehingga jawabannya A."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: siku abu-abu, putaran 270°, 3 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -292,47 +378,109 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 3,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah tiga ciri sekaligus: sisi bertambah 1, sudut di dalam berkurang 1, dan titik di sudut bertambah 1. Bentuk awal memiliki 4 sisi, 6 sudut, dan 1 titik. Bentuk ketiga pada deret itu memiliki...",
+      "difficulty": 5,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "5 sisi, 5 sudut, dan 2 titik"
+          "text": "bendera hitam, putaran 270°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "6 sisi, 4 sudut, dan 3 titik"
+          "text": "bendera kosong, putaran 270°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "6 sisi, 5 sudut, dan 2 titik"
+          "text": "bendera abu-abu, putaran 270°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "5 sisi, 4 sudut, dan 3 titik"
+          "text": "siku kosong, putaran 270°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 4
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera kosong, putaran 0°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 0,
+            "n": 4
+          }
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Bentuk awal adalah suku pertama, sehingga bentuk ketiga adalah suku ketiga. Sisi: 4, 5, 6 sehingga 6 sisi. Sudut: 6, 5, 4 sehingga 4 sudut. Titik: 1, 2, 3 sehingga 3 titik.",
-      "hints": [
-        "Pisahkan tiap ciri ke catatan sendiri, lalu tentukan posisi bentuk yang ditanya terhadap bentuk awal."
-      ],
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: bendera kosong, putaran 270°, 4 titik.",
       "solutionSteps": [
-        "Tentukan posisi: bentuk awal adalah suku pertama, sehingga bentuk ketiga adalah suku ketiga.",
-        "Catat sisi: 4, 5, 6 → 6 sisi; sudut: 6, 5, 4 → 4 sudut; titik: 1, 2, 3 → 3 titik.",
-        "Gabungkan: 6 sisi, 4 sudut, dan 3 titik, sehingga jawabannya B."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: bendera kosong, putaran 270°, 4 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 2,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -359,8 +507,8 @@
           "text": "2"
         },
         {
-          "id": "D",
           "0": "x",
+          "id": "D",
           "text": "0"
         }
       ],
@@ -535,47 +683,133 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi bertambah 2, sedangkan jumlah titik di dalam berkurang 3. Bentuk awal memiliki 5 sisi dan 14 titik. Bentuk keempat pada deret itu memiliki...",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "11 sisi dan 5 titik"
+          "text": "bendera abu-abu, putaran 270°, 2 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 2
+          }
         },
         {
           "id": "B",
-          "text": "11 sisi dan 8 titik"
+          "text": "bendera abu-abu, putaran 270°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "13 sisi dan 5 titik"
+          "text": "bendera abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "8 sisi dan 8 titik"
+          "text": "bendera kosong, putaran 270°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sisi: 5, 7, 9, 11 sehingga bentuk keempat memiliki 11 sisi. Titik: 14, 11, 8, 5 sehingga bentuk keempat memiliki 5 titik.",
-      "hints": [
-        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: bendera abu-abu, putaran 270°, 3 titik.",
       "solutionSteps": [
-        "Catat sisi: 5, 7, 9, 11 — bentuk keempat memiliki 11 sisi.",
-        "Catat titik: 14, 11, 8, 5 — bentuk keempat memiliki 5 titik.",
-        "Gabungkan: 11 sisi dan 5 titik, sehingga jawabannya A."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: bendera abu-abu, putaran 270°, 3 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -776,47 +1010,103 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 3,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi berkurang 1 dan jumlah titik bertambah 4. Bentuk awal memiliki 9 sisi dan 3 titik. Bentuk ketujuh pada deret itu memiliki...",
+      "difficulty": 5,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "3 sisi dan 27 titik"
+          "text": "panah abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "4 sisi dan 23 titik"
+          "text": "bendera kosong, putaran 180°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 0,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "3 sisi dan 23 titik"
+          "text": "panah kosong, putaran 180°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "4 sisi dan 27 titik"
+          "text": "panah kosong, putaran 180°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 0,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah kosong, putaran 0°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 0,
+            "n": 3
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sisi: 9, 8, 7, 6, 5, 4, 3 sehingga bentuk ketujuh memiliki 3 sisi. Titik: 3, 7, 11, 15, 19, 23, 27 sehingga bentuk ketujuh memiliki 27 titik, karena 3 + 4 × 6 = 27.",
-      "hints": [
-        "Hitung tiap ciri pada posisi ketujuh secara terpisah, jangan mencampurnya."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 1. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: panah kosong, putaran 180°, 3 titik.",
       "solutionSteps": [
-        "Catat sisi: 9, 8, 7, 6, 5, 4, 3 — bentuk ketujuh memiliki 3 sisi.",
-        "Catat titik: 3, 7, 11, 15, 19, 23, 27 — bentuk ketujuh memiliki 27 titik.",
-        "Gabungkan: 3 sisi dan 27 titik, sehingga jawabannya A."
+        "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 1. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: panah kosong, putaran 180°, 3 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 1,
+              "n": 2
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -1019,47 +1309,133 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi bertambah 1 dan jumlah lingkaran di dalam bertambah 3. Bentuk awal memiliki 6 sisi dan 4 lingkaran. Bentuk keenam pada deret itu memiliki...",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "10 sisi dan 16 lingkaran"
+          "text": "siku abu-abu, putaran 0°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "11 sisi dan 16 lingkaran"
+          "text": "siku abu-abu, putaran 90°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "11 sisi dan 19 lingkaran"
+          "text": "siku abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "10 sisi dan 19 lingkaran"
+          "text": "segitiga abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Sisi: 6, 7, 8, 9, 10, 11 sehingga bentuk keenam memiliki 11 sisi. Lingkaran: 4, 7, 10, 13, 16, 19 sehingga bentuk keenam memiliki 19 lingkaran.",
-      "hints": [
-        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
-      ],
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: siku abu-abu, putaran 0°, 3 titik.",
       "solutionSteps": [
-        "Catat sisi: 6, 7, 8, 9, 10, 11 — bentuk keenam memiliki 11 sisi.",
-        "Catat lingkaran: 4, 7, 10, 13, 16, 19 — bentuk keenam memiliki 19 lingkaran.",
-        "Gabungkan: 11 sisi dan 19 lingkaran, sehingga jawabannya C."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: siku abu-abu, putaran 0°, 3 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -1259,47 +1635,109 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 3,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi bertambah 3 dan jumlah titik berkurang 2. Bentuk awal memiliki 4 sisi dan 12 titik. Bentuk kelima pada deret itu memiliki...",
+      "difficulty": 5,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "16 sisi dan 4 titik"
+          "text": "segitiga abu-abu, putaran 90°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "19 sisi dan 4 titik"
+          "text": "siku abu-abu, putaran 90°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "16 sisi dan 6 titik"
+          "text": "siku kosong, putaran 90°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "19 sisi dan 6 titik"
+          "text": "siku hitam, putaran 90°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 2,
+            "n": 4
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku abu-abu, putaran 0°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 1,
+            "n": 4
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sisi: 4, 7, 10, 13, 16 sehingga bentuk kelima memiliki 16 sisi. Titik: 12, 10, 8, 6, 4 sehingga bentuk kelima memiliki 4 titik.",
-      "hints": [
-        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Setiap langkah bentuk diputar 180° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: siku abu-abu, putaran 90°, 4 titik.",
       "solutionSteps": [
-        "Catat sisi: 4, 7, 10, 13, 16 — bentuk kelima memiliki 16 sisi.",
-        "Catat titik: 12, 10, 8, 6, 4 — bentuk kelima memiliki 4 titik.",
-        "Gabungkan: 16 sisi dan 4 titik, sehingga jawabannya A."
+        "Setiap langkah bentuk diputar 180° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: siku abu-abu, putaran 90°, 4 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -1499,47 +1937,133 @@
     {
       "schemaVersion": "1.0",
       "id": "D034-DG-12",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Pola bentuk ganda",
-      "topic": "Kuis pola dan batasan",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 3,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah deret bentuk mengubah dua ciri sekaligus: jumlah sisi berkurang 2 dan jumlah garis bertambah 5. Bentuk awal memiliki 12 sisi dan 1 garis. Bentuk keenam pada deret itu memiliki...",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "2 sisi dan 21 garis"
+          "text": "panah hitam, putaran 270°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "4 sisi dan 26 garis"
+          "text": "panah abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "2 sisi dan 26 garis"
+          "text": "panah abu-abu, putaran 90°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "4 sisi dan 21 garis"
+          "text": "bendera abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah abu-abu, putaran 270°, 2 titik",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 1,
+            "n": 2
+          }
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Sisi: 12, 10, 8, 6, 4, 2 sehingga bentuk keenam memiliki 2 sisi. Garis: 1, 6, 11, 16, 21, 26 sehingga bentuk keenam memiliki 26 garis.",
-      "hints": [
-        "Pisahkan dua ciri ke dua catatan terpisah sebelum melanjutkan deret."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: panah abu-abu, putaran 270°, 3 titik.",
       "solutionSteps": [
-        "Catat sisi: 12, 10, 8, 6, 4, 2 — bentuk keenam memiliki 2 sisi.",
-        "Catat garis: 1, 6, 11, 16, 21, 26 — bentuk keenam memiliki 26 garis.",
-        "Gabungkan: 2 sisi dan 26 garis, sehingga jawabannya C."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: panah abu-abu, putaran 270°, 3 titik."
       ],
-      "source": "curriculum/day-034/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-034/lesson.md",
-      "status": "DRAFT",
-      "media": []
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
@@ -1562,8 +2086,8 @@
           "text": "162"
         },
         {
-          "id": "C",
           "243": "x",
+          "id": "C",
           "text": "243"
         },
         {

@@ -517,13 +517,13 @@
     {
       "day": 19,
       "phase": "Core",
-      "title": "Analogi dan padanan",
+      "title": "Penalaran induktif",
       "objectives": [
-        "Jelaskan hubungan kata sebelum melihat opsi"
+        "Tarik simpulan yang paling didukung data tanpa melampaui buktinya"
       ],
       "topics": [
-        "Analogi",
-        "Sinonim kontekstual"
+        "Penalaran induktif",
+        "Menguatkan dan melemahkan simpulan"
       ],
       "prerequisiteDays": [
         6,
@@ -531,13 +531,13 @@
       ],
       "durationMinutes": 120,
       "competencies": [
-        "tiu-verbal"
+        "tiu-induktif"
       ],
       "activities": [
-        "Tulis kalimat relasi untuk pasangan proses, alat, dan fungsi"
+        "Bandingkan cakupan simpulan dengan cakupan datanya"
       ],
-      "evaluation": "Kuis analogi lintas relasi",
-      "target": "8 dari 10 tepat dengan arah relasi konsisten",
+      "evaluation": "Kuis penalaran induktif",
+      "target": "8 dari 10 tepat tanpa memilih simpulan yang terlalu luas",
       "status": "VALIDATED"
     },
     {
@@ -573,9 +573,9 @@
         "Bedakan rotasi, pencerminan, dan perpindahan bentuk"
       ],
       "topics": [
-        "Rotasi",
-        "Refleksi",
-        "Pola figural"
+        "Serial",
+        "Analogi gambar",
+        "Matriks"
       ],
       "prerequisiteDays": [
         17
@@ -1321,9 +1321,9 @@
         "Cegah pembalikan relasi dan simpulan terlalu luas"
       ],
       "topics": [
-        "Analogi",
         "Silogisme",
-        "Negasi"
+        "Penalaran induktif",
+        "Analitis"
       ],
       "prerequisiteDays": [
         34,
@@ -1331,8 +1331,9 @@
       ],
       "durationMinutes": 120,
       "competencies": [
-        "tiu-verbal",
-        "tiu-logika"
+        "tiu-logika",
+        "tiu-induktif",
+        "tiu-analitis"
       ],
       "activities": [
         "Cari satu contoh pembantah sebelum menerima simpulan"

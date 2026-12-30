@@ -1620,7 +1620,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D031-DG-15",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
       "subcategory": "Logika hubungan",
       "topic": "Kuis laju campuran",
@@ -1631,11 +1631,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Sebagian soal laju dikerjakan ulang"
+          "text": "Sebagian soal laju pasti dikerjakan ulang setelah dikoreksi"
         },
         {
           "id": "B",
-          "text": "Semua soal laju dikerjakan ulang"
+          "text": "Semua soal yang memerlukan satuan tepat adalah soal laju"
         },
         {
           "id": "C",
@@ -1643,7 +1643,7 @@
         },
         {
           "id": "D",
-          "text": "Tidak ada soal laju yang dikerjakan ulang"
+          "text": "Tidak ada soal laju yang dikerjakan ulang setelah koreksi"
         }
       ],
       "correctOptionId": "C",

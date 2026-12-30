@@ -572,6 +572,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .tryout-runner { padding: 1.5rem; }
 .tryout-header {
+  position: sticky; top: 5rem; z-index: 5;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
   padding: 0.85rem 1.1rem; margin-bottom: 1.1rem;
   border-radius: 0.9rem;
@@ -617,6 +618,9 @@ th { color: var(--slate-600); font-size: 0.72rem; text-transform: uppercase; let
   .cta-row .btn, .cta-row .cta-gradient { width: 100%; }
   .lesson-hero, .lesson-card, .runner, .result { padding: 1.25rem; }
   .lesson-footer { padding: 1.25rem; }
+  .tryout-header { top: 4.5rem; }
+  .plan-list li { grid-template-columns: 1fr; gap: .2rem; }
+  .quick-plan { flex-direction: column; align-items: stretch; }
   .stats-grid { grid-template-columns: 1fr; }
   .tryout-card { flex-direction: column; align-items: stretch; }
   .tryout-card button { width: 100%; }
@@ -691,3 +695,32 @@ button.submit:hover:not(:disabled) { filter: brightness(1.06); }
   filter: drop-shadow(0 1.5rem 2rem rgba(16, 185, 129, 0.24));
   animation: floatSlow 5.5s ease-in-out infinite;
 }
+
+/* ===== Figural ===== */
+.figure { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0; }
+.figure--matriks { display: grid; grid-template-columns: repeat(3, minmax(3.5rem, 5.5rem)); }
+.figure-box { position: relative; display: grid; place-items: center; width: 5.5rem; aspect-ratio: 1; border: 1.5px solid var(--slate-200); border-radius: .6rem; background: white; }
+.figure--matriks .figure-box { width: 100%; }
+.figure--analogi .figure-box:nth-child(2) { margin-right: 1.6rem; }
+.figure-sep { position: absolute; right: -1.6rem; font-weight: 800; }
+.figure-box--empty { border-style: dashed; border-color: var(--emerald-500); color: #047857; font-size: 1.6rem; font-weight: 800; }
+.figure-cell { width: 72%; height: auto; }
+.option-figure { display: flex; align-items: center; gap: .8rem; }
+.option-figure .figure-cell { width: 3rem; }
+
+/* ===== Pemberitahuan, hasil ambang batas, jalur cepat ===== */
+.notice { margin: 1rem 0; padding: .9rem 1.1rem; border-radius: .75rem; background: #fffbeb; color: #78350f; font-size: .9rem; }
+.verdict { margin: 1rem 0; padding: 1rem 1.2rem; border-radius: .85rem; }
+.verdict h3 { margin: 0 0 .5rem; }
+.verdict ul { margin: 0; padding: 0; list-style: none; }
+.verdict--pass { background: #ecfdf5; color: #065f46; }
+.verdict--fail { background: #fef2f2; color: #991b1b; }
+.verdict .hint { margin: .6rem 0 0; color: inherit; }
+.plan-list { list-style: none; margin: 1rem 0; padding: 0; }
+.plan-list li { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: .7rem .8rem; border-bottom: 1px solid var(--slate-200); }
+.plan-item { display: block; }
+.plan-today { border-radius: .6rem; background: #ecfdf5; }
+.quick-plan { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-block: 3rem 0; padding: 1.5rem 2rem; border-radius: 1.25rem; background: #ecfdf5; }
+.quick-plan h2 { margin: 0; color: var(--navy-900); font-size: 1.3rem; }
+.quick-plan p { margin: .4rem 0 0; color: var(--slate-600); }
+.quick-plan .button { flex-shrink: 0; }

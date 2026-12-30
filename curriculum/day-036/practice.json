@@ -140,7 +140,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -179,7 +179,7 @@
         "A": 1,
         "B": 2,
         "C": 5,
-        "D": 3,
+        "D": 1,
         "E": 1
       },
       "bestOptionId": "C",
@@ -274,7 +274,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -312,7 +312,7 @@
       "optionScores": {
         "A": 1,
         "B": 2,
-        "C": 3,
+        "C": 1,
         "D": 1,
         "E": 5
       },
@@ -1147,7 +1147,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-IN-08",
-      "version": 1,
+      "version": 3,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -1184,9 +1184,9 @@
       ],
       "optionScores": {
         "A": 1,
-        "B": 2,
+        "B": 1,
         "C": 5,
-        "D": 3,
+        "D": 1,
         "E": 1
       },
       "bestOptionId": "C",
@@ -1417,7 +1417,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -1456,7 +1456,7 @@
         "A": 1,
         "B": 5,
         "C": 2,
-        "D": 3,
+        "D": 1,
         "E": 1
       },
       "bestOptionId": "B",
@@ -1484,7 +1484,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -1523,7 +1523,7 @@
         "A": 1,
         "B": 2,
         "C": 5,
-        "D": 3,
+        "D": 1,
         "E": 1
       },
       "bestOptionId": "C",
@@ -2087,7 +2087,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-DG-12",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -2126,7 +2126,7 @@
         "A": 1,
         "B": 5,
         "C": 2,
-        "D": 3,
+        "D": 1,
         "E": 1
       },
       "bestOptionId": "B",
@@ -2154,7 +2154,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D036-DG-13",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "TKP dilema layanan",
@@ -2193,7 +2193,7 @@
         "A": 1,
         "B": 2,
         "C": 5,
-        "D": 3,
+        "D": 1,
         "E": 1
       },
       "bestOptionId": "C",

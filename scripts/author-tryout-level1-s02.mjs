@@ -151,13 +151,20 @@ function objectiveQuestion(category, index, item) {
   };
 }
 
+/** Bobot 1–4 tiap pengecoh, urut seperti daftar pengecoh di TKP. */
+const TKP_WEIGHTS = (
+  "1432 1234 3142 1423 2413 2143 2314 2143 3142 1423 1324 3412 3241 3142 4321 1432 4321 3214 3124 4312 4132 3421 4213 4321 2314 4321 3214 3214 3412 2341 2431 3214 2314 4132 2143 4123 3124 4132 2134 3421 3142 3214 1243 3421 4312"
+).split(" ");
+
 function tkpQuestion(index, item) {
   const [question, best, others, explanation] = item;
   const shift = index % 5;
   const ordered = [best, ...others].map((_, i, values) => values[(i + shift) % values.length]);
   const bestIndex = ordered.indexOf(best);
   const options = ordered.map((text, optionIndex) => ({ id: TKP_LETTERS[optionIndex], text }));
-  const optionScores = Object.fromEntries(options.map((option, optionIndex) => [option.id, 5 - optionIndex]));
+  // Bobot mengikuti ISI opsi (terbaik = 5), bukan posisi huruf setelah diacak.
+  const scoreByText = new Map([[best, 5], ...others.map((text, i) => [text, Number(TKP_WEIGHTS[index][i])])]);
+  const optionScores = Object.fromEntries(options.map((option) => [option.id, scoreByText.get(option.text)]));
   const id = `TRY-L1-S02-TKP-${String(index + 1).padStart(2, "0")}`;
   return {
     schemaVersion: "1.0", id, sourceQuestionId: `editorial-l1-s02-TKP-${String(index + 1).padStart(2, "0")}`,

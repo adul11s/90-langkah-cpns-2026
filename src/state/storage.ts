@@ -3,6 +3,8 @@
  * record rusak diabaikan (dengan penanda) — tidak pernah melempar error
  * hydration ke seluruh aplikasi.
  */
+import { isFormation } from "@/domain/threshold";
+import { isIsoDate } from "@/domain/short-plan";
 import type { ProfileV1 } from "@/types/profile";
 import type { ProgressV1 } from "@/types/progress";
 import type { AttemptV1 } from "@/types/attempt";
@@ -40,7 +42,9 @@ export function parseProfile(raw: unknown, diag: ParseDiagnostics = { rejected: 
     typeof raw.targetMinistry === "string" && raw.targetMinistry.length >= 2 && raw.targetMinistry.length <= 120 &&
     validTimestamp(raw.createdAt) &&
     validTimestamp(raw.updatedAt) &&
-    (raw.targetPosition === undefined || (typeof raw.targetPosition === "string" && raw.targetPosition.length <= 120));
+    (raw.targetPosition === undefined || (typeof raw.targetPosition === "string" && raw.targetPosition.length <= 120)) &&
+    (raw.formation === undefined || isFormation(raw.formation)) &&
+    (raw.skdDate === undefined || isIsoDate(raw.skdDate));
   if (!ok) {
     diag.rejected.push("profile");
     return null;
@@ -49,6 +53,8 @@ export function parseProfile(raw: unknown, diag: ParseDiagnostics = { rejected: 
 }
 
 export function parseProgress(raw: unknown, diag: ParseDiagnostics = { rejected: [] }): ProgressV1 | null {
+  // Belum ada progres bukan berarti data rusak.
+  if (raw === null || raw === undefined) return null;
   if (!isPlainObject(raw) || raw.schemaVersion !== 1) {
     diag.rejected.push("progress");
     return null;

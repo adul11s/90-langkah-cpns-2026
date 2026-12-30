@@ -118,9 +118,7 @@ export default function TryoutCatalog() {
           Acak set (seed baru)
         </button>
       </section>
-      <p className="hint">
-        Status jadwal dan ambang tryout masih <span data-status="UNVERIFIED">UNVERIFIED</span> — bukan aturan resmi.
-      </p>
+<p className="hint">Jumlah soal, durasi, dan ambang batas mengikuti KepmenPANRB 674/2026. Soalnya adalah latihan, bukan soal resmi.</p>
     </div>
   );
 }

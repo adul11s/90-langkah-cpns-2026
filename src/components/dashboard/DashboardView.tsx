@@ -4,6 +4,8 @@ import Link from "next/link";
 import PlacementCard from "../practice/PlacementCard";
 import { loadRoadmap, loadContentIndex } from "@/content/loader";
 import { useApp } from "@/state/AppProvider";
+import PlanCard from "./PlanCard";
+import { hasFaultyTkp } from "@/domain/known-issues";
 import { dashboardSummary } from "@/state/selectors";
 import type { Roadmap } from "@/content/types";
 
@@ -78,6 +80,8 @@ export default function DashboardView() {
           terhapus tidak dapat dipulihkan tanpa backup.
         </p>
       )}
+      <PlanCard exam={state.profile.skdDate} completed={state.progress?.completedDays} />
+      {state.attempts.some(hasFaultyTkp) && <p className="notice" role="note">Nilai TKP dari sebagian tryout lamamu keliru karena kesalahan bobot jawaban. Bobotnya sudah diperbaiki. Ulangi tryout itu untuk nilai yang benar.</p>}
       <PlacementCard attempts={state.attempts} completed={state.progress?.completedDays} />
       <section className="next-actions">
         <h3>Lanjutkan belajar</h3>

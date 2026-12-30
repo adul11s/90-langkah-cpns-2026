@@ -1,21 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "status": "UNVERIFIED",
-  "sourceReference": "CPNS_LEARNING_CENTER_MASTER_PROMPT.md",
-  "lastVerifiedAt": null,
+  "status": "VERIFIED",
+  "sourceReference": "references/2026kepmenpanrb674.pdf",
+  "lastVerifiedAt": "2026-12-29",
   "schedule": {
     "status": "UNVERIFIED",
-    "skd": ["2027-02-02", "2027-02-21"],
-    "skb": ["2027-03-30", "2027-04-06"]
+    "skd": [
+      "2027-02-02",
+      "2027-02-21"
+    ],
+    "skb": [
+      "2027-03-30",
+      "2027-04-06"
+    ],
+    "sourceReference": "Surat Kepala BKN 7758/B-KS.04.01/SD/K/2026 dan 9002/B-KS.04.01/SD/K/2026 menurut pemberitaan; naskah surat belum diperiksa langsung"
   },
   "skd": {
-    "counts": { "TWK": 30, "TIU": 35, "TKP": 45 },
+    "counts": {
+      "TWK": 30,
+      "TIU": 35,
+      "TKP": 45
+    },
     "totalQuestions": 110,
     "durationMinutes": 100,
     "maximumScore": 550,
-    "thresholds": { "TWK": 65, "TIU": 80, "TKP": 166 },
-    "objectivePoints": { "correct": 5, "wrong": 0, "blank": 0 },
-    "tkpPoints": { "minimum": 1, "maximum": 5, "blank": 0 }
+    "thresholds": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166
+    },
+    "objectivePoints": {
+      "correct": 5,
+      "wrong": 0,
+      "blank": 0
+    },
+    "tkpPoints": {
+      "minimum": 1,
+      "maximum": 5,
+      "blank": 0
+    },
+    "durationMinutesBlindApplicants": 130
   },
-  "integration": { "skdWeight": 0.4, "skbWeight": 0.6, "status": "UNVERIFIED" }
+  "integration": {
+    "skdWeight": 0.4,
+    "skbWeight": 0.6,
+    "status": "UNVERIFIED"
+  },
+  "source": {
+    "title": "KepmenPANRB Nomor 674 Tahun 2026",
+    "locator": "Lampiran I huruf F (halaman 15–19) dan Lampiran II (halaman 23–24)",
+    "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf"
+  }
 }

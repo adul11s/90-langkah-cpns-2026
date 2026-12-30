@@ -16,11 +16,10 @@ const BLUEPRINT = { TWK: 30, TIU: 35, TKP: 45 };
 const LETTERS = ["A", "B", "C", "D"];
 const TKP_LETTERS = ["A", "B", "C", "D", "E"];
 
-const SET_PLAN = [
-  [3, 2], [3, 3],
-  [4, 2], [4, 3],
-  [5, 2], [5, 3], [5, 4],
-];
+// Ditarik dari katalog (DRAFT): hanya 10 tema TWK, 7 pola TIU, dan 15 tema TKP
+// yang diulang dengan kalimat tempelan. L3-S02 dan L4-S02 diganti set baru oleh
+// scripts/build-tryouts-2026.mjs.
+const SET_PLAN = [[3, 3], [4, 3], [5, 2], [5, 3], [5, 4]];
 
 const CONTEXTS = [
   "layanan administrasi di kota pesisir",
@@ -193,7 +192,7 @@ function makeTiu(level, setNumber, index) {
   });
 }
 
-const TKP_THEMES = [
+export const TKP_THEMES = [
   ["Sistem layanan bermasalah ketika antrean sedang padat.", "mengaktifkan prosedur cadangan, memberi informasi, dan mencatat tindak lanjut", ["menutup layanan tanpa kabar", "menyalahkan pengguna", "menunggu sampai pulih", "mengarang estimasi pulih"], "menjaga layanan tetap berjalan dengan komunikasi yang jujur"],
   ["Pemohon kesulitan memahami istilah dalam surat.", "menjelaskan dengan bahasa sederhana tanpa mengubah makna", ["membacakan cepat", "menyuruh mencari sendiri", "mengubah isi surat", "meminta tanda tangan dahulu"], "memastikan pemohon memahami informasi yang menjadi haknya"],
   ["Rekan meminta Anda mengubah catatan kehadiran.", "menolak dan menjelaskan bahwa catatan harus sesuai fakta", ["membantu sekali ini", "meminta imbalan", "menghapus jejak", "membiarkannya"], "menjaga integritas administrasi"],
@@ -211,6 +210,8 @@ const TKP_THEMES = [
   ["Kritik warga disampaikan dengan bahasa keras di ruang publik.", "menjawab dengan empati dan mengarahkan ke kanal penanganan yang terlacak", ["membalas sinis", "membuka data pemohon", "menghapus komentar", "mengajak berdebat"], "menjaga privasi dan membuka jalur penyelesaian"],
 ];
 
+export const TKP_WEIGHTS = "2143 4312 3124 1342 2134 1423 2413 3421 1423 2431 1432 4321 2134 3142 4132".split(" ");
+
 function makeTkp(level, setNumber, index) {
   const theme = TKP_THEMES[index % TKP_THEMES.length];
   const variant = ["pada awal jam layanan", "saat pergantian petugas", "ketika tenggat semakin dekat"][(Math.floor(index / TKP_THEMES.length) + setNumber) % 3];
@@ -218,14 +219,17 @@ function makeTkp(level, setNumber, index) {
   const levelFrame = level === 3 ? "skenario layanan dasar" : level === 4 ? "skenario lintas unit" : "skenario kompleks";
   const { ordered, correctId } = rotatedOptions(theme[1], theme[2], (index + setNumber) % 5, TKP_LETTERS);
   const options = ordered.map((text, optionIndex) => ({ id: TKP_LETTERS[optionIndex], text }));
-  const optionScores = Object.fromEntries(options.map((option, optionIndex) => [option.id, 5 - optionIndex]));
+  // Bobot mengikuti ISI opsi (terbaik = 5), bukan posisi huruf setelah diputar.
+  const weights = TKP_WEIGHTS[index % TKP_THEMES.length];
+  const scoreByText = new Map([[theme[1], 5], ...theme[2].map((text, i) => [text, Number(weights[i])])]);
+  const optionScores = Object.fromEntries(options.map((option) => [option.id, scoreByText.get(option.text)]));
   const id = `TRY-L${level}-S${String(setNumber).padStart(2, "0")}-TKP-${String(index + 1).padStart(2, "0")}`;
   return {
     ...baseQuestion({
     id, sourceQuestionId: `editorial-expansion-l${level}-s${setNumber}-tkp-${index + 1}`,
     category: "TKP", subcategory: "Pelayanan publik dan integritas", competencyId: "tkp-pelayanan-integritas", difficulty: level,
       question: `${theme[0]} Anda bertugas dalam ${levelFrame} dengan fokus ${setFocus(level, setNumber)} di ${context}, ${variant}. Apa tindakan Anda?`, options,
-    explanation: `Opsi ${correctId} paling kuat karena ${theme[4]}; tindakan utamanya adalah ${theme[1]}.`, estimatedTimeSeconds: level >= 5 ? 100 : 80,
+    explanation: `Opsi ${correctId} paling kuat karena ${theme[3]}; tindakan utamanya adalah ${theme[1]}.`, estimatedTimeSeconds: level >= 5 ? 100 : 80,
     }),
     optionScores,
   };
@@ -240,7 +244,7 @@ function buildSet(level, setNumber) {
   return {
     schemaVersion: "1.0", setId: `tryout-skd-l${level}-s${String(setNumber).padStart(2, "0")}`,
     title: `Tryout SKD Level ${level} Set ${String(setNumber).padStart(2, "0")}`,
-    examType: "tryout-skd", level, status: "VALIDATED", version: 1,
+    examType: "tryout-skd", level, status: "DRAFT", version: 2,
     sourceIds: [`editorial-bank-expansion-l${level}-s${setNumber}`], blueprint: { ...BLUEPRINT },
     questionCount: questions.length, questions,
   };

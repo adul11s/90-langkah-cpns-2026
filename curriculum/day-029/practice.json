@@ -378,7 +378,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -424,7 +424,7 @@
       "optionScores": {
         "A": 1,
         "B": 5,
-        "C": 3,
+        "C": 1,
         "D": 4,
         "E": 2
       },
@@ -440,7 +440,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -488,7 +488,7 @@
         "B": 2,
         "C": 5,
         "D": 4,
-        "E": 2
+        "E": 1
       },
       "bestOptionId": "C",
       "optionExplanations": {
@@ -628,7 +628,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-IN-01",
-      "version": 1,
+      "version": 3,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -674,8 +674,8 @@
       "optionScores": {
         "A": 5,
         "B": 2,
-        "C": 3,
-        "D": 4,
+        "C": 1,
+        "D": 1,
         "E": 2
       },
       "bestOptionId": "A",
@@ -938,7 +938,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -984,7 +984,7 @@
       "optionScores": {
         "A": 5,
         "B": 2,
-        "C": 3,
+        "C": 1,
         "D": 4,
         "E": 2
       },
@@ -1000,7 +1000,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -1046,7 +1046,7 @@
       "optionScores": {
         "A": 1,
         "B": 5,
-        "C": 3,
+        "C": 1,
         "D": 4,
         "E": 2
       },
@@ -1124,7 +1124,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -1170,7 +1170,7 @@
       "optionScores": {
         "A": 1,
         "B": 2,
-        "C": 3,
+        "C": 1,
         "D": 5,
         "E": 2
       },
@@ -1186,7 +1186,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -1231,7 +1231,7 @@
       "media": [],
       "optionScores": {
         "A": 1,
-        "B": 2,
+        "B": 1,
         "C": 3,
         "D": 4,
         "E": 5
@@ -1622,7 +1622,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -1669,7 +1669,7 @@
         "A": 1,
         "B": 5,
         "C": 3,
-        "D": 4,
+        "D": 1,
         "E": 2
       },
       "bestOptionId": "B",
@@ -1684,7 +1684,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D029-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
       "topic": "Jejaring kerja dan profesionalisme",
@@ -1731,7 +1731,7 @@
         "A": 1,
         "B": 2,
         "C": 5,
-        "D": 4,
+        "D": 1,
         "E": 2
       },
       "bestOptionId": "C",

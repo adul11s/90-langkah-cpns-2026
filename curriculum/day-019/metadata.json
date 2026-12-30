@@ -2,8 +2,8 @@
   "schemaVersion": "1.0",
   "id": "day-019",
   "day": 19,
-  "version": 2,
-  "title": "Analogi dan padanan",
+  "version": 3,
+  "title": "Penalaran induktif",
   "status": "VALIDATED",
   "prerequisites": [
     "day-006",
@@ -11,7 +11,7 @@
   ],
   "durationMinutes": 120,
   "competencies": [
-    "tiu-verbal"
+    "tiu-induktif"
   ],
   "questionCounts": {
     "examples": 5,
@@ -20,7 +20,7 @@
     "diagnostic": 10
   },
   "objectives": [
-    "Jelaskan hubungan kata sebelum melihat opsi"
+    "Tarik simpulan yang paling didukung data tanpa melampaui buktinya"
   ],
   "sources": [
     {
@@ -42,36 +42,16 @@
   ],
   "flashcards": [
     {
-      "prompt": "Apa langkah pertama analogi?",
-      "answer": "Tuliskan hubungan pasangan pertama dalam kalimat."
+      "prompt": "Beda deduktif dan induktif?",
+      "answer": "Deduktif menghasilkan simpulan pasti; induktif menghasilkan simpulan yang paling berpeluang benar."
     },
     {
-      "prompt": "Apa arti alat–fungsi?",
-      "answer": "Alat digunakan untuk melakukan suatu fungsi."
+      "prompt": "Kata yang patut dicurigai?",
+      "answer": "Pasti, selalu, semua, dan hanya."
     },
     {
-      "prompt": "Mengapa arah relasi penting?",
-      "answer": "A ke B tidak sama dengan B ke A."
-    },
-    {
-      "prompt": "Apa yang diuji sinonim kontekstual?",
-      "answer": "Makna yang tetap cocok dalam kalimat."
-    },
-    {
-      "prompt": "Apa jebakan kata yang sering bersama?",
-      "answer": "Kemunculan bersama belum tentu menunjukkan relasi."
-    },
-    {
-      "prompt": "Apa contoh relasi profesi–tempat?",
-      "answer": "Dokter bekerja di rumah sakit."
-    },
-    {
-      "prompt": "Bagaimana menguji opsi?",
-      "answer": "Masukkan opsi ke kalimat relasi yang sama."
-    },
-    {
-      "prompt": "Apa yang dicatat setelah salah?",
-      "answer": "Relasi, arah, dan alasan opsi lain gagal."
+      "prompt": "Fakta yang melemahkan simpulan?",
+      "answer": "Kelompok tanpa perlakuan menunjukkan perubahan yang sama."
     }
   ],
   "reviewOffsetsDays": [

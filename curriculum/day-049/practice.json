@@ -6,1416 +6,1419 @@
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Hari Lahir Pancasila diperingati setiap tanggal...",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menyampaikan konflik kepentingan lebih awal membantu...",
       "options": [
         {
           "id": "A",
-          "text": "17 Agustus"
+          "text": "Memperoleh keringanan tugas dari atasan"
         },
         {
           "id": "B",
-          "text": "1 Juni"
+          "text": "Mencegah keputusan dipertanyakan kemudian"
         },
         {
           "id": "C",
-          "text": "20 Mei"
+          "text": "Mempercepat persetujuan atas usulan kita"
         },
         {
           "id": "D",
-          "text": "28 Oktober"
+          "text": "Menghindari pembagian tugas yang berat"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci B pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Pengungkapan dini memberi ruang pengelolaan yang adil dan terdokumentasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci B pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pengungkapan dini memberi ruang pengelolaan yang adil dan terdokumentasi."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D023-DG-01",
+      "sourceQuestionId": "D023-DG-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Sumpah Pemuda diikrarkan pada tanggal...",
+      "question": "Kekuasaan kehakiman merupakan kekuasaan yang...",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei 1908"
+          "text": "Merdeka"
         },
         {
           "id": "B",
-          "text": "17 Agustus 1945"
+          "text": "Berada di bawah kementerian"
         },
         {
           "id": "C",
-          "text": "28 Oktober 1928"
+          "text": "Dapat diarahkan partai"
         },
         {
           "id": "D",
-          "text": "10 November 1945"
+          "text": "Hanya bersifat administratif"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Kongres Pemuda II pada 28 Oktober 1928. Kunci C pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "A",
+      "explanation": "Pasal 24 ayat (1) menyatakan kekuasaan kehakiman merupakan kekuasaan yang merdeka.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 24 ayat (1) menyatakan kekuasaan kehakiman merupakan kekuasaan yang merdeka."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kongres Pemuda II pada 28 Oktober 1928. Kunci C pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pasal 24 ayat (1) menyatakan kekuasaan kehakiman merupakan kekuasaan yang merdeka."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kongres Pemuda II pada 28 Oktober 1928.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D035-DG-04",
+      "sourceQuestionId": "D035-DG-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Lembaga yang melantik Presiden dan Wakil Presiden adalah...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Empat wilayah dilayani klinik keliling. Satu wilayah harus menyeberang sungai untuk mencapai klinik tetap. Kebijakan mana yang paling langsung memperbaiki pemerataan akses?",
       "options": [
         {
           "id": "A",
-          "text": "DPR"
+          "text": "Menyesuaikan jadwal petugas yang hendak beribadah"
         },
         {
           "id": "B",
-          "text": "MA"
+          "text": "Menegur pegawai yang mempermalukan pasien"
         },
         {
           "id": "C",
-          "text": "MK"
+          "text": "Menambah jadwal klinik keliling di wilayah yang harus menyeberang"
         },
         {
           "id": "D",
-          "text": "MPR"
+          "text": "Menyediakan giliran bicara untuk wakil dari empat wilayah"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci D pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "C",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Tambahan kunjungan ke wilayah yang terhambat memperbaiki pembagian akses. Giliran bicara membantu proses konsultasi dan belum mengubah akses klinik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci D pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari opsi yang menjawab hambatan mencapai klinik.",
+        "Tambahan kunjungan ke wilayah yang terhambat memperbaiki pembagian akses. Giliran bicara membantu proses konsultasi dan belum mengubah akses klinik."
       ],
-      "source": "curriculum/day-049/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "MPR melantik Presiden dan Wakil Presiden hasil pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Cari opsi yang menjawab hambatan mencapai klinik."
+      ],
+      "reviewOf": "D003-GUIDED-05",
+      "sourceQuestionId": "D003-GUIDED-05",
+      "source": "curriculum/day-049/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Lambang negara Indonesia adalah...",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sikap rela berkorban untuk kepentingan publik harus tetap...",
       "options": [
         {
           "id": "A",
-          "text": "Garuda Pancasila"
+          "text": "Sesuai hukum dan tidak merugikan hak orang lain"
         },
         {
           "id": "B",
-          "text": "Padi dan Kapas"
+          "text": "Dilakukan tanpa memperhitungkan keselamatan"
         },
         {
           "id": "C",
-          "text": "Bintang"
+          "text": "Diumumkan agar dapat ditiru oleh orang lain"
         },
         {
           "id": "D",
-          "text": "Pohon Beringin"
+          "text": "Menunggu perintah dari atasan langsung"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci A pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Pengorbanan kebangsaan tetap dibatasi hukum dan penghormatan hak.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci A pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pengorbanan kebangsaan tetap dibatasi hukum dan penghormatan hak."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D022-IN-02",
+      "sourceQuestionId": "D022-IN-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Bahasa negara Indonesia menurut Pasal 36 UUD 1945 adalah...",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Mengambil kredit atas hasil kerja tim tanpa menyebut kontribusi anggota adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa Melayu"
+          "text": "Wajar karena ketua mewakili timnya"
         },
         {
           "id": "B",
-          "text": "Bahasa Indonesia"
+          "text": "Boleh jika anggota tidak keberatan"
         },
         {
           "id": "C",
-          "text": "Bahasa Daerah"
+          "text": "Cara menyederhanakan isi laporan"
         },
         {
           "id": "D",
-          "text": "Bahasa Nusantara"
+          "text": "Tidak adil dan tidak berintegritas"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci B pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Penghargaan harus mencerminkan kontribusi nyata.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci B pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Penghargaan harus mencerminkan kontribusi nyata."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D023-IN-01",
+      "sourceQuestionId": "D023-IN-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Hari Lahir Pancasila diperingati setiap tanggal...",
+      "question": "Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional berdasarkan...",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei"
+          "text": "Pasal 34 ayat (2)"
         },
         {
           "id": "B",
-          "text": "17 Agustus"
+          "text": "Pasal 35"
         },
         {
           "id": "C",
-          "text": "1 Juni"
+          "text": "Pasal 36A"
         },
         {
           "id": "D",
-          "text": "28 Oktober"
+          "text": "Pasal 32 ayat (2)"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci C pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "D",
+      "explanation": "Pasal 32 ayat (2) menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 32 ayat (2) menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci C pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pasal 32 ayat (2) menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D035-DG-15",
+      "sourceQuestionId": "D035-DG-15"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Sumpah Pemuda diikrarkan pada tanggal...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 1,
+      "question": "Manakah pernyataan yang bisa langsung diperiksa terhadap bunyi Pembukaan alinea IV?",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei 1908"
+          "text": "Letak rumusan Persatuan Indonesia sebelum rumusan kerakyatan"
         },
         {
           "id": "B",
-          "text": "10 November 1945"
+          "text": "Manfaat undangan perwakilan saat mediasi sekolah"
         },
         {
           "id": "C",
-          "text": "17 Agustus 1945"
+          "text": "Kriteria prioritas wilayah bagi perpustakaan keliling"
         },
         {
           "id": "D",
-          "text": "28 Oktober 1928"
+          "text": "Cara menyesuaikan giliran kerja dengan waktu ibadah"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Kongres Pemuda II pada 28 Oktober 1928. Kunci D pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Naskah mencantumkan Persatuan Indonesia sebelum rumusan kerakyatan. Tiga opsi lain membutuhkan konteks penerapan dan tidak tertulis sebagai ketentuan di alinea itu.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kongres Pemuda II pada 28 Oktober 1928. Kunci D pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari opsi yang berbicara tentang urutan teks.",
+        "Naskah mencantumkan Persatuan Indonesia sebelum rumusan kerakyatan. Tiga opsi lain membutuhkan konteks penerapan dan tidak tertulis sebagai ketentuan di alinea itu."
       ],
-      "source": "curriculum/day-049/lesson.md",
+      "estimatedTimeSeconds": 40,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Kongres Pemuda II pada 28 Oktober 1928.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-DIAGNOSTIC-09",
+      "sourceQuestionId": "D003-DIAGNOSTIC-09",
+      "source": "curriculum/day-049/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Lembaga yang melantik Presiden dan Wakil Presiden adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menggunakan simbol negara untuk iklan pribadi tanpa izin berisiko...",
       "options": [
         {
           "id": "A",
-          "text": "MPR"
+          "text": "Meningkatkan pengenalan simbol negara"
         },
         {
           "id": "B",
-          "text": "DPR"
+          "text": "Memperluas pemakaian produk nasional"
         },
         {
           "id": "C",
-          "text": "MK"
+          "text": "Merendahkan kehormatan simbol negara"
         },
         {
           "id": "D",
-          "text": "MA"
+          "text": "Menunjukkan kecintaan pada negara"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Simbol negara harus digunakan secara patut, bukan untuk kepentingan pribadi sembarangan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Simbol negara harus digunakan secara patut, bukan untuk kepentingan pribadi sembarangan."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "MPR melantik Presiden dan Wakil Presiden hasil pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D022-IN-04",
+      "sourceQuestionId": "D022-IN-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Lambang negara Indonesia adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menjaga fasilitas negara dari kerusakan termasuk...",
       "options": [
         {
           "id": "A",
-          "text": "Padi dan Kapas"
+          "text": "Tugas petugas kebersihan dan keamanan"
         },
         {
           "id": "B",
-          "text": "Garuda Pancasila"
+          "text": "Tanggung jawab warga dan aparatur"
         },
         {
           "id": "C",
-          "text": "Bintang"
+          "text": "Hak warga yang membayar pajak saja"
         },
         {
           "id": "D",
-          "text": "Pohon Beringin"
+          "text": "Kewajiban pimpinan kantor setempat"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci B pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Fasilitas negara dibiayai untuk kepentingan publik dan perlu dirawat.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci B pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Fasilitas negara dibiayai untuk kepentingan publik dan perlu dirawat."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D024-IN-03",
+      "sourceQuestionId": "D024-IN-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 2,
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Bahasa negara Indonesia menurut Pasal 36 UUD 1945 adalah...",
+      "question": "Pada pembahasan RUU pendidikan, DPD menyampaikan pertimbangan. Kepada siapa pertimbangan itu diberikan?",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa Melayu"
+          "text": "DPR"
         },
         {
           "id": "B",
-          "text": "Bahasa Daerah"
+          "text": "BPK"
         },
         {
           "id": "C",
-          "text": "Bahasa Indonesia"
+          "text": "Presiden"
         },
         {
           "id": "D",
-          "text": "Bahasa Nusantara"
+          "text": "MPR"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci C pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "A",
+      "explanation": "Pendidikan termasuk bidang RUU yang dapat diberi pertimbangan. Ayat ini menunjuk DPR sebagai penerima pertimbangan DPD. Dasar tertulisnya UUD 1945 Pasal 22D ayat (2).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Perhatikan bahwa tahapnya masih rancangan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci C pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pendidikan termasuk bidang RUU yang dapat diberi pertimbangan.",
+        "Periksa UUD 1945 Pasal 22D ayat (2). Ayat ini menunjuk DPR sebagai penerima pertimbangan DPD."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 22D ayat (2)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D011-GD-05",
+      "sourceQuestionId": "D011-GD-05"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-01",
-      "version": 1,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Hari Lahir Pancasila diperingati setiap tanggal...",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-049/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
+      "difficulty": 2,
+      "estimatedTimeSeconds": 90,
+      "question": "Jika patokannya adalah pembukaan Kongres Pemuda I, tanggal mana yang dipakai untuk membandingkannya dengan pendirian Taman Siswa?",
       "options": [
         {
           "id": "A",
-          "text": "28 Oktober"
+          "text": "2 Mei 1926"
         },
         {
           "id": "B",
-          "text": "17 Agustus"
+          "text": "3 Juli 1922"
         },
         {
           "id": "C",
-          "text": "20 Mei"
+          "text": "3 Mei 1928"
         },
         {
           "id": "D",
-          "text": "1 Juni"
+          "text": "30 April 1926"
         }
       ],
       "correctOptionId": "D",
-      "explanation": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci D pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Tanggal awal rentang R4 adalah 30 April 1926 dan menjadi patokan pembukaan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Fokus pada ujung rentang yang sesuai dengan tindakan “pembukaan”."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci D pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Ambil rentang Kongres Pemuda I dari R4.",
+        "Pilih tanggal mulai pada rentang 30 April–2 Mei."
       ],
-      "source": "curriculum/day-049/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED",
+      "reviewOf": "D009-IN-02",
+      "sourceQuestionId": "D009-IN-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Sumpah Pemuda diikrarkan pada tanggal...",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Nasionalisme tidak sama dengan chauvinisme karena nasionalisme...",
       "options": [
         {
           "id": "A",
-          "text": "28 Oktober 1928"
+          "text": "Menganggap bangsa sendiri selalu lebih benar"
         },
         {
           "id": "B",
-          "text": "20 Mei 1908"
+          "text": "Menolak semua kritik terhadap bangsa sendiri"
         },
         {
           "id": "C",
-          "text": "17 Agustus 1945"
+          "text": "Mencintai bangsa tanpa merendahkan bangsa lain"
         },
         {
           "id": "D",
-          "text": "10 November 1945"
+          "text": "Menutup hubungan dengan bangsa lain"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Kongres Pemuda II pada 28 Oktober 1928. Kunci A pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Chauvinisme merendahkan bangsa lain; nasionalisme yang sehat tetap terbuka dan bermartabat.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kongres Pemuda II pada 28 Oktober 1928. Kunci A pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Chauvinisme merendahkan bangsa lain; nasionalisme yang sehat tetap terbuka dan bermartabat."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kongres Pemuda II pada 28 Oktober 1928.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D022-GD-02",
+      "sourceQuestionId": "D022-GD-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Lembaga yang melantik Presiden dan Wakil Presiden adalah...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Seorang warga dikritik karena salah mengisi formulir. Petugas menerangkan bagian yang perlu diperbaiki tanpa menyindir kemampuan warga itu. Sila mana yang paling langsung tercermin dari cara petugas memberi koreksi?",
       "options": [
         {
           "id": "A",
-          "text": "DPR"
+          "text": "Sila III"
         },
         {
           "id": "B",
-          "text": "MPR"
+          "text": "Sila V"
         },
         {
           "id": "C",
-          "text": "MK"
+          "text": "Sila IV"
         },
         {
           "id": "D",
-          "text": "MA"
+          "text": "Sila II"
+        },
+        {
+          "id": "E",
+          "text": "Sila I"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci B pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5,
+        "E": 0
+      },
+      "explanation": "Cara memberi koreksi yang menjaga harga diri warga mencerminkan kemanusiaan yang beradab pada sila II.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci B pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Perhatikan cara petugas berbicara kepada warga.",
+        "Cara memberi koreksi yang menjaga harga diri warga mencerminkan kemanusiaan yang beradab pada sila II."
       ],
-      "source": "curriculum/day-049/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "MPR melantik Presiden dan Wakil Presiden hasil pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-DIAGNOSTIC-03",
+      "sourceQuestionId": "D003-DIAGNOSTIC-03",
+      "source": "curriculum/day-049/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Lambang negara Indonesia adalah...",
+      "question": "Hak untuk berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosial terdapat dalam...",
       "options": [
         {
           "id": "A",
-          "text": "Bintang"
+          "text": "Pasal 28H"
         },
         {
           "id": "B",
-          "text": "Padi dan Kapas"
+          "text": "Pasal 28G"
         },
         {
           "id": "C",
-          "text": "Garuda Pancasila"
+          "text": "Pasal 28F"
         },
         {
           "id": "D",
-          "text": "Pohon Beringin"
+          "text": "Pasal 28J"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci C pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Pasal 28F menjamin hak berkomunikasi dan memperoleh informasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 28F menjamin hak berkomunikasi dan memperoleh informasi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci C pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pasal 28F menjamin hak berkomunikasi dan memperoleh informasi."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D035-GD-10",
+      "sourceQuestionId": "D035-GD-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Bahasa negara Indonesia menurut Pasal 36 UUD 1945 adalah...",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Mengikuti simulasi evakuasi dengan tertib menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa Melayu"
+          "text": "Kesiapan menghadapi risiko bersama"
         },
         {
           "id": "B",
-          "text": "Bahasa Nusantara"
+          "text": "Ketakutan yang berlebihan"
         },
         {
           "id": "C",
-          "text": "Bahasa Daerah"
+          "text": "Kepatuhan demi nilai kehadiran"
         },
         {
           "id": "D",
-          "text": "Bahasa Indonesia"
+          "text": "Kepedulian pada aset pribadi"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci D pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Simulasi melatih tindakan yang terkoordinasi sebelum risiko nyata terjadi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci D pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Simulasi melatih tindakan yang terkoordinasi sebelum risiko nyata terjadi."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D024-DG-04",
+      "sourceQuestionId": "D024-DG-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 2,
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Hari Lahir Pancasila diperingati setiap tanggal...",
+      "question": "Lambang negara Garuda Pancasila mencengkeram pita bertuliskan...",
       "options": [
         {
           "id": "A",
-          "text": "1 Juni"
+          "text": "Tut Wuri Handayani"
         },
         {
           "id": "B",
-          "text": "17 Agustus"
+          "text": "Bhinneka Tunggal Ika"
         },
         {
           "id": "C",
-          "text": "20 Mei"
+          "text": "Pancasila"
         },
         {
           "id": "D",
-          "text": "28 Oktober"
+          "text": "Merdeka"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci A pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-06.",
+      "correctOptionId": "B",
+      "explanation": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Perhatikan teks yang menjadi identitas pada lambang negara."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci A pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-06."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena bhinneka tunggal ika."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila.",
+      "quickMethod": "Pita pada kaki Garuda bertuliskan Bhinneka Tunggal Ika.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-01",
+      "sourceQuestionId": "D013-GD-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Sumpah Pemuda diikrarkan pada tanggal...",
+      "estimatedTimeSeconds": 75,
+      "question": "Mengikuti upacara dengan tertib terutama bertujuan...",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei 1908"
+          "text": "Menunjukkan perbedaan pangkat antarpegawai"
         },
         {
           "id": "B",
-          "text": "28 Oktober 1928"
+          "text": "Melatih ketahanan fisik seluruh peserta upacara"
         },
         {
           "id": "C",
-          "text": "17 Agustus 1945"
+          "text": "Memenuhi daftar hadir kegiatan resmi kantor"
         },
         {
           "id": "D",
-          "text": "10 November 1945"
+          "text": "Menumbuhkan penghormatan dan kebersamaan kebangsaan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Kongres Pemuda II pada 28 Oktober 1928. Kunci B pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-07.",
+      "explanation": "Upacara menjadi sarana pembinaan kebersamaan, bukan pembeda nilai manusia.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kongres Pemuda II pada 28 Oktober 1928. Kunci B pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-07."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Upacara menjadi sarana pembinaan kebersamaan, bukan pembeda nilai manusia."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kongres Pemuda II pada 28 Oktober 1928.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D022-GD-07",
+      "sourceQuestionId": "D022-GD-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 2,
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Lembaga yang melantik Presiden dan Wakil Presiden adalah...",
+      "question": "Pengakuan dan penghormatan negara terhadap masyarakat hukum adat diatur dengan syarat antara lain...",
       "options": [
         {
           "id": "A",
-          "text": "DPR"
+          "text": "Selalu mengutamakan hukum adat di atas UUD"
         },
         {
           "id": "B",
-          "text": "MK"
+          "text": "Tidak perlu perkembangan masyarakat"
         },
         {
           "id": "C",
-          "text": "MPR"
+          "text": "Sesuai prinsip NKRI"
         },
         {
           "id": "D",
-          "text": "MA"
+          "text": "Hanya berlaku di ibu kota"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci C pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-08.",
+      "explanation": "Pasal 18B ayat (2) mengakui masyarakat hukum adat sepanjang sesuai prinsip NKRI.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 18B ayat (2) mengakui masyarakat hukum adat sepanjang sesuai prinsip NKRI."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci C pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-08."
+        "Pasal 18B ayat (2) mengakui masyarakat hukum adat sepanjang sesuai prinsip NKRI."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "MPR melantik Presiden dan Wakil Presiden hasil pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D035-DG-02",
+      "sourceQuestionId": "D035-DG-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 2,
+      "subcategory": "Review",
+      "topic": "Review fundamental",
+      "competencyId": "skd-review",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Lambang negara Indonesia adalah...",
+      "question": "Bentuk negara Indonesia adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Pohon Beringin"
+          "text": "Federal berbentuk Republik"
         },
         {
           "id": "B",
-          "text": "Padi dan Kapas"
+          "text": "Kesatuan berbentuk Republik"
         },
         {
           "id": "C",
-          "text": "Bintang"
+          "text": "Kesatuan berbentuk Kerajaan"
         },
         {
           "id": "D",
-          "text": "Garuda Pancasila"
+          "text": "Serikat berbentuk Republik"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci D pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-09.",
+      "correctOptionId": "B",
+      "explanation": "Pasal 1 ayat (1) UUD 1945.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Jangan langsung mengingat jawaban; tulis dulu aturan atau indikator yang harus dipakai pada latihan 4."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci D pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-09."
+        "Tentukan kompetensi dan pola kesalahan yang sedang diuji dari kata kunci soal.",
+        "Bandingkan opsi berdasarkan aturan atau prinsip tersebut; opsi B tepat karena kesatuan berbentuk republik."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila.",
+      "quickMethod": "Pasal 1 ayat (1) UUD 1945.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "similarQuestionId": "D014-GD-01",
+      "reviewOf": "D014-GD-04",
+      "sourceQuestionId": "D014-GD-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Bahasa negara Indonesia menurut Pasal 36 UUD 1945 adalah...",
+      "question": "Sikap yang mencerminkan Bhinneka Tunggal Ika di tempat kerja adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa Indonesia"
+          "text": "Bergaul dengan rekan yang sama asal daerahnya"
         },
         {
           "id": "B",
-          "text": "Bahasa Melayu"
+          "text": "Menghormati perbedaan pendapat dan latar belakang"
         },
         {
           "id": "C",
-          "text": "Bahasa Daerah"
+          "text": "Meminta semua rekan memakai tradisi mayoritas"
         },
         {
           "id": "D",
-          "text": "Bahasa Nusantara"
+          "text": "Menghindari topik budaya agar tidak ada konflik"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci A pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-10.",
+      "correctOptionId": "B",
+      "explanation": "Menghormati keberagaman menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan terbimbing] sikap yang mencerminkan bhinneka tunggal ika di tempat kerja adalah sebelum menetapkan jawaban.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pilih perilaku yang mengakui perbedaan dan tetap memungkinkan kerja bersama."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci A pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-IN-10."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Menghormati keberagaman menjaga persatuan. Fokus variasi ini adalah memeriksa [latihan terbimbing] sikap yang mencerminkan bhinneka tunggal ika di tempat kerja adalah sebelum menetapkan jawaban."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia.",
+      "quickMethod": "Menghormati keberagaman menjaga persatuan.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-07",
+      "sourceQuestionId": "D013-GD-07"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Hari Lahir Pancasila diperingati setiap tanggal...",
+      "question": "Presiden memegang kekuasaan pemerintahan menurut ketentuan...",
       "options": [
         {
           "id": "A",
-          "text": "17 Agustus"
+          "text": "Keputusan partai"
         },
         {
           "id": "B",
-          "text": "1 Juni"
+          "text": "Peraturan daerah"
         },
         {
           "id": "C",
-          "text": "20 Mei"
+          "text": "UUD"
         },
         {
           "id": "D",
-          "text": "28 Oktober"
+          "text": "Kebiasaan ketatanegaraan saja"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci B pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-01.",
+      "correctOptionId": "C",
+      "explanation": "Pasal 4 ayat (1) menyatakan Presiden memegang kekuasaan pemerintahan menurut UUD.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 4 ayat (1) menyatakan Presiden memegang kekuasaan pemerintahan menurut UUD."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci B pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-01."
+        "Pasal 4 ayat (1) menyatakan Presiden memegang kekuasaan pemerintahan menurut UUD."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D035-IN-08",
+      "sourceQuestionId": "D035-IN-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Sumpah Pemuda diikrarkan pada tanggal...",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menjaga jam kerja dan menyelesaikan tugas sesuai standar menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei 1908"
+          "text": "Kepatuhan buta"
         },
         {
           "id": "B",
-          "text": "17 Agustus 1945"
+          "text": "Disiplin profesional"
         },
         {
           "id": "C",
-          "text": "28 Oktober 1928"
+          "text": "Popularitas"
         },
         {
           "id": "D",
-          "text": "10 November 1945"
+          "text": "Kompetisi pribadi"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Kongres Pemuda II pada 28 Oktober 1928. Kunci C pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-02.",
+      "explanation": "Disiplin menghubungkan waktu, mutu, dan tanggung jawab kerja.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kongres Pemuda II pada 28 Oktober 1928. Kunci C pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-02."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Disiplin menghubungkan waktu, mutu, dan tanggung jawab kerja."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kongres Pemuda II pada 28 Oktober 1928.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D023-IN-07",
+      "sourceQuestionId": "D023-IN-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Lembaga yang melantik Presiden dan Wakil Presiden adalah...",
+      "question": "Dua kelompok warga mengusulkan cara berbeda untuk menyampaikan informasi layanan. Langkah awal yang paling tepat adalah...",
       "options": [
         {
           "id": "A",
-          "text": "DPR"
+          "text": "Memilih cara kelompok yang jumlahnya lebih banyak tanpa mendengar alasan"
         },
         {
           "id": "B",
-          "text": "MA"
+          "text": "Menggali kebutuhan kedua kelompok dan mencari format yang dapat diakses bersama"
         },
         {
           "id": "C",
-          "text": "MK"
+          "text": "Menolak kedua usulan agar tidak ada perbedaan"
         },
         {
           "id": "D",
-          "text": "MPR"
+          "text": "Meminta kelompok kecil mengikuti format kelompok besar"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci D pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Dialog berbasis kebutuhan membantu menemukan titik temu tanpa menghapus perbedaan pengguna.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci D pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-03."
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menggali kebutuhan kedua kelompok dan mencari format yang dapat diakses bersama enak diterapkan tanpa menghapus persyaratan yang adil."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "MPR melantik Presiden dan Wakil Presiden hasil pemilu.",
+      "quickMethod": "Dialog terbuka menjaga persatuan.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-DG-10",
+      "sourceQuestionId": "D013-DG-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
       "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Lambang negara Indonesia adalah...",
+      "question": "Di Pembukaan UUD NRI Tahun 1945, prinsip apa yang muncul di antara persatuan dan keadilan sosial sebagai rumusan dasar negara?",
       "options": [
         {
           "id": "A",
-          "text": "Garuda Pancasila"
+          "text": "Kemanusiaan yang adil dan beradab"
         },
         {
           "id": "B",
-          "text": "Padi dan Kapas"
+          "text": "Kerakyatan melalui permusyawaratan/perwakilan"
         },
         {
           "id": "C",
-          "text": "Bintang"
+          "text": "Kesejahteraan umum"
         },
         {
           "id": "D",
-          "text": "Pohon Beringin"
+          "text": "Ketuhanan Yang Maha Esa"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci A pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Posisi itu adalah sila IV, yang memuat kerakyatan dalam permusyawaratan/perwakilan. Kesejahteraan umum disebut dalam bagian tujuan negara di alinea yang sama.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci A pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-04."
+        "Tentukan posisi sila di antara sila III dan V.",
+        "Posisi itu adalah sila IV, yang memuat kerakyatan dalam permusyawaratan/perwakilan. Kesejahteraan umum disebut dalam bagian tujuan negara di alinea yang sama."
       ],
-      "source": "curriculum/day-049/lesson.md",
+      "estimatedTimeSeconds": 40,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-DIAGNOSTIC-01",
+      "sourceQuestionId": "D003-DIAGNOSTIC-01",
+      "source": "curriculum/day-049/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Bahasa negara Indonesia menurut Pasal 36 UUD 1945 adalah...",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Audit internal yang baik harus dipandang sebagai...",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa Melayu"
+          "text": "Sarana perbaikan dan pertanggungjawaban"
         },
         {
           "id": "B",
-          "text": "Bahasa Indonesia"
+          "text": "Upaya mencari kesalahan pribadi pegawai"
         },
         {
           "id": "C",
-          "text": "Bahasa Daerah"
+          "text": "Formalitas tahunan sebelum tutup anggaran"
         },
         {
           "id": "D",
-          "text": "Bahasa Nusantara"
+          "text": "Penilaian yang hanya berlaku bagi pimpinan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci B pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-05.",
+      "explanation": "Audit memberi bukti untuk memperkuat kontrol dan memperbaiki kelemahan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci B pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-05."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Audit memberi bukti untuk memperkuat kontrol dan memperbaiki kelemahan."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D023-DG-04",
+      "sourceQuestionId": "D023-DG-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Hari Lahir Pancasila diperingati setiap tanggal...",
+      "question": "Ketika seorang siswa kehilangan barang, guru meminta teman-temannya berhenti mengunggah foto siswa itu dengan komentar menghina. Sila mana yang ditekankan oleh tindakan guru terhadap penghinaan tersebut?",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei"
+          "text": "Sila IV"
         },
         {
           "id": "B",
-          "text": "17 Agustus"
+          "text": "Sila I"
         },
         {
           "id": "C",
-          "text": "1 Juni"
+          "text": "Sila V"
         },
         {
           "id": "D",
-          "text": "28 Oktober"
+          "text": "Sila III"
+        },
+        {
+          "id": "E",
+          "text": "Sila II"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci C pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 5
+      },
+      "explanation": "Sila II paling langsung karena guru mencegah penghinaan dan menjaga martabat siswa.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila. Kunci C pada soal ini adalah 1 Juni; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-06."
+        "Tentukan kepentingan siswa yang dilindungi.",
+        "Sila II paling langsung karena guru mencegah penghinaan dan menjaga martabat siswa."
       ],
-      "source": "curriculum/day-049/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "1 Juni 1945 adalah pidato Bung Karno tentang Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-02",
+      "sourceQuestionId": "D003-INDEPENDENT-02",
+      "source": "curriculum/day-049/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Sumpah Pemuda diikrarkan pada tanggal...",
+      "estimatedTimeSeconds": 75,
+      "question": "Integritas paling konsisten terlihat ketika seseorang...",
       "options": [
         {
           "id": "A",
-          "text": "20 Mei 1908"
+          "text": "Mematuhi aturan ketika akan dinilai"
         },
         {
           "id": "B",
-          "text": "10 November 1945"
+          "text": "Tetap jujur meski tidak diawasi"
         },
         {
           "id": "C",
-          "text": "17 Agustus 1945"
+          "text": "Mengikuti kebiasaan sebagian besar rekan"
         },
         {
           "id": "D",
-          "text": "28 Oktober 1928"
+          "text": "Menghindari keputusan yang berisiko"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Kongres Pemuda II pada 28 Oktober 1928. Kunci D pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-07.",
+      "explanation": "Integritas diuji oleh konsistensi antara nilai dan tindakan tanpa pengawasan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kongres Pemuda II pada 28 Oktober 1928. Kunci D pada soal ini adalah 28 Oktober 1928; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-07."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Integritas diuji oleh konsistensi antara nilai dan tindakan tanpa pengawasan."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kongres Pemuda II pada 28 Oktober 1928.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D023-GD-01",
+      "sourceQuestionId": "D023-GD-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Lembaga yang melantik Presiden dan Wakil Presiden adalah...",
+      "question": "Sebuah kotak peta diberi label “menjaga kehormatan, martabat, dan perilaku hakim”. Pasangan yang tepat untuk kotak itu apa?",
       "options": [
         {
           "id": "A",
-          "text": "MPR"
+          "text": "BPK — Pasal 23E ayat (1)"
         },
         {
           "id": "B",
-          "text": "DPR"
+          "text": "DPD — Pasal 22D ayat (2)"
         },
         {
           "id": "C",
-          "text": "MK"
+          "text": "MPR — Pasal 2 ayat (1)"
         },
         {
           "id": "D",
-          "text": "MA"
+          "text": "KY — Pasal 24B ayat (1)"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-08.",
+      "correctOptionId": "D",
+      "explanation": "Objeknya perilaku serta kehormatan hakim. Ayat ini mengaitkan bidang tersebut dengan kewenangan KY. Dasar tertulisnya UUD 1945 Pasal 24B ayat (1).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Cari lembaga dengan mandat konstitusional terkait perilaku hakim."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "MPR melantik Presiden dan Wakil Presiden hasil pemilu. Kunci A pada soal ini adalah MPR; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-08."
+        "Objeknya perilaku serta kehormatan hakim.",
+        "Periksa UUD 1945 Pasal 24B ayat (1). Ayat ini mengaitkan bidang tersebut dengan kewenangan KY."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24B ayat (1)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "MPR melantik Presiden dan Wakil Presiden hasil pemilu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D011-DG-08",
+      "sourceQuestionId": "D011-DG-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
-      "difficulty": 2,
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Lambang negara Indonesia adalah...",
+      "question": "Lambang negara Indonesia menurut UUD NRI Tahun 1945 adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Padi dan Kapas"
+          "text": "Indonesia Raya"
         },
         {
           "id": "B",
-          "text": "Garuda Pancasila"
+          "text": "Bendera Merah Putih"
         },
         {
           "id": "C",
-          "text": "Bintang"
+          "text": "Garuda Pancasila"
         },
         {
           "id": "D",
-          "text": "Pohon Beringin"
+          "text": "Padi dan kapas"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci B pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-09.",
+      "correctOptionId": "C",
+      "explanation": "Pasal 36A menetapkan lambang negara ialah Garuda Pancasila.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 36A menetapkan lambang negara ialah Garuda Pancasila."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila. Kunci B pada soal ini adalah Garuda Pancasila; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-09."
+        "Pasal 36A menetapkan lambang negara ialah Garuda Pancasila."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36A UUD 1945: Lambang Negara ialah Garuda Pancasila.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "reviewOf": "D035-GD-02",
+      "sourceQuestionId": "D035-GD-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D049-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Nasionalisme",
-      "topic": "Remedial TWK",
-      "competencyId": "twk-remedial",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Bahasa negara Indonesia menurut Pasal 36 UUD 1945 adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Pendidikan kewarganegaraan membentuk...",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa Melayu"
+          "text": "Kesadaran hak, kewajiban, dan identitas kebangsaan"
         },
         {
           "id": "B",
-          "text": "Bahasa Daerah"
+          "text": "Kepatuhan kepada pemerintah tanpa sikap kritis"
         },
         {
           "id": "C",
-          "text": "Bahasa Indonesia"
+          "text": "Kemampuan menghafal isi seluruh undang-undang"
         },
         {
           "id": "D",
-          "text": "Bahasa Nusantara"
+          "text": "Kebanggaan terhadap daerah asal masing-masing"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci C pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-10.",
+      "explanation": "Warga negara perlu memahami hak dan kewajiban secara kritis dan bertanggung jawab.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Kunci C pada soal ini adalah Bahasa Indonesia; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D049-DG-10."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Warga negara perlu memahami hak dan kewajiban secara kritis dan bertanggung jawab."
       ],
       "source": "curriculum/day-049/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-049/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D049-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D024-IN-06",
+      "sourceQuestionId": "D024-IN-06"
     }
   ]
 }

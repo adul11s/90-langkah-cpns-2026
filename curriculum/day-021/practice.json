@@ -6,1386 +6,3426 @@
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Panah berputar 90° berlawanan arah jarum jam dari kanan menunjuk...",
+      "difficulty": 1,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Bawah"
+          "text": "panah hitam, putaran 270°",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Atas"
+          "text": "panah hitam, putaran 180°",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Kiri"
+          "text": "panah kosong, putaran 90°",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Kanan"
+          "text": "panah hitam, putaran 90°",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah hitam, putaran 90°, 1 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 2,
+            "n": 1
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Atas.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Dari gambar pertama ke kedua: diputar 180° searah jarum jam. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: panah hitam, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Atas."
+        "Dari gambar pertama ke kedua: diputar 180° searah jarum jam. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: panah hitam, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Jumlah sisi 3, 5, 7, 9, ...",
+      "difficulty": 1,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "10"
+          "text": "siku kosong, putaran 270°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 1
+          }
         },
         {
           "id": "B",
-          "text": "12"
+          "text": "siku abu-abu, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "11"
+          "text": "siku kosong, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "13"
+          "text": "siku kosong, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "segitiga kosong, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya 11.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam. Jawabannya: siku kosong, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya 11."
+        "Setiap langkah bentuk diputar 90° searah jarum jam. Jawabannya: siku kosong, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pola warna merah, biru, hijau berulang; posisi ke-8 adalah...",
+      "difficulty": 3,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Biru"
+          "text": "bendera hitam, putaran 90°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "Hijau"
+          "text": "bendera hitam, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "Kuning"
+          "text": "bendera hitam, putaran 180°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "Merah"
+          "text": "bendera abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera hitam, putaran 0°, 2 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 2
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Merah.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: bendera hitam, putaran 0°, 3 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Merah."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: bendera hitam, putaran 0°, 3 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 3
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 3
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Cermin vertikal membalik huruf b menjadi...",
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "d"
+          "text": "bendera kosong, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "p"
+          "text": "bendera kosong, putaran 0°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 0,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "q"
+          "text": "bendera hitam, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "b"
+          "text": "siku kosong, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera abu-abu, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya d.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera kosong, putaran 0°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya d."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera kosong, putaran 0°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Cermin vertikal membalik angka 2 sehingga arah lengkung berubah; transformasi ini disebut...",
+      "difficulty": 4,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Rotasi"
+          "text": "siku kosong, putaran 270°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "Refleksi"
+          "text": "siku abu-abu, putaran 270°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "Translasi"
+          "text": "siku abu-abu, putaran 180°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "Dilatasi"
+          "text": "siku abu-abu, putaran 270°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku hitam, putaran 270°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 2,
+            "n": 4
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Refleksi.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Setiap langkah bentuk diputar 270° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: siku abu-abu, putaran 270°, 4 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Refleksi."
+        "Setiap langkah bentuk diputar 270° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: siku abu-abu, putaran 270°, 4 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah segitiga didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "difficulty": 1,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "6"
+          "text": "siku hitam, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "3"
+          "text": "siku hitam, putaran 0°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "siku hitam, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "2"
+          "text": "siku kosong, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku hitam, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segitiga tetap memiliki 3 sisi.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam. Jawabannya: siku hitam, putaran 0°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dilatasi mengubah ukuran, bukan jumlah sisi; segitiga tetap memiliki 3 sisi."
+        "Setiap langkah bentuk diputar 90° searah jarum jam. Jawabannya: siku hitam, putaran 0°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah segiempat didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "difficulty": 1,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "8"
+          "text": "panah hitam, putaran 90°",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "5"
+          "text": "panah hitam, putaran 0°, 1 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "panah hitam, putaran 0°",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "3"
+          "text": "panah abu-abu, putaran 0°",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah kosong, putaran 0°",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segiempat tetap memiliki 4 sisi.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Dari gambar pertama ke kedua: diputar 90° searah jarum jam. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: panah hitam, putaran 0°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dilatasi mengubah ukuran, bukan jumlah sisi; segiempat tetap memiliki 4 sisi."
+        "Dari gambar pertama ke kedua: diputar 90° searah jarum jam. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: panah hitam, putaran 0°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah segilima didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "difficulty": 4,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "10"
+          "text": "panah kosong, putaran 180°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 0,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "6"
+          "text": "segitiga kosong, putaran 180°, 2 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 2
+          }
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "segitiga kosong, putaran 180°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "segitiga kosong, putaran 180°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "segitiga kosong, putaran 0°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 0,
+            "n": 3
+          }
         }
       ],
-      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segilima tetap memiliki 5 sisi.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Dari gambar pertama ke kedua: diputar 90° searah jarum jam, isian maju 1 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 1. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga kosong, putaran 180°, 3 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dilatasi mengubah ukuran, bukan jumlah sisi; segilima tetap memiliki 5 sisi."
+        "Dari gambar pertama ke kedua: diputar 90° searah jarum jam, isian maju 1 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 1. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga kosong, putaran 180°, 3 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 2,
+              "n": 2
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah segi-enam didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "6"
+          "text": "panah abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "12"
+          "text": "panah abu-abu, putaran 90°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "7"
+          "text": "panah abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "panah abu-abu, putaran 180°, 2 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 2
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah abu-abu, putaran 180°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 4
+          }
         }
       ],
-      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-enam tetap memiliki 6 sisi.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: panah abu-abu, putaran 180°, 3 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-enam tetap memiliki 6 sisi."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: panah abu-abu, putaran 180°, 3 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sebuah segi-tujuh didilatasi dengan faktor 2. Jumlah sisi setelah transformasi tetap...",
+      "difficulty": 3,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "14"
+          "text": "bendera kosong, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "7"
+          "text": "bendera kosong, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "8"
+          "text": "bendera hitam, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "6"
+          "text": "bendera kosong, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera kosong, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-tujuh tetap memiliki 7 sisi.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera kosong, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dilatasi mengubah ukuran, bukan jumlah sisi; segi-tujuh tetap memiliki 7 sisi."
+        "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera kosong, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Jumlah titik pada pola bertambah 2: 1, 3, 5, ... Nilai ke-5 adalah...",
+      "difficulty": 1,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "8"
+          "text": "siku abu-abu, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "10"
+          "text": "siku kosong, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "9"
+          "text": "siku kosong, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "7"
+          "text": "siku kosong, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku kosong, putaran 90°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 0,
+            "n": 1
+          }
         }
       ],
-      "explanation": "Tambahkan 2 empat kali dari titik awal; suku kelima bernilai 9.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam. Jawabannya: siku kosong, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Tambahkan 2 empat kali dari titik awal; suku kelima bernilai 9."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam. Jawabannya: siku kosong, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Jumlah titik pada pola bertambah 3: 2, 5, 8, ... Nilai ke-5 adalah...",
+      "difficulty": 1,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "13"
+          "text": "segitiga kosong, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "15"
+          "text": "segitiga kosong, putaran 0°",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "11"
+          "text": "segitiga kosong, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "14"
+          "text": "segitiga kosong, putaran 180°, 1 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 1
+          }
+        },
+        {
+          "id": "E",
+          "text": "segitiga kosong, putaran 180°",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Tambahkan 3 empat kali dari titik awal; suku kelima bernilai 14.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam. Jawabannya: segitiga kosong, putaran 180°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Tambahkan 3 empat kali dari titik awal; suku kelima bernilai 14."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam. Jawabannya: segitiga kosong, putaran 180°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Jumlah titik pada pola bertambah 4: 3, 7, 11, ... Nilai ke-5 adalah...",
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "19"
+          "text": "siku kosong, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "18"
+          "text": "siku kosong, putaran 90°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 0,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "20"
+          "text": "siku abu-abu, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "15"
+          "text": "segitiga kosong, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku kosong, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Tambahkan 4 empat kali dari titik awal; suku kelima bernilai 19.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: siku kosong, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Tambahkan 4 empat kali dari titik awal; suku kelima bernilai 19."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: siku kosong, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Jumlah titik pada pola bertambah 5: 4, 9, 14, ... Nilai ke-5 adalah...",
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "23"
+          "text": "segitiga kosong, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "24"
+          "text": "segitiga hitam, putaran 0°",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "25"
+          "text": "segitiga hitam, putaran 90°, 1 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "D",
-          "text": "19"
+          "text": "segitiga hitam, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "segitiga hitam, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Tambahkan 5 empat kali dari titik awal; suku kelima bernilai 24.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian berubah menurut kolom. Jawabannya: segitiga hitam, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Tambahkan 5 empat kali dari titik awal; suku kelima bernilai 24."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian berubah menurut kolom. Jawabannya: segitiga hitam, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Jumlah titik pada pola bertambah 6: 5, 11, 17, ... Nilai ke-5 adalah...",
+      "difficulty": 4,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "28"
+          "text": "bendera abu-abu, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "30"
+          "text": "bendera abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "29"
+          "text": "bendera kosong, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 0,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "23"
+          "text": "bendera hitam, putaran 0°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera abu-abu, putaran 90°, 3 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 1,
+            "n": 3
+          }
         }
       ],
-      "explanation": "Tambahkan 6 empat kali dari titik awal; suku kelima bernilai 29.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: bendera abu-abu, putaran 0°, 3 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Tambahkan 6 empat kali dari titik awal; suku kelima bernilai 29."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian bergeser satu tahap setiap baris dan kolom. Jawabannya: bendera abu-abu, putaran 0°, 3 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 21, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 180°. Transformasi yang sesuai adalah...",
+      "difficulty": 3,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "rotasi 180°"
+          "text": "bendera hitam, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Dilatasi"
+          "text": "bendera hitam, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "bendera abu-abu, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "bendera hitam, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "bendera kosong, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 21 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera hitam, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 21 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera hitam, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 22, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 90°. Transformasi yang sesuai adalah...",
+      "difficulty": 4,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "bendera hitam, putaran 270°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "rotasi 90°"
+          "text": "bendera hitam, putaran 90°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "siku hitam, putaran 90°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "bendera hitam, putaran 180°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 4
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "bendera hitam, putaran 0°, 4 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 4
+          }
         }
       ],
-      "explanation": "Item 22 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 2. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera hitam, putaran 90°, 4 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 22 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 2. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera hitam, putaran 90°, 4 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 2
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 23, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara translasi ke kanan. Transformasi yang sesuai adalah...",
+      "difficulty": 4,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "segitiga kosong, putaran 0°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "segitiga kosong, putaran 90°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "translasi ke kanan"
+          "text": "segitiga kosong, putaran 180°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "segitiga abu-abu, putaran 90°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "segitiga kosong, putaran 90°, 4 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 0,
+            "n": 4
+          }
         }
       ],
-      "explanation": "Item 23 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Dari gambar pertama ke kedua: diputar 90° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 2. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga kosong, putaran 90°, 4 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 23 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Dari gambar pertama ke kedua: diputar 90° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong), titik bertambah 2. Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga kosong, putaran 90°, 4 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 2,
+              "n": 3
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 1,
+              "n": 2
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 24, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi horizontal. Transformasi yang sesuai adalah...",
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "siku abu-abu, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "siku kosong, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Pengukuran"
+          "text": "siku hitam, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "refleksi horizontal"
+          "text": "siku hitam, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "siku hitam, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 24 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: siku hitam, putaran 180°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 24 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: siku hitam, putaran 180°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 25, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi vertikal. Transformasi yang sesuai adalah...",
+      "difficulty": 1,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "refleksi vertikal"
+          "text": "bendera hitam, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Dilatasi"
+          "text": "bendera abu-abu, putaran 270°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "bendera abu-abu, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "bendera abu-abu, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "bendera abu-abu, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 25 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam. Jawabannya: bendera abu-abu, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 25 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Setiap langkah bentuk diputar 90° searah jarum jam. Jawabannya: bendera abu-abu, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 26, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 180°. Transformasi yang sesuai adalah...",
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "segitiga hitam, putaran 180°",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "rotasi 180°"
+          "text": "segitiga hitam, putaran 270°, 1 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "panah hitam, putaran 270°",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "segitiga hitam, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "segitiga hitam, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 26 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian berubah menurut kolom. Jawabannya: segitiga hitam, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 26 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian berubah menurut kolom. Jawabannya: segitiga hitam, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 27, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 90°. Transformasi yang sesuai adalah...",
+      "difficulty": 3,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "bendera kosong, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "bendera hitam, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "rotasi 90°"
+          "text": "bendera abu-abu, putaran 90°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 1,
+            "n": 1
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "bendera abu-abu, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "siku abu-abu, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 27 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera abu-abu, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 27 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera abu-abu, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 28, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara translasi ke kanan. Transformasi yang sesuai adalah...",
+      "difficulty": 3,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "bendera kosong, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "bendera hitam, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Pengukuran"
+          "text": "bendera hitam, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "translasi ke kanan"
+          "text": "bendera hitam, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "bendera hitam, putaran 270°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 1
+          }
         }
       ],
-      "explanation": "Item 28 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera hitam, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 28 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: bendera hitam, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 29, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi horizontal. Transformasi yang sesuai adalah...",
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "refleksi horizontal"
+          "text": "segitiga hitam, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Dilatasi"
+          "text": "segitiga hitam, putaran 180°",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "segitiga hitam, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "panah hitam, putaran 270°",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "segitiga hitam, putaran 0°",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 29 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 1 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga hitam, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 29 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 1 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga hitam, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 30, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi vertikal. Transformasi yang sesuai adalah...",
+      "difficulty": 4,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "panah abu-abu, putaran 0°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "B",
-          "text": "refleksi vertikal"
+          "text": "panah abu-abu, putaran 180°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 4
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "panah abu-abu, putaran 180°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "panah kosong, putaran 180°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 0,
+            "n": 4
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "panah hitam, putaran 180°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 2,
+            "n": 4
+          }
         }
       ],
-      "explanation": "Item 30 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: panah abu-abu, putaran 180°, 4 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 30 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam, dan titik bertambah satu. Jawabannya: panah abu-abu, putaran 180°, 4 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 0,
+              "n": 3
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 31, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 180°. Transformasi yang sesuai adalah...",
+      "difficulty": 3,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "panah hitam, putaran 270°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "segitiga hitam, putaran 180°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "rotasi 180°"
+          "text": "segitiga hitam, putaran 270°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "segitiga hitam, putaran 90°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "segitiga kosong, putaran 270°, 3 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 0,
+            "n": 3
+          }
         }
       ],
-      "explanation": "Item 31 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian berubah menurut kolom. Jawabannya: segitiga hitam, putaran 270°, 3 titik.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 31 menyebut rotasi 180°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 90° searah jarum jam dan isian berubah menurut kolom. Jawabannya: segitiga hitam, putaran 270°, 3 titik."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 0,
+              "n": 3
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 3
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 32, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara rotasi 90°. Transformasi yang sesuai adalah...",
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "siku hitam, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "segitiga hitam, putaran 0°",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Pengukuran"
+          "text": "siku kosong, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "rotasi 90°"
+          "text": "siku hitam, putaran 0°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "siku hitam, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 32 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Dari gambar pertama ke kedua: diputar 90° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: siku hitam, putaran 0°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 32 menyebut rotasi 90°; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Dari gambar pertama ke kedua: diputar 90° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: siku hitam, putaran 0°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 90,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 33, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara translasi ke kanan. Transformasi yang sesuai adalah...",
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "translasi ke kanan"
+          "text": "siku abu-abu, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Dilatasi"
+          "text": "siku hitam, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "siku abu-abu, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "segitiga abu-abu, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "siku abu-abu, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 33 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: siku abu-abu, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 33 menyebut translasi ke kanan; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: siku abu-abu, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 34, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi horizontal. Transformasi yang sesuai adalah...",
+      "difficulty": 1,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "siku kosong, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "refleksi horizontal"
+          "text": "segitiga kosong, putaran 0°",
+          "figure": {
+            "k": "segitiga",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Proyeksi"
+          "text": "siku kosong, putaran 0°",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "siku kosong, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "siku kosong, putaran 0°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 0,
+            "n": 1
+          }
         }
       ],
-      "explanation": "Item 34 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam. Jawabannya: siku kosong, putaran 0°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 34 menyebut refleksi horizontal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam. Jawabannya: siku kosong, putaran 0°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B"
+      "source": "curriculum/day-021/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Pada item 35, sebuah bentuk dipindahkan tanpa mengubah ukuran dan arah relatif dengan cara refleksi vertikal. Transformasi yang sesuai adalah...",
+      "difficulty": 3,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Dilatasi"
+          "text": "bendera abu-abu, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Proyeksi"
+          "text": "bendera abu-abu, putaran 180°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 1,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "refleksi vertikal"
+          "text": "bendera abu-abu, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Pengukuran"
+          "text": "bendera abu-abu, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "E",
-          "text": "Penghapusan"
+          "text": "bendera abu-abu, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Item 35 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Setiap langkah bentuk diputar 270° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera abu-abu, putaran 180°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Item 35 menyebut refleksi vertikal; ciri transformasi itu menjadi dasar pemilihan tanpa menambah perubahan bentuk lain."
+        "Setiap langkah bentuk diputar 270° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera abu-abu, putaran 180°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
       "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C"
+      "source": "curriculum/day-021/lesson.md"
     }
   ]
 }

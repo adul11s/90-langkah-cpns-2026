@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { RoadmapDay } from "@/content/types";
+import { SKB_NOTE } from "@/domain/skb";
 import Reveal from "./Reveal";
 
 const PHASES = [
@@ -20,8 +21,8 @@ const PHASES = [
   {
     id: 3,
     range: [61, 90] as const,
-    name: "Fase 3: Simulasi & Evaluasi",
-    shortName: "Simulasi & Evaluasi",
+    name: "Fase 3: SKB Kebijakan & Administrasi",
+    shortName: "SKB Kebijakan",
   },
 ] as const;
 
@@ -44,7 +45,7 @@ export default function LandingPhases({ days }: { days: RoadmapDay[] }) {
         <Reveal className="section-heading">
           <span className="eyebrow eyebrow--light">Roadmap belajar</span>
           <h2>Peta Belajar Interaktif 90 Langkah</h2>
-          <p>Klik setiap fase untuk melihat strategi belajar terstruktur dari nol hingga siap menghadapi ujian CAT BKN.</p>
+          <p>Klik setiap fase untuk melihat strategi belajar terstruktur Hari 1–60 untuk SKD, Hari 61–90 untuk SKB jabatan kebijakan.</p>
         </Reveal>
 
         <Reveal className="phase-tabs">
@@ -76,6 +77,7 @@ export default function LandingPhases({ days }: { days: RoadmapDay[] }) {
           <div className="phase-detail__copy">
             <span className="phase-detail__badge">Hari {activePhase.range[0]} – {activePhase.range[1]}</span>
             <h3>{activePhase.name}</h3>
+            {activePhase.id === 3 && <p className="notice">{SKB_NOTE}</p>}
             <p>{objectives[0] ?? "Konten fase sedang disiapkan."}</p>
             <ul>
               {objectives.slice(1).map((objective) => <li key={objective}>{objective}</li>)}

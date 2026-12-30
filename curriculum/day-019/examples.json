@@ -8,235 +8,230 @@
       "id": "D019-EX-01",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan PENA : MENULIS setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 2,
+      "question": "Data jumlah pembeli (orang per hari) setelah menata ulang area parkir: pasar A dari 120 menjadi 135, pasar B dari 125 menjadi 135, pasar C dari 130 menjadi 155. Pasar D yang kondisinya serupa memiliki angka 135 dan baru saja menata ulang area parkir. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "PISAU : MEMOTONG"
+          "text": "Angkanya langsung menjadi 0 orang per hari"
         },
         {
           "id": "B",
-          "text": "PISAU : TAJAM"
+          "text": "Angkanya menjadi di atas 135 orang per hari"
         },
         {
           "id": "C",
-          "text": "PISAU : BESI"
+          "text": "Angkanya tetap tepat 135 orang per hari"
         },
         {
           "id": "D",
-          "text": "PISAU : DAPUR"
+          "text": "Angkanya menjadi di bawah 135 orang per hari"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya sama persis dengan pasar A"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: pena  berperan pada  menulis, sehingga pasangan tepat PISAU : MEMOTONG.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: pena  berperan pada  menulis, sehingga pasangan tepat PISAU : MEMOTONG."
+        "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D019-GD-01"
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-EX-02",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan DOKTER : RUMAH SAKIT setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 2,
+      "question": "Data waktu pencarian berkas (menit) setelah menambah petugas arsip: kecamatan A dari 130 menjadi 120, kecamatan B dari 135 menjadi 110, kecamatan C dari 140 menjadi 130. Kecamatan D yang kondisinya serupa memiliki angka 145 dan baru saja menambah petugas arsip. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "GURU : MURID"
+          "text": "Angkanya sama persis dengan kecamatan A"
         },
         {
           "id": "B",
-          "text": "GURU : SEKOLAH"
+          "text": "Angkanya menjadi di atas 145 menit"
         },
         {
           "id": "C",
-          "text": "GURU : BUKU"
+          "text": "Angkanya menjadi di bawah 145 menit"
         },
         {
           "id": "D",
-          "text": "GURU : KELAS"
+          "text": "Angkanya langsung menjadi 0 menit"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya tetap tepat 145 menit"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: dokter  berperan pada  rumah sakit, sehingga pasangan tepat GURU : SEKOLAH.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: dokter  berperan pada  rumah sakit, sehingga pasangan tepat GURU : SEKOLAH."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D019-GD-02"
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-EX-03",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan HAUS : MINUM setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 2,
+      "question": "Setelah tiga desa membangun bank sampah, sampah yang dibuang ke sungai (kg per pekan) berubah: desa A dari 120 menjadi 105, desa B dari 125 menjadi 115, desa C dari 130 menjadi 120. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "LAPAR : KENYANG"
+          "text": "Sampah yang dibuang ke sungai tidak dipengaruhi oleh perubahan di desa"
         },
         {
           "id": "B",
-          "text": "LAPAR : NASI"
+          "text": "Hanya desa yang membangun bank sampah yang memiliki sampah yang dibuang ke sungai"
         },
         {
           "id": "C",
-          "text": "LAPAR : MAKAN"
+          "text": "Sampah yang dibuang ke sungai pasti turun di semua desa yang membangun bank sampah"
         },
         {
           "id": "D",
-          "text": "LAPAR : MEJA"
+          "text": "Sampah yang dibuang ke sungai cenderung turun setelah desa membangun bank sampah"
+        },
+        {
+          "id": "E",
+          "text": "Sampah yang dibuang ke sungai cenderung naik setelah desa membangun bank sampah"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: haus  berperan pada  minum, sehingga pasangan tepat LAPAR : MAKAN.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: haus  berperan pada  minum, sehingga pasangan tepat LAPAR : MAKAN."
+        "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D019-GD-03"
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-EX-04",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan KILOMETER : JARAK setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 2,
+      "question": "Data barang yang kedaluwarsa (unit per bulan) setelah mencatat stok harian: koperasi A dari 70 menjadi 50, koperasi B dari 75 menjadi 50, koperasi C dari 80 menjadi 60. Koperasi D yang kondisinya serupa memiliki angka 85 dan baru saja mencatat stok harian. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "KILOGRAM : TIMBANGAN"
+          "text": "Angkanya tetap tepat 85 unit per bulan"
         },
         {
           "id": "B",
-          "text": "KILOGRAM : PANJANG"
+          "text": "Angkanya menjadi di bawah 85 unit per bulan"
         },
         {
           "id": "C",
-          "text": "KILOGRAM : VOLUME"
+          "text": "Angkanya langsung menjadi 0 unit per bulan"
         },
         {
           "id": "D",
-          "text": "KILOGRAM : MASSA"
+          "text": "Angkanya menjadi di atas 85 unit per bulan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya sama persis dengan koperasi A"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: kilometer  berperan pada  jarak, sehingga pasangan tepat KILOGRAM : MASSA.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: kilometer  berperan pada  jarak, sehingga pasangan tepat KILOGRAM : MASSA."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D019-GD-04"
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-EX-05",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan KOMPAS : ARAH setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 2,
+      "question": "Setelah tiga koperasi mencatat stok harian, barang yang kedaluwarsa (unit per bulan) berubah: koperasi A dari 60 menjadi 50, koperasi B dari 65 menjadi 55, koperasi C dari 70 menjadi 50. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "JAM : WAKTU"
+          "text": "Barang yang kedaluwarsa cenderung turun setelah koperasi mencatat stok harian"
         },
         {
           "id": "B",
-          "text": "JAM : ANGKA"
+          "text": "Barang yang kedaluwarsa cenderung naik setelah koperasi mencatat stok harian"
         },
         {
           "id": "C",
-          "text": "JAM : DINDING"
+          "text": "Hanya koperasi yang mencatat stok harian yang memiliki barang yang kedaluwarsa"
         },
         {
           "id": "D",
-          "text": "JAM : BATERAI"
+          "text": "Barang yang kedaluwarsa tidak dipengaruhi oleh perubahan di koperasi"
+        },
+        {
+          "id": "E",
+          "text": "Barang yang kedaluwarsa pasti turun di semua koperasi yang mencatat stok harian"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: kompas  berperan pada  arah, sehingga pasangan tepat JAM : WAKTU.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: kompas  berperan pada  arah, sehingga pasangan tepat JAM : WAKTU."
+        "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D019-GD-05"
+      "status": "VALIDATED"
     }
   ]
 }

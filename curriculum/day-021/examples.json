@@ -8,235 +8,547 @@
       "id": "D021-EX-01",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Segitiga, segiempat, segilima, ...",
+      "difficulty": 2,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Segienam"
+          "text": "bendera abu-abu, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Lingkaran"
+          "text": "bendera abu-abu, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Garis"
+          "text": "bendera hitam, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Segitiga"
+          "text": "bendera kosong, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera abu-abu, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Segienam.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera abu-abu, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Segienam."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera abu-abu, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
-      "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D021-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-EX-02",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
       "competencyId": "tiu-figural",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Atas, kanan, bawah, ...",
+      "difficulty": 2,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Atas"
+          "text": "siku abu-abu, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Kiri"
+          "text": "siku abu-abu, putaran 270°",
+          "figure": {
+            "k": "siku",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Kanan"
+          "text": "segitiga abu-abu, putaran 180°",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Bawah"
+          "text": "siku abu-abu, putaran 180°, 1 titik",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 1,
+            "n": 1
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku hitam, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Kiri.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: siku abu-abu, putaran 180°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Kiri."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: siku abu-abu, putaran 180°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
-      "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "B",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D021-GD-02"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-EX-03",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "●, ▲, ■, ●, ▲, ...",
+      "difficulty": 2,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "●"
+          "text": "segitiga abu-abu, putaran 180°, 1 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 1,
+            "n": 1
+          }
         },
         {
           "id": "B",
-          "text": "▲"
+          "text": "segitiga kosong, putaran 180°",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "■"
+          "text": "panah abu-abu, putaran 180°",
+          "figure": {
+            "k": "panah",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "◆"
+          "text": "segitiga abu-abu, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "segitiga abu-abu, putaran 180°",
+          "figure": {
+            "k": "segitiga",
+            "r": 180,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya ■.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga abu-abu, putaran 180°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya ■."
+        "Dari gambar pertama ke kedua: diputar 180° searah jarum jam, isian maju 2 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga abu-abu, putaran 180°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
-      "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "C",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D021-GD-03"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-EX-04",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural analogi",
+      "topic": "Figural analogi",
       "competencyId": "tiu-figural",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Bentuk dengan 0 sudut adalah...",
+      "difficulty": 2,
+      "question": "Hubungan gambar pertama dengan kedua sama seperti gambar ketiga dengan ...",
       "options": [
         {
           "id": "A",
-          "text": "Segitiga"
+          "text": "segitiga hitam, putaran 270°",
+          "figure": {
+            "k": "segitiga",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Persegi"
+          "text": "segitiga hitam, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Trapesium"
+          "text": "segitiga abu-abu, putaran 90°",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Lingkaran"
+          "text": "segitiga hitam, putaran 90°, 1 titik",
+          "figure": {
+            "k": "segitiga",
+            "r": 90,
+            "f": 2,
+            "n": 1
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah hitam, putaran 90°",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Lingkaran.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 1 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga hitam, putaran 90°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Lingkaran."
+        "Dari gambar pertama ke kedua: diputar 270° searah jarum jam, isian maju 1 tahap (kosong → abu-abu → hitam → kosong). Terapkan perubahan yang sama pada gambar ketiga. Jawabannya: segitiga hitam, putaran 90°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
-      "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "D",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D021-GD-04"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "analogi",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     },
     {
       "schemaVersion": "1.0",
       "id": "D021-EX-05",
       "version": 1,
       "category": "TIU",
-      "subcategory": "Figural",
-      "topic": "Figural dasar",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
       "competencyId": "tiu-figural",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 75,
-      "question": "Pola ukuran kecil, sedang, besar, kecil, ...",
+      "difficulty": 2,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Sedang"
+          "text": "bendera hitam, putaran 270°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "B",
-          "text": "Kecil"
+          "text": "bendera hitam, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Besar"
+          "text": "bendera hitam, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Tidak berubah"
+          "text": "bendera kosong, putaran 270°",
+          "figure": {
+            "k": "bendera",
+            "r": 270,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera hitam, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "explanation": "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Sedang.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian berubah menurut kolom. Jawabannya: bendera hitam, putaran 270°.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Identifikasi aturan bentuk, arah, atau posisi lalu terapkan sekali lagi; hasilnya Sedang."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 270° searah jarum jam dan isian berubah menurut kolom. Jawabannya: bendera hitam, putaran 270°."
       ],
-      "source": "curriculum/day-021/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-021/lesson.md",
-      "status": "VALIDATED",
-      "media": [],
-      "correctOptionId": "A",
-      "quickMethod": "Tentukan aturan utama, hitung atau nilai opsi, lalu cek kembali terhadap semua syarat.",
-      "commonTrap": "Memilih opsi karena kata kunci tanpa memeriksa arah hubungan, satuan, atau kewenangan.",
-      "similarQuestionId": "D021-GD-05"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED"
     }
   ]
 }

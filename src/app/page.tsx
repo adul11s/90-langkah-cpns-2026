@@ -43,6 +43,13 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="section-shell quick-plan">
+          <div>
+            <h2>SKD berlangsung 2–21 Februari 2027</h2>
+            <p>Tidak sempat 90 hari? Jalur Cepat menyusun materi SKD terpenting sesuai sisa harimu.</p>
+          </div>
+          <Link className="button button--primary" href="/jalur-cepat">Buat jadwalku <span aria-hidden="true">→</span></Link>
+        </section>
         <ShortHighlight />
         <LandingPhases days={roadmap.days} />
         <SkdPillars />

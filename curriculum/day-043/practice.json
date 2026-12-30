@@ -6,1416 +6,1444 @@
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Warga bergotong royong memperbaiki jembatan desa yang rusak. Nilai Pancasila yang paling menonjol adalah...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Di pusat layanan, ada kebijakan pembagian kuota dan ada aturan percakapan dengan pemohon. Bukti mana yang paling langsung menunjukkan sila II dalam percakapan?",
       "options": [
         {
           "id": "A",
-          "text": "Ketuhanan"
+          "text": "Petugas menghentikan panggilan merendahkan dan menyapa pemohon dengan namanya"
         },
         {
           "id": "B",
-          "text": "Persatuan dan Keadilan Sosial"
+          "text": "Wakil pemohon diajak membahas jam operasional"
         },
         {
           "id": "C",
-          "text": "Individualisme"
+          "text": "Pusat layanan menyediakan ruang ibadah bagi pengunjung"
         },
         {
           "id": "D",
-          "text": "Liberalisme"
+          "text": "Pengelola menambah kuota bagi wilayah minim layanan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci B pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Sapaan yang menghormati pemohon dan penghentian panggilan merendahkan langsung menjaga martabat manusia, fokus sila II.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci B pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari bukti perlakuan beradab dalam percakapan.",
+        "Sapaan yang menghormati pemohon dan penghentian panggilan merendahkan langsung menjaga martabat manusia, fokus sila II."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Gotong royong mencerminkan persatuan dan kepedulian sosial.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-08",
+      "sourceQuestionId": "D003-INDEPENDENT-08",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Keputusan rapat diambil melalui musyawarah mufakat dengan menghargai suara minoritas. Ini sesuai sila ke-...",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menghargai lambang negara berarti...",
       "options": [
         {
           "id": "A",
-          "text": "2"
+          "text": "Memakainya sesering mungkin pada setiap barang"
         },
         {
           "id": "B",
-          "text": "3"
+          "text": "Menggunakannya sesuai aturan dan konteks yang patut"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "Mengubah bentuknya agar tampak lebih modern"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Menyimpannya agar tidak dilihat orang lain"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Sila ke-4 menekankan musyawarah perwakilan. Kunci C pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Simbol negara dijaga kehormatannya melalui penggunaan yang sesuai ketentuan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-4 menekankan musyawarah perwakilan. Kunci C pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Simbol negara dijaga kehormatannya melalui penggunaan yang sesuai ketentuan."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-4 menekankan musyawarah perwakilan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D024-IN-07",
+      "sourceQuestionId": "D024-IN-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
       "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Menghormati tetangga yang sedang beribadah merupakan pengamalan sila ke-...",
+      "estimatedTimeSeconds": 45,
+      "question": "Menurut UUD NRI Tahun 1945, lambang negara Indonesia diatur dalam...",
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "Pasal 35"
         },
         {
           "id": "B",
-          "text": "2"
+          "text": "Pasal 36"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Pasal 36A"
         },
         {
           "id": "D",
-          "text": "1"
+          "text": "Pasal 36B"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci D pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "C",
+      "explanation": "Pasal 36A mengatur lambang negara, sehingga jawabannya C.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Catat jenis kesalahan atau prioritas yang sedang diuji sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci D pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi C paling tepat karena pasal 36a."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-1 menjamin kebebasan dan toleransi beragama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "reviewOf": "D030-GD-03",
+      "sourceQuestionId": "D030-GD-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Memberikan bantuan bencana tanpa membeda-bedakan asal daerah mencerminkan sila ke-...",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menghormati hukum saat menyampaikan aspirasi merupakan...",
       "options": [
         {
           "id": "A",
-          "text": "2 (Kemanusiaan yang adil dan beradab)"
+          "text": "Pembatasan hak warga menyampaikan pendapat"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Kepatuhan karena takut terhadap aparat"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "Penolakan terhadap perubahan kebijakan"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Keseimbangan hak dan kewajiban warga"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci A pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Aspirasi dapat disampaikan secara sah sambil menghormati hak dan keselamatan orang lain.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci A pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Aspirasi dapat disampaikan secara sah sambil menghormati hak dan keselamatan orang lain."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-2 menekankan nilai kemanusiaan universal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D024-DG-03",
+      "sourceQuestionId": "D024-DG-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Menjaga keseimbangan antara hak dan kewajiban di tempat kerja sesuai sila ke-...",
+      "question": "Akses layanan publik inklusif berarti...",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "Diutamakan bagi warga yang ber-KTP setempat"
         },
         {
           "id": "B",
-          "text": "5 (Keadilan sosial)"
+          "text": "Setara bagi semua warga termasuk penyandang disabilitas"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Diberikan lebih cepat kepada warga yang berjasa"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Sama bagi semua tanpa penyesuaian kebutuhan khusus"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci B pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Pelayanan publik wajib nondiskriminatif. Fokus variasi ini adalah memeriksa [latihan terbimbing] akses layanan publik inklusif berarti sebelum menetapkan jawaban.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Cari pilihan yang menghilangkan hambatan, bukan yang menambah syarat bagi kelompok tertentu."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci B pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Pelayanan publik wajib nondiskriminatif. Fokus variasi ini adalah memeriksa [latihan terbimbing] akses layanan publik inklusif berarti sebelum menetapkan jawaban."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-5 menekankan keadilan hak dan kewajiban.",
+      "quickMethod": "Pelayanan publik wajib nondiskriminatif.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-08",
+      "sourceQuestionId": "D013-GD-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Warga bergotong royong memperbaiki jembatan desa yang rusak. Nilai Pancasila yang paling menonjol adalah...",
+      "question": "Permohonan menyangkut perselisihan mengenai hasil pemilihan umum. Lembaga mana diberi kewenangan untuk memutusnya?",
       "options": [
         {
           "id": "A",
-          "text": "Ketuhanan"
+          "text": "MPR"
         },
         {
           "id": "B",
-          "text": "Individualisme"
+          "text": "DPD"
         },
         {
           "id": "C",
-          "text": "Persatuan dan Keadilan Sosial"
+          "text": "KY"
         },
         {
           "id": "D",
-          "text": "Liberalisme"
+          "text": "MK"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci C pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "D",
+      "explanation": "Objek sengketa merupakan hasil pemilihan umum. Ayat ini menempatkan putusannya dalam lingkup kewenangan MK. Dasar tertulisnya UUD 1945 Pasal 24C ayat (1).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Perhatikan bahwa yang disengketakan adalah hasil pemilu."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci C pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Objek sengketa merupakan hasil pemilihan umum.",
+        "Periksa UUD 1945 Pasal 24C ayat (1). Ayat ini menempatkan putusannya dalam lingkup kewenangan MK."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 24C ayat (1)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Gotong royong mencerminkan persatuan dan kepedulian sosial.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "reviewOf": "D011-IN-07",
+      "sourceQuestionId": "D011-IN-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Keputusan rapat diambil melalui musyawarah mufakat dengan menghargai suara minoritas. Ini sesuai sila ke-...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 1,
+      "question": "Seorang peserta kesulitan membaca formulir dan ditertawakan. Petugas menghentikan ejekan, lalu menawarkan bantuan secara pribadi. Sila mana yang paling langsung tercermin dari upaya menjaga martabat peserta?",
       "options": [
         {
           "id": "A",
-          "text": "2"
+          "text": "Sila IV"
         },
         {
           "id": "B",
-          "text": "3"
+          "text": "Sila I"
         },
         {
           "id": "C",
-          "text": "5"
+          "text": "Sila III"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Sila II"
+        },
+        {
+          "id": "E",
+          "text": "Sila V"
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Sila ke-4 menekankan musyawarah perwakilan. Kunci D pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5,
+        "E": 0
+      },
+      "explanation": "Sila II tercermin dalam perlakuan yang beradab dan penghormatan terhadap martabat peserta.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-4 menekankan musyawarah perwakilan. Kunci D pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pusatkan perhatian pada tindakan menghentikan ejekan.",
+        "Sila II tercermin dalam perlakuan yang beradab dan penghormatan terhadap martabat peserta."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 40,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Sila ke-4 menekankan musyawarah perwakilan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Pusatkan perhatian pada tindakan menghentikan ejekan."
+      ],
+      "reviewOf": "D003-GUIDED-02",
+      "sourceQuestionId": "D003-GUIDED-02",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 2,
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Menghormati tetangga yang sedang beribadah merupakan pengamalan sila ke-...",
+      "question": "Fasilitas jalur landai (ram) di kantor layanan bertujuan untuk...",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "Memperindah tampilan pintu masuk kantor"
         },
         {
           "id": "B",
-          "text": "2"
+          "text": "Memudahkan akses pengguna kursi roda dan lansia"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Menyediakan tempat parkir sepeda motor pegawai"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Memisahkan jalur pegawai dan jalur pengunjung"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "B",
+      "explanation": "Ram mendukung aksesibilitas kelompok rentan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Tanyakan siapa yang mungkin terhambat oleh kondisi fisik bangunan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena memudahkan akses pengguna kursi roda dan lansia."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-1 menjamin kebebasan dan toleransi beragama.",
+      "quickMethod": "Ram mendukung aksesibilitas kelompok rentan.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-03",
+      "sourceQuestionId": "D013-GD-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 2,
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Memberikan bantuan bencana tanpa membeda-bedakan asal daerah mencerminkan sila ke-...",
+      "question": "Toleransi antarumat beragama di kantor diwujudkan dengan...",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "Memberi kesempatan rekan beribadah sesuai waktunya"
         },
         {
           "id": "B",
-          "text": "2 (Kemanusiaan yang adil dan beradab)"
+          "text": "Mewajibkan semua pegawai mengikuti satu doa"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "Meminta rekan menunda ibadah sampai jam pulang"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Mencatat ibadah rekan sebagai jam istirahat tambahan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci B pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "A",
+      "explanation": "Menghormati hak beribadah adalah wujud toleransi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Cari tindakan yang memberi ruang bagi hak orang lain tanpa memaksakan kebiasaan pribadi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci B pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi A paling tepat karena memberi kesempatan rekan beribadah sesuai waktunya."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-2 menekankan nilai kemanusiaan universal.",
+      "quickMethod": "Menghormati hak beribadah adalah wujud toleransi.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-02",
+      "sourceQuestionId": "D013-GD-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
       "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Menjaga keseimbangan antara hak dan kewajiban di tempat kerja sesuai sila ke-...",
+      "estimatedTimeSeconds": 75,
+      "question": "Perbedaan pilihan politik di kantor sebaiknya disikapi dengan...",
       "options": [
         {
           "id": "A",
-          "text": "3"
+          "text": "Memutus kerja sama"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Menggunakan fasilitas kantor untuk kampanye"
         },
         {
           "id": "C",
-          "text": "5 (Keadilan sosial)"
+          "text": "Menjaga profesionalisme dan tidak mendiskriminasi"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Menyebar rumor"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci C pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Perbedaan pilihan tidak boleh mengganggu layanan dan hubungan profesional.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci C pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Perbedaan pilihan tidak boleh mengganggu layanan dan hubungan profesional."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-5 menekankan keadilan hak dan kewajiban.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D022-IN-08",
+      "sourceQuestionId": "D022-IN-08"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Warga bergotong royong memperbaiki jembatan desa yang rusak. Nilai Pancasila yang paling menonjol adalah...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Panitia menyediakan ruang ibadah dan menempatkan tambahan perangkat belajar di lokasi yang paling sedikit memiliki perangkat. Pasangan tindakan dan sila mana yang paling langsung?",
       "options": [
         {
           "id": "A",
-          "text": "Ketuhanan"
+          "text": "Ruang ibadah — II, tambahan perangkat menurut kebutuhan — IV"
         },
         {
           "id": "B",
-          "text": "Liberalisme"
+          "text": "Ruang ibadah — I, tambahan perangkat menurut kebutuhan — V"
         },
         {
           "id": "C",
-          "text": "Individualisme"
+          "text": "Ruang ibadah — V, tambahan perangkat menurut kebutuhan — III"
         },
         {
           "id": "D",
-          "text": "Persatuan dan Keadilan Sosial"
+          "text": "Ruang ibadah — IV, tambahan perangkat menurut kebutuhan — I"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci D pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Ruang ibadah berhubungan langsung dengan penghormatan beragama pada sila I. Alokasi perangkat berdasarkan kekurangan berhubungan dengan keadilan akses pada sila V.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci D pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Tentukan fokus masing-masing tindakan secara terpisah.",
+        "Ruang ibadah berhubungan langsung dengan penghormatan beragama pada sila I. Alokasi perangkat berdasarkan kekurangan berhubungan dengan keadilan akses pada sila V."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Gotong royong mencerminkan persatuan dan kepedulian sosial.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-10",
+      "sourceQuestionId": "D003-INDEPENDENT-10",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Keputusan rapat diambil melalui musyawarah mufakat dengan menghargai suara minoritas. Ini sesuai sila ke-...",
+      "question": "Lagu kebangsaan Indonesia menurut UUD NRI Tahun 1945 adalah...",
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "Bagimu Negeri"
         },
         {
           "id": "B",
-          "text": "3"
+          "text": "Garuda Pancasila"
         },
         {
           "id": "C",
-          "text": "2"
+          "text": "Indonesia Pusaka"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Indonesia Raya"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sila ke-4 menekankan musyawarah perwakilan. Kunci A pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "D",
+      "explanation": "Pasal 36B menetapkan lagu kebangsaan ialah Indonesia Raya.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 36B menetapkan lagu kebangsaan ialah Indonesia Raya."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-4 menekankan musyawarah perwakilan. Kunci A pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pasal 36B menetapkan lagu kebangsaan ialah Indonesia Raya."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-4 menekankan musyawarah perwakilan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "reviewOf": "D035-GD-03",
+      "sourceQuestionId": "D035-GD-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Menghormati tetangga yang sedang beribadah merupakan pengamalan sila ke-...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Saat mediasi antarkomunitas, fasilitator menghentikan sebutan yang merendahkan salah satu peserta. Setelah itu para wakil merundingkan kesepakatan. Pasangan yang cocok untuk kedua tindakan sesuai urutannya adalah apa?",
       "options": [
         {
           "id": "A",
-          "text": "2"
+          "text": "Sila I dan III"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Sila III dan V"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Sila V dan IV"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Sila IV dan II"
+        },
+        {
+          "id": "E",
+          "text": "Sila II dan IV"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci B pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 5
+      },
+      "explanation": "Menghentikan sebutan merendahkan menjaga martabat pada sila II. Perundingan oleh wakil menonjolkan proses keputusan pada sila IV.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci B pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Baca urutan tindakan sebelum menentukan pasangan.",
+        "Menghentikan sebutan merendahkan menjaga martabat pada sila II. Perundingan oleh wakil menonjolkan proses keputusan pada sila IV."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Sila ke-1 menjamin kebebasan dan toleransi beragama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-DIAGNOSTIC-08",
+      "sourceQuestionId": "D003-DIAGNOSTIC-08",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Ketentuan UUD",
+      "topic": "Mini tryout SKD",
+      "competencyId": "skd-strategi",
       "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Memberikan bantuan bencana tanpa membeda-bedakan asal daerah mencerminkan sila ke-...",
+      "estimatedTimeSeconds": 45,
+      "question": "Bendera negara Republik Indonesia diatur dalam UUD NRI Tahun 1945 pada...",
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "Pasal 34"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Pasal 35"
         },
         {
           "id": "C",
-          "text": "2 (Kemanusiaan yang adil dan beradab)"
+          "text": "Pasal 36"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Pasal 36A"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci C pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "B",
+      "explanation": "Ketentuan tentang bendera negara tercantum pada Pasal 35, sehingga jawabannya B.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Tentukan aturan atau kriteria terlebih dahulu; jangan memilih hanya karena kata kuncinya sama."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci C pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena pasal 35."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-2 menekankan nilai kemanusiaan universal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "reviewOf": "D030-IN-03",
+      "sourceQuestionId": "D030-IN-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Menjaga keseimbangan antara hak dan kewajiban di tempat kerja sesuai sila ke-...",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menolak permintaan mengubah data pada laporan 34 menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "Favoritisme"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Pencitraan"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Integritas"
         },
         {
           "id": "D",
-          "text": "5 (Keadilan sosial)"
+          "text": "Kelalaian"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci D pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Menjaga data tetap sesuai fakta pada kasus 34 merupakan wujud integritas.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci D pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Menjaga data tetap sesuai fakta pada kasus 34 merupakan wujud integritas."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-5 menekankan keadilan hak dan kewajiban.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D023-DG-09",
+      "sourceQuestionId": "D023-DG-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Warga bergotong royong memperbaiki jembatan desa yang rusak. Nilai Pancasila yang paling menonjol adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menghapus pesan kerja untuk menghindari pemeriksaan adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Persatuan dan Keadilan Sosial"
+          "text": "Pengamanan data yang dianjurkan"
         },
         {
           "id": "B",
-          "text": "Ketuhanan"
+          "text": "Penghematan ruang penyimpanan"
         },
         {
           "id": "C",
-          "text": "Individualisme"
+          "text": "Menghilangkan jejak akuntabilitas"
         },
         {
           "id": "D",
-          "text": "Liberalisme"
+          "text": "Hak pribadi setiap pegawai kantor"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci A pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-06.",
+      "explanation": "Retensi informasi harus mengikuti kebijakan, bukan menghapus bukti secara sepihak.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci A pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-06."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Retensi informasi harus mengikuti kebijakan, bukan menghapus bukti secara sepihak."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Gotong royong mencerminkan persatuan dan kepedulian sosial.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D023-DG-02",
+      "sourceQuestionId": "D023-DG-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Keputusan rapat diambil melalui musyawarah mufakat dengan menghargai suara minoritas. Ini sesuai sila ke-...",
+      "estimatedTimeSeconds": 75,
+      "question": "Membantu tetangga berbeda latar saat bencana mencerminkan...",
       "options": [
         {
           "id": "A",
-          "text": "2"
+          "text": "Kewajiban sesama tetangga"
         },
         {
           "id": "B",
-          "text": "4"
+          "text": "Pencitraan di lingkungan"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Persaingan antarwarga"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Solidaritas kemanusiaan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Sila ke-4 menekankan musyawarah perwakilan. Kunci B pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-07.",
+      "explanation": "Solidaritas menempatkan keselamatan manusia di atas perbedaan identitas.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-4 menekankan musyawarah perwakilan. Kunci B pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-07."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Solidaritas menempatkan keselamatan manusia di atas perbedaan identitas."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-4 menekankan musyawarah perwakilan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D024-DG-07",
+      "sourceQuestionId": "D024-DG-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Menghormati tetangga yang sedang beribadah merupakan pengamalan sila ke-...",
+      "question": "Sebuah soal menyebut peserta pemilihan anggota DPD. Bentuk pesertanya apa menurut UUD?",
       "options": [
         {
           "id": "A",
-          "text": "3"
+          "text": "Fraksi DPR"
         },
         {
           "id": "B",
-          "text": "2"
+          "text": "Pemerintah daerah"
         },
         {
           "id": "C",
-          "text": "1"
+          "text": "Perseorangan"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Partai politik"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci C pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 0
+      },
+      "explanation": "Pasal 22E ayat (4) menyebut perseorangan sebagai peserta pemilihan anggota DPD.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci C pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-08."
+        "Tandai lembaga yang dipilih, yaitu DPD.",
+        "Pilih ayat tentang peserta DPD dan ambil bentuk pesertanya."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 22E ayat (3)–(4) (https://jdih.dpr.go.id/index/uu1945)",
       "media": [],
-      "quickMethod": "Sila ke-1 menjamin kebebasan dan toleransi beragama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Cari ayat tentang DPD sesudah ayat tentang DPR dan DPRD."
+      ],
+      "reviewOf": "D006-GUIDED-04",
+      "sourceQuestionId": "D006-GUIDED-04",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Memberikan bantuan bencana tanpa membeda-bedakan asal daerah mencerminkan sila ke-...",
+      "estimatedTimeSeconds": 75,
+      "question": "Bela negara melalui profesi membutuhkan...",
       "options": [
         {
           "id": "A",
-          "text": "5"
+          "text": "Kompetensi, integritas, dan orientasi pada kepentingan publik"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Jabatan tinggi, masa kerja lama, dan kedekatan dengan pimpinan"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "Pelatihan militer, kekuatan fisik, dan perlengkapan memadai"
         },
         {
           "id": "D",
-          "text": "2 (Kemanusiaan yang adil dan beradab)"
+          "text": "Popularitas, penghargaan, dan dukungan media massa nasional"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci D pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-09.",
+      "explanation": "Setiap profesi berkontribusi melalui kerja yang cakap dan bertanggung jawab.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci D pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-09."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Setiap profesi berkontribusi melalui kerja yang cakap dan bertanggung jawab."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-2 menekankan nilai kemanusiaan universal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D024-IN-10",
+      "sourceQuestionId": "D024-IN-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
       "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Menjaga keseimbangan antara hak dan kewajiban di tempat kerja sesuai sila ke-...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menyusun kegiatan kantor yang mengakomodasi berbagai latar belakang adalah...",
       "options": [
         {
           "id": "A",
-          "text": "5 (Keadilan sosial)"
+          "text": "Eksklusivitas"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Penyeragaman"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Diskriminasi"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Inklusivitas"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci A pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-10.",
+      "explanation": "Akomodasi yang wajar memungkinkan semua anggota berpartisipasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci A pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-IN-10."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Akomodasi yang wajar memungkinkan semua anggota berpartisipasi."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-5 menekankan keadilan hak dan kewajiban.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D022-DG-07",
+      "sourceQuestionId": "D022-DG-07"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Warga bergotong royong memperbaiki jembatan desa yang rusak. Nilai Pancasila yang paling menonjol adalah...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Setelah membahas usulan para wakil, panitia membagi beasiswa berdasarkan tingkat kebutuhan. Jika fokusnya alasan penerima mendapat besaran berbeda, sila mana yang paling relevan?",
       "options": [
         {
           "id": "A",
-          "text": "Ketuhanan"
+          "text": "Sila I"
         },
         {
           "id": "B",
-          "text": "Persatuan dan Keadilan Sosial"
+          "text": "Sila III"
         },
         {
           "id": "C",
-          "text": "Individualisme"
+          "text": "Sila II"
         },
         {
           "id": "D",
-          "text": "Liberalisme"
+          "text": "Sila IV"
+        },
+        {
+          "id": "E",
+          "text": "Sila V"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci B pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 5
+      },
+      "explanation": "Sila V menjelaskan alokasi beasiswa berdasarkan kebutuhan. Pembahasan para wakil berkaitan dengan sila IV pada tahap keputusan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci B pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-01."
+        "Perhatikan kata besaran dan kebutuhan.",
+        "Sila V menjelaskan alokasi beasiswa berdasarkan kebutuhan. Pembahasan para wakil berkaitan dengan sila IV pada tahap keputusan."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Gotong royong mencerminkan persatuan dan kepedulian sosial.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Perhatikan kata besaran dan kebutuhan."
+      ],
+      "reviewOf": "D003-GUIDED-09",
+      "sourceQuestionId": "D003-GUIDED-09",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Keputusan rapat diambil melalui musyawarah mufakat dengan menghargai suara minoritas. Ini sesuai sila ke-...",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Kegiatan kerja bakti dijadwalkan ulang karena waktunya bertepatan dengan ibadah rutin beberapa peserta. Sila mana yang paling relevan untuk alasan penjadwalan ulang itu?",
       "options": [
         {
           "id": "A",
-          "text": "2"
+          "text": "Sila III"
         },
         {
           "id": "B",
-          "text": "3"
+          "text": "Sila IV"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "Sila V"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Sila II"
+        },
+        {
+          "id": "E",
+          "text": "Sila I"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Sila ke-4 menekankan musyawarah perwakilan. Kunci C pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 5
+      },
+      "explanation": "Sila I paling langsung karena perubahan jadwal menghormati pelaksanaan ibadah.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-4 menekankan musyawarah perwakilan. Kunci C pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-02."
+        "Identifikasi alasan jadwal diubah.",
+        "Sila I paling langsung karena perubahan jadwal menghormati pelaksanaan ibadah."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Sila ke-4 menekankan musyawarah perwakilan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-01",
+      "sourceQuestionId": "D003-INDEPENDENT-01",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
+      "subcategory": "Penerapan Bhinneka",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Menghormati tetangga yang sedang beribadah merupakan pengamalan sila ke-...",
+      "question": "Formulir hanya tersedia secara daring, sedangkan sebagian warga tidak memiliki koneksi internet. Perbaikan paling tepat adalah...",
       "options": [
         {
           "id": "A",
-          "text": "4"
+          "text": "Mempertahankan kanal daring saja agar petugas tidak bertambah"
         },
         {
           "id": "B",
-          "text": "2"
+          "text": "Menyediakan kanal luring atau bantuan pengisian dengan persyaratan yang sama"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Menghapus persyaratan bagi warga yang datang langsung"
         },
         {
           "id": "D",
-          "text": "1"
+          "text": "Meminta warga menyewa perangkat sendiri"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci D pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Kanal alternatif mengurangi hambatan digital tanpa mengubah standar persyaratan layanan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci D pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-03."
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menyediakan kanal luring atau bantuan pengisian dengan persyaratan yang sama enak diterapkan tanpa menghapus persyaratan yang adil."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-1 menjamin kebebasan dan toleransi beragama.",
+      "quickMethod": "Mpu Tantular adalah pujangga Majapahit.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-DG-09",
+      "sourceQuestionId": "D013-DG-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Memberikan bantuan bencana tanpa membeda-bedakan asal daerah mencerminkan sila ke-...",
+      "subcategory": "Konstitusi",
+      "topic": "UUD NRI Tahun 1945",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Manakah pasangan tepat antara pemilihan anggota lembaga dan bentuk pesertanya?",
       "options": [
         {
           "id": "A",
-          "text": "2 (Kemanusiaan yang adil dan beradab)"
+          "text": "DPD — partai politik"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "DPR — perseorangan"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "DPRD — perseorangan"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "DPRD — partai politik"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci A pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Pasal 22E ayat (3) menetapkan partai politik sebagai peserta pemilihan anggota DPR dan DPRD.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci A pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-04."
+        "Kelompokkan DPR dan DPRD berdasarkan ayat (3).",
+        "Periksa apakah situasi DPD pada ayat (4) tertukar."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "JDIH Setjen DPR RI, UUD NRI Tahun 1945, Pasal 22E ayat (3)–(4) (https://jdih.dpr.go.id/index/uu1945)",
       "media": [],
-      "quickMethod": "Sila ke-2 menekankan nilai kemanusiaan universal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D006-INDEPENDENT-02",
+      "sourceQuestionId": "D006-INDEPENDENT-02",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Menjaga keseimbangan antara hak dan kewajiban di tempat kerja sesuai sila ke-...",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 2,
+      "question": "Seorang pembaca menyimpulkan bahwa ketetapan bahasa negara menghalangi pemeliharaan bahasa daerah. Pasangan ketentuan mana yang langsung menunjukkan bahwa kedua hal diatur sekaligus?",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "Pasal 35 dan Pasal 36B"
         },
         {
           "id": "B",
-          "text": "5 (Keadilan sosial)"
+          "text": "Pasal 33 ayat (1) dan Pasal 34 ayat (3)"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Pasal 36 dan Pasal 32 ayat (2)"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Pasal 36A dan Pasal 37 ayat (5)"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci B pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-05.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Pasal 36 menetapkan bahasa negara, sedangkan Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci B pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-05."
+        "Cari ketentuan untuk dua objek, yakni bahasa negara dan bahasa daerah.",
+        "Pasal 36 menetapkan bahasa negara, sedangkan Pasal 32 ayat (2) menyebut penghormatan dan pemeliharaan bahasa daerah."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-1945-dpr-day-007",
       "media": [],
-      "quickMethod": "Sila ke-5 menekankan keadilan hak dan kewajiban.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "correctOptionId": "C",
+      "reviewOf": "D007-DIAGNOSTIC-16",
+      "sourceQuestionId": "D007-DIAGNOSTIC-16",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Warga bergotong royong memperbaiki jembatan desa yang rusak. Nilai Pancasila yang paling menonjol adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menggunakan akun rekan untuk mengubah data mengurangi...",
       "options": [
         {
           "id": "A",
-          "text": "Ketuhanan"
+          "text": "Akuntabilitas jejak akses"
         },
         {
           "id": "B",
-          "text": "Individualisme"
+          "text": "Kecepatan penyelesaian tugas"
         },
         {
           "id": "C",
-          "text": "Persatuan dan Keadilan Sosial"
+          "text": "Kapasitas penyimpanan sistem"
         },
         {
           "id": "D",
-          "text": "Liberalisme"
+          "text": "Jumlah pemakai yang terdaftar"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci C pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-06.",
+      "explanation": "Akun individual diperlukan agar perubahan dapat ditelusuri.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Gotong royong mencerminkan persatuan dan kepedulian sosial. Kunci C pada soal ini adalah Persatuan dan Keadilan Sosial; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-06."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Akun individual diperlukan agar perubahan dapat ditelusuri."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Gotong royong mencerminkan persatuan dan kepedulian sosial.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D023-IN-02",
+      "sourceQuestionId": "D023-IN-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 2,
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-nkri",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Keputusan rapat diambil melalui musyawarah mufakat dengan menghargai suara minoritas. Ini sesuai sila ke-...",
+      "question": "Teks singkat tentang otonomi hendak menjelaskan untuk apa pemerintahan daerah menetapkan peraturan daerah. Tujuan mana yang tepat?",
       "options": [
         {
           "id": "A",
-          "text": "2"
+          "text": "Mengubah susunan NKRI"
         },
         {
           "id": "B",
-          "text": "3"
+          "text": "Menyetujui RUU bersama Presiden"
         },
         {
           "id": "C",
-          "text": "5"
+          "text": "Mengatur tahapan kasasi"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Melaksanakan otonomi dan tugas pembantuan"
         }
       ],
       "correctOptionId": "D",
-      "explanation": "Sila ke-4 menekankan musyawarah perwakilan. Kunci D pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-07.",
+      "explanation": "Objeknya adalah peraturan daerah, sehingga dasar yang dicari ada pada pengaturan pemerintah daerah. Ayat ini memberi hak menetapkan aturan daerah untuk pelaksanaan otonomi dan tugas pembantuan. Dasar tertulisnya UUD 1945 Pasal 18 ayat (6).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Cari tujuan dari kewenangan mengatur di tingkat daerah."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-4 menekankan musyawarah perwakilan. Kunci D pada soal ini adalah 4; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-07."
+        "Objeknya adalah peraturan daerah, sehingga dasar yang dicari ada pada pengaturan pemerintah daerah.",
+        "Periksa UUD 1945 Pasal 18 ayat (6). Ayat ini memberi hak menetapkan aturan daerah untuk pelaksanaan otonomi dan tugas pembantuan."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 18 ayat (6)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-4 menekankan musyawarah perwakilan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "reviewOf": "D011-GD-10",
+      "sourceQuestionId": "D011-GD-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Menghormati tetangga yang sedang beribadah merupakan pengamalan sila ke-...",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
+      "difficulty": 1,
+      "question": "Di bagian tentang kesejahteraan sosial, ayat mana yang menyebut tanggung jawab negara atas fasilitas pelayanan kesehatan dan pelayanan umum yang layak?",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "Pasal 31 ayat (1)"
         },
         {
           "id": "B",
-          "text": "2"
+          "text": "Pasal 32 ayat (2)"
         },
         {
           "id": "C",
-          "text": "3"
+          "text": "Pasal 33 ayat (3)"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "Pasal 34 ayat (3)"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Pasal 34 ayat (3) mencantumkan tanggung jawab negara atas penyediaan dua jenis fasilitas tersebut.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-1 menjamin kebebasan dan toleransi beragama. Kunci A pada soal ini adalah 1; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-08."
+        "Kenali topik fasilitas pelayanan umum dan kesehatan.",
+        "Pasal 34 ayat (3) mencantumkan tanggung jawab negara atas penyediaan dua jenis fasilitas tersebut."
       ],
-      "source": "curriculum/day-043/lesson.md",
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-1945-dpr-day-007",
       "media": [],
-      "quickMethod": "Sila ke-1 menjamin kebebasan dan toleransi beragama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "status": "VALIDATED",
+      "correctOptionId": "D",
+      "reviewOf": "D007-DIAGNOSTIC-04",
+      "sourceQuestionId": "D007-DIAGNOSTIC-04",
+      "source": "curriculum/day-043/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
       "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Memberikan bantuan bencana tanpa membeda-bedakan asal daerah mencerminkan sila ke-...",
+      "estimatedTimeSeconds": 75,
+      "question": "Mengutamakan keselamatan warga saat menjalankan tugas menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "1"
+          "text": "Kepentingan pribadi"
         },
         {
           "id": "B",
-          "text": "2 (Kemanusiaan yang adil dan beradab)"
+          "text": "Popularitas"
         },
         {
           "id": "C",
-          "text": "4"
+          "text": "Kepentingan umum"
         },
         {
           "id": "D",
-          "text": "5"
+          "text": "Kedekatan politik"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci B pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-09.",
+      "explanation": "Keselamatan warga merupakan pertimbangan utama dalam pelayanan publik.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-2 menekankan nilai kemanusiaan universal. Kunci B pada soal ini adalah 2 (Kemanusiaan yang adil dan beradab); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-09."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keselamatan warga merupakan pertimbangan utama dalam pelayanan publik."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-2 menekankan nilai kemanusiaan universal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D022-DG-06",
+      "sourceQuestionId": "D022-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D043-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
-      "subcategory": "Studi Kasus",
-      "topic": "TWK dan tafsir kasus",
-      "competencyId": "twk-nasionalisme",
+      "subcategory": "Ketatanegaraan",
+      "topic": "NKRI dan lembaga negara",
+      "competencyId": "twk-lembaga",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Menjaga keseimbangan antara hak dan kewajiban di tempat kerja sesuai sila ke-...",
+      "question": "Sebuah video mendeskripsikan pemilihan Presiden dan Wakil Presiden dalam keadaan normal. Pernyataan mana cocok dengan dasar pemilihan itu?",
       "options": [
         {
           "id": "A",
-          "text": "3"
+          "text": "MPR memilih keduanya pada pemilu langsung"
         },
         {
           "id": "B",
-          "text": "1"
+          "text": "Rakyat memilih keduanya secara langsung dalam satu pasangan"
         },
         {
           "id": "C",
-          "text": "5 (Keadilan sosial)"
+          "text": "Rakyat memilih Presiden, lalu DPR memilih Wakil Presiden"
         },
         {
           "id": "D",
-          "text": "4"
+          "text": "DPD memilih keduanya dari usulan provinsi"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci C pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-10.",
+      "correctOptionId": "B",
+      "explanation": "Pertanyaan menyangkut pemilihan Presiden dan Wakil Presiden dalam ketentuan umum. Ayat ini menyebut pemilihan langsung oleh rakyat dengan calon dalam satu pasangan. Dasar tertulisnya UUD 1945 Pasal 6A ayat (1).",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pisahkan siapa pemilih dan bagaimana calon dipasangkan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Sila ke-5 menekankan keadilan hak dan kewajiban. Kunci C pada soal ini adalah 5 (Keadilan sosial); cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D043-DG-10."
+        "Pertanyaan menyangkut pemilihan Presiden dan Wakil Presiden dalam ketentuan umum.",
+        "Periksa UUD 1945 Pasal 6A ayat (1). Ayat ini menyebut pemilihan langsung oleh rakyat dengan calon dalam satu pasangan."
       ],
       "source": "curriculum/day-043/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-043/lesson.md",
-      "status": "DRAFT",
+      "sourceStatus": "UNVERIFIED",
+      "sourceReference": "curriculum/day-011/lesson.md — UUD 1945 Pasal 6A ayat (1)",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Sila ke-5 menekankan keadilan hak dan kewajiban.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D043-GD-01"
+      "reviewOf": "D011-DG-02",
+      "sourceQuestionId": "D011-DG-02"
     }
   ]
 }

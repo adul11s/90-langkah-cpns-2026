@@ -6,1416 +6,1794 @@
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-01",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "question": "Pemohon hanya membutuhkan salinan dokumen yang menjadi haknya. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Kurang waktu"
+          "text": "Meminta proses baru yang tidak perlu.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Salah konsep urutan operasi"
+          "text": "Membuka seluruh berkas lain.",
+          "weight": 3
         },
         {
           "id": "C",
-          "text": "Salah baca soal cerita"
+          "text": "Mengirim ke akun pribadi.",
+          "weight": 2
         },
         {
           "id": "D",
-          "text": "Tidak tahu angka"
+          "text": "Memeriksa identitas dan kewenangan, lalu memberi salinan melalui prosedur resmi.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menolak karena dokumen lama.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta proses baru yang tidak perlu.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuka seluruh berkas lain.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim ke akun pribadi.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Verifikasi hak akses dan prosedur salinan melindungi informasi sekaligus memenuhi kebutuhan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak karena dokumen lama."
+      },
+      "explanation": "Verifikasi hak akses dan prosedur salinan melindungi informasi sekaligus memenuhi kebutuhan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Verifikasi hak akses dan prosedur salinan melindungi informasi sekaligus memenuhi kebutuhan."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D036-DG-14",
+      "sourceQuestionId": "D036-DG-14"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-02",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "question": "Seseorang menulis “Putusan Oktober menjadi satu-satunya penyebab kongres Desember”. Bagaimana menilai klaim itu dari lesson?",
       "options": [
         {
           "id": "A",
-          "text": "Mengurangi latihan"
+          "text": "Terima klaim karena kedua kongres berlangsung pada 1928."
         },
         {
           "id": "B",
-          "text": "Menghafal soal"
+          "text": "Beri status UNVERIFIED pada klaim sebab tunggal."
         },
         {
           "id": "C",
-          "text": "Latihan kecepatan dengan timer"
+          "text": "Terima klaim karena kongres Desember terjadi belakangan."
         },
         {
           "id": "D",
-          "text": "Tidak ikut tryout"
+          "text": "Terima klaim karena kongres Desember membentuk federasi."
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "B",
+      "explanation": "R7 menyebut inspirasi sekaligus prakarsa. Keterangan itu belum membuktikan bahwa putusan menjadi satu-satunya penyebab.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Uji apakah bukti yang ada memenuhi frasa “satu-satunya”."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Tandai unsur sebab tunggal dalam klaim.",
+        "Periksa apa saja yang disebut R7 tentang inspirasi dan prakarsa.",
+        "Nilai apakah R7 menetapkan sebab tunggal."
       ],
-      "source": "curriculum/day-054/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED",
+      "reviewOf": "D009-GD-05",
+      "sourceQuestionId": "D009-GD-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "question": "Pemohon menyampaikan keadaan darurat yang mungkin memerlukan prioritas. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Menghapus riwayat"
+          "text": "Memverifikasi fakta minimum dan memanggil petugas berwenang sesuai aturan prioritas.",
+          "weight": 5
         },
         {
           "id": "B",
-          "text": "Melupakan soal salah"
+          "text": "Mengabaikannya agar tidak salah.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Hanya melihat skor akhir"
+          "text": "Langsung melompati semua antrean.",
+          "weight": 1
         },
         {
           "id": "D",
-          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+          "text": "Meminta bukti yang tidak relevan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh pemohon berdebat dengan antrean.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Prioritas harus berbasis verifikasi dan kewenangan, bukan volume suara pemohon.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikannya agar tidak salah.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Langsung melompati semua antrean.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta bukti yang tidak relevan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon berdebat dengan antrean."
+      },
+      "explanation": "Prioritas harus berbasis verifikasi dan kewenangan, bukan volume suara pemohon.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Prioritas harus berbasis verifikasi dan kewenangan, bukan volume suara pemohon."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D036-GD-06",
+      "sourceQuestionId": "D036-GD-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "subcategory": "Analitis",
+      "topic": "Analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "question": "Maya, Laras, Tika, Nadia, dan Dimas duduk berjajar dari kiri ke kanan. Diketahui: Maya menempati kursi ke-2; ada tepat 3 orang di antara Dimas dan Tika; ada tepat 2 orang di antara Dimas dan Laras. Siapa yang menempati kursi ke-1?",
       "options": [
         {
           "id": "A",
-          "text": "Membaca KBBI dan latihan kosakata rutin"
+          "text": "Dimas"
         },
         {
           "id": "B",
-          "text": "Menghindari soal verbal"
+          "text": "Tika"
         },
         {
           "id": "C",
-          "text": "Menebak saja"
+          "text": "Nadia"
         },
         {
           "id": "D",
-          "text": "Fokus di hitung saja"
+          "text": "Laras"
+        },
+        {
+          "id": "E",
+          "text": "Maya"
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Satu-satunya urutan yang memenuhi semua petunjuk: Dimas – Maya – Nadia – Laras – Tika. Jadi kursi ke-1 ditempati Dimas.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Satu-satunya urutan yang memenuhi semua petunjuk: Dimas – Maya – Nadia – Laras – Tika. Jadi kursi ke-1 ditempati Dimas."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Buat kotak 1–5, isi petunjuk yang paling pasti lebih dulu."
+      ],
+      "estimatedTimeSeconds": 100,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-05",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Review H+1 dan H+3 bertujuan agar...",
+      "question": "Keberagaman suku dan bahasa di Indonesia merupakan...",
       "options": [
         {
           "id": "A",
-          "text": "Nilai langsung 500 tanpa latihan"
+          "text": "Hambatan yang harus diseragamkan"
         },
         {
           "id": "B",
-          "text": "Konsep berpindah ke memori jangka panjang"
+          "text": "Kekayaan bangsa yang harus dirawat"
         },
         {
           "id": "C",
-          "text": "Lupa lebih cepat"
+          "text": "Urusan daerah, bukan urusan negara"
         },
         {
           "id": "D",
-          "text": "Menambah hafalan"
+          "text": "Warisan yang cukup disimpan di museum"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Keberagaman adalah modal sosial dan kekayaan bangsa.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bedakan keberagaman sebagai fakta sosial dari anggapan bahwa semua orang harus seragam."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Bandingkan setiap opsi dengan prinsip tersebut; opsi B paling tepat karena kekayaan bangsa yang harus dirawat."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Spaced repetition memperkuat retensi.",
+      "quickMethod": "Keberagaman adalah modal sosial dan kekayaan bangsa.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-05",
+      "sourceQuestionId": "D013-GD-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-06",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Jalur pelaporan pelanggaran berguna untuk...",
       "options": [
         {
           "id": "A",
-          "text": "Salah baca soal cerita"
+          "text": "Menyelesaikan perselisihan pribadi dengan rekan kerja"
         },
         {
           "id": "B",
-          "text": "Kurang waktu"
+          "text": "Mengumpulkan kabar tentang pegawai yang tidak disukai"
         },
         {
           "id": "C",
-          "text": "Salah konsep urutan operasi"
+          "text": "Menyampaikan dugaan dengan aman dan dapat ditindaklanjuti"
         },
         {
           "id": "D",
-          "text": "Tidak tahu angka"
+          "text": "Menunda pemeriksaan sampai pelaku mengaku sendiri"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Pelaporan yang aman membantu organisasi memeriksa dugaan secara objektif.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pelaporan yang aman membantu organisasi memeriksa dugaan secara objektif."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D023-GD-06",
+      "sourceQuestionId": "D023-GD-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 3,
+      "question": "Semua perancang bersikap kreatif. Sebagian anggota tim adalah perancang. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Tidak ikut tryout"
+          "text": "Sebagian anggota tim tidak bersikap kreatif"
         },
         {
           "id": "B",
-          "text": "Menghafal soal"
+          "text": "Sebagian anggota tim bersikap kreatif"
         },
         {
           "id": "C",
-          "text": "Mengurangi latihan"
+          "text": "Semua yang kreatif adalah anggota tim"
         },
         {
           "id": "D",
-          "text": "Latihan kecepatan dengan timer"
+          "text": "Semua anggota tim bersikap kreatif"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Anggota anggota tim yang merupakan perancang pasti kreatif; anggota lainnya tidak diketahui.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Anggota anggota tim yang merupakan perancang pasti kreatif; anggota lainnya tidak diketahui."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Cara terbaik mencatat kesalahan tryout adalah...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Serah terima layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Giliran kerjamu akan berakhir. Tiga permintaan sudah tercatat dan satu perlu ditindaklanjuti pada jam pertama giliran berikutnya. Petugas pengganti sudah hadir dan sistem resmi mencatat penanggung jawab. Apa yang kamu lakukan?",
       "options": [
         {
           "id": "A",
-          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+          "text": "Tandai semua sudah selesai agar daftar giliran bersih."
         },
         {
           "id": "B",
-          "text": "Melupakan soal salah"
+          "text": "Pindahkan tanggung jawab di sistem dan catat tenggatnya."
         },
         {
           "id": "C",
-          "text": "Hanya melihat skor akhir"
+          "text": "Tinggalkan tiga permintaan tercatat tanpa memberi penanda prioritas."
         },
         {
           "id": "D",
-          "text": "Menghapus riwayat"
+          "text": "Beri tahu secara lisan bahwa ada satu permintaan mendesak."
+        },
+        {
+          "id": "E",
+          "text": "Pindahkan tanggung jawab, tandai tenggat, lalu konfirmasi langsung bahwa pengganti mengetahui permintaan prioritas."
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Gunakan catatan resmi dan konfirmasi pemahaman petugas pengganti sebelum pergi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Buat prioritas segera terlihat dan pastikan permintaan berpindah ke penanggung jawab berikutnya.",
+        "Gunakan catatan resmi dan konfirmasi pemahaman petugas pengganti sebelum pergi."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "estimatedTimeSeconds": 90,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "bestOptionId": "E",
+      "optionScores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "optionExplanations": {
+        "A": "Menghilangkan jejak pekerjaan yang belum selesai.",
+        "B": "Memberi jejak jelas, tetapi belum memastikan pengganti melihatnya tepat waktu.",
+        "C": "Ada jejak, tetapi permintaan mendesak bisa terlambat.",
+        "D": "Membangun kesadaran, tetapi tidak mencatat kepemilikan dan tenggat dalam sistem.",
+        "E": "Membuat status dapat ditelusuri dan mengurangi risiko permintaan terlewat."
+      },
+      "reviewOf": "D005-DIAGNOSTIC-15",
+      "sourceQuestionId": "D005-DIAGNOSTIC-15",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Setelah tiga pasar menata ulang area parkir, jumlah pembeli (orang per hari) berubah: pasar A dari 170 menjadi 190, pasar B dari 175 menjadi 185, pasar C dari 180 menjadi 195. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Menghindari soal verbal"
+          "text": "Hanya pasar yang menata ulang area parkir yang memiliki jumlah pembeli"
         },
         {
           "id": "B",
-          "text": "Membaca KBBI dan latihan kosakata rutin"
+          "text": "Jumlah pembeli cenderung naik setelah pasar menata ulang area parkir"
         },
         {
           "id": "C",
-          "text": "Menebak saja"
+          "text": "Jumlah pembeli pasti naik di semua pasar yang menata ulang area parkir"
         },
         {
           "id": "D",
-          "text": "Fokus di hitung saja"
+          "text": "Jumlah pembeli tidak dipengaruhi oleh perubahan di pasar"
+        },
+        {
+          "id": "E",
+          "text": "Jumlah pembeli cenderung turun setelah pasar menata ulang area parkir"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-GD-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Review H+1 dan H+3 bertujuan agar...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menggunakan data nasional secara akurat dalam laporan mencegah...",
       "options": [
         {
           "id": "A",
-          "text": "Lupa lebih cepat"
+          "text": "Pemeriksaan oleh lembaga pengawas"
         },
         {
           "id": "B",
-          "text": "Nilai langsung 500 tanpa latihan"
+          "text": "Pertanyaan warga tentang isi laporan"
         },
         {
           "id": "C",
-          "text": "Konsep berpindah ke memori jangka panjang"
+          "text": "Kerja sama dengan instansi lainnya"
         },
         {
           "id": "D",
-          "text": "Menambah hafalan"
+          "text": "Keputusan yang menyesatkan publik"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Data yang benar mendukung keputusan dan kepercayaan publik.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Data yang benar mendukung keputusan dan kepercayaan publik."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Spaced repetition memperkuat retensi.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D022-DG-03",
+      "sourceQuestionId": "D022-DG-03"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-01",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Sosial budaya",
+      "topic": "Akses yang inklusif",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
+      "question": "Peserta konsultasi dapat berbahasa Indonesia, tetapi sulit mengikuti instruksi teknis yang dibacakan sekali. Anda punya panduan resmi dan waktu untuk mengecek pemahaman. Apa tindakan terbaik?",
       "options": [
         {
           "id": "A",
-          "text": "Tidak tahu angka"
+          "text": "Ulangi instruksi teknis dengan suara lebih keras"
         },
         {
           "id": "B",
-          "text": "Kurang waktu"
+          "text": "Berikan panduan resmi dan minta peserta mempelajarinya sendiri"
         },
         {
           "id": "C",
-          "text": "Salah baca soal cerita"
+          "text": "Biarkan peserta meniru orang sebelumnya tanpa penjelasan"
         },
         {
           "id": "D",
-          "text": "Salah konsep urutan operasi"
+          "text": "Jelaskan langkah dengan bahasa sederhana, beri panduan, lalu minta peserta menyebut langkah pertamanya"
+        },
+        {
+          "id": "E",
+          "text": "Peragakan langkah pertama dan berikan panduan untuk langkah berikutnya"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci D pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "D membantu peserta mengakses informasi dan memastikan ia tahu cara memulai.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pembagian harus didahulukan sebelum pengurangan. Kunci D pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Kenali hambatan pada cara penyampaian instruksi.",
+        "D membantu peserta mengakses informasi dan memastikan ia tahu cara memulai."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-007/lesson.md",
       "media": [],
-      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Volume suara belum menyelesaikan kesulitan memahami istilah.",
+        "B": "Panduan memberi sumber tertulis, tetapi belum menyederhanakan instruksi.",
+        "C": "Peserta berisiko meniru prosedur yang tidak sesuai.",
+        "D": "Ada penyederhanaan, bahan rujukan, dan cek pemahaman.",
+        "E": "Peragaan membantu, tetapi pemahaman peserta belum diperiksa."
+      },
+      "reviewOf": "D007-DIAGNOSTIC-09",
+      "sourceQuestionId": "D007-DIAGNOSTIC-09",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Latihan kecepatan dengan timer"
+          "text": "panah hitam, putaran 90°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 90,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "Menghafal soal"
+          "text": "panah hitam, putaran 0°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "Mengurangi latihan"
+          "text": "panah hitam, putaran 270°, 3 titik",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "Tidak ikut tryout"
+          "text": "panah hitam, putaran 0°, 4 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 2,
+            "n": 4
+          }
+        },
+        {
+          "id": "E",
+          "text": "panah hitam, putaran 0°, 2 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 2,
+            "n": 2
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci A pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: panah hitam, putaran 0°, 3 titik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Drill berbatas waktu meningkatkan kecepatan. Kunci A pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: panah hitam, putaran 0°, 3 titik."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 3
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 1,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "question": "Anda menerima permintaan data dari alamat resmi tetapi pengirimnya tidak berwenang atas data itu. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Melupakan soal salah"
+          "text": "Memeriksa kewenangan dan meminta persetujuan pemilik data atau pejabat terkait.",
+          "weight": 5
         },
         {
           "id": "B",
-          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+          "text": "Mengirim karena domain resmi.",
+          "weight": 1
         },
         {
           "id": "C",
-          "text": "Hanya melihat skor akhir"
+          "text": "Mengirim sebagian tanpa catatan.",
+          "weight": 2
         },
         {
           "id": "D",
-          "text": "Menghapus riwayat"
+          "text": "Mengunggah ke drive publik.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membalas dengan seluruh database.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci B pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Domain resmi tidak otomatis membuktikan hak akses; kewenangan penerima tetap harus diverifikasi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim karena domain resmi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim sebagian tanpa catatan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah ke drive publik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan seluruh database."
+      },
+      "explanation": "Domain resmi tidak otomatis membuktikan hak akses; kewenangan penerima tetap harus diverifikasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci B pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Domain resmi tidak otomatis membuktikan hak akses; kewenangan penerima tetap harus diverifikasi."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D037-DG-06",
+      "sourceQuestionId": "D037-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-04",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "question": "Rekan membuat candaan stereotip tentang suku tertentu di depan tim. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Menebak saja"
+          "text": "Ikut tertawa.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Menghindari soal verbal"
+          "text": "Menyebarkan rekaman.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Membaca KBBI dan latihan kosakata rutin"
+          "text": "Menegur secara proporsional dan mengingatkan standar komunikasi kerja.",
+          "weight": 5
         },
         {
           "id": "D",
-          "text": "Fokus di hitung saja"
+          "text": "Menghukum seluruh tim.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membalas dengan stereotip lain.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci C pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Ikut tertawa.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan rekaman.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Koreksi langsung yang profesional mencegah normalisasi penghinaan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghukum seluruh tim.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan stereotip lain."
+      },
+      "explanation": "Koreksi langsung yang profesional mencegah normalisasi penghinaan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Latihan kosakata memperkaya perbendaharaan kata. Kunci C pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Koreksi langsung yang profesional mencegah normalisasi penghinaan."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D038-GD-03",
+      "sourceQuestionId": "D038-GD-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-05",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Review H+1 dan H+3 bertujuan agar...",
+      "question": "File berisi data pribadi hendak dibagikan untuk rapat. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Menambah hafalan"
+          "text": "Mengirim seluruh file ke semua peserta.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Nilai langsung 500 tanpa latihan"
+          "text": "Menghapus semua konteks.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Lupa lebih cepat"
+          "text": "Membagikan data minimum melalui kanal resmi dan menyamarkan bagian yang tidak perlu.",
+          "weight": 5
         },
         {
           "id": "D",
-          "text": "Konsep berpindah ke memori jangka panjang"
+          "text": "Mengunggah ke forum umum.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengirim ke akun pribadi peserta.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Spaced repetition memperkuat retensi. Kunci D pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim seluruh file ke semua peserta.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua konteks.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Data yang dibagikan harus relevan, minimum, dan terlindungi sesuai kewenangan penerima.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah ke forum umum.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim ke akun pribadi peserta."
+      },
+      "explanation": "Data yang dibagikan harus relevan, minimum, dan terlindungi sesuai kewenangan penerima.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Spaced repetition memperkuat retensi. Kunci D pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Data yang dibagikan harus relevan, minimum, dan terlindungi sesuai kewenangan penerima."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Spaced repetition memperkuat retensi.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D037-GD-08",
+      "sourceQuestionId": "D037-GD-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Salah konsep urutan operasi"
+          "text": "panah abu-abu, putaran 0°, 1 titik",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 1,
+            "n": 1
+          }
         },
         {
           "id": "B",
-          "text": "Kurang waktu"
+          "text": "panah hitam, putaran 0°",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Salah baca soal cerita"
+          "text": "panah abu-abu, putaran 270°",
+          "figure": {
+            "k": "panah",
+            "r": 270,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Tidak tahu angka"
+          "text": "panah abu-abu, putaran 0°",
+          "figure": {
+            "k": "panah",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera abu-abu, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 1,
+            "n": 0
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci A pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: panah abu-abu, putaran 0°.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pembagian harus didahulukan sebelum pengurangan. Kunci A pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-06."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: panah abu-abu, putaran 0°."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 0,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 0,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "question": "Nama pada formulir berbeda dengan basis data digital. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Menghafal soal"
+          "text": "Mengubah basis data tanpa catatan.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Latihan kecepatan dengan timer"
+          "text": "Membuat entri kedua.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Mengurangi latihan"
+          "text": "Membagikan tangkapan layar ke grup.",
+          "weight": 1
         },
         {
           "id": "D",
-          "text": "Tidak ikut tryout"
+          "text": "Menghapus entri lama.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mencocokkan dokumen sumber dan memakai prosedur koreksi dengan jejak perubahan.",
+          "weight": 5
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci B pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-07.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah basis data tanpa catatan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat entri kedua.",
+        "C": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan tangkapan layar ke grup.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus entri lama.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Keutuhan data dijaga melalui verifikasi dan koreksi yang dapat diaudit."
+      },
+      "explanation": "Keutuhan data dijaga melalui verifikasi dan koreksi yang dapat diaudit.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Drill berbatas waktu meningkatkan kecepatan. Kunci B pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-07."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Keutuhan data dijaga melalui verifikasi dan koreksi yang dapat diaudit."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D037-GD-05",
+      "sourceQuestionId": "D037-GD-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Cara terbaik mencatat kesalahan tryout adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Pemohon membawa berkas kurang satu dokumen. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Hanya melihat skor akhir"
+          "text": "Menolak tanpa alasan"
         },
         {
           "id": "B",
-          "text": "Melupakan soal salah"
+          "text": "Memproses seadanya"
         },
         {
           "id": "C",
-          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+          "text": "Menyuruh pulang tanpa arahan"
         },
         {
           "id": "D",
-          "text": "Menghapus riwayat"
+          "text": "Meminta imbalan"
+        },
+        {
+          "id": "E",
+          "text": "Menjelaskan kekurangan dan cara melengkapinya tanpa mempermalukan"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci C pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-08.",
+      "explanation": "Informasi kekurangan dan solusi berikutnya membuat penolakan administratif tetap solutif.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci C pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-08."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Informasi kekurangan dan solusi berikutnya membuat penolakan administratif tetap solutif."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak tanpa alasan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memproses seadanya",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh pulang tanpa arahan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meminta imbalan",
+        "E": "Pilihan ini paling tepat karena Informasi kekurangan dan solusi berikutnya membuat penolakan administratif tetap solutif."
+      },
+      "reviewOf": "D025-IN-05",
+      "sourceQuestionId": "D025-IN-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "question": "P = rata-rata dari 47, 55, dan 66. Q = rata-rata dari 38, 40, dan 45. Hubungan P dan Q yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Fokus di hitung saja"
+          "text": "P = 2Q"
         },
         {
           "id": "B",
-          "text": "Menghindari soal verbal"
+          "text": "P = Q"
         },
         {
           "id": "C",
-          "text": "Menebak saja"
+          "text": "Q = 2P"
         },
         {
           "id": "D",
-          "text": "Membaca KBBI dan latihan kosakata rutin"
+          "text": "P < Q"
+        },
+        {
+          "id": "E",
+          "text": "P > Q"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci D pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-09.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "P = 56 dan Q = 41, sehingga P > Q.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Latihan kosakata memperkaya perbendaharaan kata. Kunci D pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-09."
+        "P = 56 dan Q = 41, sehingga P > Q."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-IN-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Review H+1 dan H+3 bertujuan agar...",
+      "question": "Masa jabatan Presiden dan Wakil Presiden menurut Pasal 7 adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Konsep berpindah ke memori jangka panjang"
+          "text": "Lima tahun dan dapat dipilih kembali satu kali"
         },
         {
           "id": "B",
-          "text": "Nilai langsung 500 tanpa latihan"
+          "text": "Empat tahun dan dapat dipilih tanpa batas"
         },
         {
           "id": "C",
-          "text": "Lupa lebih cepat"
+          "text": "Lima tahun tanpa dapat dipilih kembali"
         },
         {
           "id": "D",
-          "text": "Menambah hafalan"
+          "text": "Enam tahun dan dapat dipilih dua kali"
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Spaced repetition memperkuat retensi. Kunci A pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-10.",
+      "explanation": "Pasal 7 menetapkan masa jabatan lima tahun dan dapat dipilih kembali satu kali.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 7 menetapkan masa jabatan lima tahun dan dapat dipilih kembali satu kali."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Spaced repetition memperkuat retensi. Kunci A pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-IN-10."
+        "Pasal 7 menetapkan masa jabatan lima tahun dan dapat dipilih kembali satu kali."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Spaced repetition memperkuat retensi.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D035-IN-10",
+      "sourceQuestionId": "D035-IN-10"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 3,
+      "question": "Hasil dari 37,5% × 800 + 1/4 × 320 − 30 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Kurang waktu"
+          "text": "410"
         },
         {
           "id": "B",
-          "text": "Salah konsep urutan operasi"
+          "text": "350"
         },
         {
           "id": "C",
-          "text": "Salah baca soal cerita"
+          "text": "340"
         },
         {
           "id": "D",
-          "text": "Tidak tahu angka"
+          "text": "360"
+        },
+        {
+          "id": "E",
+          "text": "250"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "37,5% = 3/8, sehingga 3/8 × 800 = 300. 1/4 × 320 = 80. 300 + 80 − 30 = 350.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pembagian harus didahulukan sebelum pengurangan. Kunci B pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-01."
+        "37,5% = 3/8, sehingga 3/8 × 800 = 300. 1/4 × 320 = 80. 300 + 80 − 30 = 350."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-laju",
+      "difficulty": 3,
+      "question": "Jika bekerja sendiri, Laras menyelesaikan rekap dalam 36 hari, Arif menyelesaikan rekap dalam 18 hari. Jika bekerja bersama, rekap selesai dalam ...",
       "options": [
         {
           "id": "A",
-          "text": "Mengurangi latihan"
+          "text": "11 hari"
         },
         {
           "id": "B",
-          "text": "Menghafal soal"
+          "text": "14 hari"
         },
         {
           "id": "C",
-          "text": "Latihan kecepatan dengan timer"
+          "text": "27 hari"
         },
         {
           "id": "D",
-          "text": "Tidak ikut tryout"
+          "text": "12 hari"
+        },
+        {
+          "id": "E",
+          "text": "13 hari"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Laju per hari dijumlahkan: 1/36 + 1/18 = 1/12. Waktunya 12 hari.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Drill berbatas waktu meningkatkan kecepatan. Kunci C pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-02."
+        "Laju per hari dijumlahkan: 1/36 + 1/18 = 1/12. Waktunya 12 hari."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Cara terbaik mencatat kesalahan tryout adalah...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rapat daring mengalami gangguan koneksi. Sikap?",
       "options": [
         {
           "id": "A",
-          "text": "Menghapus riwayat"
+          "text": "Membatalkan tanpa info"
         },
         {
           "id": "B",
-          "text": "Melupakan soal salah"
+          "text": "Menyalahkan peserta"
         },
         {
           "id": "C",
-          "text": "Hanya melihat skor akhir"
+          "text": "Meneruskan tanpa suara"
         },
         {
           "id": "D",
-          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+          "text": "Mengaktifkan kanal cadangan dan mengirim ringkasan keputusan"
+        },
+        {
+          "id": "E",
+          "text": "Menghapus agenda"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-03.",
+      "explanation": "Kontinuitas komunikasi dijaga dengan alternatif dan dokumentasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci D pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-03."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kontinuitas komunikasi dijaga dengan alternatif dan dokumentasi."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membatalkan tanpa info",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan peserta",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meneruskan tanpa suara",
+        "D": "Pilihan ini paling tepat karena Kontinuitas komunikasi dijaga dengan alternatif dan dokumentasi.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus agenda"
+      },
+      "reviewOf": "D029-DG-04",
+      "sourceQuestionId": "D029-DG-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 3,
+      "question": "Jika laporan terlambat, maka rapat ditunda. Ternyata tidak benar bahwa rapat ditunda. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Membaca KBBI dan latihan kosakata rutin"
+          "text": "Benar bahwa laporan terlambat"
         },
         {
           "id": "B",
-          "text": "Menghindari soal verbal"
+          "text": "Tidak benar bahwa laporan terlambat"
         },
         {
           "id": "C",
-          "text": "Menebak saja"
+          "text": "Rapat ditunda karena sebab lain"
         },
         {
           "id": "D",
-          "text": "Fokus di hitung saja"
+          "text": "Mungkin saja laporan terlambat"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Akibat tidak terjadi, maka syaratnya pasti tidak terjadi (modus tollens).",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Latihan kosakata memperkaya perbendaharaan kata. Kunci A pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-04."
+        "Akibat tidak terjadi, maka syaratnya pasti tidak terjadi (modus tollens)."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-05",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Review H+1 dan H+3 bertujuan agar...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Kerahasiaan saat meminta bantuan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Kamu perlu bantuan rekan untuk memeriksa kode kesalahan di sistem. Contoh layar menampilkan alamat rumah pemohon. Kanal tim resmi tersedia dan kode kesalahan dapat dibagikan tanpa alamat. Apa tindakanmu?",
       "options": [
         {
           "id": "A",
-          "text": "Nilai langsung 500 tanpa latihan"
+          "text": "Kirim tangkapan layar utuh ke kanal resmi tim."
         },
         {
           "id": "B",
-          "text": "Konsep berpindah ke memori jangka panjang"
+          "text": "Unggah tangkapan layar utuh ke forum publik agar cepat dijawab."
         },
         {
           "id": "C",
-          "text": "Lupa lebih cepat"
+          "text": "Kirim kode dan uraian singkat langkah yang memicu kesalahan melalui kanal resmi tanpa menyertakan alamat."
         },
         {
           "id": "D",
-          "text": "Menambah hafalan"
+          "text": "Tanya apakah rekan pernah melihat kesalahan serupa tanpa menyebut kode atau alamat."
+        },
+        {
+          "id": "E",
+          "text": "Kirim kode kesalahan saja melalui kanal resmi."
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-05.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Gunakan kanal resmi dan bagikan kode serta konteks teknis yang relevan tanpa mengekspos alamat.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Spaced repetition memperkuat retensi. Kunci B pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-05."
+        "Tanyakan informasi minimum yang dibutuhkan rekan untuk mulai memeriksa.",
+        "Gunakan kanal resmi dan bagikan kode serta konteks teknis yang relevan tanpa mengekspos alamat."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "estimatedTimeSeconds": 90,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Spaced repetition memperkuat retensi.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "bestOptionId": "C",
+      "optionScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "optionExplanations": {
+        "A": "Tujuan resmi, tetapi informasi yang tidak diperlukan ikut tersebar.",
+        "B": "Memaparkan alamat pemohon kepada pihak yang tidak berwenang.",
+        "C": "Memberi konteks cukup untuk pemeriksaan awal dan menghindari paparan alamat.",
+        "D": "Melindungi informasi pemohon, tetapi konteksnya terlalu sedikit untuk diagnosis awal.",
+        "E": "Memberi petunjuk awal dengan paparan minimum, tetapi rekan masih perlu menanyakan langkah pemicu."
+      },
+      "reviewOf": "D005-DIAGNOSTIC-14",
+      "sourceQuestionId": "D005-DIAGNOSTIC-14",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Jika salah menghitung 18 − 6 ÷ 3 menjadi 4, jenis kesalahannya adalah...",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
+      "difficulty": 3,
+      "question": "Bilangan berikutnya dari deret 17, 73, 23, 69, 29, 65, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "Salah baca soal cerita"
+          "text": "35"
         },
         {
           "id": "B",
-          "text": "Kurang waktu"
+          "text": "37"
         },
         {
           "id": "C",
-          "text": "Salah konsep urutan operasi"
+          "text": "32"
         },
         {
           "id": "D",
-          "text": "Tidak tahu angka"
+          "text": "40"
+        },
+        {
+          "id": "E",
+          "text": "121"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Dua deret berselang: posisi ganjil +6, posisi genap −4. Suku berikutnya 35.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pembagian harus didahulukan sebelum pengurangan. Kunci C pada soal ini adalah Salah konsep urutan operasi; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-06."
+        "Dua deret berselang: posisi ganjil +6, posisi genap −4. Suku berikutnya 35."
       ],
-      "source": "curriculum/day-054/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Pembagian harus didahulukan sebelum pengurangan.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-054/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Diagnosis pola kesalahan",
+      "topic": "Review fundamental",
       "competencyId": "skd-review",
-      "difficulty": 2,
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Jika jawaban benar namun waktu habis, perbaikan utamanya adalah...",
+      "question": "Saat memeriksa bahasa resmi, kalimat yang paling hemat kata adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Tidak ikut tryout"
+          "text": "Aktifitas"
         },
         {
           "id": "B",
-          "text": "Menghafal soal"
+          "text": "Aktivitas"
         },
         {
           "id": "C",
-          "text": "Mengurangi latihan"
+          "text": "Aktipitas"
         },
         {
           "id": "D",
-          "text": "Latihan kecepatan dengan timer"
+          "text": "Activitas"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-07.",
+      "correctOptionId": "B",
+      "explanation": "Bentuk baku KBBI adalah 'aktivitas'. Fokus variasi ini adalah memeriksa [diagnostik twk] saat memeriksa bahasa resmi, kalimat yang paling hemat kata adalah sebelum menetapkan jawaban.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Tulis dulu aturan hitung, fakta civics, atau kaidah bahasa yang relevan sebelum melihat pilihan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Drill berbatas waktu meningkatkan kecepatan. Kunci D pada soal ini adalah Latihan kecepatan dengan timer; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-07."
+        "Tentukan aturan atau fakta yang perlu diperiksa dari kata kunci pertanyaan.",
+        "Bentuk baku KBBI adalah 'aktivitas'. Fokus variasi ini adalah memeriksa [diagnostik twk] saat memeriksa bahasa resmi, kalimat yang paling hemat kata adalah sebelum menetapkan jawaban."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-014/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Drill berbatas waktu meningkatkan kecepatan.",
+      "quickMethod": "Bentuk baku KBBI adalah 'aktivitas'.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "similarQuestionId": "D014-GD-01",
+      "reviewOf": "D014-DG-05",
+      "sourceQuestionId": "D014-DG-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-054/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Cara terbaik mencatat kesalahan tryout adalah...",
+      "estimatedTimeSeconds": 90,
+      "question": "Pada ringkasan hasil Kongres Pemuda II, daftar pokok mana yang dapat diperiksa langsung pada tiga butir putusan?",
       "options": [
         {
           "id": "A",
-          "text": "Membuat log soal salah, alasan salah, dan cara ceknya"
+          "text": "Tanah Indonesia, bangsa Indonesia, dan bahasa persatuan Indonesia."
         },
         {
           "id": "B",
-          "text": "Melupakan soal salah"
+          "text": "Panitia, susunan acara, dan biaya."
         },
         {
           "id": "C",
-          "text": "Hanya melihat skor akhir"
+          "text": "Sekolah, pengesahan badan hukum, dan pendidikan nasional."
         },
         {
           "id": "D",
-          "text": "Menghapus riwayat"
+          "text": "Penyatuan organisasi, pemuatan kliping, dan pembentukan federasi."
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-08.",
+      "explanation": "R5 mencatat tiga pokok tentang tanah, bangsa, dan bahasa persatuan. Pembahasan panitia dan biaya tercatat pada bagian persiapan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pastikan rujukan berada di bagian hasil keputusan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Log kesalahan mencegah pengulangan kesalahan yang sama. Kunci A pada soal ini adalah Membuat log soal salah, alasan salah, dan cara ceknya; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-08."
+        "Buka bagian putusan R5 yang dirujuk lesson.",
+        "Ambil pokok dari masing-masing tiga butir.",
+        "Cocokkan rangkaian pokok itu dengan opsi."
       ],
-      "source": "curriculum/day-054/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Log kesalahan mencegah pengulangan kesalahan yang sama.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED",
+      "reviewOf": "D009-DG-10",
+      "sourceQuestionId": "D009-DG-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-09",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bhinneka Tunggal Ika",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "twk-bhinneka",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Jika sering salah di soal sinonim/antonim, tindakan tepat adalah...",
+      "question": "Penulis Kitab Sutasoma adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Menghindari soal verbal"
+          "text": "Mpu Prapanca"
         },
         {
           "id": "B",
-          "text": "Membaca KBBI dan latihan kosakata rutin"
+          "text": "Mpu Tantular"
         },
         {
           "id": "C",
-          "text": "Menebak saja"
+          "text": "Mpu Sedah"
         },
         {
           "id": "D",
-          "text": "Fokus di hitung saja"
+          "text": "Mpu Panuluh"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-09.",
+      "explanation": "Mpu Tantular adalah pujangga Majapahit. Fokus variasi ini adalah memeriksa [latihan terbimbing] penulis kitab sutasoma adalah sebelum menetapkan jawaban.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bedakan nama pujangga dari judul karya yang ditanyakan."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Latihan kosakata memperkaya perbendaharaan kata. Kunci B pada soal ini adalah Membaca KBBI dan latihan kosakata rutin; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-09."
+        "Identifikasi nilai atau tujuan yang diuji dari situasi dan kata kunci pertanyaan.",
+        "Mpu Tantular adalah pujangga Majapahit. Fokus variasi ini adalah memeriksa [latihan terbimbing] penulis kitab sutasoma adalah sebelum menetapkan jawaban."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Latihan kosakata memperkaya perbendaharaan kata.",
+      "quickMethod": "Mpu Tantular adalah pujangga Majapahit.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "similarQuestionId": "D013-GD-01",
+      "reviewOf": "D013-GD-09",
+      "sourceQuestionId": "D013-GD-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D054-DG-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Review pola kesalahan",
-      "competencyId": "skd-review",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Review H+1 dan H+3 bertujuan agar...",
+      "question": "Dalam pelatihan, peserta membuat pertanyaan kritis tentang kebijakan inklusi. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Lupa lebih cepat"
+          "text": "Melarang pertanyaan.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Nilai langsung 500 tanpa latihan"
+          "text": "Menganggap peserta pembangkang.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Konsep berpindah ke memori jangka panjang"
+          "text": "Membuka ruang dialog dan menjawab berdasarkan kebijakan serta fakta.",
+          "weight": 5
         },
         {
           "id": "D",
-          "text": "Menambah hafalan"
+          "text": "Mengakhiri pelatihan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyebarkan nama penanya.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-10.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melarang pertanyaan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap peserta pembangkang.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kritik berbasis substansi dapat memperbaiki pemahaman dan tidak boleh dilabeli sebagai ancaman.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengakhiri pelatihan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan nama penanya."
+      },
+      "explanation": "Kritik berbasis substansi dapat memperbaiki pemahaman dan tidak boleh dilabeli sebagai ancaman.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Spaced repetition memperkuat retensi. Kunci C pada soal ini adalah Konsep berpindah ke memori jangka panjang; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D054-DG-10."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kritik berbasis substansi dapat memperbaiki pemahaman dan tidak boleh dilabeli sebagai ancaman."
       ],
       "source": "curriculum/day-054/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-054/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Spaced repetition memperkuat retensi.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D054-GD-01"
+      "reviewOf": "D038-IN-08",
+      "sourceQuestionId": "D038-IN-08"
     }
   ]
 }

@@ -6,1416 +6,1775 @@
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-01",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Memeriksa sumber resmi sebelum meneruskan kabar 34 adalah...",
       "options": [
         {
           "id": "A",
-          "text": "2 hari"
+          "text": "Pembatasan hak atas informasi"
         },
         {
           "id": "B",
-          "text": "4 hari"
+          "text": "Tugas khusus petugas humas"
         },
         {
           "id": "C",
-          "text": "6 hari"
+          "text": "Bela negara di ruang informasi"
         },
         {
           "id": "D",
-          "text": "16 hari"
+          "text": "Penundaan yang merugikan warga"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci B pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Verifikasi sebelum berbagi pada kasus 34 membantu melindungi masyarakat dari disinformasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci B pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Verifikasi sebelum berbagi pada kasus 34 membantu melindungi masyarakat dari disinformasi."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Berbalik nilai: 3×8 = 6×t → t = 4 hari.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D024-DG-09",
+      "sourceQuestionId": "D024-DG-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-02",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Konstitusi",
+      "topic": "Membaca ketentuan UUD",
+      "competencyId": "twk-uud",
       "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "question": "Penelaah membuat indeks bagian UUD mengenai perubahan konstitusi. Ketentuan mana yang menyebut bentuk NKRI tidak dapat diubah?",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "Pasal 37 ayat (1)"
         },
         {
           "id": "B",
-          "text": "32"
+          "text": "Pasal 37 ayat (2)"
         },
         {
           "id": "C",
-          "text": "36"
+          "text": "Pasal 37 ayat (4)"
         },
         {
           "id": "D",
-          "text": "49"
+          "text": "Pasal 37 ayat (5)"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci C pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Pasal 37 ayat (5) menyatakan bentuk NKRI tidak dapat diubah.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci C pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari pembatasan khusus pada perubahan bentuk negara.",
+        "Pasal 37 ayat (5) menyatakan bentuk NKRI tidak dapat diubah."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-1945-dpr-day-007",
       "media": [],
-      "quickMethod": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "correctOptionId": "D",
+      "reviewOf": "D007-DIAGNOSTIC-11",
+      "sourceQuestionId": "D007-DIAGNOSTIC-11",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Sinonim 'EFEKTIF' adalah...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Warga dengan gangguan pendengaran meminta cara mengetahui nomor panggilan. Layar loket rusak, tetapi petugas boleh menunjukkan nomor tertulis. Bagaimana membantu?",
       "options": [
         {
           "id": "A",
-          "text": "Rumit"
+          "text": "Minta warga duduk dekat pengeras suara."
         },
         {
           "id": "B",
-          "text": "Mahal"
+          "text": "Panggil warga lebih dulu supaya ia tidak melewatkan nomor."
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "Tandai warga absen jika tidak membalas panggilan lisan."
         },
         {
           "id": "D",
-          "text": "Tepat guna"
+          "text": "Sepakati titik yang terlihat dan tunjukkan nomor tertulis saat gilirannya."
+        },
+        {
+          "id": "E",
+          "text": "Tulis nomor yang sedang dilayani di papan yang terlihat."
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci D pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Jarak berkurang, tetapi suara mungkin tetap tidak bisa diandalkan.",
+        "B": "Hambatan langsung selesai, tetapi warga lain bergeser walau bantuan tertulis tersedia.",
+        "C": "Antrean cepat bergerak, tetapi informasi panggilan belum dapat ia akses.",
+        "D": "Informasi bisa diterima tanpa menggeser urutan, tetapi perlu koordinasi dengan pemanggil.",
+        "E": "Warga dapat memantau sendiri, tetapi bisa terlewat jika perhatian berpindah."
+      },
+      "explanation": "Opsi D berbobot 5. Informasi bisa diterima tanpa menggeser urutan, tetapi perlu koordinasi dengan pemanggil. Opsi E berbobot 4. Warga dapat memantau sendiri, tetapi bisa terlewat jika perhatian berpindah.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Efektif berarti tepat guna / mencapai hasil. Kunci D pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Kenali kendala yang menentukan keputusan. Panggilan tertulis mengganti informasi yang hilang ketika layar mati.",
+        "Periksa opsi E sebagai pilihan yang layak. Warga dapat memantau sendiri, tetapi bisa terlewat jika perhatian berpindah.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Informasi bisa diterima tanpa menggeser urutan, tetapi perlu koordinasi dengan pemanggil."
       ],
-      "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-012/lesson.md",
       "media": [],
-      "quickMethod": "Efektif berarti tepat guna / mencapai hasil.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Apa bentuk pemberitahuan yang dapat diterima warga dalam skenario ini?"
+      ],
+      "reviewOf": "D012-GD-04",
+      "sourceQuestionId": "D012-GD-04",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-04",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Rekan baru melakukan kesalahan prosedur. Sikap?",
       "options": [
         {
           "id": "A",
-          "text": "Bela negara"
+          "text": "Memberi umpan balik spesifik dan membantu memahami langkah yang benar"
         },
         {
           "id": "B",
-          "text": "Pajak"
+          "text": "Mempermalukan"
         },
         {
           "id": "C",
-          "text": "Pemilu"
+          "text": "Membiarkan"
         },
         {
           "id": "D",
-          "text": "Bahasa"
+          "text": "Mengambil semua tugasnya"
+        },
+        {
+          "id": "E",
+          "text": "Mengeluh ke grup"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci A pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Umpan balik yang aman memperbaiki kompetensi tanpa merusak kepercayaan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci A pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Umpan balik yang aman memperbaiki kompetensi tanpa merusak kepercayaan."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Umpan balik yang aman memperbaiki kompetensi tanpa merusak kepercayaan.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mempermalukan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membiarkan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengambil semua tugasnya",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengeluh ke grup"
+      },
+      "reviewOf": "D029-GD-06",
+      "sourceQuestionId": "D029-GD-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-05",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Diskon 25% dari Rp200.000 adalah...",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 3,
+      "question": "Ketua forum menyatakan semua peserta berasal dari daerah berbeda, lalu memutuskan agenda sendiri. Bukti tambahan mana yang diperlukan agar cara memilih agenda mencerminkan sila IV?",
       "options": [
         {
           "id": "A",
-          "text": "Rp25.000"
+          "text": "Panitia memberi kesempatan beribadah kepada peserta"
         },
         {
           "id": "B",
-          "text": "Rp50.000"
+          "text": "Agenda memuat pameran kekayaan budaya Indonesia"
         },
         {
           "id": "C",
-          "text": "Rp40.000"
+          "text": "Peserta mendapat konsumsi sesuai kebutuhan kesehatan"
         },
         {
           "id": "D",
-          "text": "Rp75.000"
+          "text": "Peserta menyampaikan dan membandingkan alasan sebelum menetapkan agenda bersama"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "25% × 200.000 = Rp50.000. Kunci B pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "optionScores": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 5
+      },
+      "explanation": "Sila IV tercermin jika peserta ikut menimbang pendapat dan mencari keputusan bersama. Keragaman peserta saja belum menjelaskan proses itu.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "25% × 200.000 = Rp50.000. Kunci B pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Apa yang dilakukan peserta sebelum agenda diputuskan?",
+        "Sila IV tercermin jika peserta ikut menimbang pendapat dan mencari keputusan bersama. Keragaman peserta saja belum menjelaskan proses itu."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "estimatedTimeSeconds": 70,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "25% × 200.000 = Rp50.000.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-09",
+      "sourceQuestionId": "D003-INDEPENDENT-09",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "subcategory": "Analitis",
+      "topic": "Analitis",
+      "competencyId": "tiu-analitis",
+      "difficulty": 3,
+      "question": "Arif, Putri, Sinta, Nadia, dan Yoga mendapat giliran wawancara. Diketahui: Yoga tepat sebelum Sinta; Putri menempati giliran ke-5; ada tepat 2 orang di antara Yoga dan Nadia. Siapa yang menempati giliran ke-2?",
       "options": [
         {
           "id": "A",
-          "text": "2 hari"
+          "text": "Putri"
         },
         {
           "id": "B",
-          "text": "6 hari"
+          "text": "Sinta"
         },
         {
           "id": "C",
-          "text": "4 hari"
+          "text": "Arif"
         },
         {
           "id": "D",
-          "text": "16 hari"
+          "text": "Nadia"
+        },
+        {
+          "id": "E",
+          "text": "Yoga"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci C pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Satu-satunya urutan yang memenuhi semua petunjuk: Yoga – Sinta – Arif – Nadia – Putri. Jadi giliran ke-2 ditempati Sinta.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci C pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Satu-satunya urutan yang memenuhi semua petunjuk: Yoga – Sinta – Arif – Nadia – Putri. Jadi giliran ke-2 ditempati Sinta."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Buat kotak 1–5, isi petunjuk yang paling pasti lebih dulu."
+      ],
+      "estimatedTimeSeconds": 100,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Berbalik nilai: 3×8 = 6×t → t = 4 hari.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
+      "difficulty": 3,
+      "question": "P = nilai x bila 5x + 13 = 183. Q = rata-rata dari 54, 56, dan 61. Hubungan P dan Q yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "P > Q"
         },
         {
           "id": "B",
-          "text": "32"
+          "text": "P = 2Q"
         },
         {
           "id": "C",
-          "text": "49"
+          "text": "Q = 2P"
         },
         {
           "id": "D",
-          "text": "36"
+          "text": "P = Q"
+        },
+        {
+          "id": "E",
+          "text": "P < Q"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci D pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "P = 34 dan Q = 57, sehingga P < Q.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci D pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "P = 34 dan Q = 57, sehingga P < Q."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Sinonim 'EFEKTIF' adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Pemohon marah karena kesalahan input petugas. Respons Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Tepat guna"
+          "text": "Mengakui, memperbaiki lewat prosedur, dan menjelaskan pemulihan"
         },
         {
           "id": "B",
-          "text": "Mahal"
+          "text": "Menyalahkan pemohon"
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "Menyembunyikan"
         },
         {
           "id": "D",
-          "text": "Rumit"
+          "text": "Membalas emosi"
+        },
+        {
+          "id": "E",
+          "text": "Menghapus data"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci A pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Akuntabilitas memerlukan pengakuan, koreksi, dan pemulihan yang dapat dilacak.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Efektif berarti tepat guna / mencapai hasil. Kunci A pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Akuntabilitas memerlukan pengakuan, koreksi, dan pemulihan yang dapat dilacak."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Efektif berarti tepat guna / mencapai hasil.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Akuntabilitas memerlukan pengakuan, koreksi, dan pemulihan yang dapat dilacak.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan pemohon",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyembunyikan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membalas emosi",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus data"
+      },
+      "reviewOf": "D025-IN-06",
+      "sourceQuestionId": "D025-IN-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-09",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Peta kesalahan",
+      "topic": "Remedial",
+      "competencyId": "skd-review",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "estimatedTimeSeconds": 75,
+      "question": "Selama tryout, Anda mencatat bahwa kesalahan meningkat pada 10 menit terakhir. Analisis yang paling tepat adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Pajak"
+          "text": "Kemampuan peserta menurun secara permanen"
         },
         {
           "id": "B",
-          "text": "Bela negara"
+          "text": "Kemungkinan kelelahan dan berkurangnya ketelitian di akhir waktu, sehingga perlu melatih manajemen waktu"
         },
         {
           "id": "C",
-          "text": "Pemilu"
+          "text": "Soal pada akhir selalu lebih sulit daripada soal awal"
         },
         {
           "id": "D",
-          "text": "Bahasa"
+          "text": "Kategori soal di akhir selalu TIU"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada pola yang berarti"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci B pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "B mengaitkan pola waktu dengan penyebab yang masuk akal sekaligus menunjukkan tindakan perbaikan, sehingga analisisnya paling tepat.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci B pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Identifikasi aturan, data, atau kebutuhan utama yang diuji.",
+        "Uji semua opsi terhadap aturan tersebut; opsi B paling tepat karena kemungkinan kelelahan dan berkurangnya ketelitian di akhir waktu, sehingga perlu melatih manajemen waktu."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-030/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Kesimpulan permanen terlalu kuat untuk satu pola waktu pada satu sesi.",
+        "B": "Menjelaskan pola akhir waktu dan langsung menawarkan tindakan perbaikan.",
+        "C": "Asumsi kesulitan soal tidak dapat disimpulkan dari waktu pengerjaan saja.",
+        "D": "Kategori soal tidak dapat disimpulkan tanpa data urutan soal.",
+        "E": "Pola yang jelas pada catatan waktu seharusnya tetap dianalisis."
+      },
+      "reviewOf": "D030-DG-06",
+      "sourceQuestionId": "D030-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-GD-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Diskon 25% dari Rp200.000 adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Pemohon meminta nomor pribadi untuk tindak lanjut. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Rp25.000"
+          "text": "Memberi nomor pribadi"
         },
         {
           "id": "B",
-          "text": "Rp40.000"
+          "text": "Mengabaikan"
         },
         {
           "id": "C",
-          "text": "Rp50.000"
+          "text": "Meminta imbalan"
         },
         {
           "id": "D",
-          "text": "Rp75.000"
+          "text": "Mengarahkan ke kanal resmi atau nomor tiket"
+        },
+        {
+          "id": "E",
+          "text": "Menjanjikan respons kapan saja"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "25% × 200.000 = Rp50.000. Kunci C pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Kanal resmi menjaga privasi dan membuat tindak lanjut terdokumentasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "25% × 200.000 = Rp50.000. Kunci C pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Kanal resmi menjaga privasi dan membuat tindak lanjut terdokumentasi."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "25% × 200.000 = Rp50.000.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memberi nomor pribadi",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meminta imbalan",
+        "D": "Pilihan ini paling tepat karena Kanal resmi menjaga privasi dan membuat tindak lanjut terdokumentasi.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menjanjikan respons kapan saja"
+      },
+      "reviewOf": "D025-IN-04",
+      "sourceQuestionId": "D025-IN-04"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-01",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Integritas",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-integritas",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Pemohon melapor struk pengambilan nomor mencetak data pribadi orang sebelumnya. Antrean masih dapat berjalan dengan token kertas polos yang diizinkan. Apa langkahmu?",
       "options": [
         {
           "id": "A",
-          "text": "2 hari"
+          "text": "Bagikan contoh struk lengkap ke grup warga agar semua waspada."
         },
         {
           "id": "B",
-          "text": "16 hari"
+          "text": "Tarik struk yang dilaporkan dan terus gunakan mesin sambil menunggu arahan."
         },
         {
           "id": "C",
-          "text": "6 hari"
+          "text": "Hentikan cetakan bermasalah, pertahankan urutan dengan token polos, dan laporkan insiden secara terbatas."
         },
         {
           "id": "D",
-          "text": "4 hari"
+          "text": "Kumpulkan seluruh struk di meja terbuka agar cepat diperiksa."
+        },
+        {
+          "id": "E",
+          "text": "Hentikan cetakan dan beri kabar bahwa antrean dijeda sambil melapor."
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci D pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pesan tersebar cepat, tetapi data yang bocor ikut tersebar.",
+        "B": "Bukti bisa diamankan, tetapi cetakan berikutnya mungkin masih memuat data orang lain.",
+        "C": "Layanan tetap berjalan dan paparan berkurang, dengan pekerjaan tambahan untuk memadankan token.",
+        "D": "Petugas mudah memilah, tetapi orang di sekitar dapat melihat data.",
+        "E": "Paparan berhenti, tetapi opsi kelanjutan yang aman belum digunakan."
+      },
+      "explanation": "Opsi C berbobot 5. Layanan tetap berjalan dan paparan berkurang, dengan pekerjaan tambahan untuk memadankan token. Opsi E berbobot 4. Paparan berhenti, tetapi opsi kelanjutan yang aman belum digunakan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci D pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Kenali kendala yang menentukan keputusan. Token polos menjaga giliran sambil memberi waktu menangani kebocoran cetak.",
+        "Periksa opsi E sebagai pilihan yang layak. Paparan berhenti, tetapi opsi kelanjutan yang aman belum digunakan.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Layanan tetap berjalan dan paparan berkurang, dengan pekerjaan tambahan untuk memadankan token."
       ],
-      "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-012/lesson.md",
       "media": [],
-      "quickMethod": "Berbalik nilai: 3×8 = 6×t → t = 4 hari.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D012-IN-02",
+      "sourceQuestionId": "D012-IN-02",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-02",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "question": "Setelah terjadi salah kirim dokumen, tindakan pertama yang tepat adalah...",
       "options": [
         {
           "id": "A",
-          "text": "36"
+          "text": "Menghapus bukti salah kirim.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "32"
+          "text": "Menilai penerima, meminta penghapusan bila mungkin, melapor, dan mengikuti prosedur insiden.",
+          "weight": 5
         },
         {
           "id": "C",
-          "text": "30"
+          "text": "Menyalahkan penerima.",
+          "weight": 2
         },
         {
           "id": "D",
-          "text": "49"
+          "text": "Mengirim lebih banyak dokumen.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Membiarkan agar tidak ramai.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci A pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus bukti salah kirim.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Respons insiden yang cepat membatasi dampak dan memungkinkan penanganan resmi.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan penerima.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim lebih banyak dokumen.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan agar tidak ramai."
+      },
+      "explanation": "Respons insiden yang cepat membatasi dampak dan memungkinkan penanganan resmi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci A pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Respons insiden yang cepat membatasi dampak dan memungkinkan penanganan resmi."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "reviewOf": "D037-DG-12",
+      "sourceQuestionId": "D037-DG-12"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Sinonim 'EFEKTIF' adalah...",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Menghormati Pancasila dalam pekerjaan ditunjukkan dengan...",
       "options": [
         {
           "id": "A",
-          "text": "Mahal"
+          "text": "Menghafal sila-sila Pancasila beserta lambangnya"
         },
         {
           "id": "B",
-          "text": "Tepat guna"
+          "text": "Memasang gambar Garuda di setiap ruang kerja"
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "Mengikuti upacara tanpa menerapkan nilainya"
         },
         {
           "id": "D",
-          "text": "Rumit"
+          "text": "Menerapkan nilai kemanusiaan, persatuan, dan keadilan"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci B pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Nilai Pancasila harus tercermin dalam perilaku dan keputusan nyata.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Efektif berarti tepat guna / mencapai hasil. Kunci B pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Nilai Pancasila harus tercermin dalam perilaku dan keputusan nyata."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Efektif berarti tepat guna / mencapai hasil.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D024-GD-03",
+      "sourceQuestionId": "D024-GD-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-04",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "question": "Anggota tim berbeda bahasa daerah dan sering salah memahami instruksi. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Pemilu"
+          "text": "Menganggapnya tidak kompeten.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Pajak"
+          "text": "Menggunakan bahasa kerja yang jelas, meminta konfirmasi pemahaman, dan menyediakan catatan tertulis.",
+          "weight": 5
         },
         {
           "id": "C",
-          "text": "Bela negara"
+          "text": "Memindahkannya tanpa alasan.",
+          "weight": 2
         },
         {
           "id": "D",
-          "text": "Bahasa"
+          "text": "Menertawakan logatnya.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengurangi tugas tanpa diskusi.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci C pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggapnya tidak kompeten.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Komunikasi yang jelas menyelesaikan hambatan tanpa mendiskriminasi latar belakang.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memindahkannya tanpa alasan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menertawakan logatnya.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengurangi tugas tanpa diskusi."
+      },
+      "explanation": "Komunikasi yang jelas menyelesaikan hambatan tanpa mendiskriminasi latar belakang.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci C pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Komunikasi yang jelas menyelesaikan hambatan tanpa mendiskriminasi latar belakang."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "reviewOf": "D038-IN-02",
+      "sourceQuestionId": "D038-IN-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Diskon 25% dari Rp200.000 adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 3,
+      "question": "Semua auditor bersikap kritis. Sebagian anggota tim bersikap kritis. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Rp25.000"
+          "text": "Sebagian anggota tim bukan auditor"
         },
         {
           "id": "B",
-          "text": "Rp40.000"
+          "text": "Semua yang kritis adalah auditor"
         },
         {
           "id": "C",
-          "text": "Rp75.000"
+          "text": "Semua anggota tim adalah auditor"
         },
         {
           "id": "D",
-          "text": "Rp50.000"
+          "text": "Sebagian anggota tim adalah auditor"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "25% × 200.000 = Rp50.000. Kunci D pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Sifat kritis dapat dimiliki siapa pun, jadi hubungan anggota tim dan auditor tidak dapat dipastikan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "25% × 200.000 = Rp50.000. Kunci D pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Sifat kritis dapat dimiliki siapa pun, jadi hubungan anggota tim dan auditor tidak dapat dipastikan."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "25% × 200.000 = Rp50.000.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-06",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "estimatedTimeSeconds": 120,
+      "question": "Pemohon sudah dua kali kembali karena petunjuk dokumen di dua meja berbeda. Daftar acuan yang disepakati bisa diperiksa di meja informasi. Apa respons paling tepat?",
       "options": [
         {
           "id": "A",
-          "text": "4 hari"
+          "text": "Arahkan kembali ke meja informasi tanpa menerangkan perbedaan."
         },
         {
           "id": "B",
-          "text": "2 hari"
+          "text": "Pilih daftar yang lebih singkat tanpa mengecek acuan."
         },
         {
           "id": "C",
-          "text": "6 hari"
+          "text": "Cocokkan daftar acuan, jelaskan yang kurang, dan laporkan perbedaan petunjuk ke koordinator."
         },
         {
           "id": "D",
-          "text": "16 hari"
+          "text": "Cocokkan daftar acuan dan beri daftar kebutuhan tertulis."
+        },
+        {
+          "id": "E",
+          "text": "Izinkan berkas langsung lolos pemeriksaan kelengkapan."
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci A pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Pemeriksaan mungkin terjadi, tetapi warga harus mengulang penjelasan.",
+        "B": "Jawaban cepat diberikan, tetapi ada risiko berkas kembali ditolak.",
+        "C": "Warga mendapat jawaban dan sumber masalah bisa diperbaiki, dengan waktu verifikasi tambahan.",
+        "D": "Warga punya pegangan, tetapi petunjuk yang berbeda masih bisa menyesatkan orang lain.",
+        "E": "Warga menghemat perjalanan, tetapi kebutuhan dokumen belum diperiksa secara konsisten."
+      },
+      "explanation": "Opsi C berbobot 5. Warga mendapat jawaban dan sumber masalah bisa diperbaiki, dengan waktu verifikasi tambahan. Opsi D berbobot 4. Warga punya pegangan, tetapi petunjuk yang berbeda masih bisa menyesatkan orang lain.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci A pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-06."
+        "Kenali kendala yang menentukan keputusan. Cek daftar acuan menurunkan risiko mengulang informasi yang saling bertentangan.",
+        "Periksa opsi D sebagai pilihan yang layak. Warga punya pegangan, tetapi petunjuk yang berbeda masih bisa menyesatkan orang lain.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Warga mendapat jawaban dan sumber masalah bisa diperbaiki, dengan waktu verifikasi tambahan."
       ],
-      "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-012/lesson.md",
       "media": [],
-      "quickMethod": "Berbalik nilai: 3×8 = 6×t → t = 4 hari.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Bagaimana mencegah perjalanan ketiga yang gagal?"
+      ],
+      "reviewOf": "D012-GD-07",
+      "sourceQuestionId": "D012-GD-07",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "estimatedTimeSeconds": 75,
+      "question": "Informasi internal yang belum boleh dipublikasikan harus...",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "Dibagikan kepada rekan dekat dengan pesan agar dirahasiakan"
         },
         {
           "id": "B",
-          "text": "36"
+          "text": "Disimpan dan dibagikan hanya kepada pihak berwenang"
         },
         {
           "id": "C",
-          "text": "32"
+          "text": "Diumumkan tanpa nama supaya masyarakat segera mengetahuinya"
         },
         {
           "id": "D",
-          "text": "49"
+          "text": "Dihapus agar tidak ada pihak yang dapat membacanya kembali"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci B pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-07.",
+      "explanation": "Pembatasan akses melindungi proses dan kepentingan yang sah.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci B pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-07."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Pembatasan akses melindungi proses dan kepentingan yang sah."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D023-IN-03",
+      "sourceQuestionId": "D023-IN-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Profesionalisme",
+      "topic": "Integritas dan akurasi",
+      "competencyId": "tkp-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Sinonim 'EFEKTIF' adalah...",
+      "question": "Sebelum dipublikasikan, Anda melihat satu grafik memberi label total, padahal datanya hanya jumlah permohonan lewat kanal daring. Apa tindakan terbaik?",
       "options": [
         {
           "id": "A",
-          "text": "Lambat"
+          "text": "Unggah setelah mengecilkan label"
         },
         {
           "id": "B",
-          "text": "Mahal"
+          "text": "Ubah judul menjadi jumlah permohonan daring setelah konfirmasi cakupan data dan catat koreksi"
         },
         {
           "id": "C",
-          "text": "Tepat guna"
+          "text": "Tahan grafik dan beri tahu penanggung jawab untuk memeriksa cakupannya"
         },
         {
           "id": "D",
-          "text": "Rumit"
+          "text": "Ganti angka dengan perkiraan gabungan seluruh kanal"
+        },
+        {
+          "id": "E",
+          "text": "Usulkan label kanal daring dengan catatan sumber tanpa mengonfirmasi cakupan"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci C pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "B mengonfirmasi cakupan, memperbaiki label, dan meninggalkan catatan koreksi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Efektif berarti tepat guna / mencapai hasil. Kunci C pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-08."
+        "Cocokkan cakupan data yang sebenarnya dengan klaim di label grafik.",
+        "B mengonfirmasi cakupan, memperbaiki label, dan meninggalkan catatan koreksi."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-007/lesson.md",
       "media": [],
-      "quickMethod": "Efektif berarti tepat guna / mencapai hasil.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Label tetap menyesatkan walau diperkecil.",
+        "B": "Klaim terkonfirmasi dan proses koreksi dapat dilacak.",
+        "C": "Menghindari publikasi keliru, tetapi koreksi belum tuntas.",
+        "D": "Memasukkan angka tanpa bukti.",
+        "E": "Arah koreksi tepat, tetapi cakupan sumber belum terkonfirmasi."
+      },
+      "reviewOf": "D007-DIAGNOSTIC-17",
+      "sourceQuestionId": "D007-DIAGNOSTIC-17",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-09",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 2,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "question": "Keluhan warga belum dapat diselesaikan di meja Anda. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Bahasa"
+          "text": "Menyatakan bukan urusan Anda.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Pajak"
+          "text": "Menutup tiket agar antrean berkurang.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Pemilu"
+          "text": "Meminta warga mencari pejabat sendiri.",
+          "weight": 3
         },
         {
           "id": "D",
-          "text": "Bela negara"
+          "text": "Meneruskan ke unit berwenang dengan nomor tiket dan batas tindak lanjut.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menjanjikan pasti selesai hari ini.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci D pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-09.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyatakan bukan urusan Anda.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup tiket agar antrean berkurang.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta warga mencari pejabat sendiri.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Eskalasi dengan jejak dan batas waktu lebih akuntabel daripada menolak atau berjanji berlebihan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjanjikan pasti selesai hari ini."
+      },
+      "explanation": "Eskalasi dengan jejak dan batas waktu lebih akuntabel daripada menolak atau berjanji berlebihan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci D pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-09."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Eskalasi dengan jejak dan batas waktu lebih akuntabel daripada menolak atau berjanji berlebihan."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "reviewOf": "D036-GD-04",
+      "sourceQuestionId": "D036-GD-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Diskon 25% dari Rp200.000 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Dua museum memiliki lama kunjungan awal yang sama, yaitu 80 menit, dan luas wilayahnya sama. Hanya museum A yang memberi tur berpemandu. Sebulan kemudian museum A mencatat 105, sedangkan museum B tetap 80. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Rp50.000"
+          "text": "Lama kunjungan selalu naik setiap bulan"
         },
         {
           "id": "B",
-          "text": "Rp40.000"
+          "text": "Perubahan di museum A berkaitan dengan langkah memberi tur berpemandu"
         },
         {
           "id": "C",
-          "text": "Rp25.000"
+          "text": "Langkah memberi tur berpemandu tidak berkaitan dengan perubahan"
         },
         {
           "id": "D",
-          "text": "Rp75.000"
+          "text": "Perubahan di museum A disebabkan karena luas wilayahnya sama"
+        },
+        {
+          "id": "E",
+          "text": "Lama kunjungan di museum B segera ikut naik"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "25% × 200.000 = Rp50.000. Kunci A pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-10.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Keduanya mirip kecuali satu hal: museum A memberi tur berpemandu. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "25% × 200.000 = Rp50.000. Kunci A pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-IN-10."
+        "Keduanya mirip kecuali satu hal: museum A memberi tur berpemandu. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "25% × 200.000 = Rp50.000.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 3,
+      "question": "Semua verifikator bersikap teliti. Sebagian pegawai kontrak adalah verifikator. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "2 hari"
+          "text": "Semua yang teliti adalah pegawai kontrak"
         },
         {
           "id": "B",
-          "text": "4 hari"
+          "text": "Sebagian pegawai kontrak tidak bersikap teliti"
         },
         {
           "id": "C",
-          "text": "6 hari"
+          "text": "Semua pegawai kontrak bersikap teliti"
         },
         {
           "id": "D",
-          "text": "16 hari"
+          "text": "Sebagian pegawai kontrak bersikap teliti"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci B pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Anggota pegawai kontrak yang merupakan verifikator pasti teliti; anggota lainnya tidak diketahui.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci B pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-01."
+        "Anggota pegawai kontrak yang merupakan verifikator pasti teliti; anggota lainnya tidak diketahui."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Berbalik nilai: 3×8 = 6×t → t = 4 hari.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "siku abu-abu, putaran 90°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 1,
+            "n": 3
+          }
         },
         {
           "id": "B",
-          "text": "32"
+          "text": "siku hitam, putaran 180°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "C",
-          "text": "36"
+          "text": "siku hitam, putaran 0°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 0,
+            "f": 2,
+            "n": 3
+          }
         },
         {
           "id": "D",
-          "text": "49"
+          "text": "siku hitam, putaran 90°, 3 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 2,
+            "n": 3
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku hitam, putaran 90°, 4 titik",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 2,
+            "n": 4
+          }
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci C pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: siku hitam, putaran 90°, 3 titik.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci C pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-02."
+        "Bentuk dan jumlah titik ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: siku hitam, putaran 90°, 3 titik."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 0,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 270,
+              "f": 1,
+              "n": 1
+            },
+            {
+              "k": "panah",
+              "r": 90,
+              "f": 2,
+              "n": 1
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 2
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 2,
+              "n": 2
+            },
+            {
+              "k": "siku",
+              "r": 90,
+              "f": 0,
+              "n": 3
+            },
+            {
+              "k": "siku",
+              "r": 270,
+              "f": 1,
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Sinonim 'EFEKTIF' adalah...",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
+      "difficulty": 3,
+      "question": "Bilangan berikutnya dari deret 4, 5, 7, 11, 19, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "Rumit"
+          "text": "35"
         },
         {
           "id": "B",
-          "text": "Mahal"
+          "text": "20"
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "37"
         },
         {
           "id": "D",
-          "text": "Tepat guna"
+          "text": "40"
+        },
+        {
+          "id": "E",
+          "text": "32"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci D pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Setiap suku dikali 2 lalu dikurangi 3. Suku berikutnya 35.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Efektif berarti tepat guna / mencapai hasil. Kunci D pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-03."
+        "Setiap suku dikali 2 lalu dikurangi 3. Suku berikutnya 35."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Efektif berarti tepat guna / mencapai hasil.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 3,
+      "question": "Hasil dari 62,5% × 320 + 7/8 × 320 − 32 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Bela negara"
+          "text": "512"
         },
         {
           "id": "B",
-          "text": "Pajak"
+          "text": "458"
         },
         {
           "id": "C",
-          "text": "Pemilu"
+          "text": "438"
         },
         {
           "id": "D",
-          "text": "Bahasa"
+          "text": "468"
+        },
+        {
+          "id": "E",
+          "text": "448"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci A pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "62,5% = 5/8, sehingga 5/8 × 320 = 200. 7/8 × 320 = 280. 200 + 280 − 32 = 448.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci A pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-04."
+        "62,5% = 5/8, sehingga 5/8 × 320 = 200. 7/8 × 320 = 280. 200 + 280 − 32 = 448."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Diskon 25% dari Rp200.000 adalah...",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
+      "competencyId": "tiu-figural",
+      "difficulty": 3,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Rp25.000"
+          "text": "bendera kosong, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Rp50.000"
+          "text": "bendera hitam, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Rp40.000"
+          "text": "bendera hitam, putaran 90°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "D",
-          "text": "Rp75.000"
+          "text": "bendera hitam, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "siku hitam, putaran 90°",
+          "figure": {
+            "k": "siku",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
       "correctOptionId": "B",
-      "explanation": "25% × 200.000 = Rp50.000. Kunci B pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-05.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Setiap langkah bentuk diputar 180° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera hitam, putaran 90°.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "25% × 200.000 = Rp50.000. Kunci B pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-05."
+        "Setiap langkah bentuk diputar 180° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera hitam, putaran 90°."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "25% × 200.000 = Rp50.000.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-06",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Jika 3 pekerja selesai 8 hari, 6 pekerja selesai...",
+      "estimatedTimeSeconds": 75,
+      "question": "Merawat persatuan di media sosial dilakukan dengan...",
       "options": [
         {
           "id": "A",
-          "text": "2 hari"
+          "text": "Meneruskan pesan yang sudah dibagikan oleh banyak orang"
         },
         {
           "id": "B",
-          "text": "6 hari"
+          "text": "Menutup semua kolom komentar agar tidak ada perbedaan"
         },
         {
           "id": "C",
-          "text": "4 hari"
+          "text": "Membalas ujaran kebencian supaya pelakunya merasa jera"
         },
         {
           "id": "D",
-          "text": "16 hari"
+          "text": "Memeriksa informasi sebelum membagikan dan menghindari ujaran kebencian"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci C pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-06.",
+      "explanation": "Literasi dan etika digital mencegah perpecahan yang tidak perlu.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Berbalik nilai: 3×8 = 6×t → t = 4 hari. Kunci C pada soal ini adalah 4 hari; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-06."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Literasi dan etika digital mencegah perpecahan yang tidak perlu."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Berbalik nilai: 3×8 = 6×t → t = 4 hari.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "correctOptionId": "D",
+      "reviewOf": "D022-IN-01",
+      "sourceQuestionId": "D022-IN-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 2,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Lanjutkan deret: 4, 9, 16, 25, ...",
+      "question": "Dalam seleksi kegiatan, panitia mengecualikan peserta karena stereotip etnis. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "30"
+          "text": "Membiarkan demi kekompakan.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "32"
+          "text": "Mengganti etnis peserta secara acak.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "49"
+          "text": "Meminta kriteria objektif dan memperbaiki proses yang diskriminatif.",
+          "weight": 5
         },
         {
           "id": "D",
-          "text": "36"
+          "text": "Menutup pendaftaran.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyimpan bukti tanpa melapor.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci D pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-07.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan demi kekompakan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengganti etnis peserta secara acak.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Kriteria harus relevan dengan tujuan kegiatan dan dapat diterapkan setara.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup pendaftaran.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan bukti tanpa melapor."
+      },
+      "explanation": "Kriteria harus relevan dengan tujuan kegiatan dan dapat diterapkan setara.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36. Kunci D pada soal ini adalah 36; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-07."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kriteria harus relevan dengan tujuan kegiatan dan dapat diterapkan setara."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Kuadrat bilangan: 2², 3², 4², 5², 6² = 36.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "reviewOf": "D038-DG-03",
+      "sourceQuestionId": "D038-DG-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Sinonim 'EFEKTIF' adalah...",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-aritmetika-sosial",
+      "difficulty": 3,
+      "question": "Tas seharga Rp280.000 didiskon 20%, lalu Putri memakai kupon tambahan 5% dari harga setelah diskon. Harga yang dibayar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Tepat guna"
+          "text": "Rp218.400"
         },
         {
           "id": "B",
-          "text": "Mahal"
+          "text": "Rp224.000"
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "Rp207.200"
         },
         {
           "id": "D",
-          "text": "Rumit"
+          "text": "Rp210.000"
+        },
+        {
+          "id": "E",
+          "text": "Rp212.800"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Efektif berarti tepat guna / mencapai hasil. Kunci A pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Setelah diskon pertama Rp224.000. Diskon kedua dihitung dari harga baru: 95% × Rp224.000 = Rp212.800. Diskon tidak boleh dijumlahkan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Efektif berarti tepat guna / mencapai hasil. Kunci A pada soal ini adalah Tepat guna; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-08."
+        "Setelah diskon pertama Rp224.000. Diskon kedua dihitung dari harga baru: 95% × Rp224.000 = Rp212.800. Diskon tidak boleh dijumlahkan."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Efektif berarti tepat guna / mencapai hasil.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-09",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Pasal 27 ayat (3) UUD 1945 mengatur tentang...",
+      "question": "Program antar buku ingin menjangkau anak yang belum memiliki layanan perpustakaan. Kriteria penempatan titik antar mana yang paling langsung sesuai sila V?",
       "options": [
         {
           "id": "A",
-          "text": "Pajak"
+          "text": "Utamakan wilayah yang ramai pengunjung perpustakaannya"
         },
         {
           "id": "B",
-          "text": "Bela negara"
+          "text": "Utamakan wilayah yang jauh dari perpustakaan tetap"
         },
         {
           "id": "C",
-          "text": "Pemilu"
+          "text": "Utamakan wilayah tempat pengurus program tinggal"
         },
         {
           "id": "D",
-          "text": "Bahasa"
+          "text": "Urutkan wilayah menurut abjad tanpa melihat akses"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci B pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-09.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Mendahulukan wilayah yang jauh dari perpustakaan memperbaiki kesenjangan akses. Kriteria lain tidak menyasar anak yang kekurangan layanan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara. Kunci B pada soal ini adalah Bela negara; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-09."
+        "Uji kriteria berdasarkan hambatan anak mengakses buku.",
+        "Mendahulukan wilayah yang jauh dari perpustakaan memperbaiki kesenjangan akses. Kriteria lain tidak menyasar anak yang kekurangan layanan."
       ],
-      "source": "curriculum/day-045/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Pasal 27 ayat (3) mengatur hak & kewajiban bela negara.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-DIAGNOSTIC-06",
+      "sourceQuestionId": "D003-DIAGNOSTIC-06",
+      "source": "curriculum/day-045/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D045-DG-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Evaluasi",
-      "topic": "Tryout lanjutan",
-      "competencyId": "skd-strategi",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bahasa Indonesia",
+      "topic": "Bahasa Indonesia efektif",
+      "competencyId": "twk-bahasa",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Diskon 25% dari Rp200.000 adalah...",
+      "question": "Pembaca boleh menggunakan komputer tanpa pendamping, tetapi bila meminta bantuan, petugas yang akan membantu. Pilih pengumuman yang menjaga makna itu.",
       "options": [
         {
           "id": "A",
-          "text": "Rp25.000"
+          "text": "Pengguna komputer wajib didampingi petugas."
         },
         {
           "id": "B",
-          "text": "Rp40.000"
+          "text": "Pengguna komputer hanya boleh meminta bantuan pengguna lain."
         },
         {
           "id": "C",
-          "text": "Rp50.000"
+          "text": "Pengguna boleh memakai komputer tanpa pendamping dan dapat meminta bantuan petugas."
         },
         {
           "id": "D",
-          "text": "Rp75.000"
+          "text": "Petugas harus membantu setiap pengguna sejak masuk."
         }
       ],
       "correctOptionId": "C",
-      "explanation": "25% × 200.000 = Rp50.000. Kunci C pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-10.",
+      "explanation": "Pengguna boleh meminta bantuan petugas dan tetap dapat bekerja sendiri.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bedakan bantuan pilihan dari pendampingan wajib."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "25% × 200.000 = Rp50.000. Kunci C pada soal ini adalah Rp50.000; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D045-DG-10."
+        "Pilih kata yang memberi kebolehan untuk meminta bantuan.",
+        "Sebut petugas sebagai sumber bantuan yang dituju."
       ],
       "source": "curriculum/day-045/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-045/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-010/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "25% × 200.000 = Rp50.000.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D045-GD-01"
+      "reviewOf": "D010-IN-10",
+      "sourceQuestionId": "D010-IN-10"
     }
   ]
 }

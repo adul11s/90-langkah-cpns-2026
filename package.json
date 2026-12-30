@@ -19,7 +19,7 @@
     "test:watch": "vitest",
     "generate-content": "node scripts/generate-content.mjs",
     "validate-content": "node scripts/validate-content.mjs",
-    "generate-tryouts": "node scripts/generate-tryout-sets.mjs",
+    "generate-tryouts": "node scripts/build-tryouts-2026.mjs",
     "validate-tryouts": "node scripts/validate-tryout-sets.mjs"
   },
   "dependencies": {

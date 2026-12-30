@@ -49,6 +49,8 @@ Saat membaca ayat, tandai **siapa** yang disebut, **apa** tindakan atau haknya, 
 
 Coba telusuri klaim bahwa warga negara berhak mendapat pendidikan. Cari Pasal 31 di halaman JDIH. Baca ayat (1) bersama ayat (2), lalu tulis lokasi yang tepat untuk klaim hak pendidikan. Periksa apakah parafrasamu menjaga subjek, tindakan, dan cakupan teks. Jika klaim berasal dari skenario latihan, cari ayat yang menjawab pertanyaan sesuai fakta skenario yang diberikan.
 
+> **Kisi-kisi 2026:** hubungan kata (analogi verbal) tidak lagi tercantum untuk SKD. Bagian 3 dan 4 adalah pengayaan. Bila waktumu sempit, cukup pelajari bagian UUD lalu lanjut ke Hari 19 untuk penalaran induktif.
+
 ## 3. TIU — Membuat kalimat penghubung
 
 Analogi A : B = C : D meminta agar relasi antara A dan B juga berlaku untuk C dan D. Ucapkan pasangan pertama dalam satu kalimat. Gunakan kembali predikat kalimat itu dengan kata-kata pada pasangan kedua sambil menjaga posisi kiri dan kanan.

@@ -6,7 +6,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -17,7 +17,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Formalitas"
+          "text": "Kegiatan yang hanya diwajibkan bagi petugas keamanan"
         },
         {
           "id": "B",
@@ -25,11 +25,11 @@
         },
         {
           "id": "C",
-          "text": "Kepentingan pribadi"
+          "text": "Persiapan menghadapi penilaian kinerja kantor"
         },
         {
           "id": "D",
-          "text": "Kompetisi"
+          "text": "Perlindungan barang milik kantor semata"
         }
       ],
       "explanation": "Latihan dan prosedur keselamatan melindungi warga dalam keadaan darurat.",
@@ -94,7 +94,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -105,15 +105,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Menghafal tanpa praktik"
+          "text": "Menghafal sila-sila Pancasila beserta lambangnya"
         },
         {
           "id": "B",
-          "text": "Membeda-bedakan warga"
+          "text": "Memasang gambar Garuda di setiap ruang kerja"
         },
         {
           "id": "C",
-          "text": "Mengutamakan kekuasaan"
+          "text": "Mengikuti upacara tanpa menerapkan nilainya"
         },
         {
           "id": "D",
@@ -226,7 +226,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -237,11 +237,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Ketidakpedulian"
+          "text": "Ketakutan terhadap kelompok tertentu"
         },
         {
           "id": "B",
-          "text": "Anti-kritik"
+          "text": "Penolakan atas kebebasan berkumpul"
         },
         {
           "id": "C",
@@ -249,7 +249,7 @@
         },
         {
           "id": "D",
-          "text": "Keberpihakan buta"
+          "text": "Keberpihakan pada kelompok sendiri"
         }
       ],
       "explanation": "Penolakan kekerasan menjaga keselamatan dan tatanan hukum.",
@@ -270,7 +270,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -281,15 +281,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Menolak semua"
+          "text": "Menerima yang sedang populer saja"
         },
         {
           "id": "B",
-          "text": "Menerima semua"
+          "text": "Menolak semua yang bukan asli Indonesia"
         },
         {
           "id": "C",
-          "text": "Menghapus budaya lokal"
+          "text": "Mengganti budaya lama yang kurang menarik"
         },
         {
           "id": "D",
@@ -314,7 +314,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -329,15 +329,15 @@
         },
         {
           "id": "B",
-          "text": "Agar terlihat modern"
+          "text": "Semua data kantor bersifat rahasia negara"
         },
         {
           "id": "C",
-          "text": "Untuk menghambat kerja"
+          "text": "Pegawai dapat dinilai lebih disiplin"
         },
         {
           "id": "D",
-          "text": "Karena semua data rahasia"
+          "text": "Perangkat kantor menjadi lebih awet"
         }
       ],
       "explanation": "Kepatuhan mengurangi risiko kebocoran, gangguan, dan kerugian publik.",
@@ -358,7 +358,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -369,7 +369,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Mendahulukan kenalan"
+          "text": "Layanan yang mendahulukan warga setempat"
         },
         {
           "id": "B",
@@ -377,11 +377,11 @@
         },
         {
           "id": "C",
-          "text": "Menutup informasi"
+          "text": "Penjagaan kantor selama dua puluh empat jam"
         },
         {
           "id": "D",
-          "text": "Meminta imbalan"
+          "text": "Pemakaian atribut nasional oleh petugas"
         }
       ],
       "explanation": "Layanan berintegritas menjaga kepercayaan warga dan negara.",
@@ -402,7 +402,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -413,11 +413,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Mempercepat rumor"
+          "text": "Mempersingkat waktu menyusun materi"
         },
         {
           "id": "B",
-          "text": "Membatasi belajar"
+          "text": "Membatasi pendapat peserta diskusi"
         },
         {
           "id": "C",
@@ -425,7 +425,7 @@
         },
         {
           "id": "D",
-          "text": "Mengganti sejarah"
+          "text": "Menyeragamkan pandangan semua orang"
         }
       ],
       "explanation": "Sumber resmi meningkatkan ketepatan informasi yang disampaikan.",
@@ -448,7 +448,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -459,15 +459,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Kegiatan pribadi"
+          "text": "Kegiatan pribadi pegawai"
         },
         {
           "id": "B",
-          "text": "Kompetisi"
+          "text": "Syarat kenaikan pangkat"
         },
         {
           "id": "C",
-          "text": "Sanksi"
+          "text": "Tugas khusus tenaga medis"
         },
         {
           "id": "D",
@@ -492,7 +492,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -507,15 +507,15 @@
         },
         {
           "id": "B",
-          "text": "Memilih yang viral"
+          "text": "Mempercayai unggahan yang lebih dahulu terbit"
         },
         {
           "id": "C",
-          "text": "Menggabungkan keduanya"
+          "text": "Menyebarkan keduanya agar orang lain menilai"
         },
         {
           "id": "D",
-          "text": "Menghapus semua bukti"
+          "text": "Mengabaikan keduanya karena sama-sama meragukan"
         }
       ],
       "explanation": "Sumber primer dan konfirmasi mencegah keputusan berbasis informasi keliru.",
@@ -536,7 +536,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -547,7 +547,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Hak menggunakan tanpa batas"
+          "text": "Tugas petugas kebersihan dan keamanan"
         },
         {
           "id": "B",
@@ -555,11 +555,11 @@
         },
         {
           "id": "C",
-          "text": "Urusan petugas kebersihan"
+          "text": "Hak warga yang membayar pajak saja"
         },
         {
           "id": "D",
-          "text": "Kegiatan komersial"
+          "text": "Kewajiban pimpinan kantor setempat"
         }
       ],
       "explanation": "Fasilitas negara dibiayai untuk kepentingan publik dan perlu dirawat.",
@@ -668,7 +668,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -683,15 +683,15 @@
         },
         {
           "id": "B",
-          "text": "Ketaatan buta"
+          "text": "Kepatuhan kepada pemerintah tanpa sikap kritis"
         },
         {
           "id": "C",
-          "text": "Persaingan antarwarga"
+          "text": "Kemampuan menghafal isi seluruh undang-undang"
         },
         {
           "id": "D",
-          "text": "Penolakan kritik"
+          "text": "Kebanggaan terhadap daerah asal masing-masing"
         }
       ],
       "explanation": "Warga negara perlu memahami hak dan kewajiban secara kritis dan bertanggung jawab.",
@@ -712,7 +712,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -723,7 +723,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Memakainya untuk promosi pribadi"
+          "text": "Memakainya sesering mungkin pada setiap barang"
         },
         {
           "id": "B",
@@ -731,11 +731,11 @@
         },
         {
           "id": "C",
-          "text": "Mengubah bentuknya bebas"
+          "text": "Mengubah bentuknya agar tampak lebih modern"
         },
         {
           "id": "D",
-          "text": "Mengabaikannya"
+          "text": "Menyimpannya agar tidak dilihat orang lain"
         }
       ],
       "explanation": "Simbol negara dijaga kehormatannya melalui penggunaan yang sesuai ketentuan.",
@@ -756,7 +756,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -767,11 +767,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Komentar anonim"
+          "text": "Kesaksian warga yang paling banyak dibagikan"
         },
         {
           "id": "B",
-          "text": "Spekulasi"
+          "text": "Perkiraan korban dari pengguna media sosial"
         },
         {
           "id": "C",
@@ -779,7 +779,7 @@
         },
         {
           "id": "D",
-          "text": "Pesan berantai tanpa sumber"
+          "text": "Pesan berantai yang meminta segera diteruskan"
         }
       ],
       "explanation": "Arahan otoritas membantu warga mengambil tindakan yang aman dan seragam.",
@@ -800,7 +800,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -811,15 +811,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Mempercepat bantuan pasti"
+          "text": "Mempercepat penyaluran bantuan bagi para korban"
         },
         {
           "id": "B",
-          "text": "Menunjukkan kepedulian"
+          "text": "Membantu keluarga menemukan korban dengan pasti"
         },
         {
           "id": "C",
-          "text": "Menguatkan data"
+          "text": "Memperkuat data resmi tentang jumlah korban"
         },
         {
           "id": "D",
@@ -844,7 +844,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -859,15 +859,15 @@
         },
         {
           "id": "B",
-          "text": "Popularitas"
+          "text": "Jabatan tinggi, masa kerja lama, dan kedekatan dengan pimpinan"
         },
         {
           "id": "C",
-          "text": "Kedekatan"
+          "text": "Pelatihan militer, kekuatan fisik, dan perlengkapan memadai"
         },
         {
           "id": "D",
-          "text": "Kekuasaan"
+          "text": "Popularitas, penghargaan, dan dukungan media massa nasional"
         }
       ],
       "explanation": "Setiap profesi berkontribusi melalui kerja yang cakap dan bertanggung jawab.",
@@ -890,7 +890,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -901,7 +901,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Membalas dengan hinaan"
+          "text": "Membalasnya dengan kata-kata yang sama kerasnya"
         },
         {
           "id": "B",
@@ -909,11 +909,11 @@
         },
         {
           "id": "C",
-          "text": "Menyebarkan untuk klarifikasi"
+          "text": "Membagikannya agar semua orang mengetahui pelakunya"
         },
         {
           "id": "D",
-          "text": "Mengancam pengirim"
+          "text": "Mengancam pelakunya melalui pesan pribadi langsung"
         }
       ],
       "explanation": "Pelaporan dan tidak memperluas konten mengurangi dampak provokasi.",
@@ -934,7 +934,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -945,11 +945,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Kecurigaan pada semua orang"
+          "text": "Kecurigaan terhadap setiap warga negara asing"
         },
         {
           "id": "B",
-          "text": "Menutup internet"
+          "text": "Penutupan akses internet di seluruh wilayah"
         },
         {
           "id": "C",
@@ -957,7 +957,7 @@
         },
         {
           "id": "D",
-          "text": "Mengabaikan isu"
+          "text": "Penyerahan seluruh penanganan kepada militer"
         }
       ],
       "explanation": "Ancaman kompleks memerlukan informasi akurat dan koordinasi, bukan kepanikan.",
@@ -978,7 +978,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -989,15 +989,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Pelanggaran demokrasi"
+          "text": "Pembatasan hak warga menyampaikan pendapat"
         },
         {
           "id": "B",
-          "text": "Ketaatan buta"
+          "text": "Kepatuhan karena takut terhadap aparat"
         },
         {
           "id": "C",
-          "text": "Penolakan partisipasi"
+          "text": "Penolakan terhadap perubahan kebijakan"
         },
         {
           "id": "D",
@@ -1022,7 +1022,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1037,15 +1037,15 @@
         },
         {
           "id": "B",
-          "text": "Ketakutan"
+          "text": "Ketakutan yang berlebihan"
         },
         {
           "id": "C",
-          "text": "Formalitas kosong"
+          "text": "Kepatuhan demi nilai kehadiran"
         },
         {
           "id": "D",
-          "text": "Keuntungan pribadi"
+          "text": "Kepedulian pada aset pribadi"
         }
       ],
       "explanation": "Simulasi melatih tindakan yang terkoordinasi sebelum risiko nyata terjadi.",
@@ -1066,7 +1066,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1077,7 +1077,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Komentar anonim"
+          "text": "Rangkuman dalam buku kumpulan soal"
         },
         {
           "id": "B",
@@ -1085,11 +1085,11 @@
         },
         {
           "id": "C",
-          "text": "Video tanpa rujukan"
+          "text": "Video penjelasan dari kanal terkenal"
         },
         {
           "id": "D",
-          "text": "Pesan grup"
+          "text": "Catatan pelajaran milik teman sekelas"
         }
       ],
       "explanation": "Naskah resmi merupakan sumber primer untuk memeriksa rumusan konstitusi.",
@@ -1110,7 +1110,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1121,11 +1121,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Peluang pribadi"
+          "text": "Kepatuhan karena sedang diawasi"
         },
         {
           "id": "B",
-          "text": "Kelonggaran aturan"
+          "text": "Sikap yang hanya wajib saat krisis"
         },
         {
           "id": "C",
@@ -1133,7 +1133,7 @@
         },
         {
           "id": "D",
-          "text": "Kepentingan kelompok"
+          "text": "Kebijakan pribadi setiap pejabat"
         }
       ],
       "explanation": "Krisis tidak membenarkan penyalahgunaan kewenangan atau fasilitas.",
@@ -1154,7 +1154,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1165,15 +1165,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Favoritisme"
+          "text": "Kewajiban sesama tetangga"
         },
         {
           "id": "B",
-          "text": "Chauvinisme"
+          "text": "Pencitraan di lingkungan"
         },
         {
           "id": "C",
-          "text": "Kompetisi"
+          "text": "Persaingan antarwarga"
         },
         {
           "id": "D",
@@ -1198,7 +1198,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1213,15 +1213,15 @@
         },
         {
           "id": "B",
-          "text": "Menyebar rumor"
+          "text": "Membatasi hubungan dengan kelompok yang berbeda pandangan politik"
         },
         {
           "id": "C",
-          "text": "Menghindari semua dialog"
+          "text": "Menyerahkan semua urusan lingkungan kepada aparat keamanan setempat"
         },
         {
           "id": "D",
-          "text": "Mengedepankan prasangka"
+          "text": "Mengikuti pendapat tokoh yang paling berpengaruh tanpa bertanya lagi"
         }
       ],
       "explanation": "Kepercayaan sosial tumbuh dari informasi yang akurat dan perilaku yang dapat dipertanggungjawabkan.",
@@ -1242,7 +1242,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1253,11 +1253,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Penyebaran rumor"
+          "text": "Pembatasan hak atas informasi"
         },
         {
           "id": "B",
-          "text": "Apatisme"
+          "text": "Tugas khusus petugas humas"
         },
         {
           "id": "C",
@@ -1265,7 +1265,7 @@
         },
         {
           "id": "D",
-          "text": "Provokasi"
+          "text": "Penundaan yang merugikan warga"
         }
       ],
       "explanation": "Verifikasi sebelum berbagi pada kasus 34 membantu melindungi masyarakat dari disinformasi.",
@@ -1286,7 +1286,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D024-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Bela Negara",
       "topic": "Bela negara dan literasi informasi",
@@ -1297,15 +1297,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Penyebaran rumor"
+          "text": "Pembatasan hak atas informasi"
         },
         {
           "id": "B",
-          "text": "Apatisme"
+          "text": "Tugas khusus petugas humas"
         },
         {
           "id": "C",
-          "text": "Provokasi"
+          "text": "Penundaan yang merugikan warga"
         },
         {
           "id": "D",

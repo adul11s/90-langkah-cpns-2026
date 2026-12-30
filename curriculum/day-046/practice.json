@@ -6,1416 +6,1781 @@
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-01",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "question": "Informasi biaya layanan di papan tidak mencantumkan dasar atau rinciannya. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Menghabiskan 5 menit di satu soal"
+          "text": "Menyebut angka berdasarkan ingatan.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+          "text": "Meminta pemohon membayar dahulu.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Menebak semua soal berikutnya"
+          "text": "Memeriksa tarif resmi, menjelaskan rinciannya, dan mengusulkan pembaruan informasi.",
+          "weight": 5
         },
         {
           "id": "D",
-          "text": "Mengulang dari nomor 1"
+          "text": "Menghapus papan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Mengatakan semua biaya rahasia.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebut angka berdasarkan ingatan.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon membayar dahulu.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Biaya harus dijelaskan dari sumber resmi dan informasi publik diperbaiki.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus papan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengatakan semua biaya rahasia."
+      },
+      "explanation": "Biaya harus dijelaskan dari sumber resmi dan informasi publik diperbaiki.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Biaya harus dijelaskan dari sumber resmi dan informasi publik diperbaiki."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D036-DG-03",
+      "sourceQuestionId": "D036-DG-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-02",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Sebuah loket pendamping dapat membantu pengisian. Satu warga belum siap saat nomornya dipanggil. Alur sementara membolehkan penerbitan tanda kembali yang dicatat. Apa tindakan terbaik?",
       "options": [
         {
           "id": "A",
-          "text": "Dikosongkan jika ragu"
+          "text": "Lewati nomor dan minta mengambil antrean baru tanpa memeriksa alur kembali."
         },
         {
           "id": "B",
-          "text": "Dijawab acak"
+          "text": "Jelaskan alur, rujuk ke loket pendamping, catat tanda kembali, lalu lanjutkan panggilan."
         },
         {
           "id": "C",
-          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+          "text": "Tandai berkas siap walau kolomnya belum lengkap."
         },
         {
           "id": "D",
-          "text": "Dilewati"
+          "text": "Bantu mengisi semuanya di loket utama."
+        },
+        {
+          "id": "E",
+          "text": "Bantu warga pindah ke pendamping dan lanjutkan antrean tanpa tanda kembali."
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Antrean bergerak, tetapi kesempatan kembali yang sudah tersedia hilang.",
+        "B": "Warga mendapat bantuan dan antrean bergerak, dengan tambahan pencatatan.",
+        "C": "Waktu loket berkurang, tetapi pemeriksaan lanjutan menerima data yang belum siap.",
+        "D": "Warga mendapat bantuan langsung, tetapi nomor lain menunggu pekerjaan yang bisa dilakukan paralel.",
+        "E": "Loket segera bergerak, tetapi posisi warga saat kembali tidak jelas."
+      },
+      "explanation": "Opsi B berbobot 5. Warga mendapat bantuan dan antrean bergerak, dengan tambahan pencatatan. Opsi E berbobot 4. Loket segera bergerak, tetapi posisi warga saat kembali tidak jelas.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Kenali kendala yang menentukan keputusan. Tanda kembali mengurangi kebingungan jika warga harus meninggalkan loket utama.",
+        "Periksa opsi E sebagai pilihan yang layak. Loket segera bergerak, tetapi posisi warga saat kembali tidak jelas.",
+        "Bandingkan dengan opsi B sebelum menetapkan urutan. Warga mendapat bantuan dan antrean bergerak, dengan tambahan pencatatan."
       ],
-      "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-012/lesson.md",
       "media": [],
-      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D012-IN-01",
+      "sourceQuestionId": "D012-IN-01",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Dalam poster tentang Pancasila, manakah keterangan yang menjelaskan penerapan suatu sila pada situasi sehari-hari?",
       "options": [
         {
           "id": "A",
-          "text": "30 detik"
+          "text": "Wakil penghuni menimbang usulan sebelum menetapkan aturan bersama"
         },
         {
           "id": "B",
-          "text": "120 detik"
+          "text": "Persatuan Indonesia adalah sila ketiga"
         },
         {
           "id": "C",
-          "text": "180 detik"
+          "text": "Rumusan dasar negara terdapat di Pembukaan alinea IV"
         },
         {
           "id": "D",
-          "text": "54 detik"
+          "text": "Sila kelima menyebut seluruh rakyat Indonesia"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "optionScores": {
+        "A": 5,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Menimbang usulan oleh para wakil adalah contoh penerapan sila IV. Tiga opsi lain berisi keterangan tentang naskah atau urutan sila.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Cari tindakan nyata yang dikaitkan dengan sebuah nilai.",
+        "Menimbang usulan oleh para wakil adalah contoh penerapan sila IV. Tiga opsi lain berisi keterangan tentang naskah atau urutan sila."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "hints": [
+        "Cari tindakan nyata yang dikaitkan dengan sebuah nilai."
+      ],
+      "reviewOf": "D003-GUIDED-10",
+      "sourceQuestionId": "D003-GUIDED-10",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-04",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Anda berjanji memberi kabar setelah koordinasi. Cara memenuhi?",
       "options": [
         {
           "id": "A",
-          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+          "text": "Tidak mencatat"
         },
         {
           "id": "B",
-          "text": "Acak tanpa rencana"
+          "text": "Menunggu diingatkan"
         },
         {
           "id": "C",
-          "text": "Selalu dari nomor tersulit"
+          "text": "Menetapkan batas waktu realistis dan memberi pembaruan bila berubah"
         },
         {
           "id": "D",
-          "text": "Menunggu waktu hampir habis"
+          "text": "Menjanjikan hasil pasti"
+        },
+        {
+          "id": "E",
+          "text": "Mengalihkan semua tanggung jawab"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Janji tindak lanjut perlu spesifik, realistis, dan dapat dipantau.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Janji tindak lanjut perlu spesifik, realistis, dan dapat dipantau."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Tidak mencatat",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu diingatkan",
+        "C": "Pilihan ini paling tepat karena Janji tindak lanjut perlu spesifik, realistis, dan dapat dipantau.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menjanjikan hasil pasti",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengalihkan semua tanggung jawab"
+      },
+      "reviewOf": "D025-DG-08",
+      "sourceQuestionId": "D025-DG-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-05",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut keluhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Pemohon melaporkan bukti pembayaran ganda. Kamu boleh mencatat keluhan dan memberi nomor pelacakan, tetapi hanya unit keuangan yang bisa memeriksa dan memutus pengembalian dana. Apa responsmu?",
       "options": [
         {
           "id": "A",
-          "text": "Diam saja"
+          "text": "Janjikan uang pasti dikembalikan hari ini."
         },
         {
           "id": "B",
-          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+          "text": "Catat keluhan untuk arsip loket."
         },
         {
           "id": "C",
-          "text": "Keluar ruangan"
+          "text": "Catat bukti, teruskan ke unit keuangan, dan berikan nomor pelacakan serta cara cek status."
         },
         {
           "id": "D",
-          "text": "Menghapus jawaban lama"
+          "text": "Suruh pemohon menunggu perubahan pada rekening."
+        },
+        {
+          "id": "E",
+          "text": "Catat bukti dan teruskan ke unit keuangan."
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Nomor pelacakan dan penjelasan proses memberi kepastian mengenai langkah berikutnya.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Lindungi kepentingan pemohon dengan mencatat bukti dan meneruskan melalui jalur yang berwenang.",
+        "Nomor pelacakan dan penjelasan proses memberi kepastian mengenai langkah berikutnya."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "estimatedTimeSeconds": 90,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "bestOptionId": "C",
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "optionExplanations": {
+        "A": "Membuat janji di luar kewenangan dan sebelum pengecekan.",
+        "B": "Ada jejak, tetapi unit yang bisa mengoreksi belum mendapat laporan.",
+        "C": "Mengawali pemeriksaan dengan jalur yang tepat dan membuat tindak lanjut dapat dipantau.",
+        "D": "Masalah belum diteruskan dan statusnya tidak diketahui.",
+        "E": "Memulai pemeriksaan, tetapi pemohon belum mendapat cara melacaknya."
+      },
+      "reviewOf": "D005-INDEPENDENT-08",
+      "sourceQuestionId": "D005-INDEPENDENT-08",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "subcategory": "Soal cerita",
+      "topic": "Soal cerita",
+      "competencyId": "tiu-aritmetika-sosial",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "question": "Rani membeli barang Rp120.000 dan menjualnya Rp162.000. Persentase keuntungannya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Menghabiskan 5 menit di satu soal"
+          "text": "26%"
         },
         {
           "id": "B",
-          "text": "Menebak semua soal berikutnya"
+          "text": "40%"
         },
         {
           "id": "C",
-          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+          "text": "30%"
         },
         {
           "id": "D",
-          "text": "Mengulang dari nomor 1"
+          "text": "35%"
+        },
+        {
+          "id": "E",
+          "text": "45%"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Untung Rp42.000 dibagi harga beli Rp120.000 = 35%. Pembaginya harga beli, bukan harga jual.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Untung Rp42.000 dibagi harga beli Rp120.000 = 35%. Pembaginya harga beli, bukan harga jual."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "question": "Pengajuan daring gagal karena gangguan sistem dan batas waktu dekat. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Dikosongkan jika ragu"
+          "text": "Menyuruh pemohon mencoba terus tanpa informasi.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Dilewati"
+          "text": "Membuat akun pribadi untuk membantu.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Dijawab acak"
+          "text": "Mencatat gangguan, mengarahkan kanal resmi alternatif, dan memberi bukti tindak lanjut.",
+          "weight": 5
         },
         {
           "id": "D",
-          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+          "text": "Mengubah waktu sistem sendiri.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menutup pengaduan.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon mencoba terus tanpa informasi.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membuat akun pribadi untuk membantu.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Solusi alternatif harus resmi dan meninggalkan bukti bahwa kendala bukan diabaikan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengubah waktu sistem sendiri.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menutup pengaduan."
+      },
+      "explanation": "Solusi alternatif harus resmi dan meninggalkan bukti bahwa kendala bukan diabaikan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Solusi alternatif harus resmi dan meninggalkan bukti bahwa kendala bukan diabaikan."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D036-GD-08",
+      "sourceQuestionId": "D036-GD-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Keadilan antrean",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "question": "Seorang kenalan meminta disisipkan ke antrean reguler. Ia tidak memenuhi kriteria prioritas. Kamu boleh menunjukkan jadwal sepi yang tersedia untuk kunjungan lain. Apa responsmu?",
       "options": [
         {
           "id": "A",
-          "text": "54 detik"
+          "text": "Jelaskan aturan yang sama, tawarkan antrean reguler sekarang atau informasi jadwal sepi yang terbuka bagi semua."
         },
         {
           "id": "B",
-          "text": "120 detik"
+          "text": "Pindahkan kenalan ke ujung antrean sebagai teguran."
         },
         {
           "id": "C",
-          "text": "180 detik"
+          "text": "Jelaskan kriteria prioritas dan persilakan menggunakan antrean reguler."
         },
         {
           "id": "D",
-          "text": "30 detik"
+          "text": "Sisipkan kenalan agar urusannya cepat selesai."
+        },
+        {
+          "id": "E",
+          "text": "Arahkan kenalan mengambil nomor reguler."
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Respons terbaik menjaga urutan sekaligus memberi pilihan yang tersedia bagi semua pemohon.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Tentukan aturan yang berlaku pada kenalan dan pemohon lain.",
+        "Respons terbaik menjaga urutan sekaligus memberi pilihan yang tersedia bagi semua pemohon."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "bestOptionId": "A",
+      "hints": [
+        "Cari alternatif yang bisa ditawarkan juga kepada orang lain."
+      ],
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "optionExplanations": {
+        "A": "Menjaga kesetaraan sambil memberi pilihan yang sah.",
+        "B": "Menambah perlakuan berbeda di luar aturan antrean.",
+        "C": "Adil dan jelas, tetapi belum menolong bila ia perlu memilih waktu lain.",
+        "D": "Memberi perlakuan istimewa di luar kriteria dan merugikan antrean.",
+        "E": "Menjaga urutan, tetapi belum memberi penjelasan atau alternatif yang tersedia."
+      },
+      "reviewOf": "D005-GUIDED-10",
+      "sourceQuestionId": "D005-GUIDED-10",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "subcategory": "Deret angka",
+      "topic": "Deret angka",
+      "competencyId": "tiu-deret",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "question": "Bilangan berikutnya dari deret 15, 17, 24, 36, 53, ... adalah",
       "options": [
         {
           "id": "A",
-          "text": "Acak tanpa rencana"
+          "text": "77"
         },
         {
           "id": "B",
-          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+          "text": "75"
         },
         {
           "id": "C",
-          "text": "Selalu dari nomor tersulit"
+          "text": "72"
         },
         {
           "id": "D",
-          "text": "Menunggu waktu hampir habis"
+          "text": "80"
+        },
+        {
+          "id": "E",
+          "text": "55"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Selisihnya 2, 7, 12, ... (bertambah 5 setiap langkah). Suku berikutnya 75.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Selisihnya 2, 7, 12, ... (bertambah 5 setiap langkah). Suku berikutnya 75."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Hitung selisih antarsuku. Bila tidak beraturan, coba dua deret berselang."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-GD-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Layanan untuk pemohon yang terdampak",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "question": "Unitmu salah mengirim pemberitahuan perubahan jam kepada sebagian pemohon. Daftar pemohon terdampak tersedia dalam sistem resmi dan kamu boleh memakai kanal resmi untuk mengirim koreksi. Apa responsmu?",
       "options": [
         {
           "id": "A",
-          "text": "Diam saja"
+          "text": "Tunggu sampai pemohon mengeluh di loket."
         },
         {
           "id": "B",
-          "text": "Keluar ruangan"
+          "text": "Perbaiki pengumuman dan kirim koreksi melalui kanal resmi kepada pemohon yang terdampak."
         },
         {
           "id": "C",
-          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+          "text": "Perbaiki pengumuman pada kanal resmi."
         },
         {
           "id": "D",
-          "text": "Menghapus jawaban lama"
+          "text": "Hapus pemberitahuan lama lalu nyatakan tidak pernah terjadi kesalahan."
+        },
+        {
+          "id": "E",
+          "text": "Perbarui jadwal di papan loket."
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Perbaiki pengumuman sekaligus kirim koreksi langsung kepada pemohon terdampak melalui sistem resmi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Kenali kelompok yang sudah mendapat informasi salah dan koreksi ke saluran yang dapat menjangkau mereka.",
+        "Perbaiki pengumuman sekaligus kirim koreksi langsung kepada pemohon terdampak melalui sistem resmi."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "estimatedTimeSeconds": 90,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "bestOptionId": "B",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "optionExplanations": {
+        "A": "Pemohon berisiko datang pada jam yang keliru.",
+        "B": "Memperbarui informasi umum sekaligus menjangkau orang yang berisiko mengikuti jadwal keliru.",
+        "C": "Menyediakan informasi benar, tetapi pemohon yang menerima pesan keliru belum tentu melihat pembaruan.",
+        "D": "Pemohon tetap memakai informasi lama dan unit kehilangan jejak kejadian.",
+        "E": "Membantu orang yang sudah tiba, tetapi terlambat untuk mencegah salah waktu kedatangan."
+      },
+      "reviewOf": "D005-DIAGNOSTIC-18",
+      "sourceQuestionId": "D005-DIAGNOSTIC-18",
+      "source": "curriculum/day-046/lesson.md"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-01",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "Layanan publik berbasis kebutuhan",
+      "competencyId": "tkp-layanan",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Pemohon meminta prioritas karena kondisi darurat. Langkah aman?",
       "options": [
         {
           "id": "A",
-          "text": "Menghabiskan 5 menit di satu soal"
+          "text": "Memverifikasi fakta minimum dan melibatkan petugas berwenang"
         },
         {
           "id": "B",
-          "text": "Mengulang dari nomor 1"
+          "text": "Langsung melompati antrean"
         },
         {
           "id": "C",
-          "text": "Menebak semua soal berikutnya"
+          "text": "Mengabaikan"
         },
         {
           "id": "D",
-          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+          "text": "Meminta bukti tak relevan"
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh berdebat"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci D pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Prioritas harus berbasis verifikasi dan aturan, bukan tekanan atau kedekatan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci D pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Prioritas harus berbasis verifikasi dan aturan, bukan tekanan atau kedekatan."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "optionScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Pilihan ini paling tepat karena Prioritas harus berbasis verifikasi dan aturan, bukan tekanan atau kedekatan.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Langsung melompati antrean",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Meminta bukti tak relevan",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh berdebat"
+      },
+      "reviewOf": "D025-DG-01",
+      "sourceQuestionId": "D025-DG-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "subcategory": "Figural serial",
+      "topic": "Figural serial",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "question": "Perhatikan urutan gambar. Gambar yang tepat untuk menggantikan tanda tanya adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+          "text": "bendera hitam, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "Dikosongkan jika ragu"
+          "text": "bendera kosong, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 0,
+            "n": 0
+          }
         },
         {
           "id": "C",
-          "text": "Dijawab acak"
+          "text": "bendera abu-abu, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 1,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "Dilewati"
+          "text": "bendera kosong, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 0,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera kosong, putaran 90°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 0,
+            "n": 1
+          }
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci A pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera kosong, putaran 90°.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci A pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Setiap langkah bentuk diputar 90° searah jarum jam, isian bergilir kosong → abu-abu → hitam. Jawabannya: bendera kosong, putaran 90°."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "serial",
+          "cells": [
+            {
+              "k": "bendera",
+              "r": 90,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 270,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 2,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-03",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Bela Negara",
+      "topic": "Bela negara dan literasi informasi",
+      "competencyId": "twk-bela-negara",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Sumber informasi yang paling kuat untuk rumusan UUD adalah...",
       "options": [
         {
           "id": "A",
-          "text": "120 detik"
+          "text": "Rangkuman dalam buku kumpulan soal"
         },
         {
           "id": "B",
-          "text": "54 detik"
+          "text": "Naskah resmi UUD NRI Tahun 1945"
         },
         {
           "id": "C",
-          "text": "180 detik"
+          "text": "Video penjelasan dari kanal terkenal"
         },
         {
           "id": "D",
-          "text": "30 detik"
+          "text": "Catatan pelajaran milik teman sekelas"
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci B pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "explanation": "Naskah resmi merupakan sumber primer untuk memeriksa rumusan konstitusi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci B pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Naskah resmi merupakan sumber primer untuk memeriksa rumusan konstitusi."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-024/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "correctOptionId": "B",
+      "reviewOf": "D024-DG-05",
+      "sourceQuestionId": "D024-DG-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "question": "Tidak ada pengawas yang datang terlambat. Semua tamu rapat di ruangan ini adalah pengawas. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Selalu dari nomor tersulit"
+          "text": "Tidak ada tamu rapat di ruangan ini yang datang terlambat"
         },
         {
           "id": "B",
-          "text": "Acak tanpa rencana"
+          "text": "Sebagian tamu rapat di ruangan ini datang terlambat"
         },
         {
           "id": "C",
-          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+          "text": "Semua yang tepat waktu adalah pengawas"
         },
         {
           "id": "D",
-          "text": "Menunggu waktu hampir habis"
+          "text": "Semua pengawas adalah tamu rapat di ruangan ini"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci C pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Seluruh tamu rapat di ruangan termasuk pengawas, dan pengawas tidak pernah terlambat.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci C pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Seluruh tamu rapat di ruangan termasuk pengawas, dan pengawas tidak pernah terlambat."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-05",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "question": "Kewajiban setiap orang untuk menghormati hak asasi manusia orang lain terdapat dalam...",
       "options": [
         {
           "id": "A",
-          "text": "Diam saja"
+          "text": "Pasal 30 ayat (1)"
         },
         {
           "id": "B",
-          "text": "Menghapus jawaban lama"
+          "text": "Pasal 28H ayat (1)"
         },
         {
           "id": "C",
-          "text": "Keluar ruangan"
+          "text": "Pasal 28J ayat (1)"
         },
         {
           "id": "D",
-          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+          "text": "Pasal 33 ayat (4)"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci D pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta.",
+      "correctOptionId": "C",
+      "explanation": "Pasal 28J ayat (1) memuat kewajiban menghormati hak asasi manusia orang lain.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 28J ayat (1) memuat kewajiban menghormati hak asasi manusia orang lain."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci D pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta."
+        "Pasal 28J ayat (1) memuat kewajiban menghormati hak asasi manusia orang lain."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D035-IN-04",
+      "sourceQuestionId": "D035-IN-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-06",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Nasionalisme",
+      "topic": "Nasionalisme dalam praktik",
+      "competencyId": "twk-nasionalisme",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "estimatedTimeSeconds": 75,
+      "question": "Menghormati wilayah adat sesuai hukum menunjukkan...",
       "options": [
         {
           "id": "A",
-          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+          "text": "Pengakuan keragaman dalam kerangka NKRI"
         },
         {
           "id": "B",
-          "text": "Menghabiskan 5 menit di satu soal"
+          "text": "Pemberian hak merdeka kepada masyarakat adat"
         },
         {
           "id": "C",
-          "text": "Menebak semua soal berikutnya"
+          "text": "Pengecualian adat dari semua hukum nasional"
         },
         {
           "id": "D",
-          "text": "Mengulang dari nomor 1"
+          "text": "Penggantian hukum nasional dengan hukum adat"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci A pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-06.",
+      "explanation": "Keragaman diakui sepanjang berada dalam kerangka hukum dan negara kesatuan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci A pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-06."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Keragaman diakui sepanjang berada dalam kerangka hukum dan negara kesatuan."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-022/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "correctOptionId": "A",
+      "reviewOf": "D022-IN-10",
+      "sourceQuestionId": "D022-IN-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dilema layanan",
+      "competencyId": "tkp-layanan",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "question": "Anda berjanji memberi kabar setelah koordinasi dengan unit lain. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Dikosongkan jika ragu"
+          "text": "Tidak perlu mencatat.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+          "text": "Mengalihkan semua tanggung jawab.",
+          "weight": 1
         },
         {
           "id": "C",
-          "text": "Dijawab acak"
+          "text": "Menjanjikan hasil pasti.",
+          "weight": 2
         },
         {
           "id": "D",
-          "text": "Dilewati"
+          "text": "Menunggu pemohon mengingatkan.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Memberi batas waktu realistis, mencatat janji, dan memberi pembaruan jika berubah.",
+          "weight": 5
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci B pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-07.",
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "bestOptionId": "E",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Tidak perlu mencatat.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengalihkan semua tanggung jawab.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjanjikan hasil pasti.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menunggu pemohon mengingatkan.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Janji tindak lanjut harus spesifik, realistis, dan dapat dipantau."
+      },
+      "explanation": "Janji tindak lanjut harus spesifik, realistis, dan dapat dipantau.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci B pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-07."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Janji tindak lanjut harus spesifik, realistis, dan dapat dipantau."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D036-DG-15",
+      "sourceQuestionId": "D036-DG-15"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "category": "TWK",
+      "subcategory": "Sejarah",
+      "topic": "Sejarah pergerakan nasional",
+      "competencyId": "twk-sejarah",
+      "source": "curriculum/day-046/lesson.md",
+      "sourceType": "original-practice",
+      "media": [],
+      "version": 2,
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "estimatedTimeSeconds": 90,
+      "question": "Jika September dipasang sebagai penanda pada garis waktu 1928, di mana posisi pertemuan persiapan Agustus dan pembukaan Kongres Pemuda II?",
       "options": [
         {
           "id": "A",
-          "text": "180 detik"
+          "text": "Kedua peristiwa di kiri September."
         },
         {
           "id": "B",
-          "text": "120 detik"
+          "text": "Pertemuan Agustus di kiri September dan pembukaan kongres di kanan September."
         },
         {
           "id": "C",
-          "text": "54 detik"
+          "text": "Kedua peristiwa di kanan September."
         },
         {
           "id": "D",
-          "text": "30 detik"
+          "text": "Pembukaan kongres di kiri September dan pertemuan Agustus di kanan September."
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci C pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-08.",
+      "correctOptionId": "B",
+      "explanation": "Pada garis waktu dari kiri ke kanan, Agustus mendahului September, dan pembukaan 27 Oktober menyusulnya.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pakai urutan bulan tanpa menghitung jarak hari."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci C pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-08."
+        "Cari bulan pertemuan kedua dan bulan pembukaan di R5.",
+        "Urutkan Agustus, September, dan Oktober.",
+        "Tetapkan posisi kedua kartu terhadap penanda."
       ],
-      "source": "curriculum/day-046/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "sourceReference": "local-day-009",
+      "status": "VALIDATED",
+      "reviewOf": "D009-IN-08",
+      "sourceQuestionId": "D009-IN-08"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "question": "Data nilai literasi (poin) setelah menambah jam membaca: sekolah A dari 160 menjadi 185, sekolah B dari 165 menjadi 185, sekolah C dari 170 menjadi 190. Sekolah D yang kondisinya serupa memiliki angka 175 dan baru saja menambah jam membaca. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Menunggu waktu hampir habis"
+          "text": "Angkanya menjadi di atas 175 poin"
         },
         {
           "id": "B",
-          "text": "Acak tanpa rencana"
+          "text": "Angkanya langsung menjadi 0 poin"
         },
         {
           "id": "C",
-          "text": "Selalu dari nomor tersulit"
+          "text": "Angkanya sama persis dengan sekolah A"
         },
         {
           "id": "D",
-          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+          "text": "Angkanya tetap tepat 175 poin"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya menjadi di bawah 175 poin"
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci D pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-09.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci D pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-09."
+        "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "subcategory": "Perbandingan kuantitatif",
+      "topic": "Perbandingan kuantitatif",
+      "competencyId": "tiu-perbandingan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "question": "P = 40% dari 140. Q = rata-rata dari 14, 20, dan 29. Hubungan P dan Q yang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+          "text": "P > Q"
         },
         {
           "id": "B",
-          "text": "Diam saja"
+          "text": "Q = 2P"
         },
         {
           "id": "C",
-          "text": "Keluar ruangan"
+          "text": "P = Q"
         },
         {
           "id": "D",
-          "text": "Menghapus jawaban lama"
+          "text": "P < Q"
+        },
+        {
+          "id": "E",
+          "text": "P = 2Q"
         }
       ],
       "correctOptionId": "A",
-      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci A pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-10.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "P = 56 dan Q = 21, sehingga P > Q.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci A pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-IN-10."
+        "P = 56 dan Q = 21, sehingga P > Q."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Hitung nilai tiap kuantitas dulu, baru bandingkan."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "subcategory": "Silogisme",
+      "topic": "Silogisme",
+      "competencyId": "tiu-logika",
+      "difficulty": 2,
+      "question": "Tidak ada pustakawan yang datang terlambat. Semua alumni kampus di ruangan ini adalah pustakawan. Kesimpulan yang tepat adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Menghabiskan 5 menit di satu soal"
+          "text": "Semua yang tepat waktu adalah pustakawan"
         },
         {
           "id": "B",
-          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+          "text": "Tidak ada alumni kampus di ruangan ini yang datang terlambat"
         },
         {
           "id": "C",
-          "text": "Menebak semua soal berikutnya"
+          "text": "Sebagian alumni kampus di ruangan ini datang terlambat"
         },
         {
           "id": "D",
-          "text": "Mengulang dari nomor 1"
+          "text": "Semua pustakawan adalah alumni kampus di ruangan ini"
+        },
+        {
+          "id": "E",
+          "text": "Tidak ada kesimpulan yang pasti"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Seluruh alumni kampus di ruangan termasuk pustakawan, dan pustakawan tidak pernah terlambat.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci B pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-01."
+        "Seluruh alumni kampus di ruangan termasuk pustakawan, dan pustakawan tidak pernah terlambat."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Gambar hubungan kelompoknya. Pilih hanya yang PASTI benar."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-02",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "question": "Seorang pegawai meminta waktu ibadah yang tidak mengganggu layanan, tetapi rekan menolaknya karena prasangka. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Dikosongkan jika ragu"
+          "text": "Mengikuti penolakan.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Dijawab acak"
+          "text": "Memeriksa pengaturan jadwal dan memastikan keputusan berbasis kebutuhan layanan, bukan prasangka.",
+          "weight": 5
         },
         {
           "id": "C",
-          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+          "text": "Menyebarkan perdebatan.",
+          "weight": 2
         },
         {
           "id": "D",
-          "text": "Dilewati"
+          "text": "Membatalkan jadwal semua orang.",
+          "weight": 3
+        },
+        {
+          "id": "E",
+          "text": "Menyuruh pegawai memilih pekerjaan atau ibadah.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-02.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengikuti penolakan.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Akomodasi yang wajar dan berbasis pengaturan kerja mendukung kerukunan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan perdebatan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membatalkan jadwal semua orang.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pegawai memilih pekerjaan atau ibadah."
+      },
+      "explanation": "Akomodasi yang wajar dan berbasis pengaturan kerja mendukung kerukunan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci C pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-02."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Akomodasi yang wajar dan berbasis pengaturan kerja mendukung kerukunan."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D038-DG-02",
+      "sourceQuestionId": "D038-DG-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "subcategory": "Figural matriks",
+      "topic": "Figural matriks",
+      "competencyId": "tiu-figural",
+      "difficulty": 2,
+      "question": "Perhatikan matriks 3 × 3. Gambar yang tepat untuk mengisi kotak kosong adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "30 detik"
+          "text": "bendera hitam, putaran 180°",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "B",
-          "text": "120 detik"
+          "text": "bendera hitam, putaran 180°, 1 titik",
+          "figure": {
+            "k": "bendera",
+            "r": 180,
+            "f": 2,
+            "n": 1
+          }
         },
         {
           "id": "C",
-          "text": "180 detik"
+          "text": "bendera hitam, putaran 0°",
+          "figure": {
+            "k": "bendera",
+            "r": 0,
+            "f": 2,
+            "n": 0
+          }
         },
         {
           "id": "D",
-          "text": "54 detik"
+          "text": "siku hitam, putaran 180°",
+          "figure": {
+            "k": "siku",
+            "r": 180,
+            "f": 2,
+            "n": 0
+          }
+        },
+        {
+          "id": "E",
+          "text": "bendera hitam, putaran 90°",
+          "figure": {
+            "k": "bendera",
+            "r": 90,
+            "f": 2,
+            "n": 0
+          }
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: bendera hitam, putaran 180°.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci D pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-03."
+        "Bentuk ditentukan baris. Ke kanan, bentuk diputar 180° searah jarum jam dan isian berubah menurut kolom. Jawabannya: bendera hitam, putaran 180°."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Periksa satu ciri dahulu: putaran, isian, lalu jumlah titik."
+      ],
+      "estimatedTimeSeconds": 45,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "media": [
+        {
+          "type": "figure",
+          "layout": "matriks",
+          "cells": [
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "siku",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            },
+            {
+              "k": "segitiga",
+              "r": 180,
+              "f": 2,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 180,
+              "f": 0,
+              "n": 0
+            },
+            {
+              "k": "bendera",
+              "r": 0,
+              "f": 1,
+              "n": 0
+            }
+          ]
+        }
+      ],
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-04",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Dasar negara",
+      "topic": "Pancasila dalam kasus",
+      "competencyId": "twk-pancasila",
+      "difficulty": 2,
+      "question": "Delegasi tiga kelas diminta membawa usulan teman-temannya. Dalam forum, mereka menimbang keberatan satu sama lain dan menyusun kesepakatan. Pasangan tindakan dan sila mana yang tepat?",
       "options": [
         {
           "id": "A",
-          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+          "text": "Menjaga martabat teman — sila III"
         },
         {
           "id": "B",
-          "text": "Acak tanpa rencana"
+          "text": "Menimbang usulan lewat delegasi — sila IV"
         },
         {
           "id": "C",
-          "text": "Selalu dari nomor tersulit"
+          "text": "Membagi fasilitas menurut kebutuhan — sila IV"
         },
         {
           "id": "D",
-          "text": "Menunggu waktu hampir habis"
+          "text": "Menimbang usulan lewat delegasi — sila V"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "correctOptionId": "B",
+      "optionScores": {
+        "A": 0,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "explanation": "Proses menimbang alasan melalui delegasi dan mencari kesepakatan menggambarkan sila IV. Wilayah pembagian manfaat berkaitan dengan sila V.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci A pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-04."
+        "Cocokkan tindakan yang disebut dengan proses yang diwakilinya.",
+        "Proses menimbang alasan melalui delegasi dan mencari kesepakatan menggambarkan sila IV. Wilayah pembagian manfaat berkaitan dengan sila V."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "estimatedTimeSeconds": 55,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "uud-pembukaan-alinea-iv",
       "media": [],
-      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D003-INDEPENDENT-04",
+      "sourceQuestionId": "D003-INDEPENDENT-04",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "subcategory": "Berhitung",
+      "topic": "Berhitung",
+      "competencyId": "tiu-hitung",
+      "difficulty": 2,
+      "question": "Hasil dari 3/5 × 240 + 25% × 200 adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Diam saja"
+          "text": "290"
         },
         {
           "id": "B",
-          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+          "text": "194"
         },
         {
           "id": "C",
-          "text": "Keluar ruangan"
+          "text": "344"
         },
         {
           "id": "D",
-          "text": "Menghapus jawaban lama"
+          "text": "94"
+        },
+        {
+          "id": "E",
+          "text": "204"
         }
       ],
       "correctOptionId": "B",
-      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-05.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "3/5 × 240 = 144 dan 25% × 200 = 50; jumlahnya 194.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci B pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-05."
+        "3/5 × 240 = 144 dan 25% × 200 = 50; jumlahnya 194."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Tulis yang diketahui dan yang ditanya, lalu periksa satuannya."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "subcategory": "Analitis",
+      "topic": "Analitis",
+      "competencyId": "tiu-analitis",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Saat menemui soal hitungan panjang di CAT, langkah terbaik adalah...",
+      "question": "Rizal, Tika, Wulan, Rani, dan Bagas duduk berjajar dari kiri ke kanan. Diketahui: Rizal tepat sebelum Rani; Rani tepat sebelum Bagas; Tika menempati kursi ke-5; Wulan berada sebelum Bagas. Siapa yang menempati kursi ke-5?",
       "options": [
         {
           "id": "A",
-          "text": "Menghabiskan 5 menit di satu soal"
+          "text": "Rizal"
         },
         {
           "id": "B",
-          "text": "Menebak semua soal berikutnya"
+          "text": "Rani"
         },
         {
           "id": "C",
-          "text": "Menandai dan melewati dulu, lalu kembali jika ada sisa waktu"
+          "text": "Tika"
         },
         {
           "id": "D",
-          "text": "Mengulang dari nomor 1"
+          "text": "Wulan"
+        },
+        {
+          "id": "E",
+          "text": "Bagas"
         }
       ],
       "correctOptionId": "C",
-      "explanation": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Satu-satunya urutan yang memenuhi semua petunjuk: Wulan – Rizal – Rani – Bagas – Tika. Jadi kursi ke-5 ditempati Tika.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu. Kunci C pada soal ini adalah Menandai dan melewati dulu, lalu kembali jika ada sisa waktu; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-06."
+        "Satu-satunya urutan yang memenuhi semua petunjuk: Wulan – Rizal – Rani – Bagas – Tika. Jadi kursi ke-5 ditempati Tika."
       ],
-      "source": "curriculum/day-046/lesson.md",
+      "hints": [
+        "Buat kotak 1–5, isi petunjuk yang paling pasti lebih dulu."
+      ],
+      "estimatedTimeSeconds": 100,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
       "media": [],
-      "quickMethod": "Manajemen waktu CAT mengutamakan soal yang cepat diselesaikan dulu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-07",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Dalam TKP, setiap opsi bernilai 1–5 sehingga sebaiknya...",
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
+      "competencyId": "tkp-layanan",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Hari ini kapasitas pencetakan turun. Sebagian warga hanya perlu bukti sementara yang tersedia dan sebagian menunggu dokumen final. Apa cara memberi pilihan tanpa menutup akses cetak?",
       "options": [
         {
           "id": "A",
-          "text": "Dikosongkan jika ragu"
+          "text": "Catat dokumen final sudah dicetak ketika hanya menyerahkan bukti sementara."
         },
         {
           "id": "B",
-          "text": "Dilewati"
+          "text": "Tawarkan bukti sementara hanya kepada warga yang bertanya lebih dulu."
         },
         {
           "id": "C",
-          "text": "Dijawab acak"
+          "text": "Jelaskan keterbatasan dan pilihan bukti sementara, lalu pertahankan giliran bagi warga yang masih perlu dokumen final."
         },
         {
           "id": "D",
-          "text": "Semua soal dijawab dengan memilih opsi paling solutif"
+          "text": "Keluarkan semua pemohon yang tampak dapat memakai bukti sementara dari daftar cetak."
+        },
+        {
+          "id": "E",
+          "text": "Pertahankan semua giliran cetak dan umumkan bahwa proses melambat."
         }
       ],
-      "correctOptionId": "D",
-      "explanation": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-07.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "optionScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Laporan terlihat lancar, tetapi warga dan petugas kehilangan informasi status sebenarnya.",
+        "B": "Beban cetak mungkin berkurang, tetapi akses informasi tidak merata.",
+        "C": "Beban cetak dapat turun tanpa mencabut akses warga, meski petugas perlu menjelaskan pilihan.",
+        "D": "Daftar berkurang cepat, tetapi petugas belum tahu kebutuhan masing-masing.",
+        "E": "Akses final terjaga, tetapi beberapa warga bisa menunggu padahal bukti sementara cukup."
+      },
+      "explanation": "Opsi C berbobot 5. Beban cetak dapat turun tanpa mencabut akses warga, meski petugas perlu menjelaskan pilihan. Opsi E berbobot 4. Akses final terjaga, tetapi beberapa warga bisa menunggu padahal bukti sementara cukup.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "TKP tidak ada pengurangan nilai; pilih jawaban terbaik. Kunci D pada soal ini adalah Semua soal dijawab dengan memilih opsi paling solutif; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-07."
+        "Kenali kendala yang menentukan keputusan. Kebutuhan warga berbeda, sehingga pilihan perlu dijelaskan sebelum mengubah antrean cetak.",
+        "Periksa opsi E sebagai pilihan yang layak. Akses final terjaga, tetapi beberapa warga bisa menunggu padahal bukti sementara cukup.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Beban cetak dapat turun tanpa mencabut akses warga, meski petugas perlu menjelaskan pilihan."
       ],
-      "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-012/lesson.md",
       "media": [],
-      "quickMethod": "TKP tidak ada pengurangan nilai; pilih jawaban terbaik.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "status": "VALIDATED",
+      "reviewOf": "D012-DG-10",
+      "sourceQuestionId": "D012-DG-10",
+      "source": "curriculum/day-046/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-08",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "Integritas",
+      "topic": "Integritas dan konflik kepentingan",
+      "competencyId": "twk-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Target waktu rata-rata per soal SKD agar 110 soal selesai dalam 100 menit adalah sekitar...",
+      "estimatedTimeSeconds": 75,
+      "question": "Jika instruksi atasan ambigu dan berisiko, langkah aman adalah...",
       "options": [
         {
           "id": "A",
-          "text": "54 detik"
+          "text": "Melaksanakan sesuai tafsir sendiri"
         },
         {
           "id": "B",
-          "text": "120 detik"
+          "text": "Menunggu sampai atasan bertanya lagi"
         },
         {
           "id": "C",
-          "text": "180 detik"
+          "text": "Meminta klarifikasi dan mencatat keputusan"
         },
         {
           "id": "D",
-          "text": "30 detik"
+          "text": "Meminta rekan lain melaksanakannya"
         }
       ],
-      "correctOptionId": "A",
-      "explanation": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-08.",
+      "explanation": "Klarifikasi dan catatan mengurangi salah tafsir serta risiko.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal. Kunci A pada soal ini adalah 54 detik; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-08."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Klarifikasi dan catatan mengurangi salah tafsir serta risiko."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-023/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "100 menit = 6.000 detik ÷ 110 ≈ 54,5 detik/soal.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "correctOptionId": "C",
+      "reviewOf": "D023-IN-04",
+      "sourceQuestionId": "D023-IN-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-09",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
-      "difficulty": 2,
+      "version": 2,
+      "category": "TKP",
+      "subcategory": "Situasional",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Urutan pengerjaan soal CAT yang disarankan adalah...",
+      "question": "Anda perlu mengajari rekan memakai sistem tetapi tidak yakin dengan langkahnya. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Acak tanpa rencana"
+          "text": "Mengarang langkah.",
+          "weight": 1
         },
         {
           "id": "B",
-          "text": "Mulai dari kategori yang paling dikuasai untuk membangun ritme"
+          "text": "Menyuruh rekan mencoba sendiri.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Selalu dari nomor tersulit"
+          "text": "Memberi akses admin.",
+          "weight": 3
         },
         {
           "id": "D",
-          "text": "Menunggu waktu hampir habis"
+          "text": "Mengecek panduan resmi atau meminta bantuan admin sebelum mengajar.",
+          "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Memakai akun orang lain.",
+          "weight": 1
         }
       ],
-      "correctOptionId": "B",
-      "explanation": "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-09.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengarang langkah.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh rekan mencoba sendiri.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memberi akses admin.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Pengetahuan yang diverifikasi mencegah kesalahan menyebar ke pengguna lain.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai akun orang lain."
+      },
+      "explanation": "Pengetahuan yang diverifikasi mencegah kesalahan menyebar ke pengguna lain.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Memulai dari kekuatan sendiri menjaga fokus dan waktu. Kunci B pada soal ini adalah Mulai dari kategori yang paling dikuasai untuk membangun ritme; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-09."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Pengetahuan yang diverifikasi mencegah kesalahan menyebar ke pengguna lain."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Memulai dari kekuatan sendiri menjaga fokus dan waktu.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D037-DG-04",
+      "sourceQuestionId": "D037-DG-04"
     },
     {
       "schemaVersion": "1.0",
       "id": "D046-DG-10",
-      "version": 1,
-      "category": "TIU",
-      "subcategory": "Strategi CAT",
-      "topic": "Simulasi CAT awal",
-      "competencyId": "skd-cat",
+      "version": 2,
+      "category": "TWK",
+      "subcategory": "UUD 1945",
+      "topic": "TWK berbasis bukti",
+      "competencyId": "twk-uud",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Jika sisa waktu tinggal 3 menit dan masih ada 5 soal kosong, lakukan...",
+      "question": "Hak dan kewajiban warga negara untuk ikut serta dalam usaha pertahanan dan keamanan negara terdapat dalam...",
       "options": [
         {
           "id": "A",
-          "text": "Diam saja"
+          "text": "Pasal 27 ayat (3)"
         },
         {
           "id": "B",
-          "text": "Keluar ruangan"
+          "text": "Pasal 28J ayat (1)"
         },
         {
           "id": "C",
-          "text": "Isi semua dengan cepat berdasarkan eliminasi logis"
+          "text": "Pasal 31 ayat (1)"
         },
         {
           "id": "D",
-          "text": "Menghapus jawaban lama"
+          "text": "Pasal 30 ayat (1)"
         }
       ],
-      "correctOptionId": "C",
-      "explanation": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-10.",
+      "correctOptionId": "D",
+      "explanation": "Pasal 30 ayat (1) mengatur hak dan kewajiban warga negara dalam usaha pertahanan dan keamanan negara.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Pasal 30 ayat (1) mengatur hak dan kewajiban warga negara dalam usaha pertahanan dan keamanan negara."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis. Kunci C pada soal ini adalah Isi semua dengan cepat berdasarkan eliminasi logis; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D046-DG-10."
+        "Pasal 30 ayat (1) mengatur hak dan kewajiban warga negara dalam usaha pertahanan dan keamanan negara."
       ],
       "source": "curriculum/day-046/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-046/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-035/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Tidak ada sistem minus pada SKD standar; isi semua sebelum waktu habis.",
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "similarQuestionId": "D046-GD-01"
+      "reviewOf": "D035-GD-07",
+      "sourceQuestionId": "D035-GD-07"
     }
   ]
 }

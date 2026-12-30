@@ -6,1326 +6,1416 @@
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan AKAR : POHON setara dengan...",
+      "question": "Data antrean tatap muka (orang per hari) setelah membuka loket daring: kelurahan A dari 180 menjadi 170, kelurahan B dari 185 menjadi 175, kelurahan C dari 190 menjadi 180. Kelurahan D yang kondisinya serupa memiliki angka 195 dan baru saja membuka loket daring. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "FONDASI : SEMEN"
+          "text": "Angkanya langsung menjadi 0 orang per hari"
         },
         {
           "id": "B",
-          "text": "FONDASI : BANGUNAN"
+          "text": "Angkanya sama persis dengan kelurahan A"
         },
         {
           "id": "C",
-          "text": "FONDASI : ATAP"
+          "text": "Angkanya tetap tepat 195 orang per hari"
         },
         {
           "id": "D",
-          "text": "FONDASI : TINGGI"
+          "text": "Angkanya menjadi di atas 195 orang per hari"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya menjadi di bawah 195 orang per hari"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: akar  berperan pada  pohon, sehingga pasangan tepat FONDASI : BANGUNAN.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: akar  berperan pada  pohon, sehingga pasangan tepat FONDASI : BANGUNAN."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan API : PANAS setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Setelah tiga sekolah menambah jam membaca, nilai literasi (poin) berubah: sekolah A dari 70 menjadi 90, sekolah B dari 75 menjadi 90, sekolah C dari 80 menjadi 100. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "ES : AIR"
+          "text": "Nilai literasi tidak dipengaruhi oleh perubahan di sekolah"
         },
         {
           "id": "B",
-          "text": "ES : BENING"
+          "text": "Nilai literasi pasti naik di semua sekolah yang menambah jam membaca"
         },
         {
           "id": "C",
-          "text": "ES : DINGIN"
+          "text": "Nilai literasi cenderung naik setelah sekolah menambah jam membaca"
         },
         {
           "id": "D",
-          "text": "ES : KACA"
+          "text": "Hanya sekolah yang menambah jam membaca yang memiliki nilai literasi"
+        },
+        {
+          "id": "E",
+          "text": "Nilai literasi cenderung turun setelah sekolah menambah jam membaca"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: api  berperan pada  panas, sehingga pasangan tepat ES : DINGIN.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: api  berperan pada  panas, sehingga pasangan tepat ES : DINGIN."
+        "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan BURUNG : TERBANG setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data berkas per pekan: kantor cabang A dari 150 menjadi 135, kantor cabang B dari 155 menjadi 135, kantor cabang C dari 160 menjadi 145. Dari data itu disimpulkan bahwa langkah memakai formulir singkat membuat kesalahan pengisian turun. Fakta baru yang paling MENGUATKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "IKAN : AIR"
+          "text": "Cara mencatat kesalahan pengisian berubah pada bulan yang sama"
         },
         {
           "id": "B",
-          "text": "IKAN : SISIK"
+          "text": "Kepala kantor cabang A menyukai langkah tersebut"
         },
         {
           "id": "C",
-          "text": "IKAN : JARING"
+          "text": "Data kantor cabang B dicatat dua hari lebih lambat"
         },
         {
           "id": "D",
-          "text": "IKAN : BERENANG"
+          "text": "Kantor cabang serupa yang tidak memakai formulir singkat juga mencatat angka turun"
+        },
+        {
+          "id": "E",
+          "text": "Kantor cabang serupa yang tidak memakai formulir singkat mencatat angka tetap"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: burung  berperan pada  terbang, sehingga pasangan tepat IKAN : BERENANG.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Kelompok pembanding yang tidak berubah menunjukkan bahwa langkah itulah pembedanya.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: burung  berperan pada  terbang, sehingga pasangan tepat IKAN : BERENANG."
+        "Kelompok pembanding yang tidak berubah menunjukkan bahwa langkah itulah pembedanya."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan KUNCI : PINTU setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Setelah tiga museum memberi tur berpemandu, lama kunjungan (menit) berubah: museum A dari 170 menjadi 195, museum B dari 175 menjadi 185, museum C dari 180 menjadi 190. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "PASSWORD : AKUN"
+          "text": "Hanya museum yang memberi tur berpemandu yang memiliki lama kunjungan"
         },
         {
           "id": "B",
-          "text": "PASSWORD : KOMPUTER"
+          "text": "Lama kunjungan pasti naik di semua museum yang memberi tur berpemandu"
         },
         {
           "id": "C",
-          "text": "PASSWORD : HURUF"
+          "text": "Lama kunjungan tidak dipengaruhi oleh perubahan di museum"
         },
         {
           "id": "D",
-          "text": "PASSWORD : LAYAR"
+          "text": "Lama kunjungan cenderung naik setelah museum memberi tur berpemandu"
+        },
+        {
+          "id": "E",
+          "text": "Lama kunjungan cenderung turun setelah museum memberi tur berpemandu"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: kunci  berperan pada  pintu, sehingga pasangan tepat PASSWORD : AKUN.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: kunci  berperan pada  pintu, sehingga pasangan tepat PASSWORD : AKUN."
+        "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Hubungan BIBIT : TANAMAN setara dengan...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Dua kecamatan memiliki waktu pencarian berkas awal yang sama, yaitu 160 menit, dan jam bukanya sama. Hanya kecamatan A yang menambah petugas arsip. Sebulan kemudian kecamatan A mencatat 145, sedangkan kecamatan B tetap 160. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "TELUR : KULIT"
+          "text": "Waktu pencarian berkas di kecamatan B segera ikut turun"
         },
         {
           "id": "B",
-          "text": "TELUR : ANAK AYAM"
+          "text": "Waktu pencarian berkas selalu turun setiap bulan"
         },
         {
           "id": "C",
-          "text": "TELUR : SARANG"
+          "text": "Langkah menambah petugas arsip tidak berkaitan dengan perubahan"
         },
         {
           "id": "D",
-          "text": "TELUR : MAKANAN"
+          "text": "Perubahan di kecamatan A disebabkan karena jam bukanya sama"
+        },
+        {
+          "id": "E",
+          "text": "Perubahan di kecamatan A berkaitan dengan langkah menambah petugas arsip"
         }
       ],
-      "explanation": "Hubungan yang diuji adalah fungsi atau asal-usul: bibit  berperan pada  tanaman, sehingga pasangan tepat TELUR : ANAK AYAM.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Keduanya mirip kecuali satu hal: kecamatan A menambah petugas arsip. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Hubungan yang diuji adalah fungsi atau asal-usul: bibit  berperan pada  tanaman, sehingga pasangan tepat TELUR : ANAK AYAM."
+        "Keduanya mirip kecuali satu hal: kecamatan A menambah petugas arsip. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata AKURAT yang paling tepat adalah...",
+      "question": "Setelah tiga puskesmas mengirim pesan pengingat, pasien yang tidak hadir (orang per pekan) berubah: puskesmas A dari 70 menjadi 50, puskesmas B dari 75 menjadi 65, puskesmas C dari 80 menjadi 70. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Pasien yang tidak hadir pasti turun di semua puskesmas yang mengirim pesan pengingat"
         },
         {
           "id": "B",
-          "text": "TEPAT"
+          "text": "Pasien yang tidak hadir cenderung turun setelah puskesmas mengirim pesan pengingat"
         },
         {
           "id": "C",
-          "text": "LAMBAT"
+          "text": "Hanya puskesmas yang mengirim pesan pengingat yang memiliki pasien yang tidak hadir"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Pasien yang tidak hadir tidak dipengaruhi oleh perubahan di puskesmas"
+        },
+        {
+          "id": "E",
+          "text": "Pasien yang tidak hadir cenderung naik setelah puskesmas mengirim pesan pengingat"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, akurat bermakna tepat.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, akurat bermakna tepat."
+        "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata KONKRET yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Dua kebun memiliki pemakaian air awal yang sama, yaitu 140 liter per hari, dan luas wilayahnya sama. Hanya kebun A yang memakai irigasi tetes. Sebulan kemudian kebun A mencatat 115, sedangkan kebun B tetap 140. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Langkah memakai irigasi tetes tidak berkaitan dengan perubahan"
         },
         {
           "id": "B",
-          "text": "LAMBAT"
+          "text": "Pemakaian air selalu turun setiap bulan"
         },
         {
           "id": "C",
-          "text": "NYATA"
+          "text": "Pemakaian air di kebun B segera ikut turun"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Perubahan di kebun A disebabkan karena luas wilayahnya sama"
+        },
+        {
+          "id": "E",
+          "text": "Perubahan di kebun A berkaitan dengan langkah memakai irigasi tetes"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, konkret bermakna nyata.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Keduanya mirip kecuali satu hal: kebun A memakai irigasi tetes. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, konkret bermakna nyata."
+        "Keduanya mirip kecuali satu hal: kebun A memakai irigasi tetes. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata KONSISTEN yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data orang per pekan: puskesmas A dari 150 menjadi 125, puskesmas B dari 155 menjadi 135, puskesmas C dari 160 menjadi 135. Dari data itu disimpulkan bahwa langkah mengirim pesan pengingat membuat pasien yang tidak hadir turun. Fakta baru yang paling MENGUATKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Puskesmas serupa yang tidak mengirim pesan pengingat juga mencatat angka turun"
         },
         {
           "id": "B",
-          "text": "LAMBAT"
+          "text": "Data puskesmas B dicatat dua hari lebih lambat"
         },
         {
           "id": "C",
-          "text": "TERTUTUP"
+          "text": "Puskesmas serupa yang tidak mengirim pesan pengingat mencatat angka tetap"
         },
         {
           "id": "D",
-          "text": "AJEK"
+          "text": "Cara mencatat pasien yang tidak hadir berubah pada bulan yang sama"
+        },
+        {
+          "id": "E",
+          "text": "Kepala puskesmas A menyukai langkah tersebut"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, konsisten bermakna ajek.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Kelompok pembanding yang tidak berubah menunjukkan bahwa langkah itulah pembedanya.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, konsisten bermakna ajek."
+        "Kelompok pembanding yang tidak berubah menunjukkan bahwa langkah itulah pembedanya."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata VALID yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Setelah tiga pasar menata ulang area parkir, jumlah pembeli (orang per hari) berubah: pasar A dari 120 menjadi 140, pasar B dari 125 menjadi 150, pasar C dari 130 menjadi 150. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SAH"
+          "text": "Jumlah pembeli pasti naik di semua pasar yang menata ulang area parkir"
         },
         {
           "id": "B",
-          "text": "RAGU"
+          "text": "Jumlah pembeli tidak dipengaruhi oleh perubahan di pasar"
         },
         {
           "id": "C",
-          "text": "LAMBAT"
+          "text": "Hanya pasar yang menata ulang area parkir yang memiliki jumlah pembeli"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Jumlah pembeli cenderung turun setelah pasar menata ulang area parkir"
+        },
+        {
+          "id": "E",
+          "text": "Jumlah pembeli cenderung naik setelah pasar menata ulang area parkir"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, valid bermakna sah.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, valid bermakna sah."
+        "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata KONFIRMASI yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Dua koperasi memiliki barang yang kedaluwarsa awal yang sama, yaitu 70 unit per bulan, dan jumlah pegawainya sama. Hanya koperasi A yang mencatat stok harian. Sebulan kemudian koperasi A mencatat 55, sedangkan koperasi B tetap 70. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Langkah mencatat stok harian tidak berkaitan dengan perubahan"
         },
         {
           "id": "B",
-          "text": "PENEGASAN"
+          "text": "Perubahan di koperasi A berkaitan dengan langkah mencatat stok harian"
         },
         {
           "id": "C",
-          "text": "LAMBAT"
+          "text": "Perubahan di koperasi A disebabkan karena jumlah pegawainya sama"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Barang yang kedaluwarsa selalu turun setiap bulan"
+        },
+        {
+          "id": "E",
+          "text": "Barang yang kedaluwarsa di koperasi B segera ikut turun"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, konfirmasi bermakna penegasan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Keduanya mirip kecuali satu hal: koperasi A mencatat stok harian. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, konfirmasi bermakna penegasan."
+        "Keduanya mirip kecuali satu hal: koperasi A mencatat stok harian. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata RELEVAN yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data menit: museum A dari 120 menjadi 140, museum B dari 125 menjadi 135, museum C dari 130 menjadi 155. Dari data itu disimpulkan bahwa langkah memberi tur berpemandu membuat lama kunjungan naik. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Pencatatan di ketiga museum memakai cara yang sama"
         },
         {
           "id": "B",
-          "text": "LAMBAT"
+          "text": "Petugas di museum A sudah bekerja lebih dari setahun"
         },
         {
           "id": "C",
-          "text": "BERKAITAN"
+          "text": "Museum yang tidak memberi tur berpemandu juga mencatat angka yang naik"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Ketiga museum berada di kabupaten yang berbeda"
+        },
+        {
+          "id": "E",
+          "text": "Museum D yang memberi tur berpemandu juga mencatat angka yang naik"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, relevan bermakna berkaitan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bila yang tidak memberi tur berpemandu juga naik, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, relevan bermakna berkaitan."
+        "Bila yang tidak memberi tur berpemandu juga naik, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata OPTIMAL yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Data laporan pencurian (kasus per bulan) setelah menyalakan lampu jalan tambahan: kampung A dari 100 menjadi 90, kampung B dari 105 menjadi 90, kampung C dari 110 menjadi 85. Kampung D yang kondisinya serupa memiliki angka 115 dan baru saja menyalakan lampu jalan tambahan. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Angkanya menjadi di atas 115 kasus per bulan"
         },
         {
           "id": "B",
-          "text": "LAMBAT"
+          "text": "Angkanya sama persis dengan kampung A"
         },
         {
           "id": "C",
-          "text": "TERTUTUP"
+          "text": "Angkanya tetap tepat 115 kasus per bulan"
         },
         {
           "id": "D",
-          "text": "TERBAIK"
+          "text": "Angkanya langsung menjadi 0 kasus per bulan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya menjadi di bawah 115 kasus per bulan"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, optimal bermakna terbaik.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, optimal bermakna terbaik."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata URGENT yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data laporan per bulan: terminal A dari 160 menjadi 140, terminal B dari 165 menjadi 145, terminal C dari 170 menjadi 150. Dari data itu disimpulkan bahwa langkah memasang papan jadwal digital membuat keluhan penumpang turun. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "MENDESAK"
+          "text": "Terminal yang tidak memasang papan jadwal digital juga mencatat angka yang turun"
         },
         {
           "id": "B",
-          "text": "RAGU"
+          "text": "Terminal D yang memasang papan jadwal digital juga mencatat angka yang turun"
         },
         {
           "id": "C",
-          "text": "LAMBAT"
+          "text": "Petugas di terminal A sudah bekerja lebih dari setahun"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Pencatatan di ketiga terminal memakai cara yang sama"
+        },
+        {
+          "id": "E",
+          "text": "Ketiga terminal berada di kabupaten yang berbeda"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, urgent bermakna mendesak.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Bila yang tidak memasang papan jadwal digital juga turun, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, urgent bermakna mendesak."
+        "Bila yang tidak memasang papan jadwal digital juga turun, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata KOMPETEN yang paling tepat adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data orang per pekan: puskesmas A dari 170 menjadi 145, puskesmas B dari 175 menjadi 155, puskesmas C dari 180 menjadi 155. Dari data itu disimpulkan bahwa langkah mengirim pesan pengingat membuat pasien yang tidak hadir turun. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Pencatatan di ketiga puskesmas memakai cara yang sama"
         },
         {
           "id": "B",
-          "text": "CAKAP"
+          "text": "Puskesmas D yang mengirim pesan pengingat juga mencatat angka yang turun"
         },
         {
           "id": "C",
-          "text": "LAMBAT"
+          "text": "Ketiga puskesmas berada di kabupaten yang berbeda"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Petugas di puskesmas A sudah bekerja lebih dari setahun"
+        },
+        {
+          "id": "E",
+          "text": "Puskesmas yang tidak mengirim pesan pengingat juga mencatat angka yang turun"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, kompeten bermakna cakap.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bila yang tidak mengirim pesan pengingat juga turun, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, kompeten bermakna cakap."
+        "Bila yang tidak mengirim pesan pengingat juga turun, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata TRANSPARAN yang paling tepat adalah...",
+      "question": "Data sampah yang dibuang ke sungai (kg per pekan) setelah membangun bank sampah: desa A dari 70 menjadi 55, desa B dari 75 menjadi 60, desa C dari 80 menjadi 70. Desa D yang kondisinya serupa memiliki angka 85 dan baru saja membangun bank sampah. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "RAGU"
+          "text": "Angkanya menjadi di bawah 85 kg per pekan"
         },
         {
           "id": "B",
-          "text": "LAMBAT"
+          "text": "Angkanya sama persis dengan desa A"
         },
         {
           "id": "C",
-          "text": "TERBUKA"
+          "text": "Angkanya langsung menjadi 0 kg per pekan"
         },
         {
           "id": "D",
-          "text": "TERTUTUP"
+          "text": "Angkanya tetap tepat 85 kg per pekan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya menjadi di atas 85 kg per pekan"
         }
       ],
-      "explanation": "Dalam konteks bahasa baku, transparan bermakna terbuka.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Dalam konteks bahasa baku, transparan bermakna terbuka."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata SEMENTARA adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data menit: museum A dari 110 menjadi 120, museum B dari 115 menjadi 130, museum C dari 120 menjadi 130. Dari data itu disimpulkan bahwa langkah memberi tur berpemandu membuat lama kunjungan naik. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Museum D yang memberi tur berpemandu juga mencatat angka yang naik"
         },
         {
           "id": "B",
-          "text": "SEPADAN"
+          "text": "Petugas di museum A sudah bekerja lebih dari setahun"
         },
         {
           "id": "C",
-          "text": "PERMANEN"
+          "text": "Museum yang tidak memberi tur berpemandu juga mencatat angka yang naik"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Ketiga museum berada di kabupaten yang berbeda"
+        },
+        {
+          "id": "E",
+          "text": "Pencatatan di ketiga museum memakai cara yang sama"
         }
       ],
-      "explanation": "sementara dan permanen memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "C",
+      "explanation": "Bila yang tidak memberi tur berpemandu juga naik, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "sementara dan permanen memiliki arah makna berlawanan."
+        "Bila yang tidak memberi tur berpemandu juga naik, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata EKSTERNAL adalah...",
+      "question": "Data laporan pencurian (kasus per bulan) setelah menyalakan lampu jalan tambahan: kampung A dari 70 menjadi 50, kampung B dari 75 menjadi 60, kampung C dari 80 menjadi 65. Kampung D yang kondisinya serupa memiliki angka 85 dan baru saja menyalakan lampu jalan tambahan. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Angkanya menjadi di bawah 85 kasus per bulan"
         },
         {
           "id": "B",
-          "text": "SEPADAN"
+          "text": "Angkanya langsung menjadi 0 kasus per bulan"
         },
         {
           "id": "C",
-          "text": "BERKAITAN"
+          "text": "Angkanya sama persis dengan kampung A"
         },
         {
           "id": "D",
-          "text": "INTERNAL"
+          "text": "Angkanya menjadi di atas 85 kasus per bulan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya tetap tepat 85 kasus per bulan"
         }
       ],
-      "explanation": "eksternal dan internal memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "eksternal dan internal memiliki arah makna berlawanan."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata MINOR adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Data laporan pencurian (kasus per bulan) setelah menyalakan lampu jalan tambahan: kampung A dari 100 menjadi 80, kampung B dari 105 menjadi 80, kampung C dari 110 menjadi 100. Kampung D yang kondisinya serupa memiliki angka 115 dan baru saja menyalakan lampu jalan tambahan. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "MAYOR"
+          "text": "Angkanya menjadi di bawah 115 kasus per bulan"
         },
         {
           "id": "B",
-          "text": "SERUPA"
+          "text": "Angkanya sama persis dengan kampung A"
         },
         {
           "id": "C",
-          "text": "SEPADAN"
+          "text": "Angkanya langsung menjadi 0 kasus per bulan"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Angkanya tetap tepat 115 kasus per bulan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya menjadi di atas 115 kasus per bulan"
         }
       ],
-      "explanation": "minor dan mayor memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "minor dan mayor memiliki arah makna berlawanan."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata OBJEKTIF adalah...",
+      "question": "Setelah tiga kecamatan menambah petugas arsip, waktu pencarian berkas (menit) berubah: kecamatan A dari 110 menjadi 100, kecamatan B dari 115 menjadi 90, kecamatan C dari 120 menjadi 95. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Waktu pencarian berkas pasti turun di semua kecamatan yang menambah petugas arsip"
         },
         {
           "id": "B",
-          "text": "SUBJEKTIF"
+          "text": "Waktu pencarian berkas cenderung naik setelah kecamatan menambah petugas arsip"
         },
         {
           "id": "C",
-          "text": "SEPADAN"
+          "text": "Hanya kecamatan yang menambah petugas arsip yang memiliki waktu pencarian berkas"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Waktu pencarian berkas tidak dipengaruhi oleh perubahan di kecamatan"
+        },
+        {
+          "id": "E",
+          "text": "Waktu pencarian berkas cenderung turun setelah kecamatan menambah petugas arsip"
         }
       ],
-      "explanation": "objektif dan subjektif memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "objektif dan subjektif memiliki arah makna berlawanan."
+        "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata EFISIEN adalah...",
+      "question": "Setelah tiga museum memberi tur berpemandu, lama kunjungan (menit) berubah: museum A dari 60 menjadi 75, museum B dari 65 menjadi 80, museum C dari 70 menjadi 85. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Hanya museum yang memberi tur berpemandu yang memiliki lama kunjungan"
         },
         {
           "id": "B",
-          "text": "SEPADAN"
+          "text": "Lama kunjungan tidak dipengaruhi oleh perubahan di museum"
         },
         {
           "id": "C",
-          "text": "BOROS"
+          "text": "Lama kunjungan pasti naik di semua museum yang memberi tur berpemandu"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Lama kunjungan cenderung naik setelah museum memberi tur berpemandu"
+        },
+        {
+          "id": "E",
+          "text": "Lama kunjungan cenderung turun setelah museum memberi tur berpemandu"
         }
       ],
-      "explanation": "efisien dan boros memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "efisien dan boros memiliki arah makna berlawanan."
+        "Ketiga kasus bergerak searah (naik). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata KONVERGEN adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data poin: sekolah A dari 160 menjadi 185, sekolah B dari 165 menjadi 180, sekolah C dari 170 menjadi 190. Dari data itu disimpulkan bahwa langkah menambah jam membaca membuat nilai literasi naik. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Petugas di sekolah A sudah bekerja lebih dari setahun"
         },
         {
           "id": "B",
-          "text": "SEPADAN"
+          "text": "Pencatatan di ketiga sekolah memakai cara yang sama"
         },
         {
           "id": "C",
-          "text": "BERKAITAN"
+          "text": "Sekolah D yang menambah jam membaca juga mencatat angka yang naik"
         },
         {
           "id": "D",
-          "text": "DIVERGEN"
+          "text": "Ketiga sekolah berada di kabupaten yang berbeda"
+        },
+        {
+          "id": "E",
+          "text": "Sekolah yang tidak menambah jam membaca juga mencatat angka yang naik"
         }
       ],
-      "explanation": "konvergen dan divergen memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bila yang tidak menambah jam membaca juga naik, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "konvergen dan divergen memiliki arah makna berlawanan."
+        "Bila yang tidak menambah jam membaca juga naik, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata KOLEKTIF adalah...",
+      "question": "Setelah tiga puskesmas mengirim pesan pengingat, pasien yang tidak hadir (orang per pekan) berubah: puskesmas A dari 90 menjadi 65, puskesmas B dari 95 menjadi 80, puskesmas C dari 100 menjadi 80. Kesimpulan umum yang paling didukung data adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "INDIVIDUAL"
+          "text": "Hanya puskesmas yang mengirim pesan pengingat yang memiliki pasien yang tidak hadir"
         },
         {
           "id": "B",
-          "text": "SERUPA"
+          "text": "Pasien yang tidak hadir pasti turun di semua puskesmas yang mengirim pesan pengingat"
         },
         {
           "id": "C",
-          "text": "SEPADAN"
+          "text": "Pasien yang tidak hadir tidak dipengaruhi oleh perubahan di puskesmas"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Pasien yang tidak hadir cenderung naik setelah puskesmas mengirim pesan pengingat"
+        },
+        {
+          "id": "E",
+          "text": "Pasien yang tidak hadir cenderung turun setelah puskesmas mengirim pesan pengingat"
         }
       ],
-      "explanation": "kolektif dan individual memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "kolektif dan individual memiliki arah makna berlawanan."
+        "Ketiga kasus bergerak searah (turun). Tiga contoh mendukung kecenderungan, tetapi belum cukup untuk kata “pasti” dan “semua”."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata EKSPOR adalah...",
+      "question": "Data peserta yang lulus uji (orang per angkatan) setelah menambah praktik lapangan: balai latihan A dari 80 menjadi 95, balai latihan B dari 85 menjadi 110, balai latihan C dari 90 menjadi 115. Balai latihan D yang kondisinya serupa memiliki angka 95 dan baru saja menambah praktik lapangan. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Angkanya menjadi di bawah 95 orang per angkatan"
         },
         {
           "id": "B",
-          "text": "IMPOR"
+          "text": "Angkanya langsung menjadi 0 orang per angkatan"
         },
         {
           "id": "C",
-          "text": "SEPADAN"
+          "text": "Angkanya sama persis dengan balai latihan A"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Angkanya tetap tepat 95 orang per angkatan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya menjadi di atas 95 orang per angkatan"
         }
       ],
-      "explanation": "ekspor dan impor memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "ekspor dan impor memiliki arah makna berlawanan."
+        "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata MAYORITAS adalah...",
+      "question": "Data nilai literasi (poin) setelah menambah jam membaca: sekolah A dari 70 menjadi 85, sekolah B dari 75 menjadi 90, sekolah C dari 80 menjadi 90. Sekolah D yang kondisinya serupa memiliki angka 85 dan baru saja menambah jam membaca. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Angkanya sama persis dengan sekolah A"
         },
         {
           "id": "B",
-          "text": "SEPADAN"
+          "text": "Angkanya langsung menjadi 0 poin"
         },
         {
           "id": "C",
-          "text": "MINORITAS"
+          "text": "Angkanya menjadi di bawah 85 poin"
         },
         {
           "id": "D",
-          "text": "BERKAITAN"
+          "text": "Angkanya menjadi di atas 85 poin"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya tetap tepat 85 poin"
         }
       ],
-      "explanation": "mayoritas dan minoritas memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "mayoritas dan minoritas memiliki arah makna berlawanan."
+        "Pada semua kasus serupa angkanya naik. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Antonim kata PROGRESIF adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Dua kantor cabang memiliki kesalahan pengisian awal yang sama, yaitu 60 berkas per pekan, dan jam bukanya sama. Hanya kantor cabang A yang memakai formulir singkat. Sebulan kemudian kantor cabang A mencatat 50, sedangkan kantor cabang B tetap 60. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "SERUPA"
+          "text": "Perubahan di kantor cabang A berkaitan dengan langkah memakai formulir singkat"
         },
         {
           "id": "B",
-          "text": "SEPADAN"
+          "text": "Perubahan di kantor cabang A disebabkan karena jam bukanya sama"
         },
         {
           "id": "C",
-          "text": "BERKAITAN"
+          "text": "Kesalahan pengisian di kantor cabang B segera ikut turun"
         },
         {
           "id": "D",
-          "text": "REGRESIF"
+          "text": "Kesalahan pengisian selalu turun setiap bulan"
+        },
+        {
+          "id": "E",
+          "text": "Langkah memakai formulir singkat tidak berkaitan dengan perubahan"
         }
       ],
-      "explanation": "progresif dan regresif memiliki arah makna berlawanan.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "A",
+      "explanation": "Keduanya mirip kecuali satu hal: kantor cabang A memakai formulir singkat. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "progresif dan regresif memiliki arah makna berlawanan."
+        "Keduanya mirip kecuali satu hal: kantor cabang A memakai formulir singkat. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
       "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata 'TELITI' pada konteks soal 31 adalah...",
+      "question": "Data barang yang kedaluwarsa (unit per bulan) setelah mencatat stok harian: koperasi A dari 110 menjadi 95, koperasi B dari 115 menjadi 90, koperasi C dari 120 menjadi 110. Koperasi D yang kondisinya serupa memiliki angka 125 dan baru saja mencatat stok harian. Perkiraan yang paling berpeluang benar adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Ceroboh"
+          "text": "Angkanya menjadi di atas 125 unit per bulan"
         },
         {
           "id": "B",
-          "text": "Lambat"
+          "text": "Angkanya tetap tepat 125 unit per bulan"
         },
         {
           "id": "C",
-          "text": "Bising"
+          "text": "Angkanya sama persis dengan koperasi A"
         },
         {
           "id": "D",
-          "text": "Cermat"
+          "text": "Angkanya menjadi di bawah 125 unit per bulan"
+        },
+        {
+          "id": "E",
+          "text": "Angkanya langsung menjadi 0 unit per bulan"
         }
       ],
-      "explanation": "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 31.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "D",
+      "explanation": "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 31."
+        "Pada semua kasus serupa angkanya turun. Arahnya dapat diperkirakan, tetapi besar perubahannya tidak pasti."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata 'TELITI' pada konteks soal 32 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data poin: sekolah A dari 110 menjadi 130, sekolah B dari 115 menjadi 125, sekolah C dari 120 menjadi 140. Dari data itu disimpulkan bahwa langkah menambah jam membaca membuat nilai literasi naik. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Cermat"
+          "text": "Sekolah D yang menambah jam membaca juga mencatat angka yang naik"
         },
         {
           "id": "B",
-          "text": "Ceroboh"
+          "text": "Ketiga sekolah berada di kabupaten yang berbeda"
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "Pencatatan di ketiga sekolah memakai cara yang sama"
         },
         {
           "id": "D",
-          "text": "Bising"
+          "text": "Petugas di sekolah A sudah bekerja lebih dari setahun"
+        },
+        {
+          "id": "E",
+          "text": "Sekolah yang tidak menambah jam membaca juga mencatat angka yang naik"
         }
       ],
-      "explanation": "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 32.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bila yang tidak menambah jam membaca juga naik, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 32."
+        "Bila yang tidak menambah jam membaca juga naik, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "A"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata 'TELITI' pada konteks soal 33 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data orang per pekan: puskesmas A dari 150 menjadi 140, puskesmas B dari 155 menjadi 145, puskesmas C dari 160 menjadi 135. Dari data itu disimpulkan bahwa langkah mengirim pesan pengingat membuat pasien yang tidak hadir turun. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Ceroboh"
+          "text": "Petugas di puskesmas A sudah bekerja lebih dari setahun"
         },
         {
           "id": "B",
-          "text": "Cermat"
+          "text": "Puskesmas D yang mengirim pesan pengingat juga mencatat angka yang turun"
         },
         {
           "id": "C",
-          "text": "Lambat"
+          "text": "Pencatatan di ketiga puskesmas memakai cara yang sama"
         },
         {
           "id": "D",
-          "text": "Bising"
+          "text": "Ketiga puskesmas berada di kabupaten yang berbeda"
+        },
+        {
+          "id": "E",
+          "text": "Puskesmas yang tidak mengirim pesan pengingat juga mencatat angka yang turun"
         }
       ],
-      "explanation": "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 33.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bila yang tidak mengirim pesan pengingat juga turun, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 33."
+        "Bila yang tidak mengirim pesan pengingat juga turun, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "B"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata 'TELITI' pada konteks soal 34 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 3,
+      "question": "Dua balai latihan memiliki peserta yang lulus uji awal yang sama, yaitu 180 orang per angkatan, dan anggarannya sama. Hanya balai latihan A yang menambah praktik lapangan. Sebulan kemudian balai latihan A mencatat 205, sedangkan balai latihan B tetap 180. Penjelasan yang paling didukung adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Ceroboh"
+          "text": "Perubahan di balai latihan A disebabkan karena anggarannya sama"
         },
         {
           "id": "B",
-          "text": "Lambat"
+          "text": "Perubahan di balai latihan A berkaitan dengan langkah menambah praktik lapangan"
         },
         {
           "id": "C",
-          "text": "Cermat"
+          "text": "Langkah menambah praktik lapangan tidak berkaitan dengan perubahan"
         },
         {
           "id": "D",
-          "text": "Bising"
+          "text": "Peserta yang lulus uji selalu naik setiap bulan"
+        },
+        {
+          "id": "E",
+          "text": "Peserta yang lulus uji di balai latihan B segera ikut naik"
         }
       ],
-      "explanation": "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 34.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "B",
+      "explanation": "Keduanya mirip kecuali satu hal: balai latihan A menambah praktik lapangan. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 34."
+        "Keduanya mirip kecuali satu hal: balai latihan A menambah praktik lapangan. Perbedaan hasil paling masuk akal dikaitkan dengan faktor yang berbeda itu."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "C"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D019-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TIU",
-      "subcategory": "Verbal",
-      "topic": "Analogi dan padanan",
-      "competencyId": "tiu-verbal",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 75,
-      "question": "Sinonim kata 'TELITI' pada konteks soal 35 adalah...",
+      "subcategory": "Penalaran induktif",
+      "topic": "Penalaran induktif",
+      "competencyId": "tiu-induktif",
+      "difficulty": 4,
+      "question": "Data poin: sekolah A dari 150 menjadi 175, sekolah B dari 155 menjadi 180, sekolah C dari 160 menjadi 175. Dari data itu disimpulkan bahwa langkah menambah jam membaca membuat nilai literasi naik. Fakta baru yang paling MELEMAHKAN kesimpulan adalah ...",
       "options": [
         {
           "id": "A",
-          "text": "Ceroboh"
+          "text": "Sekolah D yang menambah jam membaca juga mencatat angka yang naik"
         },
         {
           "id": "B",
-          "text": "Lambat"
+          "text": "Petugas di sekolah A sudah bekerja lebih dari setahun"
         },
         {
           "id": "C",
-          "text": "Bising"
+          "text": "Pencatatan di ketiga sekolah memakai cara yang sama"
         },
         {
           "id": "D",
-          "text": "Cermat"
+          "text": "Ketiga sekolah berada di kabupaten yang berbeda"
+        },
+        {
+          "id": "E",
+          "text": "Sekolah yang tidak menambah jam membaca juga mencatat angka yang naik"
         }
       ],
-      "explanation": "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 35.",
-      "hints": [
-        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
-      ],
+      "correctOptionId": "E",
+      "explanation": "Bila yang tidak menambah jam membaca juga naik, perubahan mungkin berasal dari sebab lain.",
       "solutionSteps": [
-        "Pisahkan informasi penting dari pengecoh.",
-        "Teliti bermakna cermat atau saksama; jawaban yang tepat adalah Cermat untuk konteks 35."
+        "Bila yang tidak menambah jam membaca juga naik, perubahan mungkin berasal dari sebab lain."
       ],
-      "source": "curriculum/day-019/lesson.md",
+      "hints": [
+        "Cari pola yang berlaku pada semua kasus, lalu waspadai kata “pasti” dan “semua”."
+      ],
+      "estimatedTimeSeconds": 60,
       "sourceType": "original-practice",
       "sourceReference": "curriculum/day-019/lesson.md",
-      "status": "VALIDATED",
       "media": [],
-      "correctOptionId": "D"
+      "status": "VALIDATED",
+      "source": "curriculum/day-019/lesson.md"
     }
   ]
 }

@@ -6,13 +6,17 @@ import { useApp } from "@/state/AppProvider";
 import { randomId } from "@/lib/ids";
 import { formatTimer } from "@/lib/time";
 import {
-  PRACTICE_MODES, startDraft, saveDraftAnswer, finishAttempt, draftToPublic,
+  PRACTICE_MODES, startDraft, finishAttempt, draftToPublic,
   isExpired, nextAttemptNumber, type PracticeMode,
 } from "@/domain/exam";
 import type { DayContentBundle, PracticeQuestion } from "@/content/types";
 import { placementId } from "@/domain/placement";
+import { useQuestionTimer } from "@/lib/use-question-timer";
+import QuestionFigure, { OptionContent } from "@/components/ui/QuestionFigure";
 import PlacementCard from "./PlacementCard";
 import type { AttemptV1 } from "@/types/attempt";
+
+const MODE_LABEL: Record<PracticeMode, string> = { guided: "Terbimbing", independent: "Mandiri", diagnostic: "Diagnostik, 30 menit" };
 
 function ModePicker({
   bundle, onStart, busy,
@@ -32,7 +36,7 @@ function ModePicker({
       <p className="cta-row">
         {modes.map((mode) => (
           <button key={mode} type="button" onClick={() => onStart(mode)} disabled={busy}>
-            {mode} ({(pools[mode] ?? []).length} soal)
+            {MODE_LABEL[mode]} ({(pools[mode] ?? []).length} soal)
           </button>
         ))}
       </p>
@@ -42,6 +46,7 @@ function ModePicker({
 
 export default function PracticeRunner({ day, placement }: { day: number; placement?: PracticeQuestion[] }) {
   const { state, dispatch, addAttempt, saveDraft, deleteDraft } = useApp();
+  const spend = useQuestionTimer();
   const [bundle, setBundle] = useState<DayContentBundle | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -108,12 +113,10 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
   function answer(questionId: string, selectedOptionId: string) {
     if (draft === null || isExpired(draft,new Date().toISOString())) return;
     try {
-      const next = saveDraftAnswer(draft, {
+      const next = spend(draft, {
         questionId,
         selectedOptionId,
-        currentQuestionId: questionId,
-        now: new Date().toISOString(),
-      });
+        currentQuestionId: questionId });
       persistDraft(next);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Gagal menyimpan jawaban.");
@@ -129,7 +132,7 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
     try {
       const now = new Date().toISOString();
       const attempt = finishAttempt(
-        draft,
+        spend(draft, { questionId: draft.currentQuestionId }),
         now,
         nextAttemptNumber(state.attempts, draft.day ?? 0, draft.mode),
       );
@@ -172,12 +175,6 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
           {` · benar ${result.summary.objective.correct}, salah ${result.summary.objective.wrong}, kosong ${result.summary.objective.blank} · poin TKP ${result.summary.tkpPoints}`}
         </p>
         <p>
-          Status konfigurasi: <span data-status={result.scoringConfigSnapshot.status as string}>
-            {String(result.scoringConfigSnapshot.status)}
-          </span>{" "}
-          · status ambang: {result.summary.thresholdStatus}
-        </p>
-        <p>
           <Link className="cta" href="/review">
             Lihat review jawaban
           </Link>
@@ -203,7 +200,7 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
           {remaining !== null && <> · sisa waktu {formatTimer(remaining)}</>}
         </p>
         <p className="question">
-          <strong>{current.id}</strong> · {current.category} · {current.question}
+          <strong>Soal {draft.questionIds.indexOf(current.id) + 1}</strong> · {current.category} · {current.question}
         </p>
         {draft.mode === "guided" && Array.isArray(current.hints) && current.hints.length > 0 && (
           <ul className="hints">
@@ -212,6 +209,7 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
             ))}
           </ul>
         )}
+        <QuestionFigure media={current.media} />
         <ul className="options">
           {current.options.map((option) => (
             <li key={option.id}>
@@ -221,7 +219,7 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
                 onClick={() => answer(current.id, option.id)}
                 disabled={busy || expired}
               >
-                {option.id}. {option.text}
+                <OptionContent option={option} />
               </button>
             </li>
           ))}
@@ -233,11 +231,9 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
               const idx = draft.questionIds.indexOf(current.id);
               if (idx > 0) {
                 persistDraft(
-                  saveDraftAnswer(draft, {
+                  spend(draft, {
                     questionId: current.id,
-                    currentQuestionId: draft.questionIds[idx - 1],
-                    now: new Date().toISOString(),
-                  }),
+                    currentQuestionId: draft.questionIds[idx - 1] }),
                 );
               }
             }}
@@ -251,11 +247,9 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
               const idx = draft.questionIds.indexOf(current.id);
               if (idx < draft.questionIds.length - 1) {
                 persistDraft(
-                  saveDraftAnswer(draft, {
+                  spend(draft, {
                     questionId: current.id,
-                    currentQuestionId: draft.questionIds[idx + 1],
-                    now: new Date().toISOString(),
-                  }),
+                    currentQuestionId: draft.questionIds[idx + 1] }),
                 );
               }
             }}
@@ -272,7 +266,7 @@ export default function PracticeRunner({ day, placement }: { day: number; placem
             aria-current={id===current.id?"step":undefined}
             aria-label={`Soal ${i+1}, ${draft.answers[id]?.selectedOptionId?"terjawab":"kosong"}`}
             data-filled={!!draft.answers[id]?.selectedOptionId}
-            onClick={()=>persistDraft(saveDraftAnswer(draft,{questionId:current.id,currentQuestionId:id,now:new Date().toISOString()}))}>{i+1}</button>)}
+            onClick={()=>persistDraft(spend(draft, {questionId:current.id,currentQuestionId:id }))}>{i+1}</button>)}
         </nav>}
         <p className="hint">Jawaban disimpan otomatis di perangkat ini; refresh tidak menghapus pekerjaan.</p>
       </section>

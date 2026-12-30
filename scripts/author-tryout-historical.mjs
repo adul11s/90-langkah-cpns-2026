@@ -14,7 +14,7 @@
  *   sourceReference = id sumber di references/source-index.json.
  * - Set berstatus DRAFT — wajib review semantik sebelum VALIDATED.
  */
-import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 

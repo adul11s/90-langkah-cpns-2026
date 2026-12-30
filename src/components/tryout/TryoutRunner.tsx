@@ -3,7 +3,10 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useApp } from "@/state/AppProvider";import { saveDraftAnswer } from "@/domain/exam";
+import { useApp } from "@/state/AppProvider";
+import { useQuestionTimer } from "@/lib/use-question-timer";
+import QuestionFigure, { OptionContent } from "@/components/ui/QuestionFigure";
+import type { QuestionOption } from "@/content/types";
 import {
   tryoutPublicQuestions, finishTryoutAttempt,
 } from "@/domain/tryout";
@@ -15,6 +18,7 @@ const MAX_INDEX = 5000;
 export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
   const { state, dispatch, saveDraft, addAttempt, deleteDraft } = useApp();
   const router = useRouter();
+  const spend = useQuestionTimer();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [confirmOpen, setConfirmOpen] = useState(false);
@@ -46,7 +50,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
     setConfirmOpen(false);
     try {
       const now = new Date().toISOString();
-      const attempt = finishTryoutAttempt(draft, now, state.attempts);
+      const attempt = finishTryoutAttempt(spend(draft, { questionId: draft.currentQuestionId }), now, state.attempts);
       await addAttempt(attempt);
       await deleteDraft(draft.examId);
       dispatch({ type: "ADD_ATTEMPT", attempt });
@@ -95,7 +99,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
   const activeId = draft.currentQuestionId;
   const index = Math.max(0, order.indexOf(activeId));
   const current = questions.find((q) => q.id === activeId) ?? questions[0];
-  const options = (current.options as Array<{ id: string; text: string }>);
+  const options = current.options as QuestionOption[];
   const currentId = String(current.id);
   const answeredCount = order.filter((id) => draft.answers[id]?.selectedOptionId != null).length;
   const flaggedCount = order.filter((id) => draft.answers[id]?.flagged === true).length;
@@ -126,7 +130,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
               key={id}
               type="button"
               className={`status-cell ${state2}${id === activeId ? " current" : ""}`}
-              onClick={() => persist(saveDraftAnswer(draft, { questionId: activeId, currentQuestionId: id, now: new Date().toISOString() }))}
+              onClick={() => persist(spend(draft, { questionId: activeId, currentQuestionId: id }))}
               aria-label={`Soal ${i + 1}, ${state2 === "answered" ? "terjawab" : "kosong"}`}
             >
               {i + 1}
@@ -142,6 +146,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
         </strong>{" "}
         · {String(current.category)} · {String(current.question)}
       </p>
+      <QuestionFigure media={current.media} />
       <ul className="options">
         {options.map((option) => (
           <li key={option.id}>
@@ -152,17 +157,15 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
               }
               onClick={() =>
                 persist(
-                  saveDraftAnswer(draft, {
+                  spend(draft, {
                     questionId: currentId,
                     selectedOptionId: option.id,
-                    currentQuestionId: currentId,
-                    now: new Date().toISOString(),
-                  }),
+                    currentQuestionId: currentId }),
                 )
               }
               disabled={busy}
             >
-              {option.id}. {option.text}
+              <OptionContent option={option} />
             </button>
           </li>
         ))}
@@ -173,7 +176,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
           type="button"
           onClick={() =>
             index > 0 &&
-            persist(saveDraftAnswer(draft, { questionId: currentId, currentQuestionId: order[index - 1], now: new Date().toISOString() }))
+            persist(spend(draft, { questionId: currentId, currentQuestionId: order[index - 1] }))
           }
           disabled={busy || index === 0}
         >
@@ -183,7 +186,7 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
           type="button"
           onClick={() =>
             index < order.length - 1 &&
-            persist(saveDraftAnswer(draft, { questionId: currentId, currentQuestionId: order[index + 1], now: new Date().toISOString() }))
+            persist(spend(draft, { questionId: currentId, currentQuestionId: order[index + 1] }))
           }
           disabled={busy || index >= order.length - 1 || index > MAX_INDEX}
         >
@@ -193,11 +196,9 @@ export default function TryoutRunner({ tryoutId }: { tryoutId: string }) {
           type="button"
           onClick={() =>
             persist(
-              saveDraftAnswer(draft, {
+              spend(draft, {
                 questionId: currentId,
-                flagged: !(draft.answers[currentId]?.flagged === true),
-                now: new Date().toISOString(),
-              }),
+                flagged: !(draft.answers[currentId]?.flagged === true) }),
             )
           }
           disabled={busy}

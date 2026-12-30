@@ -1085,7 +1085,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D035-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
       "topic": "TWK berbasis bukti",
@@ -1096,11 +1096,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Hanya penduduk yang tinggal di ibu kota"
+          "text": "Semua orang yang bertempat tinggal di Indonesia tanpa memandang kewarganegaraannya"
         },
         {
           "id": "B",
-          "text": "Semua orang yang bekerja di Indonesia"
+          "text": "Semua orang yang lahir di Indonesia dan bekerja pada lembaga pemerintah"
         },
         {
           "id": "C",
@@ -1108,7 +1108,7 @@
         },
         {
           "id": "D",
-          "text": "Hanya pegawai negeri"
+          "text": "Orang bangsa Indonesia asli yang tinggal di dalam wilayah negara saja"
         }
       ],
       "correctOptionId": "C",
@@ -1257,7 +1257,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D035-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
       "topic": "TWK berbasis bukti",
@@ -1268,11 +1268,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Penghapusan seluruh budaya lokal"
+          "text": "Kewajiban masyarakat memakai satu kebudayaan nasional yang seragam"
         },
         {
           "id": "B",
-          "text": "Kewajiban memakai satu budaya daerah"
+          "text": "Larangan bagi masyarakat menerima pengaruh kebudayaan dari luar"
         },
         {
           "id": "C",
@@ -1280,7 +1280,7 @@
         },
         {
           "id": "D",
-          "text": "Larangan pertukaran budaya"
+          "text": "Kewenangan pemerintah menentukan budaya daerah yang boleh dikembangkan"
         }
       ],
       "correctOptionId": "C",
@@ -1300,7 +1300,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D035-DG-11",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
       "topic": "TWK berbasis bukti",
@@ -1311,15 +1311,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Monopoli pribadi"
+          "text": "Persaingan bebas dan keuntungan"
         },
         {
           "id": "B",
-          "text": "Kerahasiaan sumber daya"
+          "text": "Kekuasaan pasar dan efisiensi"
         },
         {
           "id": "C",
-          "text": "Persaingan tanpa batas"
+          "text": "Kepemilikan negara atas semua usaha"
         },
         {
           "id": "D",
@@ -1386,7 +1386,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D035-DG-13",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "UUD 1945",
       "topic": "TWK berbasis bukti",
@@ -1397,7 +1397,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Unggahan media sosial"
+          "text": "Ringkasan pasal dari buku latihan"
         },
         {
           "id": "B",
@@ -1405,11 +1405,11 @@
         },
         {
           "id": "C",
-          "text": "Komentar anonim"
+          "text": "Penjelasan tokoh di media sosial"
         },
         {
           "id": "D",
-          "text": "Ringkasan tanpa rujukan"
+          "text": "Artikel berita tentang konstitusi"
         }
       ],
       "correctOptionId": "B",

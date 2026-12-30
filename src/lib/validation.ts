@@ -1,10 +1,15 @@
 /** Validasi onboarding — kontrak field dari migration.md. */
 
+import { isFormation, type FormationId } from "@/domain/threshold";
+import { isIsoDate } from "@/domain/short-plan";
+
 export type OnboardingInput = {
   username: string | number;
   targetScore: string | number;
   targetMinistry: string | number;
   targetPosition?: string | number;
+  formation?: string;
+  skdDate?: string;
 };
 
 export type OnboardingValue = {
@@ -12,6 +17,8 @@ export type OnboardingValue = {
   targetScore: number;
   targetMinistry: string;
   targetPosition?: string;
+  formation?: FormationId;
+  skdDate?: string;
 };
 
 export type ValidationFailure = { field: "username" | "targetScore" | "targetMinistry"; message: string };
@@ -49,6 +56,8 @@ export function validateOnboarding(input: OnboardingInput): { ok: true; value: O
       targetScore,
       targetMinistry,
       ...(targetPosition ? { targetPosition } : {}),
+      ...(isFormation(input.formation) ? { formation: input.formation } : {}),
+      ...(isIsoDate(input.skdDate) ? { skdDate: input.skdDate } : {}),
     },
   };
 }

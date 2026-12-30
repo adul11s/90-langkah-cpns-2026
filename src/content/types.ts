@@ -76,9 +76,15 @@ export type DayMetadata = {
   reviewOffsetsDays: number[];
 };
 
+/** Satu gambar figural: bentuk, putaran searah jarum jam, isian, dan jumlah titik. */
+export type FigureCell = { k: string; r: number; f: 0 | 1 | 2; n: number };
+export type FigureMedia = { type: "figure"; layout: "serial" | "analogi" | "matriks"; cells: FigureCell[] };
+
 export type QuestionOption = {
   id: string;
+  /** Untuk opsi bergambar, teks ini menjadi keterangan bagi pembaca layar. */
   text: string;
+  figure?: FigureCell;
 };
 
 /** Soal latihan (guided/independent/diagnostic) dan contoh. */

@@ -1,62 +1,39 @@
 # Hari 28 — Jarak, waktu, dan kecepatan
 
-**Prasyarat:** Hari 15, Hari 16. **Durasi:** 120 menit.
+**Prasyarat:** Hari 15 dan Hari 16. **Durasi:** 120 menit.
 
-## Tujuan dan peta belajar
+## Hubungan dasar
+Jarak = kecepatan × waktu. Dari sini waktu = jarak ÷ kecepatan, dan kecepatan = jarak ÷ waktu.
 
-Hari ini melatih kemampuan **samakan satuan sebelum mencari besaran yang hilang** pada topik Jarak, kecepatan, dan waktu. Materi harus dipakai sebagai prosedur kerja, bukan daftar definisi. Mulai dengan membaca apa yang diminta, pisahkan fakta dari asumsi, dan tulis bentuk masalahnya. Untuk topik hubungan jarak, waktu, dan kecepatan, cara awal yang aman adalah: Pilih rumus yang sesuai, samakan satuan, hitung tiap tahap, lalu cek apakah satuannya kembali ke yang ditanya.
+## Samakan satuan dahulu
+- 1 jam 30 menit = 1,5 jam, bukan 1,3 jam.
+- km/jam ke m/detik: bagi 3,6. Contoh: 72 km/jam = 20 m/detik.
+- 20 menit = 1/3 jam; 45 menit = 3/4 jam.
 
-Setelah model terbentuk, bandingkan kandidat memakai kriteria yang sama. Pada soal angka, samakan satuan dan tulis penyebut. Pada soal transformasi atau pola, tetapkan titik acuan dan uji lebih dari satu posisi. Pada TWK, hubungkan pilihan dengan kepentingan publik, hukum, dan dampak kewargaan. Pada TKP/SKB, periksa kewenangan, prosedur, pengguna terdampak, dokumentasi, serta indikator hasil.
+## Contoh 1: berpapasan
+Kota P dan Q berjarak 270 km. A bergerak 50 km/jam, B 40 km/jam, saling mendekat pada waktu yang sama.
+Kecepatan gabungan = 90 km/jam. Bertemu setelah 270 ÷ 90 = **3 jam**.
 
-## Konsep dari nol
+## Contoh 2: menyusul
+A berangkat pukul 07.00 dengan 60 km/jam. B menyusul pukul 08.00 dengan 80 km/jam.
+Saat B berangkat, A sudah 60 km di depan. Selisih kecepatan 20 km/jam. B menyusul setelah 60 ÷ 20 = 3 jam, yaitu pukul **11.00**.
 
-Konsep utama hari ini adalah Jarak = kecepatan × waktu; menit dan jam tidak boleh dicampur; perjalanan bertahap dijumlahkan setelah satuan seragam. Hubungan ini perlu dibuktikan dari data atau batasan yang diberikan. Jangan mengambil jalan pintas karena opsi memakai kata yang sama dengan soal. Kata yang sama bisa menyembunyikan arah relasi, satuan berbeda, atau tindakan yang tidak berada dalam kewenangan.
+Ingat: saling mendekat berarti kecepatan **dijumlahkan**, menyusul berarti **dikurangkan**.
 
-Gunakan lima langkah: (1) tandai kata kunci dan permintaan akhir; (2) tulis fakta, batasan, dan pihak terdampak; (3) pilih tabel, rumus, diagram, alur, atau kalimat relasi; (4) uji setiap opsi terhadap semua syarat; (5) jelaskan pilihan dan lakukan pemeriksaan ulang. Jika ada dua jawaban tampak baik, pilih yang paling lengkap, dapat ditelusuri, dan langsung menjawab hambatan dalam kasus.
+## Contoh 3: kecepatan rata-rata pulang-pergi
+Pergi 60 km/jam, pulang 40 km/jam, jaraknya sama. Rata-ratanya bukan 50. Misalkan jaraknya 120 km: pergi 2 jam, pulang 3 jam. Rata-rata = 240 ÷ 5 = **48 km/jam**.
 
-## Contoh bertingkat
+## Contoh 4: ada waktu berhenti
+Perjalanan 180 km dengan 60 km/jam dan istirahat 30 menit membutuhkan 3 jam + 0,5 jam = **3,5 jam**.
 
-**Contoh 1 — bentuk paling sederhana.** Ambil satu kasus dengan satu aturan utama. Nyatakan data yang diketahui, aturan yang berlaku, dan hasil yang diminta. Kerjakan satu langkah pada satu waktu. Tujuannya bukan cepat, tetapi memastikan model tidak berubah di tengah jalan.
+## Contoh 5: kereta melewati jembatan
+Kereta 150 m melewati jembatan 350 m dengan kecepatan 72 km/jam (20 m/detik). Jarak yang ditempuh = 150 + 350 = 500 m. Waktunya **25 detik**.
 
-**Contoh 2 — dua batasan.** Tambahkan batasan kedua yang dapat menyingkirkan kandidat. Buat tabel kecil berisi kandidat, bukti, dan alasan eliminasi. Jangan menghidupkan kandidat yang sudah gagal hanya karena pilihan tersebut terlihat familiar.
+## Jebakan
+- Merata-ratakan dua kecepatan secara langsung.
+- Lupa selisih waktu berangkat.
+- Mengabaikan panjang kereta.
+- Menjawab lama perjalanan, padahal yang ditanya pukul berapa.
 
-**Contoh 3 — konteks baru.** Ubah nama, angka, atau urutan cerita tetapi pertahankan struktur masalah. Prediksi metode sebelum membuka opsi. Setelah memilih, cek kembali menggunakan metode kedua: substitusi, pembacaan ulang, diagram alternatif, atau checklist aturan.
-
-Untuk hari ini, artefak aktivitas roadmap adalah **Gambar lintasan dan tabel waktu tempuh**. Artefak harus berisi data atau premis, langkah, keputusan, dan cara mengecek hasil. Jika menemukan ketidakpastian, tulis apa yang diketahui, apa yang belum diketahui, dan tindakan aman untuk memperoleh informasi tambahan.
-
-## Jebakan umum dan remedial
-
-Jebakan pertama adalah memilih karena kata kunci yang sama tanpa menguji makna atau arah. Jebakan kedua adalah mengabaikan satu batasan. Jebakan ketiga adalah menambah fakta dari luar skenario. Jebakan keempat adalah memberi jawaban yang berniat baik tetapi tidak dapat dijalankan atau diukur. Untuk soal numerik, jebakan khususnya adalah mencampur satuan, memakai penyebut yang salah, atau membulatkan terlalu awal.
-
-Setiap kesalahan diklasifikasikan sebagai salah baca, salah model, salah operasi, salah aturan, atau salah cek. Tulis ulang satu soal dengan format yang lebih sederhana, kerjakan tanpa kunci, lalu bandingkan langkah. Jika kesalahan yang sama muncul tiga kali, ulangi konsep dari nol dan buat dua soal baru dengan angka atau nama berbeda. Jika kesalahan beragam, perlambat tahap pemeriksaan dan gunakan checklist.
-
-## Aktivitas dan evaluasi
-
-Kerjakan latihan terbimbing dengan hint, kemudian ulangi latihan mandiri tanpa bantuan. Pada diagnostic, jangan hanya mencatat benar atau salah; tulis jenis kesalahan dan bukti dari soal. Untuk evaluasi resmi hari ini, **Kuis perjalanan dua tahap**. Targetnya **8 dari 10 tepat termasuk konversi satuan**. Bukti keberhasilan adalah jawaban, alasan, dan catatan perbaikan yang bisa diuji pada soal baru.
-
-## Jadwal 120 menit
-
-| Waktu | Aktivitas | Bukti |
-|---|---|---|
-| 0–15 menit | Baca konsep dan kerjakan pemanasan. | Catatan aturan inti. |
-| 15–35 menit | Bedah tiga contoh bertingkat. | Tiga solusi beranotasi. |
-| 35–65 menit | Latihan terbimbing dengan petunjuk. | Sepuluh jawaban dan langkah. |
-| 65–90 menit | Latihan mandiri tanpa bantuan. | Sepuluh jawaban mandiri. |
-| 90–110 menit | Diagnostic dan klasifikasi kesalahan. | Peta remedial. |
-| 110–120 menit | Aktivitas roadmap dan checkout. | Artefak serta prioritas review. |
-
-## Rubrik dan penutup
-
-Nilai catatan 0–4: satu poin untuk fakta atau aturan tepat, satu untuk model/satuan benar, satu untuk alasan dapat ditelusuri, dan satu untuk pemeriksaan hasil. Untuk TKP, model diganti dengan dampak pada pengguna dan kepatuhan prosedur. Bila skor di bawah target, ulangi subkompetensi yang paling sering salah, bukan seluruh materi secara acak.
-
-Sebelum selesai, jelaskan satu soal dengan bahasa sendiri. Jika penjelasan hanya menyebut huruf opsi tanpa alasan, materi belum dikuasai. Simpan catatan kesalahan sebagai bahan review berikutnya. Perubahan materi tidak menghapus hasil belajar historis; yang diperbarui adalah versi materi dan rekomendasi remedial.
-
-## Lembar kerja pemeriksaan mandiri
-
-Gunakan lembar kerja ini setelah latihan pertama. Pada baris pertama, tulis fakta atau data yang benar-benar tersedia. Pada baris kedua, tulis aturan, rumus, atau prinsip yang menghubungkan fakta dengan tujuan. Pada baris ketiga, tulis pilihan yang diuji dan alasan eliminasi. Pada baris keempat, tulis cara mengecek hasil. Format ini sengaja sama untuk berbagai kompetensi agar kamu dapat melihat apakah kesalahan terjadi saat membaca, memodelkan, menghitung, mengambil keputusan, atau memeriksa.
-
-Untuk remedial, pilih dua soal yang salah tetapi memiliki pola kesalahan sama. Kerjakan kembali tanpa melihat pembahasan, kemudian buat satu soal baru dengan nama atau angka yang berbeda. Jika soal baru juga salah, kembali ke konsep; jika benar, kerjakan satu soal transfer dengan dua batasan tambahan. Jangan menghapus jawaban lama. Bandingkan versi pertama dan kedua agar perbaikan proses terlihat, bukan hanya skor akhir.
-
-Perhatikan kualitas alasan. Alasan “karena paling baik” belum dapat diperiksa. Alasan yang baik menyebut aturan, bukti, dampak, atau operasi tertentu. Untuk soal numerik, tuliskan unit pada setiap baris penting. Untuk soal TWK, sebutkan kepentingan publik, hak, kewajiban, atau sumber yang mendasari. Untuk TKP, sebutkan kebutuhan pengguna, kewenangan, prosedur, risiko, dan tindak lanjut. Untuk SKB, pisahkan fakta, asumsi, alternatif, indikator, dan hasil yang diharapkan.
-
-Pada akhir sesi, beri tanda pada satu kebiasaan yang perlu dipertahankan dan satu kebiasaan yang perlu diubah. Contoh kebiasaan yang perlu dipertahankan adalah menulis tabel sebelum menyusun urutan. Contoh yang perlu diubah adalah memilih opsi karena memuat kata kunci tanpa mengecek arah hubungan. Tulis rencana kecil untuk sesi berikutnya: konsep yang diulang, jumlah soal baru, dan bukti bahwa kesalahan tidak berulang. Dengan cara ini, materi hari ini menjadi dasar review, bukan catatan yang berhenti setelah kuis.
+## Cek mandiri
+Pesepeda menempuh 24 km dalam 1 jam 20 menit. Berapa kecepatannya? *Jawaban: 24 ÷ 4/3 = 18 km/jam.*

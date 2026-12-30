@@ -4,7 +4,7 @@
  * Kunci jawaban tidak pernah diberikan ke UI latihan sebelum submit
  * (draftToPublic), meski bundle statis memuatnya (lihat ADR DECISIONS).
  */
-import type { DayContentBundle, PracticeQuestion } from "@/content/types";
+import type { DayContentBundle, FigureCell, PracticeQuestion, QuestionOption } from "@/content/types";
 import type { DraftV1 } from "@/types/exam";
 import type { AttemptV1 } from "@/types/attempt";
 import { randomizeQuestions } from "@/domain/randomization";
@@ -210,7 +210,8 @@ type PublicQuestion = {
   question?: string;
   estimatedTimeSeconds?: number;
   status?: string;
-  options: Array<{ id: string; text: string }>;
+  options: Array<{ id: string; text: string; figure?: FigureCell }>;
+  media?: unknown[];
   hints?: string[];
   correctOptionId?: never;
   optionScores?: never;
@@ -218,11 +219,16 @@ type PublicQuestion = {
   solutionSteps?: never;
 };
 
+/** Opsi tanpa bobot atau kunci; gambar figural tetap disertakan. */
+export function publicOption(option: QuestionOption): QuestionOption {
+  return { id: option.id, text: option.text, ...(option.figure ? { figure: option.figure } : {}) };
+}
+
 export function draftToPublic(draft: DraftV1): {
   draft: DraftV1;
   questions: PublicQuestion[];
 } {
-  const publicKeys = ["id", "version", "category", "subcategory", "topic", "competencyId", "question", "estimatedTimeSeconds", "status"];
+  const publicKeys = ["id", "version", "category", "subcategory", "topic", "competencyId", "question", "estimatedTimeSeconds", "status", "media"];
   const questions = draft.questions.map((question) => {
     const pub: PublicQuestion = { options: [], id: "" };
     const source = question as unknown as Record<string, unknown>;
@@ -230,7 +236,7 @@ export function draftToPublic(draft: DraftV1): {
     for (const key of publicKeys) {
       if (key in source) output[key] = source[key];
     }
-    pub.options = question.options.map((option) => ({ id: option.id, text: option.text }));
+    pub.options = question.options.map(publicOption);
     if (draft.mode === "guided") {
       pub.hints = (question as { hints?: string[] }).hints ?? [];
     }

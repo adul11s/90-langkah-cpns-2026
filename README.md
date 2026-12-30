@@ -39,9 +39,11 @@ Pada deployment Vercel, data hanya berada di browser pengguna. Pada mode laptop,
 - Landing page dengan peta tiga fase belajar.
 - Onboarding username, target nilai, kementerian, dan posisi.
 - Dashboard progress hari 1–90.
-- Materi harian dari `curriculum/`.
+- Jalur Cepat SKD (`/jalur-cepat`): jadwal yang menyesuaikan sisa hari menuju tanggal ujian.
+- Materi harian dari `curriculum/`. Hari 1–60 untuk SKD; Hari 26, 39–41, 44, dan 61–90 adalah SKB jabatan kebijakan.
 - Latihan `guided`, `independent`, dan `diagnostic`.
-- Tryout SKD mini dan real dari set canonical berstatus `VALIDATED`.
+- Tryout SKD mini dan real: 10 set menurut kisi-kisi KepmenPANRB 674/2026, termasuk penalaran induktif dan figural bergambar.
+- Penilaian ambang batas untuk kebutuhan umum dan khusus pada tryout penuh.
 - Timer, autosave draft, scoring, hasil, dan review kelemahan.
 - Export/import backup JSON dan reset data dengan konfirmasi.
 
@@ -82,7 +84,19 @@ Import backup memeriksa schema, manifest, ukuran file, duplikasi, ID, dan strukt
 
 ## Status konten
 
-Sumber status konten adalah `curriculum/manifest.json`. Paket hari yang tersedia berstatus `VALIDATED`, sedangkan status global manifest dan konfigurasi jadwal/scoring tetap mengikuti label verifikasi di repository. Konfigurasi `UNVERIFIED` tidak boleh dianggap sebagai aturan resmi seleksi.
+Sumber status konten adalah `curriculum/manifest.json`. Aturan SKD (jumlah soal, durasi, bobot, ambang batas) berstatus `VERIFIED` dari `references/2026kepmenpanrb674.pdf`. Jadwal dan bobot integrasi SKD–SKB masih `UNVERIFIED` karena naskah resminya belum diperiksa langsung.
+
+Status `VALIDATED` pada soal berarti lolos pemeriksaan otomatis dan penyusunan internal, bukan pengesahan BKN atau PANRB. Bobot TKP adalah penilaian penyusun.
+
+Keterbatasan yang diketahui: latihan SKB Hari 41, 44, dan 71–90 masih mengulang lima soal per hari, dan kunci sebagian besar soal SKB masih opsi terpanjang.
+
+### Membuat ulang latihan dan tryout
+
+```bash
+npm run generate-tryouts    # merakit TIU, latihan Hari 19/21/42–59, dan 10 set tryout
+node scripts/generate-manifest.mjs
+npm run validate-tryouts
+```
 
 ## Struktur penting
 

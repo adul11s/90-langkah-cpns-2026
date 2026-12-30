@@ -6,2106 +6,1955 @@
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "TKP dilema layanan",
       "competencyId": "tkp-layanan",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 1: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Pemohon meminta layanan di luar kewenangan loket Anda. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
+          "text": "Memberi informasi unit dan persyaratan yang benar lalu meneruskan bila tersedia.",
           "weight": 5
         },
         {
           "id": "B",
-          "text": "Mengabaikan warga.",
+          "text": "Menolak tanpa arahan.",
           "weight": 1
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Memproses seadanya.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Mengarang prosedur.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Pulang lebih awal.",
+          "text": "Menyuruh pemohon bertanya ke semua loket.",
           "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-01."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 5,
         "B": 1,
-        "C": 1,
-        "D": 2,
+        "C": 2,
+        "D": 3,
         "E": 1
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
       "bestOptionId": "A",
-      "similarQuestionId": "D058-GD-01",
       "optionExplanations": {
-        "A": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "B": "Bobot 1: Mengabaikan warga.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Rujukan yang jelas lebih solutif daripada penolakan kosong atau tindakan di luar kewenangan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak tanpa arahan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memproses seadanya.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengarang prosedur.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh pemohon bertanya ke semua loket."
+      },
+      "explanation": "Rujukan yang jelas lebih solutif daripada penolakan kosong atau tindakan di luar kewenangan.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Rujukan yang jelas lebih solutif daripada penolakan kosong atau tindakan di luar kewenangan."
+      ],
+      "source": "curriculum/day-058/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "reviewOf": "D036-DG-01",
+      "sourceQuestionId": "D036-DG-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akses bahasa",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 2: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 3,
+      "question": "Pemohon memahami sedikit bahasa Indonesia dan kebingungan membaca petunjuk. Ringkasan bergambar sudah tersedia dan penerjemah resmi bisa dipanggil saat ini dengan persetujuan pemohon. Apa responsmu?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Gunakan ringkasan bergambar, tawarkan penerjemah dengan persetujuan, dan pastikan pemohon memahami langkah selanjutnya."
         },
         {
           "id": "B",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Serahkan ringkasan bergambar agar dibaca sendiri."
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Anggap pemohon setuju lalu pilihkan layanan atas namanya."
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Gunakan ringkasan bergambar dan periksa apakah pemohon memahami langkah berikutnya."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Ulangi petunjuk dengan nada lebih keras."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Beri pilihan bantuan, minta persetujuan sebelum memanggil penerjemah, dan pastikan langkah berikut dipahami.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-02."
+        "Gunakan alat bantu yang tersedia dan cek pemahaman dengan cara yang menghormati pemohon.",
+        "Beri pilihan bantuan, minta persetujuan sebelum memanggil penerjemah, dan pastikan langkah berikut dipahami."
       ],
-      "source": "curriculum/day-058/lesson.md",
+      "estimatedTimeSeconds": 90,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
+      "status": "VALIDATED",
+      "bestOptionId": "A",
       "optionScores": {
-        "A": 1,
-        "B": 5,
+        "A": 5,
+        "B": 3,
         "C": 1,
-        "D": 2,
-        "E": 1
+        "D": 4,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "B",
-      "similarQuestionId": "D058-GD-01",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Menyesuaikan bantuan dengan kebutuhan tanpa mengambil alih keputusan.",
+        "B": "Ada bantuan visual, tetapi pemahaman pemohon belum diketahui.",
+        "C": "Pemohon kehilangan kesempatan menyatakan kebutuhan atau persetujuan.",
+        "D": "Bantuan langsung tersedia, tetapi opsi penerjemah belum ditawarkan jika kesulitan berlanjut.",
+        "E": "Tidak mengatasi kendala bahasa dan bisa membuat pemohon tidak nyaman."
+      },
+      "reviewOf": "D005-DIAGNOSTIC-17",
+      "sourceQuestionId": "D005-DIAGNOSTIC-17",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
-      "difficulty": 1,
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 3: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Tanda tangan digital pada dokumen gagal diverifikasi. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Menganggap tanda tangan tetap sah.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Menunda keduanya.",
+          "text": "Mengirim tanpa catatan.",
           "weight": 1
         },
         {
           "id": "C",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Menempelkan gambar tanda tangan.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Meminta password penanda tangan.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Memeriksa sertifikat atau kanal verifikasi resmi sebelum memproses dokumen.",
+          "weight": 5
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-03."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
         "B": 1,
-        "C": 5,
-        "D": 2,
-        "E": 1
+        "C": 2,
+        "D": 3,
+        "E": 5
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "C",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "E",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Menunda keduanya.",
-        "C": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menganggap tanda tangan tetap sah.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim tanpa catatan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menempelkan gambar tanda tangan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta password penanda tangan.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Verifikasi autentikasi lebih aman daripada mengganti tanda tangan secara informal."
+      },
+      "explanation": "Verifikasi autentikasi lebih aman daripada mengganti tanda tangan secara informal.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Verifikasi autentikasi lebih aman daripada mengganti tanda tangan secara informal."
+      ],
+      "source": "curriculum/day-058/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "reviewOf": "D037-DG-15",
+      "sourceQuestionId": "D037-DG-15"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "TKP dilema layanan",
       "competencyId": "tkp-layanan",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 4: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Warga meminta alasan mengapa berkasnya belum diproses. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
-        },
-        {
-          "id": "B",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
-        },
-        {
-          "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
+          "text": "Memberi status faktual, kekurangan, dan langkah berikutnya sesuai hak informasi.",
           "weight": 5
         },
         {
+          "id": "B",
+          "text": "Menjawab bahwa itu rahasia tanpa memeriksa.",
+          "weight": 1
+        },
+        {
+          "id": "C",
+          "text": "Menyuruh warga menunggu saja.",
+          "weight": 2
+        },
+        {
+          "id": "D",
+          "text": "Menyalahkan unit lain tanpa bukti.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Pulang lebih awal.",
+          "text": "Menghapus riwayat permohonan.",
           "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-04.",
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Informasi faktual dan langkah berikutnya memberi kepastian tanpa membuka data yang dikecualikan.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menjawab bahwa itu rahasia tanpa memeriksa.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyuruh warga menunggu saja.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyalahkan unit lain tanpa bukti.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus riwayat permohonan."
+      },
+      "explanation": "Informasi faktual dan langkah berikutnya memberi kepastian tanpa membuka data yang dikecualikan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-04."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Informasi faktual dan langkah berikutnya memberi kepastian tanpa membuka data yang dikecualikan."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 2,
-        "C": 1,
-        "D": 5,
-        "E": 1
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "D",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+      "reviewOf": "D036-IN-01",
+      "sourceQuestionId": "D036-IN-01"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-05",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
-      "difficulty": 1,
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 5: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Pesan provokatif menyebut kelompok tertentu sebagai musuh negara tanpa bukti. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Tidak mengamplifikasi, memeriksa sumber, dan melaporkan melalui kanal yang tepat.",
+          "weight": 5
         },
         {
           "id": "B",
-          "text": "Pulang lebih awal.",
+          "text": "Membagikan agar dibahas.",
           "weight": 1
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Membalas dengan tuduhan.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Menghapus semua berita.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Membiarkan karena pendapat pribadi.",
+          "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-05.",
+      "optionScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "E": 1
+      },
+      "bestOptionId": "A",
+      "optionExplanations": {
+        "A": "Bobot 5: Pilihan ini paling sesuai karena Klaim provokatif perlu verifikasi dan penanganan berbasis risiko, bukan penyebaran.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membagikan agar dibahas.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas dengan tuduhan.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus semua berita.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena pendapat pribadi."
+      },
+      "explanation": "Klaim provokatif perlu verifikasi dan penanganan berbasis risiko, bukan penyebaran.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-05."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Klaim provokatif perlu verifikasi dan penanganan berbasis risiko, bukan penyebaran."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 5
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "E",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Pulang lebih awal.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan."
-      }
+      "reviewOf": "D038-DG-06",
+      "sourceQuestionId": "D038-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 6: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Anda menerima kritik yang benar dari rekan. Sikap?",
       "options": [
         {
           "id": "A",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Membela diri"
         },
         {
           "id": "B",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Mengabaikan"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Mengakui, memperbaiki, dan membagikan pelajaran yang relevan"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Membalas kritik"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Menyembunyikan perubahan"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-06.",
+      "explanation": "Respons terbuka memperkuat pembelajaran dan kepercayaan dalam tim.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-06."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Respons terbuka memperkuat pembelajaran dan kepercayaan dalam tim."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "A",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "C",
       "optionExplanations": {
-        "A": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "B": "Bobot 1: Mengabaikan warga.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membela diri",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "C": "Pilihan ini paling tepat karena Respons terbuka memperkuat pembelajaran dan kepercayaan dalam tim.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membalas kritik",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyembunyikan perubahan"
+      },
+      "reviewOf": "D029-DG-03",
+      "sourceQuestionId": "D029-DG-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "Layanan publik berbasis kebutuhan",
       "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 7: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Kritik layanan muncul di media sosial kantor. Tindakan?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Mencatat, mengarahkan kanal resmi, dan memberi tindak lanjut faktual"
         },
         {
           "id": "B",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Membalas emosional"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Menghapus tanpa cek"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Membagikan data"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Mengabaikan"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-07.",
+      "explanation": "Respons resmi membuat keluhan dapat ditelusuri dan mencegah kebocoran data.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-07."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Respons resmi membuat keluhan dapat ditelusuri dan mencegah kebocoran data."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
-        "A": 1,
-        "B": 5,
+        "A": 5,
+        "B": 2,
         "C": 1,
-        "D": 2,
-        "E": 1
+        "D": 4,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "B",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "A",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Pilihan ini paling tepat karena Respons resmi membuat keluhan dapat ditelusuri dan mencegah kebocoran data.",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membalas emosional",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus tanpa cek",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Membagikan data",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan"
+      },
+      "reviewOf": "D025-DG-06",
+      "sourceQuestionId": "D025-DG-06"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 8: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Anda diminta mengirim rekap pekerjaan melalui aplikasi pesan pribadi. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Mengirim tanpa memeriksa isi.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Menunda keduanya.",
+          "text": "Menyimpan di publik.",
           "weight": 1
         },
         {
           "id": "C",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Meneruskan ke semua kontak.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Menghapus nama lalu mengirim seluruh detail.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Meminta kanal resmi atau persetujuan pengecualian sebelum berbagi.",
+          "weight": 5
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-08."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
         "B": 1,
-        "C": 5,
-        "D": 2,
-        "E": 1
+        "C": 2,
+        "D": 1,
+        "E": 5
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "C",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "E",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Menunda keduanya.",
-        "C": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim tanpa memeriksa isi.",
+        "B": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyimpan di publik.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meneruskan ke semua kontak.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus nama lalu mengirim seluruh detail.",
+        "E": "Bobot 5: Pilihan ini paling sesuai karena Kanal pribadi tidak otomatis aman; kebutuhan dan persetujuan harus diverifikasi."
+      },
+      "explanation": "Kanal pribadi tidak otomatis aman; kebutuhan dan persetujuan harus diverifikasi.",
+      "hints": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
+      ],
+      "solutionSteps": [
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kanal pribadi tidak otomatis aman; kebutuhan dan persetujuan harus diverifikasi."
+      ],
+      "source": "curriculum/day-058/lesson.md",
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
+      "media": [],
+      "reviewOf": "D037-IN-10",
+      "sourceQuestionId": "D037-IN-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
       "competencyId": "tkp-layanan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 9: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Aplikasi menampilkan dua pemohon dengan jam kedatangan sama. Bukti tiket punya nomor urut yang berbeda. Seorang petugas ingin memilih berkas yang paling tipis dahulu. Apa keputusanmu?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Minta kedua warga bersepakat siapa yang maju."
         },
         {
           "id": "B",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Ubah jam kedatangan satu pemohon untuk membuat urutan baru."
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Gunakan nomor urut tiket dan jelaskan cara membedakan jam yang sama."
         },
         {
           "id": "D",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Pakai nomor tiket tanpa penjelasan kecuali ditanya."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Pilih berkas tipis karena mungkin cepat selesai."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-09.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-09."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
-        "A": 1,
-        "B": 2,
-        "C": 1,
-        "D": 5,
-        "E": 1
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "D",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "C",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Konflik mungkin selesai cepat, tetapi dasar yang tersedia tak dipakai dan salah satu warga bisa tertekan.",
+        "B": "Tampilan jadi mudah diurutkan, tetapi jejak kedatangan dirusak.",
+        "C": "Dasar konsisten dan mudah dipahami, meski perlu memeriksa tiket.",
+        "D": "Giliran tepat, tetapi warga yang hanya melihat jam bisa mengira urutannya acak.",
+        "E": "Loket tampak bergerak, tetapi urutan tiket dilewati dengan perkiraan yang belum pasti."
+      },
+      "explanation": "Opsi C berbobot 5. Dasar konsisten dan mudah dipahami, meski perlu memeriksa tiket. Opsi D berbobot 4. Giliran tepat, tetapi warga yang hanya melihat jam bisa mengira urutannya acak.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Nomor tiket memberi dasar pembeda yang lebih kuat daripada ketebalan berkas.",
+        "Periksa opsi D sebagai pilihan yang layak. Giliran tepat, tetapi warga yang hanya melihat jam bisa mengira urutannya acak.",
+        "Bandingkan dengan opsi C sebelum menetapkan urutan. Dasar konsisten dan mudah dipahami, meski perlu memeriksa tiket."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "reviewOf": "D012-IN-06",
+      "sourceQuestionId": "D012-IN-06",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-GD-10",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan terbimbing 10: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Pemilik tugas tidak merespons menjelang tenggat. Tindakan?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Mengambil alih diam-diam"
         },
         {
           "id": "B",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Menyalahkan publik"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Mengirim pengingat terukur dan melakukan eskalasi dengan bukti"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Menghapus tugas"
         },
         {
           "id": "E",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Menunggu tanpa catatan"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-10.",
+      "explanation": "Follow-up dan eskalasi berbukti menjaga pekerjaan tanpa menghapus tanggung jawab pemilik.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-GD-10."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Follow-up dan eskalasi berbukti menjaga pekerjaan tanpa menghapus tanggung jawab pemilik."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 5
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "E",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "C",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Pulang lebih awal.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengambil alih diam-diam",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan publik",
+        "C": "Pilihan ini paling tepat karena Follow-up dan eskalasi berbukti menjaga pekerjaan tanpa menghapus tanggung jawab pemilik.",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus tugas",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunggu tanpa catatan"
+      },
+      "reviewOf": "D029-DG-08",
+      "sourceQuestionId": "D029-DG-08"
     }
   ],
   "independent": [
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
-      "difficulty": 1,
+      "subcategory": "Akses fisik",
+      "topic": "Bhinneka dan akses layanan",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 3,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 1: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Pintu utama kantor bertangga dan pengguna kursi roda datang untuk mengurus layanan. Respons petugas adalah...",
       "options": [
         {
           "id": "A",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Meminta pengguna menunggu sampai ada orang yang mengangkat kursi roda"
         },
         {
           "id": "B",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Menawarkan layanan di lokasi yang aksesibel atau jalur landai sesuai prosedur"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Menyatakan gedung tidak dapat melayani pengguna kursi roda"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
-        },
-        {
-          "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Meminta pengguna mengurus semuanya secara daring"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Memindahkan titik layanan ke area aksesibel mengurangi hambatan tanpa menghapus prosedur.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-01."
+        "Identifikasi kelompok pengguna dan hambatan akses yang muncul dalam skenario.",
+        "Pilih opsi B karena menawarkan layanan di lokasi yang aksesibel atau jalur landai sesuai prosedur, sehingga hambatan berkurang tanpa menghapus persyaratan yang adil."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-013/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 1
-      },
+      "quickMethod": "Ram mendukung aksesibilitas kelompok rentan.",
       "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "A",
-      "similarQuestionId": "D058-GD-01",
+      "similarQuestionId": "D013-GD-01",
+      "optionScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 2
+      },
+      "bestOptionId": "B",
       "optionExplanations": {
-        "A": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "B": "Bobot 1: Mengabaikan warga.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Mengangkat pengguna bukan solusi akses yang aman dan bermartabat.",
+        "B": "Memindahkan titik layanan ke area aksesibel mengurangi hambatan tanpa menghapus prosedur.",
+        "C": "Menolak layanan karena kondisi bangunan adalah diskriminatif.",
+        "D": "Tidak semua pengguna memiliki akses atau kemampuan menggunakan layanan daring."
+      },
+      "reviewOf": "D013-DG-03",
+      "sourceQuestionId": "D013-DG-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Tindak lanjut layanan",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 2: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 2,
+      "question": "Seorang pemohon sudah datang dua kali karena instruksi pengisian kolom yang sama kurang jelas. Anda boleh menjelaskan persyaratan dan menandai temuan untuk supervisor. Apa respons terbaik?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Jelaskan kolom itu dengan contoh yang sesuai panduan, cek pengisian, dan sampaikan temuan berulang ke supervisor"
         },
         {
           "id": "B",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Beri lembar panduan yang sama tanpa penjelasan tambahan"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Jelaskan kolom dan bantu cek pengisian saat itu"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Isi kolom berdasar asumsi sendiri agar pemohon cepat pulang"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Tunjukkan contoh resmi tanpa mengecek bagian yang masih membingungkan"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "A membantu pemohon mengisi dengan benar dan memberi masukan untuk perbaikan layanan.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-02."
+        "Cari respons yang menuntaskan kebutuhan saat ini dan mencatat pola hambatan.",
+        "A membantu pemohon mengisi dengan benar dan memberi masukan untuk perbaikan layanan."
       ],
-      "source": "curriculum/day-058/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-007/lesson.md",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
+      "status": "VALIDATED",
       "optionScores": {
-        "A": 1,
-        "B": 5,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "B",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "A",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Membantu pengisian dan mencegah kasus berulang melalui umpan balik.",
+        "B": "Panduan lama sudah terbukti kurang jelas dalam kasus ini.",
+        "C": "Menuntaskan kebutuhan pemohon, tetapi pola hambatan belum tercatat.",
+        "D": "Berisiko memasukkan informasi yang keliru.",
+        "E": "Contoh membantu, tetapi pemahaman dan pengisian belum diperiksa."
+      },
+      "reviewOf": "D007-DIAGNOSTIC-14",
+      "sourceQuestionId": "D007-DIAGNOSTIC-14",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
-      "difficulty": 1,
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 3: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Rekan menyarankan aplikasi gratis untuk mengolah dokumen resmi. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Menginstal langsung.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "C",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
+          "text": "Memeriksa persetujuan, keamanan, dan kebutuhan data sebelum memakai.",
           "weight": 5
         },
         {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "id": "C",
+          "text": "Mengunggah dokumen rahasia untuk uji.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Memakai versi bajakan.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Pulang lebih awal.",
+          "text": "Menyebarkan tautan instalasi.",
           "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-03.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menginstal langsung.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Kegunaan aplikasi harus ditimbang bersama keamanan, lisensi, dan klasifikasi data.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah dokumen rahasia untuk uji.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memakai versi bajakan.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan tautan instalasi."
+      },
+      "explanation": "Kegunaan aplikasi harus ditimbang bersama keamanan, lisensi, dan klasifikasi data.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-03."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kegunaan aplikasi harus ditimbang bersama keamanan, lisensi, dan klasifikasi data."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 5,
-        "D": 2,
-        "E": 1
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "C",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Menunda keduanya.",
-        "C": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+      "reviewOf": "D037-IN-07",
+      "sourceQuestionId": "D037-IN-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Akses komunikasi",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 4: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 2,
+      "question": "Seorang pemohon kesulitan mendengar panggilan antrean. Loket memiliki papan nomor dan alat tulis. Ia meminta cara untuk tahu kapan gilirannya. Apa responsmu?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Tulis nomor antrean pemohon dan tunjukkan tempat dari mana papan terlihat."
         },
         {
           "id": "B",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Pindahkan nomor pemohon ke urutan terakhir agar tidak perlu dipanggil lagi."
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Tawarkan papan atau pengingat tertulis di loket lalu sepakati cara yang bisa ia ikuti saat dipanggil."
         },
         {
           "id": "D",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Tunjukkan papan nomor tanpa mengecek apakah tempat duduknya dapat melihat papan."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Minta pemohon memperhatikan panggilan lebih saksama."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-04.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Respons terbaik menawarkan isyarat tertulis atau visual, lalu menyepakati cara yang dapat digunakan pemohon.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-04."
+        "Pilih cara memberi tanda yang dapat dilihat saat gilirannya tiba.",
+        "Respons terbaik menawarkan isyarat tertulis atau visual, lalu menyepakati cara yang dapat digunakan pemohon."
       ],
-      "source": "curriculum/day-058/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
+      "status": "VALIDATED",
+      "bestOptionId": "C",
+      "hints": [
+        "Pilih sarana yang tidak bergantung pada suara."
+      ],
       "optionScores": {
-        "A": 1,
-        "B": 2,
-        "C": 1,
-        "D": 5,
-        "E": 1
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "D",
-      "similarQuestionId": "D058-GD-01",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Memberi cara praktis untuk mengikuti antrean melalui papan.",
+        "B": "Pemohon dirugikan karena hambatan pendengaran.",
+        "C": "Mengatasi hambatan sambil menyesuaikan dengan kemampuan dan pilihan pemohon.",
+        "D": "Memberi alternatif, tetapi akses pada alternatif itu belum jelas.",
+        "E": "Tetap mengandalkan saluran yang sulit diakses."
+      },
+      "reviewOf": "D005-GUIDED-07",
+      "sourceQuestionId": "D005-GUIDED-07",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-05",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
-      "difficulty": 1,
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
+      "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 5: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Pernyataan berbeda pendapat disalahartikan sebagai tidak nasionalis. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Melarang kritik.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Memisahkan kritik substansi dari serangan identitas dan mengembalikan dialog pada bukti.",
+          "weight": 5
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Memaksa permintaan maaf.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Membalas label.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Mengakhiri diskusi selamanya.",
+          "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-05.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Melarang kritik.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Perbedaan pendapat dapat dikelola dengan fokus pada fakta dan tujuan bersama.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Memaksa permintaan maaf.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membalas label.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengakhiri diskusi selamanya."
+      },
+      "explanation": "Perbedaan pendapat dapat dikelola dengan fokus pada fakta dan tujuan bersama.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-05."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Perbedaan pendapat dapat dikelola dengan fokus pada fakta dan tujuan bersama."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 5
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "E",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Pulang lebih awal.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan."
-      }
+      "reviewOf": "D038-GD-07",
+      "sourceQuestionId": "D038-GD-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "subcategory": "Profesionalisme",
+      "topic": "Integritas dan akurasi",
+      "competencyId": "tkp-integritas",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 6: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Anda diberi tahu bahwa rekap sementara telah dibagikan dengan satu angka ganda. Anda memegang rekap dan daftar asal. Apa tindak lanjut terbaik?",
       "options": [
         {
           "id": "A",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Perbaiki berkas lokal secara diam-diam"
         },
         {
           "id": "B",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Abaikan sampai ada keluhan lagi"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Beri tahu penerima bahwa angka sedang diperiksa dan janjikan pembaruan setelah cek"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Cocokkan dengan daftar asal, catat koreksi, dan kirim versi pengganti kepada penerima semula"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Kirim angka koreksi tanpa menunjukkan versi berkas yang diganti"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "D memulihkan akurasi dan memberi jejak koreksi kepada pihak yang terdampak.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-06."
+        "Periksa kebenaran duplikasi dan identifikasi siapa yang memakai rekap lama.",
+        "D memulihkan akurasi dan memberi jejak koreksi kepada pihak yang terdampak."
       ],
-      "source": "curriculum/day-058/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-007/lesson.md",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
+      "status": "VALIDATED",
       "optionScores": {
-        "A": 5,
+        "A": 2,
         "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "C": 4,
+        "D": 5,
+        "E": 3
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "A",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "D",
       "optionExplanations": {
-        "A": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "B": "Bobot 1: Mengabaikan warga.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Salinan yang sudah dibagikan tetap keliru.",
+        "B": "Masalah dibiarkan memengaruhi penggunaan data.",
+        "C": "Peringatan cepat mengurangi risiko, tetapi koreksi lengkap belum dikirim.",
+        "D": "Koreksi bisa dilacak dan penerima tahu versi yang berlaku.",
+        "E": "Angka baru sampai ke penerima, tetapi versi yang harus diganti kurang jelas."
+      },
+      "reviewOf": "D007-INDEPENDENT-09",
+      "sourceQuestionId": "D007-INDEPENDENT-09",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-07",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "topic": "TKP menghadapi intoleransi",
+      "competencyId": "tkp-inklusi",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 7: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Panitia acara kantor memilih pengisi acara hanya karena stereotip gender. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Membiarkan karena tradisi.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Menyebarkan tuduhan.",
+          "weight": 3
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Mengganti semua pengisi tanpa konsultasi.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Mengusulkan kriteria berbasis kompetensi dan tujuan acara, lalu meninjau keputusan panitia.",
+          "weight": 5
+        },
+        {
           "id": "E",
-          "text": "Pulang lebih awal.",
+          "text": "Menghapus acara.",
           "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-07.",
+      "optionScores": {
+        "A": 1,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membiarkan karena tradisi.",
+        "B": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyebarkan tuduhan.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengganti semua pengisi tanpa konsultasi.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Kriteria objektif mencegah stereotip dan tetap menjaga kebutuhan acara.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menghapus acara."
+      },
+      "explanation": "Kriteria objektif mencegah stereotip dan tetap menjaga kebutuhan acara.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-07."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Kriteria objektif mencegah stereotip dan tetap menjaga kebutuhan acara."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-038/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 5,
-        "C": 1,
-        "D": 2,
-        "E": 1
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "B",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+      "reviewOf": "D038-DG-14",
+      "sourceQuestionId": "D038-DG-14"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
-      "difficulty": 2,
+      "topic": "TKP dan penggunaan TIK",
+      "competencyId": "tkp-tik",
+      "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 8: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Rekan meminta data pemohon dikirim ke akun email pribadi karena server kantor lambat. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Mengirim semua data.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Mengompres lalu mengirim tanpa izin.",
+          "weight": 2
         },
         {
           "id": "C",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
+          "text": "Mencari kanal resmi alternatif dan membatasi data sesuai kebutuhan.",
           "weight": 5
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Mengunggah ke penyimpanan publik.",
+          "weight": 3
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
+          "text": "Mengabaikan kebutuhan rekan.",
           "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-08.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "C",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengirim semua data.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengompres lalu mengirim tanpa izin.",
+        "C": "Bobot 5: Pilihan ini paling sesuai karena Produktivitas harus tetap berada dalam kanal yang disetujui dan prinsip minimisasi data.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengunggah ke penyimpanan publik.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan kebutuhan rekan."
+      },
+      "explanation": "Produktivitas harus tetap berada dalam kanal yang disetujui dan prinsip minimisasi data.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-08."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Produktivitas harus tetap berada dalam kanal yang disetujui dan prinsip minimisasi data."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-037/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 5,
-        "D": 2,
-        "E": 1
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "C",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Menunda keduanya.",
-        "C": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+      "reviewOf": "D037-GD-03",
+      "sourceQuestionId": "D037-GD-03"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-09",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "Layanan publik berbasis kebutuhan",
       "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 9: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Petugas lain tidak hadir sehingga antrean berpindah ke Anda. Sikap?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Menutup loket sendiri"
         },
         {
           "id": "B",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Memilih kenalan"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Menerima semua tanpa cek"
         },
         {
           "id": "D",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Mengatur kapasitas, menginformasikan antrean, dan meminta dukungan"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Menyalahkan rekan"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-09.",
+      "explanation": "Mutu dan keadilan dijaga sambil mencari dukungan organisasi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-09."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Mutu dan keadilan dijaga sambil mencari dukungan organisasi."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
         "B": 2,
-        "C": 1,
+        "C": 3,
         "D": 5,
-        "E": 1
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
       "bestOptionId": "D",
-      "similarQuestionId": "D058-GD-01",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menutup loket sendiri",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memilih kenalan",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menerima semua tanpa cek",
+        "D": "Pilihan ini paling tepat karena Mutu dan keadilan dijaga sambil mencari dukungan organisasi.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan rekan"
+      },
+      "reviewOf": "D025-IN-09",
+      "sourceQuestionId": "D025-IN-09"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "TKP dilema layanan",
       "competencyId": "tkp-layanan",
       "difficulty": 2,
       "estimatedTimeSeconds": 60,
-      "question": "Latihan mandiri 10: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Pemohon meminta dipercepat karena mengenal pejabat. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Mendahulukannya.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Pulang lebih awal.",
-          "weight": 1
-        },
-        {
-          "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Menolak dengan marah.",
           "weight": 2
         },
         {
-          "id": "E",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
+          "id": "C",
+          "text": "Meminta surat dari kenalan.",
+          "weight": 3
+        },
+        {
+          "id": "D",
+          "text": "Memeriksa apakah ada dasar prioritas resmi dan menerapkan standar yang sama.",
           "weight": 5
+        },
+        {
+          "id": "E",
+          "text": "Menyembunyikan permintaan.",
+          "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-10.",
+      "optionScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "bestOptionId": "D",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mendahulukannya.",
+        "B": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menolak dengan marah.",
+        "C": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta surat dari kenalan.",
+        "D": "Bobot 5: Pilihan ini paling sesuai karena Prioritas hanya boleh berdasarkan kondisi dan aturan yang dapat diterapkan secara adil.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Menyembunyikan permintaan."
+      },
+      "explanation": "Prioritas hanya boleh berdasarkan kondisi dan aturan yang dapat diterapkan secara adil.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-IN-10."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Prioritas hanya boleh berdasarkan kondisi dan aturan yang dapat diterapkan secara adil."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 5
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "E",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Pulang lebih awal.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan."
-      }
+      "reviewOf": "D036-DG-09",
+      "sourceQuestionId": "D036-DG-09"
     }
   ],
   "diagnostic": [
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Perlindungan dokumen",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 1: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 3,
+      "question": "Pengunjung menemukan amplop bernama milik pemohon lain di ruang tunggu. Kamu bisa mencatat temuan dan menyimpannya di lemari terkunci sesuai prosedur. Apa langkahmu?",
       "options": [
         {
           "id": "A",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Taruh di meja antrean agar pemilik dapat melihatnya."
         },
         {
           "id": "B",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Simpan di lemari dan catat waktu serta lokasi temuan."
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Pegang amplop di loket tanpa mencatat hingga pemilik datang."
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Tempel foto amplop yang memuat nama pemohon di grup umum warga."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Catat, simpan terkunci, dan mulai pengembalian melalui prosedur resmi dengan verifikasi pemilik."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-01.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "Amankan amplop dan gunakan prosedur pencatatan serta pengembalian resmi.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-01."
+        "Pisahkan upaya pengembalian dari risiko membuka isi dokumen kepada pihak yang tidak berhak.",
+        "Amankan amplop dan gunakan prosedur pencatatan serta pengembalian resmi."
       ],
-      "source": "curriculum/day-058/lesson.md",
+      "estimatedTimeSeconds": 90,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-005/lesson.md",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
+      "status": "VALIDATED",
+      "bestOptionId": "E",
       "optionScores": {
-        "A": 5,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 5
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "A",
-      "similarQuestionId": "D058-GD-01",
       "optionExplanations": {
-        "A": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "B": "Bobot 1: Mengabaikan warga.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Amplop masih mudah diambil pihak lain.",
+        "B": "Mengamankan dokumen dan membuat jejak, tetapi langkah pengembalian belum dimulai.",
+        "C": "Mengurangi risiko langsung, tetapi temuan sulit dilacak saat pergantian petugas.",
+        "D": "Menyebarkan identitas tanpa kebutuhan yang jelas.",
+        "E": "Menjaga dokumen sekaligus mendukung pengembalian kepada pihak yang berhak."
+      },
+      "reviewOf": "D005-INDEPENDENT-09",
+      "sourceQuestionId": "D005-INDEPENDENT-09",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 2: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Gedung memiliki dua pintu. Petugas baru mendapati warga dari pintu samping tidak melihat petunjuk mengambil tiket. Nomor yang sudah terbit tetap tercatat. Apa perbaikan hari ini?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Pindahkan mesin ke pintu samping tanpa pemberitahuan di pintu utama."
         },
         {
           "id": "B",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Mulai penomoran ulang untuk semua orang."
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Berikan petugas pintu samping hak memilih siapa yang langsung masuk."
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Pertahankan tiket, pasang petunjuk di kedua pintu, dan arahkan warga yang salah menunggu ke meja informasi."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Pasang petunjuk di kedua pintu dan lanjutkan nomor."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-02.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-02."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
-        "A": 1,
-        "B": 5,
+        "A": 3,
+        "B": 2,
         "C": 1,
-        "D": 2,
-        "E": 1
+        "D": 5,
+        "E": 4
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "B",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "D",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Satu kelompok terbantu, tetapi masalah berpindah ke kelompok lain.",
+        "B": "Alur baru segera seragam, tetapi posisi warga dengan tiket lama hilang.",
+        "C": "Pintu samping terasa cepat, tetapi dasar giliran tak dapat diterapkan secara konsisten.",
+        "D": "Akses membaik dan keluhan bisa diperiksa, meski butuh petugas untuk mengarahkan.",
+        "E": "Pendatang baru terbantu, tetapi warga yang telanjur salah menunggu mungkin tidak melihat perubahan."
+      },
+      "explanation": "Opsi D berbobot 5. Akses membaik dan keluhan bisa diperiksa, meski butuh petugas untuk mengarahkan. Opsi E berbobot 4. Pendatang baru terbantu, tetapi warga yang telanjur salah menunggu mungkin tidak melihat perubahan.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Petunjuk di titik masuk mencegah orang menunggu di lokasi yang salah.",
+        "Periksa opsi E sebagai pilihan yang layak. Pendatang baru terbantu, tetapi warga yang telanjur salah menunggu mungkin tidak melihat perubahan.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Akses membaik dan keluhan bisa diperiksa, meski butuh petugas untuk mengarahkan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "reviewOf": "D012-DG-02",
+      "sourceQuestionId": "D012-DG-02",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 3: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 120,
+      "question": "Seorang warga salah mengambil tiket layanan pengambilan, padahal hendak mengajukan berkas. Koordinator dapat memeriksa waktu tiket dan memutuskan penyesuaian. Apa yang kamu lakukan?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Periksa tiket, minta keputusan koordinator, dan jelaskan posisi sementara kepada warga."
         },
         {
           "id": "B",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Bantu mengambil tiket yang sesuai dan jelaskan perbedaan jalur."
         },
         {
           "id": "C",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Serahkan masalah ke koordinator tanpa menerangkan posisi warga."
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Pindahkan langsung ke depan jalur pengajuan."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Buang tiket lama dan minta warga pulang."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-03.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-03."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 5,
+        "A": 5,
+        "B": 4,
+        "C": 3,
         "D": 2,
         "E": 1
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "C",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "A",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Menunda keduanya.",
-        "C": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Dasar koreksi dapat diuji, walau perlu waktu menunggu keputusan.",
+        "B": "Warga mendapat akses jelas, tetapi waktu menunggunya bisa dihitung ulang.",
+        "C": "Keputusan masuk ke pihak tepat, tetapi warga belum tahu tempat menunggu.",
+        "D": "Kesalahan jalur cepat teratasi, tetapi pemohon di jalur tujuan tersisih tanpa pemeriksaan.",
+        "E": "Meja cepat kosong, tetapi warga kehilangan akses dan bukti waktu kedatangan."
+      },
+      "explanation": "Opsi A berbobot 5. Dasar koreksi dapat diuji, walau perlu waktu menunggu keputusan. Opsi B berbobot 4. Warga mendapat akses jelas, tetapi waktu menunggunya bisa dihitung ulang.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Waktu tiket membantu menilai koreksi tanpa mengandalkan klaim lisan.",
+        "Periksa opsi B sebagai pilihan yang layak. Warga mendapat akses jelas, tetapi waktu menunggunya bisa dihitung ulang.",
+        "Bandingkan dengan opsi A sebelum menetapkan urutan. Dasar koreksi dapat diuji, walau perlu waktu menunggu keputusan."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "hints": [
+        "Siapa berwenang mengoreksi jalur?"
+      ],
+      "reviewOf": "D012-GD-06",
+      "sourceQuestionId": "D012-GD-06",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "Layanan publik berbasis kebutuhan",
       "competencyId": "tkp-layanan",
-      "difficulty": 1,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 4: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 2,
+      "estimatedTimeSeconds": 75,
+      "question": "Survei menunjukkan waktu tunggu tinggi. Tindakan awal?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Menghapus hasil"
         },
         {
           "id": "B",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Menganalisis pola dan mengusulkan perbaikan berbasis data"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Menyalahkan warga"
         },
         {
           "id": "D",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Mengubah skor"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Mengabaikan"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-04.",
+      "explanation": "Data keluhan digunakan untuk menemukan akar masalah, bukan ditutupi.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-04."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Data keluhan digunakan untuk menemukan akar masalah, bukan ditutupi."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
-        "B": 2,
-        "C": 1,
-        "D": 5,
-        "E": 1
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "D",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "B",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus hasil",
+        "B": "Pilihan ini paling tepat karena Data keluhan digunakan untuk menemukan akar masalah, bukan ditutupi.",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan warga",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengubah skor",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan"
+      },
+      "reviewOf": "D025-IN-07",
+      "sourceQuestionId": "D025-IN-07"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "TKP dilema layanan",
       "competencyId": "tkp-layanan",
       "difficulty": 1,
       "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 5: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Pemohon tunarungu membutuhkan penjelasan layanan. Sikap Anda?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
+          "text": "Berbicara lebih cepat.",
           "weight": 1
         },
         {
           "id": "B",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Menggunakan tulisan atau media komunikasi yang aksesibel dan memastikan pemahaman.",
+          "weight": 5
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
-        },
-        {
-          "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
+          "text": "Meminta pemohon datang lain hari.",
           "weight": 2
         },
         {
+          "id": "D",
+          "text": "Membahas kondisinya dengan antrean.",
+          "weight": 3
+        },
+        {
           "id": "E",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Mengabaikan karena antrean panjang.",
+          "weight": 1
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-05.",
+      "optionScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "bestOptionId": "B",
+      "optionExplanations": {
+        "A": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Berbicara lebih cepat.",
+        "B": "Bobot 5: Pilihan ini paling sesuai karena Media komunikasi disesuaikan agar hak layanan terpenuhi dan privasi tetap terjaga.",
+        "C": "Bobot 2: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Meminta pemohon datang lain hari.",
+        "D": "Bobot 3: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Membahas kondisinya dengan antrean.",
+        "E": "Bobot 1: Belum optimal karena responsnya belum sepenuhnya menjaga prosedur, dampak, atau keadilan: Mengabaikan karena antrean panjang."
+      },
+      "explanation": "Media komunikasi disesuaikan agar hak layanan terpenuhi dan privasi tetap terjaga.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-05."
+        "Bandingkan dampak, prosedur, empati, dan akuntabilitas.",
+        "Media komunikasi disesuaikan agar hak layanan terpenuhi dan privasi tetap terjaga."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-036/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
-      "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 5
-      },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "E",
-      "similarQuestionId": "D058-GD-01",
-      "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Pulang lebih awal.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan."
-      }
+      "reviewOf": "D036-IN-02",
+      "sourceQuestionId": "D036-IN-02"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "subcategory": "Pelayanan publik",
+      "topic": "Etika pelayanan dasar",
       "competencyId": "tkp-layanan",
-      "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 6: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "difficulty": 3,
+      "estimatedTimeSeconds": 120,
+      "question": "Orang tua membawa anak yang tampak lelah saat menunggu. Ada kursi dekat loket dan panggilan terdengar dari sana. Jalur prioritas khusus hanya boleh ditetapkan koordinator. Apa yang bisa dilakukan sekarang?",
       "options": [
         {
           "id": "A",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Panggil keluarga lebih dulu atas keputusan sendiri."
         },
         {
           "id": "B",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Tawarkan kursi dan pertahankan nomor."
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Hapus nomor keluarga karena anak membuat antrean gaduh."
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Tawarkan kursi, pastikan panggilan terdengar, dan hubungkan ke koordinator jika perlu penyesuaian lebih lanjut."
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Minta orang tua keluar untuk menenangkan anak tanpa menyepakati cara memantau giliran."
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-06.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
-      "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci A pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-06."
-      ],
-      "source": "curriculum/day-058/lesson.md",
-      "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
-      "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
-        "A": 5,
-        "B": 1,
+        "A": 2,
+        "B": 4,
         "C": 1,
-        "D": 2,
-        "E": 1
+        "D": 5,
+        "E": 3
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "A",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "D",
       "optionExplanations": {
-        "A": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "B": "Bobot 1: Mengabaikan warga.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Waktu tunggu keluarga turun, tetapi perubahan giliran melampaui peran yang dijelaskan.",
+        "B": "Bantuan langsung tersedia, tetapi belum ada tindak lanjut jika hambatan tetap muncul.",
+        "C": "Antrean terlihat terkendali, tetapi akses layanan diputus tanpa dasar yang disebutkan.",
+        "D": "Beban menunggu berkurang dan penyesuaian punya jalur jelas, meski proses koordinasi butuh waktu.",
+        "E": "Suasana ruangan mungkin lebih tenang, tetapi keluarga bisa kehilangan panggilan."
+      },
+      "explanation": "Opsi D berbobot 5. Beban menunggu berkurang dan penyesuaian punya jalur jelas, meski proses koordinasi butuh waktu. Opsi B berbobot 4. Bantuan langsung tersedia, tetapi belum ada tindak lanjut jika hambatan tetap muncul.",
+      "solutionSteps": [
+        "Kenali kendala yang menentukan keputusan. Tempat duduk mengurangi beban menunggu sambil memberi waktu memeriksa kebutuhan lain.",
+        "Periksa opsi B sebagai pilihan yang layak. Bantuan langsung tersedia, tetapi belum ada tindak lanjut jika hambatan tetap muncul.",
+        "Bandingkan dengan opsi D sebelum menetapkan urutan. Beban menunggu berkurang dan penyesuaian punya jalur jelas, meski proses koordinasi butuh waktu."
+      ],
+      "sourceType": "original-practice",
+      "sourceReference": "curriculum/day-012/lesson.md",
+      "media": [],
+      "status": "VALIDATED",
+      "reviewOf": "D012-IN-07",
+      "sourceQuestionId": "D012-IN-07",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 7: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Atasan meminta Anda menyelesaikan tugas di luar keahlian. Sikap?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Menolak tanpa alasan"
         },
         {
           "id": "B",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Berpura-pura mampu"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Mengalihkan diam-diam"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Menunda"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Menjelaskan kapasitas, meminta arahan, dan mencari dukungan yang tepat"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-07.",
+      "explanation": "Transparansi kapasitas dan dukungan menjaga mutu serta tenggat.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci B pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-07."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Transparansi kapasitas dan dukungan menjaga mutu serta tenggat."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
-        "B": 5,
-        "C": 1,
-        "D": 2,
-        "E": 1
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "B",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "E",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menolak tanpa alasan",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Berpura-pura mampu",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengalihkan diam-diam",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menunda",
+        "E": "Pilihan ini paling tepat karena Transparansi kapasitas dan dukungan menjaga mutu serta tenggat."
+      },
+      "reviewOf": "D029-GD-05",
+      "sourceQuestionId": "D029-GD-05"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
-      "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "subcategory": "Sosial budaya",
+      "topic": "Akses yang inklusif",
+      "competencyId": "tkp-inklusi",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 8: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "question": "Peserta pelatihan kesulitan membaca materi cetak kecil. Anda boleh menyediakan versi digital dan mengatur tempat duduk. Apa tindakan terbaik?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Minta peserta meminjam catatan setelah sesi"
         },
         {
           "id": "B",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Tawarkan versi digital yang bisa diperbesar dan tanyakan posisi duduk yang membantu"
         },
         {
           "id": "C",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Berikan versi digital tanpa mengecek apakah peserta dapat mengaksesnya"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Minta peserta melewatkan kegiatan membaca"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Tawarkan tempat duduk lebih dekat dan cek apakah membantu"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-08.",
-      "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
-      ],
+      "explanation": "B menawarkan format yang dapat disesuaikan dan mengecek kebutuhan tempat duduk.",
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci C pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-08."
+        "Temukan hambatan pada akses isi materi.",
+        "B menawarkan format yang dapat disesuaikan dan mengecek kebutuhan tempat duduk."
       ],
-      "source": "curriculum/day-058/lesson.md",
+      "estimatedTimeSeconds": 75,
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-007/lesson.md",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
+      "status": "VALIDATED",
       "optionScores": {
-        "A": 1,
-        "B": 1,
-        "C": 5,
-        "D": 2,
-        "E": 1
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "C",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "B",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Menunda keduanya.",
-        "C": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Bantuan baru diperoleh setelah sesi.",
+        "B": "Dua bentuk akomodasi dapat digunakan sesuai kebutuhan peserta.",
+        "C": "Format membantu sebagian peserta, tetapi aksesnya belum dipastikan.",
+        "D": "Mengurangi kesempatan belajar.",
+        "E": "Menangani posisi, tetapi ukuran teks pada kertas tetap kecil."
+      },
+      "reviewOf": "D007-INDEPENDENT-03",
+      "sourceQuestionId": "D007-INDEPENDENT-03",
+      "source": "curriculum/day-058/lesson.md"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-09",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
+      "topic": "Layanan publik berbasis kebutuhan",
       "competencyId": "tkp-layanan",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 9: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Warga meminta alasan berkas belum diproses. Jawaban?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Mengatakan rahasia"
         },
         {
           "id": "B",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Menyuruh menunggu"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Menyalahkan unit lain"
         },
         {
           "id": "D",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Menghapus riwayat"
         },
         {
           "id": "E",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Memberi status dan alasan faktual sesuai hak informasi"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-09.",
+      "explanation": "Informasi faktual membantu warga memahami proses tanpa membuka data yang dikecualikan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci D pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-09."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Informasi faktual membantu warga memahami proses tanpa membuka data yang dikecualikan."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-025/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
         "B": 2,
-        "C": 1,
-        "D": 5,
-        "E": 1
+        "C": 3,
+        "D": 1,
+        "E": 5
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "D",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "E",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-        "E": "Bobot 1: Pulang lebih awal."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengatakan rahasia",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyuruh menunggu",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan unit lain",
+        "D": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menghapus riwayat",
+        "E": "Pilihan ini paling tepat karena Informasi faktual membantu warga memahami proses tanpa membuka data yang dikecualikan."
+      },
+      "reviewOf": "D025-IN-10",
+      "sourceQuestionId": "D025-IN-10"
     },
     {
       "schemaVersion": "1.0",
       "id": "D058-DG-10",
-      "version": 1,
+      "version": 2,
       "category": "TKP",
       "subcategory": "Situasional",
-      "topic": "TKP paket respons prioritas",
-      "competencyId": "tkp-layanan",
+      "topic": "Jejaring kerja dan profesionalisme",
+      "competencyId": "tkp-jejaring",
       "difficulty": 2,
-      "estimatedTimeSeconds": 60,
-      "question": "Diagnostik 10: Ada dua tugas mendesak bersamaan: laporan pimpinan dan keluhan warga di loket. Sikap Anda?",
+      "estimatedTimeSeconds": 75,
+      "question": "Dua unit memakai definisi indikator berbeda. Sikap?",
       "options": [
         {
           "id": "A",
-          "text": "Mengabaikan warga.",
-          "weight": 1
+          "text": "Memilih angka tertinggi"
         },
         {
           "id": "B",
-          "text": "Pulang lebih awal.",
-          "weight": 1
+          "text": "Menggabungkan tanpa cek"
         },
         {
           "id": "C",
-          "text": "Menunda keduanya.",
-          "weight": 1
+          "text": "Mengabaikan"
         },
         {
           "id": "D",
-          "text": "Meminta warga menunggu 2 jam tanpa kepastian.",
-          "weight": 2
+          "text": "Menyamakan definisi dan sumber data sebelum membandingkan hasil"
         },
         {
           "id": "E",
-          "text": "Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.",
-          "weight": 5
+          "text": "Menyalahkan unit lain"
         }
       ],
-      "explanation": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-10.",
+      "explanation": "Definisi seragam mencegah perbandingan yang menyesatkan.",
       "hints": [
-        "Tentukan aturan atau kriteria sebelum membandingkan opsi; jangan memilih hanya karena kata kuncinya sama."
+        "Identifikasi fakta, aturan, dan permintaan akhir sebelum memilih opsi."
       ],
       "solutionSteps": [
-        "Identifikasi data, aturan, kewenangan, atau kebutuhan utama yang diuji.",
-        "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5. Kunci E pada soal ini adalah Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan.; cocokkan pilihan dengan fakta, syarat, dan tujuan yang diminta. Pemeriksaan ini khusus untuk D058-DG-10."
+        "Pisahkan informasi penting dari pengecoh.",
+        "Definisi seragam mencegah perbandingan yang menyesatkan."
       ],
       "source": "curriculum/day-058/lesson.md",
       "sourceType": "original-practice",
-      "sourceReference": "curriculum/day-058/lesson.md",
-      "status": "DRAFT",
+      "sourceReference": "curriculum/day-029/lesson.md",
+      "status": "VALIDATED",
       "media": [],
-      "quickMethod": "Menangani layanan tatap muka yang menunggu lalu menuntaskan laporan bernilai 5.",
       "optionScores": {
         "A": 1,
-        "B": 1,
-        "C": 1,
-        "D": 2,
-        "E": 5
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 2
       },
-      "commonTrap": "Membaca terburu-buru tanpa memeriksa syarat atau kata kunci soal.",
-      "bestOptionId": "E",
-      "similarQuestionId": "D058-GD-01",
+      "bestOptionId": "D",
       "optionExplanations": {
-        "A": "Bobot 1: Mengabaikan warga.",
-        "B": "Bobot 1: Pulang lebih awal.",
-        "C": "Bobot 1: Menunda keduanya.",
-        "D": "Bobot 2: Meminta warga menunggu 2 jam tanpa kepastian.",
-        "E": "Bobot 5: Melayani warga di loket dengan cepat dan ramah, lalu segera menyelesaikan laporan pimpinan."
-      }
+        "A": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Memilih angka tertinggi",
+        "B": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menggabungkan tanpa cek",
+        "C": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Mengabaikan",
+        "D": "Pilihan ini paling tepat karena Definisi seragam mencegah perbandingan yang menyesatkan.",
+        "E": "Belum optimal karena belum sepenuhnya menjawab kebutuhan, prosedur, dan akuntabilitas: Menyalahkan unit lain"
+      },
+      "reviewOf": "D029-GD-04",
+      "sourceQuestionId": "D029-GD-04"
     }
   ]
 }

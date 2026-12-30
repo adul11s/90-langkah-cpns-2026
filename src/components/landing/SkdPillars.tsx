@@ -6,21 +6,21 @@ const PILLARS = [
     title: "Tes Wawasan Kebangsaan",
     tone: "navy",
     description: "Menguatkan pemahaman nilai kebangsaan dan penerapannya dalam kehidupan bernegara.",
-    topics: ["Nasionalisme & integritas", "Bela negara & pilar negara", "Bahasa Indonesia & UUD 1945"],
+    topics: ["Nasionalisme, integritas & bela negara", "Empat konsensus kebangsaan", "Bahasa Indonesia"],
   },
   {
     code: "TIU",
     title: "Tes Intelegensia Umum",
     tone: "emerald",
     description: "Melatih kemampuan verbal, numerik, logis, dan analitis untuk memecahkan masalah dengan cepat.",
-    topics: ["Analogi, silogisme & analitis", "Deret angka & perbandingan", "Ketaksamaan & pola figural"],
+    topics: ["Silogisme, penalaran induktif & analitis", "Berhitung, deret, perbandingan & soal cerita", "Figural: serial, analogi & matriks"],
   },
   {
     code: "TKP",
     title: "Tes Karakteristik Pribadi",
     tone: "gold",
     description: "Mengenali pilihan sikap terbaik untuk pelayanan publik, profesionalisme, dan adaptasi kerja ASN.",
-    topics: ["Pelayanan publik & jejaring kerja", "Sosial budaya & TIK", "Profesionalisme & anti-radikalisme"],
+    topics: ["Pelayanan publik & jejaring kerja", "Sosial budaya & TIK", "Profesionalisme & antiradikalisme"],
   },
 ] as const;
 

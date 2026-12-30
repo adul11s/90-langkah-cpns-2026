@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { validateOnboarding, type ValidationFailure } from "@/lib/validation";
 import { randomId } from "@/lib/ids";
 import { useApp } from "@/state/AppProvider";
+import { buildInitialProgress } from "@/domain/progress";
+import ExamFields from "./ExamFields";
 
 const FIELD_ERROR: Record<ValidationFailure["field"], string> = {
   username: "Username harus 2–40 karakter.",
@@ -28,6 +30,8 @@ export default function MulaiForm() {
       targetScore: String(form.get("targetScore") ?? ""),
       targetMinistry: String(form.get("targetMinistry") ?? ""),
       targetPosition: String(form.get("targetPosition") ?? ""),
+      formation: String(form.get("formation") ?? ""),
+      skdDate: String(form.get("skdDate") ?? ""),
     };
     const result = validateOnboarding(input);
     if (!result.ok) {
@@ -45,8 +49,8 @@ export default function MulaiForm() {
       updatedAt: now,
     };
     try {
+      await persist({ profile, progress: state.progress ?? buildInitialProgress(now), attempts: state.attempts, drafts: state.drafts });
       dispatch({ type: "SET_PROFILE", profile, now });
-      await persist({ profile, progress: state.progress, attempts: state.attempts, drafts: state.drafts });
       router.push(state.profile ? "/dashboard" : "/diagnostik");
     } catch (err) {
       setStorageError(err instanceof Error ? err.message : "Gagal menyimpan profil.");
@@ -75,6 +79,7 @@ export default function MulaiForm() {
         </label>
         <input className="input" id="targetPosition" name="targetPosition" type="text" maxLength={120}  />
       </div>
+      <ExamFields />
       {errors.map((error) => (
         <p key={error.field} role="alert" className="field-error">
           {FIELD_ERROR[error.field]}

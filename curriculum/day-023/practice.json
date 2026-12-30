@@ -6,7 +6,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -17,7 +17,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Patuh hanya saat dinilai"
+          "text": "Mematuhi aturan ketika akan dinilai"
         },
         {
           "id": "B",
@@ -25,11 +25,11 @@
         },
         {
           "id": "C",
-          "text": "Mengikuti mayoritas"
+          "text": "Mengikuti kebiasaan sebagian besar rekan"
         },
         {
           "id": "D",
-          "text": "Menghindari keputusan"
+          "text": "Menghindari keputusan yang berisiko"
         }
       ],
       "explanation": "Integritas diuji oleh konsistensi antara nilai dan tindakan tanpa pengawasan.",
@@ -50,7 +50,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -61,11 +61,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Membiarkan"
+          "text": "Memperbaikinya diam-diam agar tidak menjadi masalah"
         },
         {
           "id": "B",
-          "text": "Menghapus bukti"
+          "text": "Membiarkannya karena dokumen akan diperiksa atasan"
         },
         {
           "id": "C",
@@ -73,7 +73,7 @@
         },
         {
           "id": "D",
-          "text": "Menyalahkan junior"
+          "text": "Meminta petugas yang paling baru bertanggung jawab"
         }
       ],
       "explanation": "Koreksi yang transparan mencegah keputusan berdasar data keliru.",
@@ -94,7 +94,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -105,15 +105,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Perlawanan emosional"
+          "text": "Unggahan di media sosial agar publik mengetahuinya"
         },
         {
           "id": "B",
-          "text": "Menyebar ke media"
+          "text": "Perubahan data secara diam-diam untuk mencegah dampak"
         },
         {
           "id": "C",
-          "text": "Diam-diam mengubah data"
+          "text": "Pengunduran diri tanpa menjelaskan alasannya kepada siapa pun"
         },
         {
           "id": "D",
@@ -138,7 +138,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -153,15 +153,15 @@
         },
         {
           "id": "B",
-          "text": "Menyembunyikan semua data"
+          "text": "Menolak setiap permintaan data dari instansi mana pun"
         },
         {
           "id": "C",
-          "text": "Mengirim ke grup"
+          "text": "Membagikan data hanya kepada rekan satu ruangan"
         },
         {
           "id": "D",
-          "text": "Memakai untuk urusan pribadi"
+          "text": "Menyimpan salinan data di perangkat pribadi petugas"
         }
       ],
       "explanation": "Kerahasiaan dibatasi kebutuhan tugas dan kewenangan, bukan berarti data diabaikan.",
@@ -226,7 +226,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -237,11 +237,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Membalas rekan"
+          "text": "Menyelesaikan perselisihan pribadi dengan rekan kerja"
         },
         {
           "id": "B",
-          "text": "Menyebar rumor"
+          "text": "Mengumpulkan kabar tentang pegawai yang tidak disukai"
         },
         {
           "id": "C",
@@ -249,7 +249,7 @@
         },
         {
           "id": "D",
-          "text": "Menghindari audit"
+          "text": "Menunda pemeriksaan sampai pelaku mengaku sendiri"
         }
       ],
       "explanation": "Pelaporan yang aman membantu organisasi memeriksa dugaan secara objektif.",
@@ -270,7 +270,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -281,15 +281,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Menyembunyikannya"
+          "text": "Memintanya menurunkan harga"
         },
         {
           "id": "B",
-          "text": "Membantu proposal"
+          "text": "Menilai proposalnya lebih ketat"
         },
         {
           "id": "C",
-          "text": "Menghapus pesaing"
+          "text": "Merahasiakannya dari panitia"
         },
         {
           "id": "D",
@@ -314,7 +314,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -329,15 +329,15 @@
         },
         {
           "id": "B",
-          "text": "Tip biasa"
+          "text": "Tanda terima kasih yang wajar bagi petugas"
         },
         {
           "id": "C",
-          "text": "Penghargaan"
+          "text": "Biaya tambahan untuk layanan khusus"
         },
         {
           "id": "D",
-          "text": "Kompensasi resmi"
+          "text": "Pengganti lembur yang boleh diterima"
         }
       ],
       "explanation": "Layanan publik tidak boleh dipercepat melalui imbalan pribadi.",
@@ -358,7 +358,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-GD-09",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -369,7 +369,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Opini saja"
+          "text": "Pendapat pribadi pejabat yang menandatanganinya"
         },
         {
           "id": "B",
@@ -377,11 +377,11 @@
         },
         {
           "id": "C",
-          "text": "Nama populer"
+          "text": "Daftar semua orang yang menyetujui keputusan"
         },
         {
           "id": "D",
-          "text": "Janji lisan"
+          "text": "Janji lisan yang pernah disampaikan kepada warga"
         }
       ],
       "explanation": "Jejak keputusan memungkinkan pemeriksaan dasar dan pertanggungjawaban.",
@@ -448,7 +448,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -459,15 +459,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Kepemimpinan"
+          "text": "Wajar karena ketua mewakili timnya"
         },
         {
           "id": "B",
-          "text": "Efisiensi"
+          "text": "Boleh jika anggota tidak keberatan"
         },
         {
           "id": "C",
-          "text": "Delegasi"
+          "text": "Cara menyederhanakan isi laporan"
         },
         {
           "id": "D",
@@ -492,7 +492,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -507,15 +507,15 @@
         },
         {
           "id": "B",
-          "text": "Kecepatan"
+          "text": "Kecepatan penyelesaian tugas"
         },
         {
           "id": "C",
-          "text": "Kreativitas"
+          "text": "Kapasitas penyimpanan sistem"
         },
         {
           "id": "D",
-          "text": "Kapasitas"
+          "text": "Jumlah pemakai yang terdaftar"
         }
       ],
       "explanation": "Akun individual diperlukan agar perubahan dapat ditelusuri.",
@@ -536,7 +536,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -547,7 +547,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Dikirim ke teman"
+          "text": "Dibagikan kepada rekan dekat dengan pesan agar dirahasiakan"
         },
         {
           "id": "B",
@@ -555,11 +555,11 @@
         },
         {
           "id": "C",
-          "text": "Diposting anonim"
+          "text": "Diumumkan tanpa nama supaya masyarakat segera mengetahuinya"
         },
         {
           "id": "D",
-          "text": "Dipakai untuk keuntungan"
+          "text": "Dihapus agar tidak ada pihak yang dapat membacanya kembali"
         }
       ],
       "explanation": "Pembatasan akses melindungi proses dan kepentingan yang sah.",
@@ -580,7 +580,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -591,11 +591,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Menebak"
+          "text": "Melaksanakan sesuai tafsir sendiri"
         },
         {
           "id": "B",
-          "text": "Menyalahkan atasan"
+          "text": "Menunggu sampai atasan bertanya lagi"
         },
         {
           "id": "C",
@@ -603,7 +603,7 @@
         },
         {
           "id": "D",
-          "text": "Melaksanakan diam-diam"
+          "text": "Meminta rekan lain melaksanakannya"
         }
       ],
       "explanation": "Klarifikasi dan catatan mengurangi salah tafsir serta risiko.",
@@ -668,7 +668,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -683,15 +683,15 @@
         },
         {
           "id": "B",
-          "text": "Penyempurnaan normal"
+          "text": "Penyempurnaan yang lazim"
         },
         {
           "id": "C",
-          "text": "Efisiensi"
+          "text": "Cara menghemat waktu audit"
         },
         {
           "id": "D",
-          "text": "Delegasi"
+          "text": "Hak penyusun laporan itu"
         }
       ],
       "explanation": "Perubahan setelah audit perlu jejak dan alasan agar tidak menghapus sejarah data.",
@@ -756,7 +756,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -767,11 +767,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Membawa pulang"
+          "text": "Menyimpannya sampai pemiliknya datang bertanya"
         },
         {
           "id": "B",
-          "text": "Membiarkan"
+          "text": "Mengumumkan nama dan alamat pemilik di media sosial"
         },
         {
           "id": "C",
@@ -779,7 +779,7 @@
         },
         {
           "id": "D",
-          "text": "Mengumumkan data lengkap"
+          "text": "Menyerahkannya kepada pemohon berikutnya di antrean"
         }
       ],
       "explanation": "Barang dan data pemohon dijaga melalui pencatatan serta kontak resmi.",
@@ -844,7 +844,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-IN-10",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -859,15 +859,15 @@
         },
         {
           "id": "B",
-          "text": "Prosedur tidak penting"
+          "text": "Prosedur boleh diabaikan bila merepotkan"
         },
         {
           "id": "C",
-          "text": "Semua kasus sama"
+          "text": "Setiap petugas bebas membuat prosedur"
         },
         {
           "id": "D",
-          "text": "Kecepatan selalu utama"
+          "text": "Kecepatan lebih penting daripada aturan"
         }
       ],
       "explanation": "Penerapan prosedur yang cermat tetap membutuhkan pemahaman konteks dan bukti.",
@@ -890,7 +890,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-01",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -901,7 +901,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Mendapat prioritas"
+          "text": "Memperoleh keringanan tugas dari atasan"
         },
         {
           "id": "B",
@@ -909,11 +909,11 @@
         },
         {
           "id": "C",
-          "text": "Menghindari semua tugas"
+          "text": "Mempercepat persetujuan atas usulan kita"
         },
         {
           "id": "D",
-          "text": "Menutup informasi"
+          "text": "Menghindari pembagian tugas yang berat"
         }
       ],
       "explanation": "Pengungkapan dini memberi ruang pengelolaan yang adil dan terdokumentasi.",
@@ -934,7 +934,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-02",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -945,11 +945,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Pengamanan data"
+          "text": "Pengamanan data yang dianjurkan"
         },
         {
           "id": "B",
-          "text": "Efisiensi arsip"
+          "text": "Penghematan ruang penyimpanan"
         },
         {
           "id": "C",
@@ -957,7 +957,7 @@
         },
         {
           "id": "D",
-          "text": "Kerahasiaan wajar"
+          "text": "Hak pribadi setiap pegawai kantor"
         }
       ],
       "explanation": "Retensi informasi harus mengikuti kebijakan, bukan menghapus bukti secara sepihak.",
@@ -978,7 +978,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-03",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -989,15 +989,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Mengikuti solidaritas"
+          "text": "Membantunya sekali karena ia rekan yang baik selama ini"
         },
         {
           "id": "B",
-          "text": "Mengubah catatan"
+          "text": "Diam dan membiarkan pimpinan menemukan kebenarannya sendiri"
         },
         {
           "id": "C",
-          "text": "Diam"
+          "text": "Menyetujui, lalu menceritakannya kepada rekan yang lain"
         },
         {
           "id": "D",
@@ -1022,7 +1022,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-04",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -1037,15 +1037,15 @@
         },
         {
           "id": "B",
-          "text": "Ancaman pribadi"
+          "text": "Upaya mencari kesalahan pribadi pegawai"
         },
         {
           "id": "C",
-          "text": "Formalitas"
+          "text": "Formalitas tahunan sebelum tutup anggaran"
         },
         {
           "id": "D",
-          "text": "Kesempatan menyembunyikan data"
+          "text": "Penilaian yang hanya berlaku bagi pimpinan"
         }
       ],
       "explanation": "Audit memberi bukti untuk memperkuat kontrol dan memperbaiki kelemahan.",
@@ -1066,7 +1066,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-05",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -1077,7 +1077,7 @@
       "options": [
         {
           "id": "A",
-          "text": "Kompetisi"
+          "text": "Persaingan yang sehat"
         },
         {
           "id": "B",
@@ -1085,11 +1085,11 @@
         },
         {
           "id": "C",
-          "text": "Kontrol"
+          "text": "Pengawasan antarrekan"
         },
         {
           "id": "D",
-          "text": "Pencitraan"
+          "text": "Pencitraan sebagai rekan baik"
         }
       ],
       "explanation": "Bantuan yang transparan menjaga kontribusi dan tanggung jawab masing-masing.",
@@ -1110,7 +1110,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-06",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -1121,11 +1121,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Mengirim semua"
+          "text": "Mengirim semuanya agar tidak diminta berulang kali"
         },
         {
           "id": "B",
-          "text": "Meminta imbalan"
+          "text": "Menunda jawaban sampai peminta data lupa sendiri"
         },
         {
           "id": "C",
@@ -1133,7 +1133,7 @@
         },
         {
           "id": "D",
-          "text": "Menghapus basis data"
+          "text": "Mengirim data itu setelah nama pemohonnya dihapus"
         }
       ],
       "explanation": "Prinsip kebutuhan dan minimisasi data menjaga privasi tanpa menghambat tugas sah.",
@@ -1154,7 +1154,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-07",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -1165,15 +1165,15 @@
       "options": [
         {
           "id": "A",
-          "text": "Hanya hasil baik"
+          "text": "Hasil yang berhasil dan penghargaan yang sudah diterima"
         },
         {
           "id": "B",
-          "text": "Kesan pribadi"
+          "text": "Penilaian pribadi tentang rekan yang akan menggantikan"
         },
         {
           "id": "C",
-          "text": "Janji tanpa tanggal"
+          "text": "Janji penyelesaian tanpa menyebut tanggal dan pelaksana"
         },
         {
           "id": "D",
@@ -1198,7 +1198,7 @@
     {
       "schemaVersion": "1.0",
       "id": "D023-DG-08",
-      "version": 1,
+      "version": 2,
       "category": "TWK",
       "subcategory": "Integritas",
       "topic": "Integritas dan konflik kepentingan",
@@ -1213,15 +1213,15 @@
         },
         {
           "id": "B",
-          "text": "Mencari pujian"
+          "text": "Memperoleh pujian dari rekan kerja"
         },
         {
           "id": "C",
-          "text": "Mengalihkan salah"
+          "text": "Membagi kesalahan kepada orang lain"
         },
         {
           "id": "D",
-          "text": "Menghindari tanggung jawab"
+          "text": "Menunda penyelesaian tugas berikutnya"
         }
       ],
       "explanation": "Umpan balik yang ditindaklanjuti meningkatkan mutu kerja dan pembelajaran.",

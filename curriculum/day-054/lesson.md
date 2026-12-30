@@ -2,63 +2,41 @@
 
 **Prasyarat:** Hari 53. **Durasi:** 120 menit.
 
-## Tujuan dan batas materi
+## Tujuan
+Mengubah daftar jawaban salah menjadi lima kartu perbaikan.
 
-Hari ini melatih kemampuan **bedakan salah konsep, salah baca, dan tebakan benar** melalui topik Analisis kesalahan, Confidence. Materi ini adalah latihan terarah, bukan pengganti peraturan, pedoman instansi, atau kisi-kisi resmi yang belum dicantumkan. Untuk setiap jawaban, tulis data atau fakta yang dipakai, aturan yang menghubungkannya, dan cara mengecek hasil. Tujuannya agar proses dapat ditelusuri ketika jawaban salah.
-
-Mulai dengan membaca permintaan akhir. Apakah soal meminta hitungan, klasifikasi, format, urutan, bukti, keputusan, atau rencana tindak lanjut? Setelah itu pisahkan fakta dari asumsi. Informasi yang tidak ada di skenario tidak boleh ditambahkan hanya karena terdengar masuk akal. Jika topik berhubungan dengan regulasi atau struktur organisasi, tandai bagian yang harus dicocokkan dengan dokumen resmi terbaru.
-
-## Konsep dari nol
-
-Topik hari ini adalah Analisis kesalahan, Confidence. Pahami istilah melalui fungsi dan hubungan, bukan hafalan kata. Buat peta kecil: fakta atau masukan berada di awal, proses atau aturan berada di tengah, dan hasil atau keputusan berada di akhir. Peta ini dapat berupa rumus, tabel, diagram, alur dokumen, matriks pihak, atau daftar kriteria.
-
-Gunakan lima langkah tetap. (1) Tandai kata kunci dan batasan. (2) Tulis siapa atau apa yang terdampak. (3) Pilih model yang cocok: rumus, tabel, alur, checklist, atau kalimat relasi. (4) Uji setiap opsi terhadap seluruh syarat. (5) Jelaskan pilihan dan lakukan pemeriksaan ulang. Untuk soal TKP, tambahkan kewenangan, prosedur, dampak, dokumentasi, dan tindak lanjut. Untuk soal SKB, pisahkan fakta, dugaan, alternatif, indikator, dan sumber.
-
-## Tiga contoh bertingkat
-
-**Contoh pertama — satu aturan.** Ambil skenario paling sederhana. Tulis hal yang diketahui, tujuan, aturan yang berlaku, dan hasil. Kerjakan satu langkah pada satu waktu. Jangan menggunakan cara cepat sebelum memahami mengapa aturan itu relevan.
-
-**Contoh kedua — dua batasan.** Tambahkan syarat kedua yang dapat mengubah pilihan. Buat tabel kandidat, bukti, dan alasan eliminasi. Satu kandidat yang gagal pada syarat wajib harus dicoret, bukan dipertahankan karena tampak familiar.
-
-**Contoh ketiga — transfer.** Ubah nama, angka, pihak, atau urutan cerita tetapi pertahankan struktur masalah. Prediksi metode sebelum melihat opsi. Setelah memilih, cek memakai metode kedua: substitusi, pembacaan ulang, sumber pembanding, atau checklist.
-
-Aktivitas roadmap hari ini adalah **Label kesalahan dan bandingkan keyakinan dengan hasil**. Hasilnya harus berupa artefak yang bisa diperiksa: judul, data/premis, langkah, keputusan, dan cara memeriksa. Jika informasi belum cukup, tulis informasi apa yang kurang dan tindakan aman untuk mendapatkannya; jangan mengarang jawaban.
-
-## Jebakan dan remedial
-
-Jebakan umum adalah memilih karena kata kunci yang sama, melewatkan syarat negatif, mencampur satuan atau tingkat kewenangan, dan menarik kesimpulan dari satu contoh saja. Pada pertanyaan sumber, tanggal dan status dokumen penting. Pada pertanyaan numerik, penyebut, unit, dan pembulatan harus konsisten. Pada TKP, niat baik tidak cukup bila tindakan tidak menyelesaikan kebutuhan atau melewati prosedur.
-
-Saat salah, klasifikasikan sebagai salah baca, salah model, salah operasi, salah aturan, sumber tidak cukup, atau salah cek. Kerjakan kembali dua soal dengan pola sama tanpa kunci. Jika masih salah, ulangi konsep dari nol; jika benar, buat soal transfer dengan satu batasan tambahan. Simpan jawaban lama agar perubahan proses dapat dilihat.
-
-## Aktivitas, jadwal, dan evaluasi
-
-Kerjakan latihan terbimbing dengan petunjuk, kemudian latihan mandiri tanpa bantuan. Pada diagnostic, catat jenis kesalahan, bukan hanya skor. Evaluasi hari ini adalah **Lima kartu remedial prioritas** dengan target **Setiap kartu memuat sebab yang teramati dan soal latihan pengganti**. Bukti berhasil harus memuat jawaban, alasan, dan langkah perbaikan yang dapat diuji pada soal baru.
-
-| Waktu | Aktivitas | Bukti |
+## Empat label
+| Label | Tanda | Perbaikan |
 |---|---|---|
-| 0–15 menit | Baca konsep dan pemanasan. | Catatan aturan inti. |
-| 15–35 menit | Bedah tiga contoh. | Tiga solusi beranotasi. |
-| 35–65 menit | Latihan terbimbing. | Sepuluh jawaban dan langkah. |
-| 65–90 menit | Latihan mandiri. | Sepuluh jawaban tanpa bantuan. |
-| 90–110 menit | Diagnostic dan klasifikasi kesalahan. | Peta remedial. |
-| 110–120 menit | Aktivitas roadmap dan checkout. | Artefak serta prioritas review. |
+| Konsep | tidak tahu aturannya | baca ulang materi hari terkait |
+| Baca | tahu setelah membaca ulang soal | garis bawahi yang ditanya |
+| Hitung | langkah benar, angka salah | perkirakan dan periksa ulang |
+| Tebak | benar, tetapi tidak yakin | perlakukan seperti salah |
 
-Rubrik 0–4: satu poin untuk fakta atau aturan tepat, satu untuk model atau satuan benar, satu untuk alasan yang dapat ditelusuri, dan satu untuk pemeriksaan hasil. Untuk TKP, model diganti dengan dampak pada pengguna dan kepatuhan prosedur. Untuk SKB, satu poin tambahan dapat diberikan bila rujukan dan statusnya dicatat. Jangan menyamakan skor latihan dengan keputusan resmi.
+Label terakhir sering dilupakan. Jawaban benar karena menebak dapat menjadi salah saat ujian.
 
-## Lembar kerja pemeriksaan mandiri
+## Bandingkan keyakinan dengan hasil
+Saat latihan, beri tanda keyakinan: yakin atau ragu.
 
-Tuliskan fakta yang tersedia, aturan yang dipakai, kandidat yang diuji, alasan eliminasi, dan cara cek. Gunakan format ini pada dua soal yang salah dan satu soal baru. Alasan “paling baik” belum cukup; sebutkan bukti, dampak, prosedur, atau operasi yang membuat pilihan itu tepat. Jika topik memerlukan sumber, catat judul, tanggal, lokasi, dan status verifikasinya.
+| | Benar | Salah |
+|---|---|---|
+| **Yakin** | pertahankan | **paling berbahaya** |
+| **Ragu** | pelajari alasannya | pelajari konsepnya |
 
-Pada akhir sesi, tandai satu kebiasaan yang perlu dipertahankan dan satu yang perlu diubah. Contoh kebiasaan baik adalah membuat tabel sebelum menyimpulkan. Contoh yang perlu diubah adalah memilih jawaban karena kata kunci tanpa mengecek arah hubungan. Buat rencana review berikutnya dengan konsep, jumlah soal baru, dan bukti bahwa kesalahan tidak berulang. Materi ini tetap provisional sampai sumber resmi yang relevan diperiksa.
+Kotak “yakin tetapi salah” menunjukkan pemahaman yang keliru. Dahulukan soal pada kotak ini.
 
-## Lembar kerja remedial
+## Contoh kartu
+> **Soal:** Semua A adalah B. Sebagian C adalah B. Simpulannya?
+> **Jawaban saya:** Sebagian C adalah A.
+> **Label:** konsep, yakin tetapi salah.
+> **Aturan:** kesamaan sifat tidak membuktikan kesamaan kelompok.
+> **Soal pengganti:** Semua dokter lulus kuliah. Sebagian seniman lulus kuliah. Simpulannya? *Tidak ada simpulan pasti.*
 
-Setelah latihan pertama, pilih dua soal yang salah atau paling lambat. Tulis fakta yang tersedia, apa yang diminta, aturan atau sumber yang dipakai, langkah yang dilakukan, dan titik ketika keputusan dibuat. Jika kesalahan berasal dari salah baca, tulis ulang pertanyaan dengan kata sendiri. Jika berasal dari salah model, gambarkan tabel atau alur yang lebih sederhana. Jika berasal dari sumber, tandai klaim yang belum diverifikasi dan jangan menyajikannya sebagai aturan resmi.
+## Kegiatan
+1. Buka Review. Ambil 15 soal salah terakhir.
+2. Beri label setiap soal, lalu hitung jumlah tiap label.
+3. Buat lima kartu, dimulai dari “yakin tetapi salah”.
+4. Kerjakan latihan hari ini sambil menandai keyakinanmu.
 
-Kerjakan kembali kedua soal tanpa melihat kunci. Setelah itu buat satu soal transfer dengan nama, angka, atau konteks berbeda. Jawaban transfer harus diuji dengan cara kedua: substitusi, checklist, sumber pembanding, atau pembacaan ulang dari sisi penerima. Jangan menghapus jawaban lama karena perbandingan proses menunjukkan apakah remedial berhasil.
-
-Alasan yang baik menyebut bukti dan dampak, bukan hanya “ini paling tepat”. Untuk soal numerik, tulis unit dan penyebut. Untuk soal organisasi atau kebijakan, sebutkan dokumen, kewenangan, serta batas interpretasi. Untuk TKP, sebutkan kebutuhan pengguna, prosedur, risiko, dokumentasi, dan tindak lanjut. Untuk tryout, pisahkan salah konsep, salah baca, dan benar karena tebakan.
-
-Gunakan checklist sebelum checkout: apakah semua fakta berasal dari soal atau sumber yang jelas, apakah tindakan berada dalam kewenangan, apakah setiap batasan sudah diuji, apakah istilah dipakai konsisten, dan apakah hasil dapat ditindaklanjuti? Jika satu jawaban bergantung pada aturan yang berubah, simpan status sumber dan tanggal pemeriksaan. Materi latihan original tidak boleh disebut sebagai bocoran atau aturan seleksi resmi.
-
-Tutup sesi dengan satu kebiasaan yang dipertahankan dan satu kebiasaan yang diubah. Buat rencana review berikutnya berisi konsep, jumlah soal baru, batas waktu, dan bukti keberhasilan. Rencana kecil yang dapat diukur lebih berguna daripada target umum tanpa tindakan. Perubahan materi tidak mengubah attempt atau hasil belajar historis.
+## Selesai bila
+Setiap kartu memuat aturan dalam satu kalimat dan satu soal pengganti yang dapat kamu jawab tanpa melihat catatan.

@@ -3,6 +3,7 @@
 import { useState, type ChangeEvent } from "react";
 import { useRouter } from "next/navigation";
 import { useApp } from "@/state/AppProvider";
+import ExamFields from "@/components/onboarding/ExamFields";
 import { validateOnboarding } from "@/lib/validation";
 import { buildBackup, downloadBackup, applyBackup, type BackupV1, type ImportReport } from "@/lib/export-import";
 import { persistThenCommit } from "@/state/commit";
@@ -31,18 +32,21 @@ export default function SettingsView() {
       targetScore: String(form.get("targetScore") ?? ""),
       targetMinistry: String(form.get("targetMinistry") ?? ""),
       targetPosition: String(form.get("targetPosition") ?? ""),
+      formation: String(form.get("formation") ?? ""),
+      skdDate: String(form.get("skdDate") ?? ""),
     });
     if (!result.ok) {
       setError("Periksa kembali field yang tidak valid.");
       return;
     }
     const now = new Date().toISOString();
-    const profile = { ...state.profile!, ...result.value, updatedAt: now };
+    const changes = { targetPosition: undefined, skdDate: undefined, ...result.value };
+    const profile = { ...state.profile!, ...changes, updatedAt: now };
     try {
       await persistThenCommit(
         { profile, progress: state.progress, attempts: state.attempts, drafts: state.drafts },
         persist,
-        () => dispatch({ type: "UPDATE_PROFILE", profile: result.value, now }),
+        () => dispatch({ type: "UPDATE_PROFILE", profile: changes, now }),
       );
       setNotice("Profil tersimpan.");
     } catch (err) {
@@ -116,6 +120,7 @@ export default function SettingsView() {
             <label htmlFor="targetPosition">Target posisi (opsional)</label>
             <input className="input" id="targetPosition" name="targetPosition" defaultValue={state.profile.targetPosition ?? ""} maxLength={120}  />
           </div>
+          <ExamFields formation={state.profile.formation} skdDate={state.profile.skdDate} />
           <button type="submit" className="btn btn--primary">Simpan perubahan</button>
         </form>
       </section>

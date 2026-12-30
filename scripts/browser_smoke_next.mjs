@@ -189,7 +189,7 @@ try {
   // 5. Latihan hari 1: mode picker muncul, mulai guided, jawab satu soal.
   await call("Page.navigate", { url: `${origin}/latihan/1` });
   await waitFor(`document.body.innerText.includes("Pilih mode latihan")`);
-  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.startsWith("guided")).click()`);
+  await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.startsWith("Terbimbing")).click()`);
   await waitFor(`!!document.querySelector(".options")`);
   await evaluate(`document.querySelector(".options button").click()`);
   await waitFor(`document.querySelector(".runner p strong") !== null && document.body.innerText.includes("terjawab")`);
@@ -246,7 +246,7 @@ try {
   await waitFor(`document.body.innerText.includes("ragu 1")`);
   await evaluate(`[...document.querySelectorAll("button")].find(b=>b.textContent.includes("Ya, kumpulkan")).click()`);
   await waitFor(`location.pathname.endsWith('/hasil')`);
-  await waitFor(`document.body.innerText.includes("Skor") && document.body.innerText.includes("UNVERIFIED")`);
+  await waitFor(`document.body.innerText.includes("Skor") && document.body.innerText.includes("Ambang batas hanya dinilai")`);
   const hasilPath = await evaluate(`location.pathname`);
   await call("Page.navigate", { url: `${origin}${hasilPath}` });
   await waitFor(`document.body.innerText.includes("Skor")`);
